@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { readFileSync, readdirSync } from "node:fs";
 import { empty, contentKey, type Word } from "./core";
 import { validatePracticeCollections } from "./practice-data";
 import {
@@ -8,6 +9,7 @@ import {
   makeWritingAttempt,
   validateWritingText,
   writingErrorCounts,
+  writingRuleSources,
 } from "./writing";
 
 const word: Word = {
@@ -232,5 +234,328 @@ describe("bounded, offline sentence feedback", () => {
       makeWritingAttempt(word, "a".repeat(WRITING_LIMIT + 1)),
     ).toThrow();
     expect(checkWritingLocally("a".repeat(WRITING_LIMIT + 1))).toEqual([]);
+  });
+});
+
+const reviewedPatternCases = [
+  [
+    "I avoid to drive during rush hour.",
+    "I avoid driving during rush hour.",
+    "avoid-infinitive",
+  ],
+  [
+    "She avoids to swim alone.",
+    "She avoids swimming alone.",
+    "avoid-infinitive",
+  ],
+  [
+    "We are considering to move closer to work.",
+    "We are considering moving closer to work.",
+    "consider-infinitive",
+  ],
+  [
+    "She denied to damage the fence.",
+    "She denied damaging the fence.",
+    "deny-infinitive",
+  ],
+  [
+    "Would you mind to wait outside?",
+    "Would you mind waiting outside?",
+    "mind-infinitive",
+  ],
+  ["I don't mind to help you.", "I don't mind helping you.", "mind-infinitive"],
+  [
+    "I need to finish to write this report.",
+    "I need to finish writing this report.",
+    "finish-infinitive",
+  ],
+  [
+    "They let me to borrow a laptop.",
+    "They let me borrow a laptop.",
+    "let-object-to",
+  ],
+  [
+    "The teacher made us to wait outside.",
+    "The teacher made us wait outside.",
+    "make-causative-to",
+  ],
+  [
+    "The nurse advised me rest.",
+    "The nurse advised me to rest.",
+    "advise-object-bare",
+  ],
+  [
+    "They allowed us leave early.",
+    "They allowed us to leave early.",
+    "allow-object-bare",
+  ],
+  [
+    "The city permitted them install solar panels.",
+    "The city permitted them to install solar panels.",
+    "permit-object-bare",
+  ],
+  [
+    "The librarian encourages them read aloud.",
+    "The librarian encourages them to read aloud.",
+    "encourage-object-bare",
+  ],
+  [
+    "Our plans depend of the weather.",
+    "Our plans depend on the weather.",
+    "depend-of",
+  ],
+  ["It depends of your budget.", "It depends on your budget.", "depend-of"],
+  [
+    "This team is capable to repair the trail.",
+    "This team is capable of repairing the trail.",
+    "capable-infinitive",
+  ],
+  [
+    "She hopes to succeed to solve the problem.",
+    "She hopes to succeed in solving the problem.",
+    "succeed-infinitive",
+  ],
+  [
+    "She is interested in to learn more.",
+    "She is interested in learning more.",
+    "interested-in-to",
+  ],
+  [
+    "He is responsible for to check the figures.",
+    "He is responsible for checking the figures.",
+    "responsible-for-to",
+  ],
+  [
+    "She is good at to solve problems.",
+    "She is good at solving problems.",
+    "good-at-to",
+  ],
+  [
+    "They are capable of to repair it.",
+    "They are capable of repairing it.",
+    "capable-of-to",
+  ],
+  [
+    "I concentrate on to finish this report.",
+    "I concentrate on finishing this report.",
+    "concentrate-on-to",
+  ],
+  [
+    "She insisted on to check the figures.",
+    "She insisted on checking the figures.",
+    "insist-on-to",
+  ],
+  [
+    "We succeeded in to reduce food waste.",
+    "We succeeded in reducing food waste.",
+    "succeed-in-to",
+  ],
+  [
+    "She refused to signing the agreement.",
+    "She refused to sign the agreement.",
+    "refuse-to-gerund",
+  ],
+  [
+    "They offered to helping us move.",
+    "They offered to help us move.",
+    "offer-to-gerund",
+  ],
+  [
+    "We decided to taking the earlier flight.",
+    "We decided to take the earlier flight.",
+    "decide-to-gerund",
+  ],
+  [
+    "They hope to visiting us next month.",
+    "They hope to visit us next month.",
+    "hope-to-gerund",
+  ],
+  ["I want to learning English.", "I want to learn English.", "want-to-gerund"],
+  [
+    "Please explain me the process.",
+    "Please explain to me the process.",
+    "explain-recipient",
+  ],
+  [
+    "I listen music while cooking.",
+    "I listen to music while cooking.",
+    "listen-object",
+  ],
+  [
+    "Please listen the speaker carefully.",
+    "Please listen to the speaker carefully.",
+    "listen-object",
+  ],
+  [
+    "I enjoy to cook for my friends.",
+    "I enjoy cooking for my friends.",
+    "enjoy-infinitive",
+  ],
+] as const;
+
+describe("reviewed high-confidence writing constructions", () => {
+  it.each(reviewedPatternCases)(
+    "repairs only the identified construction: %s",
+    (original, corrected, ruleId) => {
+      const issues = checkWritingLocally(original);
+      expect(issues).toHaveLength(1);
+      expect(issues[0].id.split(":")[0]).toBe(ruleId);
+      expect(original.slice(issues[0].start, issues[0].end)).not.toBe("");
+      expect(applyWritingSuggestions(original, issues)).toBe(corrected);
+      expect(issues[0].explanation.length).toBeGreaterThan(30);
+      expect(issues[0].example).toBeTruthy();
+      expect(writingRuleSources(issues[0]).length).toBeGreaterThan(0);
+      // A repaired construction is never a certificate for the rest of a sentence.
+      const revised = makeWritingAttempt(word, corrected);
+      expect(revised.status).toBe("ungraded");
+      expect(revised.assessment.grammar).toBe("uncertain");
+    },
+  );
+
+  it.each([
+    "I made up my mind to leave.",
+    "I changed my mind to avoid wasting time.",
+    "She has a mind to study abroad.",
+    "Would you mind waiting outside?",
+    "I don't mind helping you.",
+    "They made her a finish to write home about.",
+    "God made us to help others.",
+    "The sculptor made her to order.",
+    "We were made to wait outside.",
+    "The teacher made us wait outside.",
+    "They made it to work on time.",
+    "They made her work to earn money.",
+    "The coach helped us to swim.",
+    "The coach helped us swim.",
+    "They let me borrow a laptop.",
+    "The school encourages reading.",
+    "The rules allow parking here.",
+    "They encouraged her work.",
+    "They permitted her study to continue.",
+    "They allowed her play to be performed.",
+    "Our plans depend on the weather.",
+    "It depends what you mean.",
+    "It depends whether they agree.",
+    "It depends, of course, on the budget.",
+    "It depends of course on the budget.",
+    "It depends of necessity on external funding.",
+    "The team is capable of work.",
+    "The team is capable of repairing the trail.",
+    "She is able to repair it.",
+    "He succeeded to the throne.",
+    "He succeeded his father as director.",
+    "She succeeded in solving the problem.",
+    "I was interested to hear the news.",
+    "We are interested in renting a studio.",
+    "I am responsible to the director for the budget.",
+    "I am responsible for the work.",
+    "He is good at work.",
+    "She insisted that every volunteer wear a vest.",
+    "I recommend you to read the report.",
+    "I recommend reading the report.",
+    "They recommended a reliable mechanic to me.",
+    "She hopes that I pass the exam.",
+    "I offered to help them move.",
+    "They made an offer to Reading Football Club.",
+    "I offered to Reading Football Club.",
+    "They sent the refuse to Reading for recycling.",
+    "I refused to sign the agreement.",
+    "I decided against taking the train.",
+    "I decided to take the train.",
+    "I want to learn English.",
+    "She wants the cooking to be finished by six.",
+    "I like to cook for my friends.",
+    "I like cooking for my friends.",
+    "I remember to call her every week.",
+    "I remember calling her last week.",
+    "I stopped to read the sign.",
+    "I stopped reading the sign.",
+    "I prefer to work at home.",
+    "I prefer working at home.",
+    "I am listening for the alarm.",
+    "Please listen carefully.",
+    "I listened to the podcast.",
+    "Please explain the process to me.",
+    "Can you explain me to someone who has never met me?",
+    "They explain me the way they explain everyone else.",
+    'The incorrect example is "I avoid to drive during rush hour."',
+    "The phrase ‘capable to repair’ needs checking.",
+    "They wrote `depends of the weather` on the board.",
+    "The phrase 'interested in to learn' is an example of an error.",
+  ])(
+    "does not rewrite a valid alternative, noun, quote, or ambiguous case: %s",
+    (text) => {
+      const attempt = makeWritingAttempt(word, text);
+      expect(attempt.issues).toEqual([]);
+      expect(attempt.status).toBe("ungraded");
+      expect(attempt.assessment).toEqual({
+        grammar: "uncertain",
+        usage: "uncertain",
+        naturalness: "uncertain",
+      });
+      expect(attempt).not.toHaveProperty("correctedText");
+    },
+  );
+
+  it("uses only reference URLs already recorded in reviewed usage/grammar datasets", () => {
+    const urls = new Set<string>();
+    for (const folder of ["usage", "grammar"]) {
+      for (const file of readdirSync(
+        new URL(`../data/${folder}/`, import.meta.url),
+      ).filter((name) => name.endsWith(".json"))) {
+        const rows = JSON.parse(
+          readFileSync(
+            new URL(`../data/${folder}/${file}`, import.meta.url),
+            "utf8",
+          ),
+        );
+        for (const row of rows)
+          for (const source of row.sources || []) urls.add(source.url);
+      }
+    }
+    const cases = [
+      ...reviewedPatternCases.map(([original]) => original),
+      "He suggested me to study English.",
+      "We discussed about the schedule.",
+      "I look forward to meet you.",
+      "Despite of the rain, we went out.",
+      "You should to confirm the appointment.",
+      "I'm agree with you.",
+    ];
+    for (const text of cases) {
+      for (const issue of checkWritingLocally(text)) {
+        const sources = writingRuleSources(issue);
+        expect(sources.length).toBeGreaterThan(0);
+        for (const source of sources) {
+          expect(urls.has(source.url), `${issue.id}: ${source.url}`).toBe(true);
+          expect(source.url).toMatch(
+            /^https:\/\/(?:www\.oxfordlearnersdictionaries\.com|learnenglish\.britishcouncil\.org)\//,
+          );
+        }
+      }
+    }
+    expect(writingRuleSources({ id: "unknown-old-rule:0" })).toEqual([]);
+  });
+
+  it("keeps multiple Unicode source spans and the existing learner history format intact", () => {
+    const original =
+      "🙂 I avoid to drive. She is capable to repair it, but I am agree.";
+    const attempt = makeWritingAttempt(word, original);
+    expect(attempt.issues).toHaveLength(3);
+    expect(attempt.correctedText).toBe(
+      "🙂 I avoid driving. She is capable of repairing it, but I agree.",
+    );
+    for (const issue of attempt.issues) {
+      expect(original.slice(issue.start, issue.end)).not.toBe("");
+      expect(issue.start).toBeGreaterThanOrEqual(3);
+    }
+    const state = empty();
+    state.entries[word.id] = { word, origin: "personal", archived: false };
+    state.writing = [attempt];
+    expect(() =>
+      validatePracticeCollections(JSON.parse(JSON.stringify(state))),
+    ).not.toThrow();
+    expect(state.history).toEqual([]);
+    expect(state.schedules).toEqual({});
   });
 });

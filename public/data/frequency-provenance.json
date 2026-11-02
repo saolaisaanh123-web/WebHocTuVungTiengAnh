@@ -38,15 +38,15 @@
     "sha256": "8ced54ea9f49e335cb21a42a8cb6924a7eef74401d69af2af787a141c0557c40"
   },
   "coverage": {
-    "records": 5586,
+    "records": 5622,
     "scored": 4926,
-    "unscored": 660,
+    "unscored": 696,
     "unscoredByReason": {
       "no_exact_spelling_in_pinned_table": 20,
       "multiword_or_alternatives_not_an_observed_phrase_frequency": 10,
       "known_case_or_lemma_sense_conflation": 4,
       "outside_oxford_headwords": 207,
-      "new_source_entry_not_measured_in_pinned_frequency_table": 419
+      "new_source_entry_not_measured_in_pinned_frequency_table": 455
     },
     "caseNormalizedScoredHeadwords": 24,
     "caseConflationGroupsPresentInApp": []
@@ -3896,6 +3896,222 @@
       "word": "book",
       "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
       "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "run-verb-manage-01",
+      "word": "run",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "run-verb-function-01",
+      "word": "run",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "run-verb-flow-01",
+      "word": "run",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "run-verb-election-01",
+      "word": "run",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-carry-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-consume-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-require-time-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-transport-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-photograph-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "take-verb-exam-01",
+      "word": "take",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "get-verb-become-01",
+      "word": "get",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "get-verb-understand-01",
+      "word": "get",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "get-verb-arrive-01",
+      "word": "get",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "get-verb-fetch-01",
+      "word": "get",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "go-verb-become-01",
+      "word": "go",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "go-verb-belong-place-01",
+      "word": "go",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "keep-verb-remain-state-01",
+      "word": "keep",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "keep-verb-continue-01",
+      "word": "keep",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "keep-verb-store-01",
+      "word": "keep",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "keep-verb-honor-promise-01",
+      "word": "keep",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "leave-verb-let-remain-01",
+      "word": "leave",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "leave-verb-leave-behind-01",
+      "word": "leave",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "leave-verb-entrust-01",
+      "word": "leave",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "find-verb-consider-01",
+      "word": "find",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "find-verb-discover-fact-01",
+      "word": "find",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "give-verb-cause-feeling-01",
+      "word": "give",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "bring-verb-cause-01",
+      "word": "bring",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "come-verb-available-form-01",
+      "word": "come",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "make-verb-cause-state-01",
+      "word": "make",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "make-verb-cause-action-01",
+      "word": "make",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "make-verb-force-01",
+      "word": "make",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "make-verb-earn-01",
+      "word": "make",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "mean-verb-intend-01",
+      "word": "mean",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "mean-verb-entail-01",
+      "word": "mean",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "have-verb-experience-01",
+      "word": "have",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
+    },
+    {
+      "id": "have-verb-consume-01",
+      "word": "have",
+      "reason": "new_source_entry_not_measured_in_pinned_frequency_table",
+      "note": "No frequency estimate was invented for an additive source-review entry."
     }
   ],
   "outputAfterAttachingMetadata": {
@@ -3922,27 +4138,27 @@
   ],
   "currentCanonicalVocabulary": {
     "filename": "vocabulary.txt",
-    "sha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb"
+    "sha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8"
   },
   "historicalExportNote": "inputBeforeAttachingMetadata and outputAfterAttachingMetadata describe the original pinned frequency export, before later editorial corrections; currentCanonicalVocabulary identifies the current canonical TXT.",
-  "sourceUpdateCanonicalHash": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+  "sourceUpdateCanonicalHash": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
   "supplementalSourceReview": {
     "date": "2026-10-20",
     "overlay": "data/authoring/source-update-2026-10.json",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "scope": "Additive source-checked American spelling and list membership, targeted original meaning corrections and selected new senses; not a verification of every historical definition or publisher certification."
   },
   "fullVocabularyReview": {
     "reviewId": "2026-10-full-vocabulary-review",
     "date": "2026-10-21",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "reviewedEntries": 5558,
     "scope": "Explicit selected meanings and original bilingual contexts reviewed against directly read source evidence. Historical word-list facts are preserved separately; this is not publisher certification or a claim to cover every sense."
   },
   "essentialSenses": {
     "reviewId": "essential-senses-2026-10-25",
     "date": "2026-10-25",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "addedEntries": 28,
     "scope": "Ordered additive essential-sense reviews; each batch retains its own baseline, source evidence and editorial scope.",
     "reviewIds": [
@@ -3997,5 +4213,21 @@
         }
       }
     ]
+  },
+  "commonSenses": {
+    "reviewId": "common-senses-2026-10-31",
+    "date": "2026-10-30",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
+    "baseline": {
+      "entryCount": 5586,
+      "idsSha256": "23ae2061f0d6d8d7ee43639e9fe666f8da9214b32a10c5ec41bfeb0b570e3fcb",
+      "vocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb"
+    },
+    "addedEntries": 36,
+    "scope": "Add 36 selected common meanings of 13 existing frequent verb headwords. Existing IDs, spellings and learner history remain stable. Definitions and bilingual contexts are original editorial content. No sense-level CEFR, frequency or IPA is inferred from headword membership. Independent peer review is required before publication.",
+    "manifest": {
+      "path": "data/authoring/common-senses-2026-10-31.json",
+      "sha256": "d3bc43d3bf60f72cdaca6a7f01cef9d8608198ba8507db8430d63babced881eb"
+    }
   }
 }

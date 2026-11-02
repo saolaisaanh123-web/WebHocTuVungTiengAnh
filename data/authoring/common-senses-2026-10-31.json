@@ -1,0 +1,3193 @@
+{
+  "authoringId": "common-senses-2026-10-31",
+  "date": "2026-10-30",
+  "authorId": "add_common_senses",
+  "status": "independently-reviewed",
+  "scope": "Add 36 selected common meanings of 13 existing frequent verb headwords. Existing IDs, spellings and learner history remain stable. Definitions and bilingual contexts are original editorial content. No sense-level CEFR, frequency or IPA is inferred from headword membership. Independent peer review is required before publication.",
+  "baseline": {
+    "entryCount": 5586,
+    "idsSha256": "23ae2061f0d6d8d7ee43639e9fe666f8da9214b32a10c5ec41bfeb0b570e3fcb",
+    "vocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb"
+  },
+  "sourcePolicy": {
+    "publisher": "Oxford Advanced American Dictionary",
+    "verification": "Selected sense read from retained article body; bytes verified against original receipt. Dates retain original successful access. Two standard requests on 2026-10-30 were proxy403; no bypass attempted.",
+    "accessAttemptLog": "/workspace/scratch/common-senses-2026-10-31/live-attempts.json",
+    "excludedMetadata": [
+      "sense-level CEFR",
+      "frequency",
+      "pronunciation"
+    ]
+  },
+  "entries": [
+    {
+      "word": {
+        "id": "run-verb-manage-01",
+        "word": "run",
+        "part_of_speech": "verb",
+        "meaning_vi": "điều hành; quản lý",
+        "definition_en": "to manage a business, organization, or activity",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "My cousins run a small bakery near the station.",
+        "example_vi": "Các anh chị họ của tôi điều hành một tiệm bánh nhỏ gần nhà ga.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "run",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__162 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-b5842654f3d5c370",
+        "receiptId": "r-c9970b69c53329cf2637",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1",
+        "status": 200,
+        "title": "run verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:03.718795+00:00",
+        "sha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "run_1__162",
+        "senseBlockId": "run_1__157",
+        "selectedDefinitionId": "run_1__162",
+        "selectedDefinitionSha256": "0350d6f97105fb6966989382fc4cd9ac127d154e7343b6b76827b8e260fc8a0d",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "19f95861aa72c9aaa15036e1d18a7aba2008fda28d27b1f59dd29dedee4011d6"
+      },
+      "newMeaningReason": "New selected meaning: điều hành; quản lý. Existing headword entries teach: chạy bộ.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-acba25512100f8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "chạy bộ",
+          "definitionEn": "move fast by using one's feet, with one foot off the ground at any given time"
+        }
+      ],
+      "secondContext": {
+        "wordId": "run-verb-manage-01",
+        "en": "Two volunteers run the neighborhood book club.",
+        "vi": "Hai tình nguyện viên điều hành câu lạc bộ sách của khu phố.",
+        "phrase": "run the neighborhood book club",
+        "phraseExplanation": "Run ở đây là tổ chức và điều hành hoạt động của câu lạc bộ.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-b5842654f3d5c370",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "19f95861aa72c9aaa15036e1d18a7aba2008fda28d27b1f59dd29dedee4011d6"
+    },
+    {
+      "word": {
+        "id": "run-verb-function-01",
+        "word": "run",
+        "part_of_speech": "verb",
+        "meaning_vi": "hoạt động; vận hành",
+        "definition_en": "to work or operate, or to make a machine do so",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The backup generator can run for eight hours without stopping.",
+        "example_vi": "Máy phát điện dự phòng có thể hoạt động liên tục trong tám giờ.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "run",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__221 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-72007f548c4e9295",
+        "receiptId": "r-c9970b69c53329cf2637",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1",
+        "status": 200,
+        "title": "run verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:03.718795+00:00",
+        "sha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "run_1__221",
+        "senseBlockId": "run_1__217",
+        "selectedDefinitionId": "run_1__221",
+        "selectedDefinitionSha256": "2b15a7cd7c2b3ba2b3aa7934b076d8611e40afb0599fee23abc5eb192e862292",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "a2f138307c6f1e6df8057c7313f755cbb16428fa229722a50dd25b7c73d6974f"
+      },
+      "newMeaningReason": "New selected meaning: hoạt động; vận hành. Existing headword entries teach: chạy bộ.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-acba25512100f8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "chạy bộ",
+          "definitionEn": "move fast by using one's feet, with one foot off the ground at any given time"
+        }
+      ],
+      "secondContext": {
+        "wordId": "run-verb-function-01",
+        "en": "Please run the engine briefly while I check the warning light.",
+        "vi": "Hãy cho động cơ chạy một lát trong khi tôi kiểm tra đèn cảnh báo.",
+        "phrase": "run the engine",
+        "phraseExplanation": "Người nói yêu cầu cho động cơ hoạt động để kiểm tra đèn.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-72007f548c4e9295",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "a2f138307c6f1e6df8057c7313f755cbb16428fa229722a50dd25b7c73d6974f"
+    },
+    {
+      "word": {
+        "id": "run-verb-flow-01",
+        "word": "run",
+        "part_of_speech": "verb",
+        "meaning_vi": "chảy",
+        "definition_en": "to flow in a particular direction",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "After heavy rain, water can run down these steps.",
+        "example_vi": "Sau mưa lớn, nước có thể chảy xuống những bậc thang này.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "run",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__444 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-e5021f3bb63e612f",
+        "receiptId": "r-c9970b69c53329cf2637",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1",
+        "status": 200,
+        "title": "run verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:03.718795+00:00",
+        "sha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "run_1__444",
+        "senseBlockId": "run_1__440",
+        "selectedDefinitionId": "run_1__444",
+        "selectedDefinitionSha256": "53b118d78ec6a9fd7d9bf110ecbae7b4857314b27b60bbd335c5ec049c8714f5",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "60703cfdaa0708014ab2b582b09f9aa25aff66dffaa13ed30e0a019f75c3a527"
+      },
+      "newMeaningReason": "New selected meaning: chảy. Existing headword entries teach: chạy bộ.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-acba25512100f8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "chạy bộ",
+          "definitionEn": "move fast by using one's feet, with one foot off the ground at any given time"
+        }
+      ],
+      "secondContext": {
+        "wordId": "run-verb-flow-01",
+        "en": "Tears sometimes run down my face when I cut onions.",
+        "vi": "Đôi khi nước mắt chảy xuống mặt tôi khi tôi thái hành.",
+        "phrase": "run down my face",
+        "phraseExplanation": "Run diễn tả nước mắt chảy xuống mặt, không phải người đang chạy.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-e5021f3bb63e612f",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "60703cfdaa0708014ab2b582b09f9aa25aff66dffaa13ed30e0a019f75c3a527"
+    },
+    {
+      "word": {
+        "id": "run-verb-election-01",
+        "word": "run",
+        "part_of_speech": "verb",
+        "meaning_vi": "tranh cử",
+        "definition_en": "to compete in an election for a public position",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "She plans to run for mayor next spring.",
+        "example_vi": "Cô ấy dự định tranh cử thị trưởng vào mùa xuân tới.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "run",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__615 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-f4a712305238ec27",
+        "receiptId": "r-c9970b69c53329cf2637",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1",
+        "status": 200,
+        "title": "run verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:03.718795+00:00",
+        "sha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "run_1__615",
+        "senseBlockId": "run_1__612",
+        "selectedDefinitionId": "run_1__615",
+        "selectedDefinitionSha256": "7a34e938c693ba52df6e540a78ce4c60459e954036a227c168e521534195edbd",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/run-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "3d884f9fe468b7b7f84ce7fd2d4c07af8375f88ddb4f34304db9a2b1a4c5aa1d"
+      },
+      "newMeaningReason": "New selected meaning: tranh cử. Existing headword entries teach: chạy bộ.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-acba25512100f8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "chạy bộ",
+          "definitionEn": "move fast by using one's feet, with one foot off the ground at any given time"
+        }
+      ],
+      "secondContext": {
+        "wordId": "run-verb-election-01",
+        "en": "Several local teachers want to run for the school board.",
+        "vi": "Một số giáo viên địa phương muốn tranh cử vào hội đồng trường.",
+        "phrase": "run for the school board",
+        "phraseExplanation": "Run for nói về việc ứng cử vào một cơ quan được bầu ra.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-f4a712305238ec27",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "3d884f9fe468b7b7f84ce7fd2d4c07af8375f88ddb4f34304db9a2b1a4c5aa1d"
+    },
+    {
+      "word": {
+        "id": "take-verb-carry-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "mang đi; đem đến",
+        "definition_en": "to carry something with you or move it to another place",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Please take these empty bottles to the recycling center.",
+        "example_vi": "Hãy mang những chai rỗng này đến trung tâm tái chế.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__42 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-0f9c90504112bfd2",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__42",
+        "senseBlockId": "take_1__39",
+        "selectedDefinitionId": "take_1__42",
+        "selectedDefinitionSha256": "05ef0ded2b1af7cb98662e1fd9e6476ae9312c3fcfdf72e20423e3f99ffba19c",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "f13b2a6bdb370b7380ef2758063c680ea7561d48cee64dd69e2e253f0cd9db1d"
+      },
+      "newMeaningReason": "New selected meaning: mang đi; đem đến. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-carry-01",
+        "en": "I always take a spare jacket with me on long trips.",
+        "vi": "Tôi luôn mang theo một chiếc áo khoác dự phòng trong những chuyến đi dài.",
+        "phrase": "take a spare jacket with me",
+        "phraseExplanation": "Take chỉ việc mang áo theo trong chuyến đi.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-0f9c90504112bfd2",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "f13b2a6bdb370b7380ef2758063c680ea7561d48cee64dd69e2e253f0cd9db1d"
+    },
+    {
+      "word": {
+        "id": "take-verb-consume-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "uống; dùng thuốc, thức ăn hoặc đồ uống",
+        "definition_en": "to swallow medicine or consume food or drink",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I take this medicine after breakfast, as my doctor instructed.",
+        "example_vi": "Tôi uống thuốc này sau bữa sáng theo chỉ dẫn của bác sĩ.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__274 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-17fd2e30d402bd86",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__274",
+        "senseBlockId": "take_1__269",
+        "selectedDefinitionId": "take_1__274",
+        "selectedDefinitionSha256": "a3cef08af99e4dd94da0a1c0ffdd8b622cb680ac97634d648cc80a90776ed7fa",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "5eca192d9d850d10492a59c4456d8d741e2514b3fac869794a3b73b5211c81c7"
+      },
+      "newMeaningReason": "New selected meaning: uống; dùng thuốc, thức ăn hoặc đồ uống. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-consume-01",
+        "en": "Do you take milk in your tea, or do you prefer it plain?",
+        "vi": "Bạn có uống trà với sữa không, hay bạn thích uống trà nguyên chất?",
+        "phrase": "take milk in your tea",
+        "phraseExplanation": "Người hỏi muốn biết người nghe có dùng sữa cùng trà hay không.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-17fd2e30d402bd86",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "5eca192d9d850d10492a59c4456d8d741e2514b3fac869794a3b73b5211c81c7"
+    },
+    {
+      "word": {
+        "id": "take-verb-require-time-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "mất; cần một khoảng thời gian",
+        "definition_en": "to need a particular amount of time",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The repairs will take about two hours.",
+        "example_vi": "Việc sửa chữa sẽ mất khoảng hai giờ.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__719 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-2c49a81b515cbf0a",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__719",
+        "senseBlockId": "take_1__714",
+        "selectedDefinitionId": "take_1__719",
+        "selectedDefinitionSha256": "ac05843581f1cf77d500f5ca23bc9e392a352f771e90509f5be1e04ba9babeaf",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "0e41fe9c0ed930200e8754345ebe1e63fb927862fbdadee42883dc98456fc623"
+      },
+      "newMeaningReason": "New selected meaning: mất; cần một khoảng thời gian. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-require-time-01",
+        "en": "How long does it take to walk from your apartment to the library?",
+        "vi": "Đi bộ từ căn hộ của bạn đến thư viện mất bao lâu?",
+        "phrase": "take to walk",
+        "phraseExplanation": "Take dùng để hỏi khoảng thời gian cần cho quãng đường đi bộ.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-2c49a81b515cbf0a",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "0e41fe9c0ed930200e8754345ebe1e63fb927862fbdadee42883dc98456fc623"
+    },
+    {
+      "word": {
+        "id": "take-verb-transport-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "đi bằng; sử dụng phương tiện hoặc đường đi",
+        "definition_en": "to use a vehicle or follow a route to reach a place",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "We take the bus to the museum every Saturday.",
+        "example_vi": "Chúng tôi đi xe buýt đến bảo tàng vào mỗi thứ Bảy.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__916 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-419d2409c02b8554",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__916",
+        "senseBlockId": "take_1__911",
+        "selectedDefinitionId": "take_1__916",
+        "selectedDefinitionSha256": "b53ba9e43900041d09a1010e8457a331dcc35f3514d6e09157a20f52ce1353e9",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "980e124cc85c7ebad61df0b4a4ea44c75868d3b9777912a49c33e60603b1f85e"
+      },
+      "newMeaningReason": "New selected meaning: đi bằng; sử dụng phương tiện hoặc đường đi. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-transport-01",
+        "en": "You can take the train instead of driving through downtown.",
+        "vi": "Bạn có thể đi tàu thay vì lái xe qua trung tâm thành phố.",
+        "phrase": "take the train",
+        "phraseExplanation": "Take the train là dùng tàu làm phương tiện di chuyển.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-419d2409c02b8554",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "980e124cc85c7ebad61df0b4a4ea44c75868d3b9777912a49c33e60603b1f85e"
+    },
+    {
+      "word": {
+        "id": "take-verb-photograph-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "chụp ảnh",
+        "definition_en": "to make a photograph of someone or something",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "May I take a photo of the view from your balcony?",
+        "example_vi": "Tôi có thể chụp một bức ảnh phong cảnh từ ban công của bạn không?",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__338 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-b9c66a85386a4402",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__338",
+        "senseBlockId": "take_1__333",
+        "selectedDefinitionId": "take_1__338",
+        "selectedDefinitionSha256": "2880ff40f44d1caf03a3589268994019e698611aa277ed3a9499e6a1f6a1cda6",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "e779ea8d8cb5fac1032a78cc29a5577508428ca2fba66b814d53d1bec18a96dc"
+      },
+      "newMeaningReason": "New selected meaning: chụp ảnh. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-photograph-01",
+        "en": "We can take pictures of the birds without leaving the trail.",
+        "vi": "Chúng ta có thể chụp ảnh những con chim mà không cần rời đường mòn.",
+        "phrase": "take pictures of the birds",
+        "phraseExplanation": "Take pictures có nghĩa là chụp ảnh; đối tượng trong ảnh là những con chim.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-b9c66a85386a4402",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "e779ea8d8cb5fac1032a78cc29a5577508428ca2fba66b814d53d1bec18a96dc"
+    },
+    {
+      "word": {
+        "id": "take-verb-exam-01",
+        "word": "take",
+        "part_of_speech": "verb",
+        "meaning_vi": "dự thi; làm bài thi",
+        "definition_en": "to do an examination or test",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I will take my driving test at the end of the month.",
+        "example_vi": "Tôi sẽ thi lái xe vào cuối tháng.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "take",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__902 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-2c3a291ddb4f7e84",
+        "receiptId": "r-9a60f3ccf44db0b12db8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "status": 200,
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.211441+00:00",
+        "sha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "take_1__902",
+        "senseBlockId": "take_1__897",
+        "selectedDefinitionId": "take_1__902",
+        "selectedDefinitionSha256": "7c86122accbd51cc07a30382a417e715e3007f029d902ac8a2c62a9f13498b73",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/take-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "a0c1d3d686372fd3099d1e73c4436395569877984e05ad4b2ff5efaf3e670f0b"
+      },
+      "newMeaningReason": "New selected meaning: dự thi; làm bài thi. Existing headword entries teach: cầm hoặc nắm lấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d1905cf90af29a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "cầm hoặc nắm lấy",
+          "definitionEn": "get into one's hands, take physically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "take-verb-exam-01",
+        "en": "Students can take the final exam in either of the two rooms.",
+        "vi": "Sinh viên có thể làm bài thi cuối kỳ ở một trong hai phòng.",
+        "phrase": "take the final exam",
+        "phraseExplanation": "Take chỉ việc dự và làm bài thi, không khẳng định kết quả đậu hay trượt.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-2c3a291ddb4f7e84",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "a0c1d3d686372fd3099d1e73c4436395569877984e05ad4b2ff5efaf3e670f0b"
+    },
+    {
+      "word": {
+        "id": "get-verb-become-01",
+        "word": "get",
+        "part_of_speech": "verb",
+        "meaning_vi": "trở nên; trở thành",
+        "definition_en": "to become a particular way or enter a particular condition",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The kitchen can get very hot when both ovens are on.",
+        "example_vi": "Nhà bếp có thể trở nên rất nóng khi cả hai lò đều đang bật.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "get",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__254 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-ce5366c295df8cbb",
+        "receiptId": "r-99cf0d094a4aa73b4d40",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get",
+        "status": 200,
+        "title": "get verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.870106+00:00",
+        "sha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "get__254",
+        "senseBlockId": "get__251",
+        "selectedDefinitionId": "get__254",
+        "selectedDefinitionSha256": "17f9387f3408b7945e05e41f471dfdc145a95ee584775c9e5797daea7b03c09a",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "1bf115af9206aafe4b90f5a6ad14e223669db711d89be1d12d7f71d7e9f254ae"
+      },
+      "newMeaningReason": "New selected meaning: trở nên; trở thành. Existing headword entries teach: nhận được.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-2998b3232d29e8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "nhận được",
+          "definitionEn": "come into the possession of something concrete or abstract"
+        }
+      ],
+      "secondContext": {
+        "wordId": "get-verb-become-01",
+        "en": "You may get tired if you try to finish everything tonight.",
+        "vi": "Bạn có thể mệt nếu cố làm xong mọi thứ trong tối nay.",
+        "phrase": "get tired",
+        "phraseExplanation": "Get tired diễn tả chuyển sang trạng thái mệt.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-ce5366c295df8cbb",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "1bf115af9206aafe4b90f5a6ad14e223669db711d89be1d12d7f71d7e9f254ae"
+    },
+    {
+      "word": {
+        "id": "get-verb-understand-01",
+        "word": "get",
+        "part_of_speech": "verb",
+        "meaning_vi": "hiểu",
+        "definition_en": "to understand the meaning of someone or something",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I finally get the joke after your explanation.",
+        "example_vi": "Cuối cùng tôi cũng hiểu câu đùa sau lời giải thích của bạn.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "get",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__610 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "informal",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-371573fa560fe1dd",
+        "receiptId": "r-99cf0d094a4aa73b4d40",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get",
+        "status": 200,
+        "title": "get verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.870106+00:00",
+        "sha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "get__610",
+        "senseBlockId": "get__602",
+        "selectedDefinitionId": "get__610",
+        "selectedDefinitionSha256": "3a0b9d1bbc8cf53406e0f0fe4da6464453f2c6c45756370f8510ef11da2b2282",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "ede63eab1344759537869542006a418364dd654fb718a725d8999a0e1bbffbf8"
+      },
+      "newMeaningReason": "New selected meaning: hiểu. Existing headword entries teach: nhận được.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-2998b3232d29e8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "nhận được",
+          "definitionEn": "come into the possession of something concrete or abstract"
+        }
+      ],
+      "secondContext": {
+        "wordId": "get-verb-understand-01",
+        "en": "Do you get what the instructor is asking us to change?",
+        "vi": "Bạn có hiểu giảng viên đang yêu cầu chúng ta thay đổi điều gì không?",
+        "phrase": "get what the instructor is asking",
+        "phraseExplanation": "Get trong ngữ cảnh thân mật này có nghĩa là hiểu yêu cầu.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-371573fa560fe1dd",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "ede63eab1344759537869542006a418364dd654fb718a725d8999a0e1bbffbf8"
+    },
+    {
+      "word": {
+        "id": "get-verb-arrive-01",
+        "word": "get",
+        "part_of_speech": "verb",
+        "meaning_vi": "đến; tới nơi",
+        "definition_en": "to arrive at a place or reach a point",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "We should get to the theater before the doors open.",
+        "example_vi": "Chúng ta nên đến nhà hát trước khi mở cửa.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "get",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__444 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-8cd1639efb0039c8",
+        "receiptId": "r-99cf0d094a4aa73b4d40",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get",
+        "status": 200,
+        "title": "get verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.870106+00:00",
+        "sha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "get__444",
+        "senseBlockId": "get__440",
+        "selectedDefinitionId": "get__444",
+        "selectedDefinitionSha256": "c9c771f99b7ed28cfd28c81ddb4ec1ce9941bdeefdb3cbbef2a1c05d088dba72",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "f298beaca6413da57ede8c64aba6688dde1d362c508c2e2d2cf3753f1d59ebde"
+      },
+      "newMeaningReason": "New selected meaning: đến; tới nơi. Existing headword entries teach: nhận được.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-2998b3232d29e8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "nhận được",
+          "definitionEn": "come into the possession of something concrete or abstract"
+        }
+      ],
+      "secondContext": {
+        "wordId": "get-verb-arrive-01",
+        "en": "What time do you usually get home after your evening class?",
+        "vi": "Bạn thường về đến nhà lúc mấy giờ sau lớp học buổi tối?",
+        "phrase": "get home",
+        "phraseExplanation": "Get home diễn tả việc về đến nhà; home ở đây không có to phía trước.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-8cd1639efb0039c8",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "f298beaca6413da57ede8c64aba6688dde1d362c508c2e2d2cf3753f1d59ebde"
+    },
+    {
+      "word": {
+        "id": "get-verb-fetch-01",
+        "word": "get",
+        "part_of_speech": "verb",
+        "meaning_vi": "đi lấy; đi đón",
+        "definition_en": "to go somewhere and bring a person or thing back",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Could you get a towel from the bathroom for me?",
+        "example_vi": "Bạn có thể vào phòng tắm lấy giúp tôi một chiếc khăn không?",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "get",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__127 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-6a46a0bcbff2b65f",
+        "receiptId": "r-99cf0d094a4aa73b4d40",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get",
+        "status": 200,
+        "title": "get verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.870106+00:00",
+        "sha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "get__127",
+        "senseBlockId": "get__124",
+        "selectedDefinitionId": "get__127",
+        "selectedDefinitionSha256": "3798db56183108d0e8d321baf0767a2e19a1ec233f4958654a26ad61c6d0ea45",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/get-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "247effa7c7bdc3b27ce928586ba0235a4d3262af4136ae1b20136752265e24a3"
+      },
+      "newMeaningReason": "New selected meaning: đi lấy; đi đón. Existing headword entries teach: nhận được.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-2998b3232d29e8-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "nhận được",
+          "definitionEn": "come into the possession of something concrete or abstract"
+        }
+      ],
+      "secondContext": {
+        "wordId": "get-verb-fetch-01",
+        "en": "I will get the children from school before I start cooking.",
+        "vi": "Tôi sẽ đón các con từ trường về trước khi bắt đầu nấu ăn.",
+        "phrase": "get the children from school",
+        "phraseExplanation": "Get chỉ việc đến trường đón các con về.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-6a46a0bcbff2b65f",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "247effa7c7bdc3b27ce928586ba0235a4d3262af4136ae1b20136752265e24a3"
+    },
+    {
+      "word": {
+        "id": "go-verb-become-01",
+        "word": "go",
+        "part_of_speech": "verb",
+        "meaning_vi": "trở nên; chuyển sang một trạng thái",
+        "definition_en": "to change into a different condition, often an unpleasant one",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Milk can go sour quickly if you leave it in a warm room.",
+        "example_vi": "Sữa có thể nhanh bị chua nếu bạn để trong phòng ấm.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "go",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__361 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-78dd5254e7bb63e5",
+        "receiptId": "r-32f822f3a5f772c68326",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1",
+        "status": 200,
+        "title": "go verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.692687+00:00",
+        "sha256": "4a913c407275c3489782356cb09143981db73f48c17f9fd34ca330b5d6f61ef5",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "go_1__361",
+        "senseBlockId": "go_1__357",
+        "selectedDefinitionId": "go_1__361",
+        "selectedDefinitionSha256": "a354fd02e6e0d52ce7ce55af5374045e92703443ac4a2048c10c903a96287497",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/go-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/go-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "6e5020af5468c32d6afc7fea4ec580e5c19f74a7c3ea372740c8cc531b6ef467"
+      },
+      "newMeaningReason": "New selected meaning: trở nên; chuyển sang một trạng thái. Existing headword entries teach: đi.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-4cd0e21a9a0795-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "đi",
+          "definitionEn": "change location; move, travel, or proceed, also metaphorically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "go-verb-become-01",
+        "en": "The room may go dark for a moment while we test the lights.",
+        "vi": "Căn phòng có thể tối đi trong chốc lát khi chúng tôi kiểm tra đèn.",
+        "phrase": "go dark",
+        "phraseExplanation": "Go dark diễn tả sự chuyển từ có ánh sáng sang tối.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-78dd5254e7bb63e5",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "6e5020af5468c32d6afc7fea4ec580e5c19f74a7c3ea372740c8cc531b6ef467"
+    },
+    {
+      "word": {
+        "id": "go-verb-belong-place-01",
+        "word": "go",
+        "part_of_speech": "verb",
+        "meaning_vi": "được đặt; thuộc về một vị trí",
+        "definition_en": "to belong in a particular place or have a usual position there",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The clean bowls go in the cupboard above the sink.",
+        "example_vi": "Những chiếc bát sạch được để trong tủ phía trên bồn rửa.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "go",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__267 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-e04d754627004219",
+        "receiptId": "r-32f822f3a5f772c68326",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1",
+        "status": 200,
+        "title": "go verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T18:58:04.692687+00:00",
+        "sha256": "4a913c407275c3489782356cb09143981db73f48c17f9fd34ca330b5d6f61ef5",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "go_1__267",
+        "senseBlockId": "go_1__263",
+        "selectedDefinitionId": "go_1__267",
+        "selectedDefinitionSha256": "20153631ea2562d0f2d0ddd5e58e2f0c1771eb72a9df409ba326122cdef43a2a",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/go-verb.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/go-verb.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "f2ebe04b145193f2719af9e7a2d230f7000d06d8e42abab5e0c4a419963bb797"
+      },
+      "newMeaningReason": "New selected meaning: được đặt; thuộc về một vị trí. Existing headword entries teach: đi.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-4cd0e21a9a0795-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "đi",
+          "definitionEn": "change location; move, travel, or proceed, also metaphorically"
+        }
+      ],
+      "secondContext": {
+        "wordId": "go-verb-belong-place-01",
+        "en": "Where do these files go when we finish checking them?",
+        "vi": "Những hồ sơ này được cất ở đâu sau khi chúng ta kiểm tra xong?",
+        "phrase": "these files go",
+        "phraseExplanation": "Người nói hỏi vị trí cất hồ sơ, không hỏi hồ sơ di chuyển bằng cách nào.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-e04d754627004219",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "f2ebe04b145193f2719af9e7a2d230f7000d06d8e42abab5e0c4a419963bb797"
+    },
+    {
+      "word": {
+        "id": "keep-verb-remain-state-01",
+        "word": "keep",
+        "part_of_speech": "verb",
+        "meaning_vi": "giữ; duy trì một trạng thái",
+        "definition_en": "to remain in a condition or make someone or something remain in it",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Please keep the hallway clear so everyone can get through.",
+        "example_vi": "Hãy giữ hành lang thông thoáng để mọi người có thể đi qua.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "keep",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__38 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-af5b4b0c743adb7a",
+        "receiptId": "r-aa1a14cdb32e10ddc981",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+        "status": 200,
+        "title": "keep verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:20.418869+00:00",
+        "sha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "keep_1__38",
+        "senseBlockId": "keep_1__34",
+        "selectedDefinitionId": "keep_1__38",
+        "selectedDefinitionSha256": "dc00d153785a1f60199ddc61c3bf73aa917d79aab386aa95df8e3495b6186764",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "a58a067f425e25a539685bfdbc09c960e8ba2c91e556385f23ec5cdd6c9daad8"
+      },
+      "newMeaningReason": "New selected meaning: giữ; duy trì một trạng thái. Existing headword entries teach: giữ; tiếp tục sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-6ca7ea2feefc88-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "giữ; tiếp tục sở hữu",
+          "definitionEn": "retain possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "keep-verb-remain-state-01",
+        "en": "We wear thick socks to keep warm during winter hikes.",
+        "vi": "Chúng tôi đi tất dày để giữ ấm khi đi bộ đường dài vào mùa đông.",
+        "phrase": "keep warm",
+        "phraseExplanation": "Keep warm nói về việc duy trì trạng thái ấm.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-af5b4b0c743adb7a",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "a58a067f425e25a539685bfdbc09c960e8ba2c91e556385f23ec5cdd6c9daad8"
+    },
+    {
+      "word": {
+        "id": "keep-verb-continue-01",
+        "word": "keep",
+        "part_of_speech": "verb",
+        "meaning_vi": "tiếp tục; làm đi làm lại",
+        "definition_en": "to continue an activity or do it repeatedly",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Please keep reading while I write the new words on the board.",
+        "example_vi": "Hãy tiếp tục đọc trong khi tôi viết những từ mới lên bảng.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "keep",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__78 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-16ad8442e715a58f",
+        "receiptId": "r-aa1a14cdb32e10ddc981",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+        "status": 200,
+        "title": "keep verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:20.418869+00:00",
+        "sha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "keep_1__78",
+        "senseBlockId": "keep_1__75",
+        "selectedDefinitionId": "keep_1__78",
+        "selectedDefinitionSha256": "9989d18c50b7bb4f32e2d49a76bedd742471191af82e5523cec064158b71c46e",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "055034f32fd7a0ae206f3b395bf6258244df5b74c19d9b01b166469810da1477"
+      },
+      "newMeaningReason": "New selected meaning: tiếp tục; làm đi làm lại. Existing headword entries teach: giữ; tiếp tục sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-6ca7ea2feefc88-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "giữ; tiếp tục sở hữu",
+          "definitionEn": "retain possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "keep-verb-continue-01",
+        "en": "Why do you keep checking your phone during dinner?",
+        "vi": "Sao bạn cứ kiểm tra điện thoại trong bữa tối vậy?",
+        "phrase": "keep checking your phone",
+        "phraseExplanation": "Keep checking diễn tả việc lặp lại hành động kiểm tra điện thoại.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-16ad8442e715a58f",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "055034f32fd7a0ae206f3b395bf6258244df5b74c19d9b01b166469810da1477"
+    },
+    {
+      "word": {
+        "id": "keep-verb-store-01",
+        "word": "keep",
+        "part_of_speech": "verb",
+        "meaning_vi": "cất; để ở một nơi",
+        "definition_en": "to store something in a particular place",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "We keep the spare keys in a small box by the door.",
+        "example_vi": "Chúng tôi cất những chiếc chìa khóa dự phòng trong một hộp nhỏ cạnh cửa.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "keep",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__136 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-ec926f6e731f053e",
+        "receiptId": "r-aa1a14cdb32e10ddc981",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+        "status": 200,
+        "title": "keep verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:20.418869+00:00",
+        "sha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "keep_1__136",
+        "senseBlockId": "keep_1__131",
+        "selectedDefinitionId": "keep_1__136",
+        "selectedDefinitionSha256": "4753f39a125b8704de95342a8c85692e16fb221d228a13f8b7e68d1605d0ac70",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "ca2616b8bf624caa450ace86ab9897cefc77c75a0c37521e3719beac3aee7fc6"
+      },
+      "newMeaningReason": "New selected meaning: cất; để ở một nơi. Existing headword entries teach: giữ; tiếp tục sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-6ca7ea2feefc88-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "giữ; tiếp tục sở hữu",
+          "definitionEn": "retain possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "keep-verb-store-01",
+        "en": "Where do you keep the extra towels for guests?",
+        "vi": "Bạn cất khăn dự phòng dành cho khách ở đâu?",
+        "phrase": "keep the extra towels",
+        "phraseExplanation": "Keep hỏi về nơi cất khăn, không phải việc giữ quyền sở hữu khăn.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-ec926f6e731f053e",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "ca2616b8bf624caa450ace86ab9897cefc77c75a0c37521e3719beac3aee7fc6"
+    },
+    {
+      "word": {
+        "id": "keep-verb-honor-promise-01",
+        "word": "keep",
+        "part_of_speech": "verb",
+        "meaning_vi": "giữ lời; thực hiện điều đã hứa hoặc hẹn",
+        "definition_en": "to do what you promised or attend something you agreed to attend",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I intend to keep my promise to help her move.",
+        "example_vi": "Tôi định giữ lời hứa giúp cô ấy chuyển nhà.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "keep",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__231 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-f00af2aef28c620c",
+        "receiptId": "r-aa1a14cdb32e10ddc981",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+        "status": 200,
+        "title": "keep verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:20.418869+00:00",
+        "sha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "keep_1__231",
+        "senseBlockId": "keep_1__224",
+        "selectedDefinitionId": "keep_1__231",
+        "selectedDefinitionSha256": "63b35387186f48bb6aaee9ca063b49cb3783aded13e9a15a01afbdc939d235a0",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/keep-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "0fe8f9bbec4bd54b2a020fa9669aae6fcb26c617f7a92a9d6f1749577624a836"
+      },
+      "newMeaningReason": "New selected meaning: giữ lời; thực hiện điều đã hứa hoặc hẹn. Existing headword entries teach: giữ; tiếp tục sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-6ca7ea2feefc88-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "giữ; tiếp tục sở hữu",
+          "definitionEn": "retain possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "keep-verb-honor-promise-01",
+        "en": "You need to keep your appointment at the clinic tomorrow.",
+        "vi": "Bạn cần đến đúng cuộc hẹn ở phòng khám vào ngày mai.",
+        "phrase": "keep your appointment",
+        "phraseExplanation": "Keep an appointment là thực hiện cuộc hẹn đã sắp xếp.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-f00af2aef28c620c",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "0fe8f9bbec4bd54b2a020fa9669aae6fcb26c617f7a92a9d6f1749577624a836"
+    },
+    {
+      "word": {
+        "id": "leave-verb-let-remain-01",
+        "word": "leave",
+        "part_of_speech": "verb",
+        "meaning_vi": "để; cứ để ở một trạng thái",
+        "definition_en": "to let someone or something remain in a place or condition",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Please leave the window open while the paint dries.",
+        "example_vi": "Hãy để cửa sổ mở trong lúc sơn khô.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "leave",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__117 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-4637728e991a38ac",
+        "receiptId": "r-d289c442b294a8cc5f6d",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1",
+        "status": 200,
+        "title": "leave verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:19.266633+00:00",
+        "sha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "leave_1__117",
+        "senseBlockId": "leave_1__114",
+        "selectedDefinitionId": "leave_1__117",
+        "selectedDefinitionSha256": "208cdfb553fd66af4bb5bc9572b44a4983d001e35cc5b5055793129d2138552b",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "7da2959ec865bf80cc4d5d016d94da50aa1c167d97cc126097d59b10455864bd"
+      },
+      "newMeaningReason": "New selected meaning: để; cứ để ở một trạng thái. Existing headword entries teach: rời đi; rời khỏi.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-af193190b8d3cd-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "rời đi; rời khỏi",
+          "definitionEn": "go away from a place"
+        }
+      ],
+      "secondContext": {
+        "wordId": "leave-verb-let-remain-01",
+        "en": "We can leave the soup to cool while we set the table.",
+        "vi": "Chúng ta có thể để súp nguội bớt trong khi dọn bàn.",
+        "phrase": "leave the soup to cool",
+        "phraseExplanation": "Leave cho biết cứ để súp ở đó để nó nguội bớt.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-4637728e991a38ac",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "7da2959ec865bf80cc4d5d016d94da50aa1c167d97cc126097d59b10455864bd"
+    },
+    {
+      "word": {
+        "id": "leave-verb-leave-behind-01",
+        "word": "leave",
+        "part_of_speech": "verb",
+        "meaning_vi": "để lại; bỏ quên",
+        "definition_en": "to go away without taking someone or something with you",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Please do not leave your bags on the train.",
+        "example_vi": "Xin đừng để quên túi trên tàu.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "leave",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__191 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-f8b3f9e6fefd297d",
+        "receiptId": "r-d289c442b294a8cc5f6d",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1",
+        "status": 200,
+        "title": "leave verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:19.266633+00:00",
+        "sha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "leave_1__191",
+        "senseBlockId": "leave_1__188",
+        "selectedDefinitionId": "leave_1__191",
+        "selectedDefinitionSha256": "484595eb298fa7a99e66db82dbe0dc5f70efe1eeb01990f86f54b541d733810e",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "21de0b19097a5b4d38e96c9b4abaa36fb9a03fad24a551639414dc73fa9f30a3"
+      },
+      "newMeaningReason": "New selected meaning: để lại; bỏ quên. Existing headword entries teach: rời đi; rời khỏi.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-af193190b8d3cd-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "rời đi; rời khỏi",
+          "definitionEn": "go away from a place"
+        }
+      ],
+      "secondContext": {
+        "wordId": "leave-verb-leave-behind-01",
+        "en": "I sometimes leave my glasses at the office and have to go back.",
+        "vi": "Thỉnh thoảng tôi để quên kính ở văn phòng và phải quay lại lấy.",
+        "phrase": "leave my glasses at the office",
+        "phraseExplanation": "Leave chỉ việc rời văn phòng mà không mang kính theo.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-f8b3f9e6fefd297d",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "21de0b19097a5b4d38e96c9b4abaa36fb9a03fad24a551639414dc73fa9f30a3"
+    },
+    {
+      "word": {
+        "id": "leave-verb-entrust-01",
+        "word": "leave",
+        "part_of_speech": "verb",
+        "meaning_vi": "giao; để cho ai lo liệu",
+        "definition_en": "to put someone in charge of dealing with something",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "You can leave the travel arrangements to me.",
+        "example_vi": "Bạn có thể để tôi lo việc sắp xếp chuyến đi.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "leave",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__264 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-8380bf8f877c80e7",
+        "receiptId": "r-d289c442b294a8cc5f6d",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1",
+        "status": 200,
+        "title": "leave verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:19.266633+00:00",
+        "sha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "leave_1__264",
+        "senseBlockId": "leave_1__261",
+        "selectedDefinitionId": "leave_1__264",
+        "selectedDefinitionSha256": "be2a4d4ae965ce986a2d818d0aa6278aefd29634a21b92c86d5cd7356537ef70",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/leave-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "07ae1ca9db2c7b896805dc89190753c565de9d7b5715520d4697438c710e7973"
+      },
+      "newMeaningReason": "New selected meaning: giao; để cho ai lo liệu. Existing headword entries teach: rời đi; rời khỏi.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-af193190b8d3cd-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "rời đi; rời khỏi",
+          "definitionEn": "go away from a place"
+        }
+      ],
+      "secondContext": {
+        "wordId": "leave-verb-entrust-01",
+        "en": "Please leave the children with their aunt while you visit the bank.",
+        "vi": "Hãy gửi các con cho cô của chúng trông trong khi bạn đến ngân hàng.",
+        "phrase": "leave the children with their aunt",
+        "phraseExplanation": "Leave chỉ việc giao người cô trông nom các con.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-8380bf8f877c80e7",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "07ae1ca9db2c7b896805dc89190753c565de9d7b5715520d4697438c710e7973"
+    },
+    {
+      "word": {
+        "id": "find-verb-consider-01",
+        "word": "find",
+        "part_of_speech": "verb",
+        "meaning_vi": "thấy; cảm thấy; cho là",
+        "definition_en": "to have a particular opinion or feeling about someone or something",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I find this chair more comfortable than the old one.",
+        "example_vi": "Tôi thấy chiếc ghế này thoải mái hơn chiếc cũ.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "find",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__151 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-5559438396b34fbf",
+        "receiptId": "r-b3a10e86fa1fc4757c7a",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1",
+        "status": 200,
+        "title": "find verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:17.223737+00:00",
+        "sha256": "6c71296931f750cdbf46a93f24d4e3480c5fe2a8f84dfb07dd29626d79f07220",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "find_1__151",
+        "senseBlockId": "find_1__148",
+        "selectedDefinitionId": "find_1__151",
+        "selectedDefinitionSha256": "b79f94373027cd5eb2a641b0f562090b6b8bab0985d35317ebd290830000d943",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/find-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/find-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "9d3e81e96c689737c378c1963ca6fc5daec410b2582ee989204e419bbcce508a"
+      },
+      "newMeaningReason": "New selected meaning: thấy; cảm thấy; cho là. Existing headword entries teach: tìm thấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-e6640de835ad09-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "tìm thấy",
+          "definitionEn": "come upon after searching; find the location of something that was missed or lost"
+        }
+      ],
+      "secondContext": {
+        "wordId": "find-verb-consider-01",
+        "en": "Some readers find the ending disappointing, but I enjoyed it.",
+        "vi": "Một số độc giả thấy đoạn kết đáng thất vọng, nhưng tôi lại thích nó.",
+        "phrase": "find the ending disappointing",
+        "phraseExplanation": "Find nêu đánh giá của độc giả về đoạn kết.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-5559438396b34fbf",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "9d3e81e96c689737c378c1963ca6fc5daec410b2582ee989204e419bbcce508a"
+    },
+    {
+      "word": {
+        "id": "find-verb-discover-fact-01",
+        "word": "find",
+        "part_of_speech": "verb",
+        "meaning_vi": "phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm",
+        "definition_en": "to discover a fact through experience, study, or testing",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "We often find that a short break helps us solve the problem.",
+        "example_vi": "Chúng tôi thường nhận ra rằng nghỉ một lát giúp giải quyết vấn đề.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "find",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__119 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-2a2e1dde5e7bfa28",
+        "receiptId": "r-b3a10e86fa1fc4757c7a",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1",
+        "status": 200,
+        "title": "find verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:17.223737+00:00",
+        "sha256": "6c71296931f750cdbf46a93f24d4e3480c5fe2a8f84dfb07dd29626d79f07220",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "find_1__119",
+        "senseBlockId": "find_1__116",
+        "selectedDefinitionId": "find_1__119",
+        "selectedDefinitionSha256": "3ac6a6821d5bd2ea64b82e8139ac333689018a14cc442a08dd115a656d8f305c",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/find-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/find-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "6fcaf60b3102d04c2ed96f3eeee21d725889f8e7ba9aab1a615e115fd969688d"
+      },
+      "newMeaningReason": "New selected meaning: phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm. Existing headword entries teach: tìm thấy.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-e6640de835ad09-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "tìm thấy",
+          "definitionEn": "come upon after searching; find the location of something that was missed or lost"
+        }
+      ],
+      "secondContext": {
+        "wordId": "find-verb-discover-fact-01",
+        "en": "In repeated trials, the researchers find that the new filter removes salt.",
+        "vi": "Qua các thử nghiệm lặp lại, các nhà nghiên cứu phát hiện rằng bộ lọc mới loại bỏ muối.",
+        "phrase": "find that the new filter removes salt",
+        "phraseExplanation": "Find nói về việc xác định một sự thật qua nghiên cứu.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-2a2e1dde5e7bfa28",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "6fcaf60b3102d04c2ed96f3eeee21d725889f8e7ba9aab1a615e115fd969688d"
+    },
+    {
+      "word": {
+        "id": "give-verb-cause-feeling-01",
+        "word": "give",
+        "part_of_speech": "verb",
+        "meaning_vi": "gây cho; đem lại một cảm giác",
+        "definition_en": "to cause someone to have a particular feeling or physical condition",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Bright flashing lights can give me a headache.",
+        "example_vi": "Đèn sáng nhấp nháy có thể khiến tôi đau đầu.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "give",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/give_1#give_1__308 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-72ec11d939a81ac6",
+        "receiptId": "r-40277f563939d2e3fedc",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/give_1",
+        "status": 200,
+        "title": "give verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:18.046037+00:00",
+        "sha256": "a3429f931d48096d7853b30f8a6c02cdd8dee341c0b8808c23e8272a0054a47a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "give_1__308",
+        "senseBlockId": "give_1__303",
+        "selectedDefinitionId": "give_1__308",
+        "selectedDefinitionSha256": "78aefca6cb3e64142d0b8ae2e00b340ee15b2fcfc0f9167393edeb2a41d7311f",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/give-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/give-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "ec5008d93770669321857ebf50a820f2c43a6af6a0acb8ff39dab69d27ab59e7"
+      },
+      "newMeaningReason": "New selected meaning: gây cho; đem lại một cảm giác. Existing headword entries teach: đưa; cho.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-0895a532e404a5-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "đưa; cho",
+          "definitionEn": "transfer possession of something concrete or abstract to somebody"
+        }
+      ],
+      "secondContext": {
+        "wordId": "give-verb-cause-feeling-01",
+        "en": "Long walks by the sea always give her an appetite.",
+        "vi": "Những cuộc đi bộ dài bên bờ biển luôn khiến cô ấy thấy thèm ăn.",
+        "phrase": "give her an appetite",
+        "phraseExplanation": "Give diễn tả việc đi bộ làm cô ấy thấy muốn ăn.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-72ec11d939a81ac6",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "ec5008d93770669321857ebf50a820f2c43a6af6a0acb8ff39dab69d27ab59e7"
+    },
+    {
+      "word": {
+        "id": "bring-verb-cause-01",
+        "word": "bring",
+        "part_of_speech": "verb",
+        "meaning_vi": "mang lại; gây ra",
+        "definition_en": "to cause an event, change, or situation to happen",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The new bus route should bring major changes to the neighborhood.",
+        "example_vi": "Tuyến xe buýt mới hẳn sẽ mang lại những thay đổi lớn cho khu phố.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "bring",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/bring#bring__81 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-48615555ab1a8c80",
+        "receiptId": "r-4a9a68ac49e00331ca05",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bring",
+        "status": 200,
+        "title": "bring verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:18.990480+00:00",
+        "sha256": "19582295847d0a80d7b586d849523367eb85451d1369173a316fa65c37b06452",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "bring__81",
+        "senseBlockId": "bring__78",
+        "selectedDefinitionId": "bring__81",
+        "selectedDefinitionSha256": "8e2d634613dad470a7555b96616ae0b5f9c28c6343ce3773ee0c60ae3a1925b0",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/bring-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/bring-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "b0a72aa6102d7e1d5cd6db399846c6686e70d344a2919ec33b801d7cbbaabd63"
+      },
+      "newMeaningReason": "New selected meaning: mang lại; gây ra. Existing headword entries teach: mang đến; đưa đến.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-4311902217ad5a-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "mang đến; đưa đến",
+          "definitionEn": "take something or somebody with oneself somewhere"
+        }
+      ],
+      "secondContext": {
+        "wordId": "bring-verb-cause-01",
+        "en": "Spring storms can bring sudden changes in the weather.",
+        "vi": "Những cơn bão mùa xuân có thể gây ra các thay đổi thời tiết đột ngột.",
+        "phrase": "bring sudden changes",
+        "phraseExplanation": "Bring chỉ việc các cơn bão gây ra sự thay đổi, không phải mang một đồ vật.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-48615555ab1a8c80",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "b0a72aa6102d7e1d5cd6db399846c6686e70d344a2919ec33b801d7cbbaabd63"
+    },
+    {
+      "word": {
+        "id": "come-verb-available-form-01",
+        "word": "come",
+        "part_of_speech": "verb",
+        "meaning_vi": "có; được cung cấp ở một dạng",
+        "definition_en": "to be available in a particular form or variety",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "These notebooks come in three sizes and six colors.",
+        "example_vi": "Những cuốn sổ này có ba kích cỡ và sáu màu.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "come",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/come_1#come_1__286 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-77cd7855bc7eff34",
+        "receiptId": "r-c3b44e3966d8653b5e92",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/come_1",
+        "status": 200,
+        "title": "come verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:17.512967+00:00",
+        "sha256": "d88d79714180abe51e05a0112126a28fa689e629a045fb180f3cb564011972bb",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "come_1__286",
+        "senseBlockId": "come_1__280",
+        "selectedDefinitionId": "come_1__286",
+        "selectedDefinitionSha256": "b70f2cfa888e0e29d717feb3f962d3227cfd6f9fe34363fe0e02024e8ee5cd01",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/come-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-expansion-2026-10-27/m/come-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "10b8059610e4284c35a145ed70176671fed3082d4b7c89c7e3b754c45f412319"
+      },
+      "newMeaningReason": "New selected meaning: có; được cung cấp ở một dạng. Existing headword entries teach: đến; di chuyển về phía.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-9c19636ddea25f-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "đến; di chuyển về phía",
+          "definitionEn": "move toward, travel toward something or somebody or approach something or somebody"
+        }
+      ],
+      "secondContext": {
+        "wordId": "come-verb-available-form-01",
+        "en": "Does this lamp come in white, or only in black?",
+        "vi": "Đèn này có màu trắng không, hay chỉ có màu đen?",
+        "phrase": "come in white",
+        "phraseExplanation": "Come in nói về màu được cung cấp của sản phẩm.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-77cd7855bc7eff34",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "10b8059610e4284c35a145ed70176671fed3082d4b7c89c7e3b754c45f412319"
+    },
+    {
+      "word": {
+        "id": "make-verb-cause-state-01",
+        "word": "make",
+        "part_of_speech": "verb",
+        "meaning_vi": "làm cho; khiến trở nên",
+        "definition_en": "to cause a person or thing to have a particular quality or condition",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Fresh flowers can make a plain room more welcoming.",
+        "example_vi": "Hoa tươi có thể khiến một căn phòng đơn sơ trở nên ấm cúng hơn.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "make",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__173 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-47f78d05a5baae5d",
+        "receiptId": "r-483f45a44d16631214c0",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1",
+        "status": 200,
+        "title": "make verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "make_1__173",
+        "senseBlockId": "make_1__170",
+        "selectedDefinitionId": "make_1__173",
+        "selectedDefinitionSha256": "58e8652de7096205ee0c2dc371a805059db8704543968f57d619e0f0f377013e",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "166574cd80c5cac13345217a13dcf07097d6943a5f8defc3ea41e276c51e1956"
+      },
+      "newMeaningReason": "New selected meaning: làm cho; khiến trở nên. Existing headword entries teach: làm ra; chế tạo.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d05aa2a15fb3c4-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "làm ra; chế tạo",
+          "definitionEn": "create or manufacture a man-made product"
+        }
+      ],
+      "secondContext": {
+        "wordId": "make-verb-cause-state-01",
+        "en": "These small changes make the instructions much clearer.",
+        "vi": "Những thay đổi nhỏ này khiến hướng dẫn rõ ràng hơn nhiều.",
+        "phrase": "make the instructions much clearer",
+        "phraseExplanation": "Make chỉ việc khiến hướng dẫn có đặc điểm rõ ràng hơn.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-47f78d05a5baae5d",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "166574cd80c5cac13345217a13dcf07097d6943a5f8defc3ea41e276c51e1956"
+    },
+    {
+      "word": {
+        "id": "make-verb-cause-action-01",
+        "word": "make",
+        "part_of_speech": "verb",
+        "meaning_vi": "khiến; làm cho thực hiện một hành động",
+        "definition_en": "to cause someone or something to do an action",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Funny animal videos always make my brother laugh.",
+        "example_vi": "Những video hài hước về động vật luôn khiến em trai tôi bật cười.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "make",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__202 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-f93d31974526d27c",
+        "receiptId": "r-483f45a44d16631214c0",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1",
+        "status": 200,
+        "title": "make verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "make_1__202",
+        "senseBlockId": "make_1__199",
+        "selectedDefinitionId": "make_1__202",
+        "selectedDefinitionSha256": "b38c032dbb5c40ebfecf6e8b5c10741669482ba9827e7d96b6a242cb2933d814",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "6b744ce72e654e5c8335d861af3b51039e33426377970654ec6ef10e7b2242be"
+      },
+      "newMeaningReason": "New selected meaning: khiến; làm cho thực hiện một hành động. Existing headword entries teach: làm ra; chế tạo.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d05aa2a15fb3c4-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "làm ra; chế tạo",
+          "definitionEn": "create or manufacture a man-made product"
+        }
+      ],
+      "secondContext": {
+        "wordId": "make-verb-cause-action-01",
+        "en": "The smell of fresh bread can make customers stop outside the bakery.",
+        "vi": "Mùi bánh mì mới có thể khiến khách hàng dừng lại trước tiệm bánh.",
+        "phrase": "make customers stop",
+        "phraseExplanation": "Make nêu tác động khiến khách dừng lại; stop đứng sau tân ngữ customers.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-f93d31974526d27c",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "6b744ce72e654e5c8335d861af3b51039e33426377970654ec6ef10e7b2242be"
+    },
+    {
+      "word": {
+        "id": "make-verb-force-01",
+        "word": "make",
+        "part_of_speech": "verb",
+        "meaning_vi": "bắt; buộc phải",
+        "definition_en": "to force someone to do something",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "The coach will make us repeat the exercise if we rush.",
+        "example_vi": "Huấn luyện viên sẽ bắt chúng tôi tập lại bài nếu làm vội.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "make",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__270 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-a37fb75122d619ac",
+        "receiptId": "r-483f45a44d16631214c0",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1",
+        "status": 200,
+        "title": "make verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "make_1__270",
+        "senseBlockId": "make_1__269",
+        "selectedDefinitionId": "make_1__270",
+        "selectedDefinitionSha256": "f26191c0131cccc340210a9ff00cdb5a000911df3608c65cf2167226465d8923",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "998e977021d2c80063bb15cc599595c2b690c6b613bc4048caac90367d7a99b9"
+      },
+      "newMeaningReason": "New selected meaning: bắt; buộc phải. Existing headword entries teach: làm ra; chế tạo.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d05aa2a15fb3c4-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "làm ra; chế tạo",
+          "definitionEn": "create or manufacture a man-made product"
+        }
+      ],
+      "secondContext": {
+        "wordId": "make-verb-force-01",
+        "en": "You cannot make a child apologize sincerely by shouting.",
+        "vi": "Bạn không thể khiến một đứa trẻ phải xin lỗi thật lòng bằng cách quát mắng.",
+        "phrase": "make a child apologize",
+        "phraseExplanation": "Make nói về việc ép một đứa trẻ thực hiện hành động xin lỗi.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-a37fb75122d619ac",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "998e977021d2c80063bb15cc599595c2b690c6b613bc4048caac90367d7a99b9"
+    },
+    {
+      "word": {
+        "id": "make-verb-earn-01",
+        "word": "make",
+        "part_of_speech": "verb",
+        "meaning_vi": "kiếm được; thu được tiền hoặc lợi nhuận",
+        "definition_en": "to earn money or gain a financial return",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "She hopes to make enough money to pay for the course.",
+        "example_vi": "Cô ấy hy vọng kiếm đủ tiền để trả học phí khóa học.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "make",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__372 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-a35315913a0c69fc",
+        "receiptId": "r-483f45a44d16631214c0",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1",
+        "status": 200,
+        "title": "make verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "make_1__372",
+        "senseBlockId": "make_1__369",
+        "selectedDefinitionId": "make_1__372",
+        "selectedDefinitionSha256": "8e77d7ed9a4733c26e9de9e449167f2314345111cc2b0e5d19457499527f6f4d",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/make.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "c07147cec30b234f92b022d1e868b93c857700760af4a35d3bb4a8dc7e16db83"
+      },
+      "newMeaningReason": "New selected meaning: kiếm được; thu được tiền hoặc lợi nhuận. Existing headword entries teach: làm ra; chế tạo.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-d05aa2a15fb3c4-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "làm ra; chế tạo",
+          "definitionEn": "create or manufacture a man-made product"
+        }
+      ],
+      "secondContext": {
+        "wordId": "make-verb-earn-01",
+        "en": "Small farms can make a profit by selling directly to local families.",
+        "vi": "Các trang trại nhỏ có thể có lãi bằng cách bán trực tiếp cho các gia đình địa phương.",
+        "phrase": "make a profit",
+        "phraseExplanation": "Make a profit là thu được tiền lãi từ hoạt động kinh doanh.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-a35315913a0c69fc",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "c07147cec30b234f92b022d1e868b93c857700760af4a35d3bb4a8dc7e16db83"
+    },
+    {
+      "word": {
+        "id": "mean-verb-intend-01",
+        "word": "mean",
+        "part_of_speech": "verb",
+        "meaning_vi": "định; có ý định",
+        "definition_en": "to intend to do something or have a particular purpose",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I did not mean to interrupt your meeting.",
+        "example_vi": "Tôi không có ý ngắt lời cuộc họp của bạn.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "mean",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__164 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-b10529ca0e544c29",
+        "receiptId": "r-015e9a21b4ff64ef0d55",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1",
+        "status": 200,
+        "title": "mean verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "299d4055772a5deba2d6e6216fcb1c95141fb9fee8a68a1eb1e35ba67d00d8c1",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "mean_1__164",
+        "senseBlockId": "mean_1__163",
+        "selectedDefinitionId": "mean_1__164",
+        "selectedDefinitionSha256": "9e07fe4e0c0d915200a06de289567eb1837622a1a826f351452bf56d76f40032",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/mean.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/mean.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "042f88ca43455c0d48fc2a7e742143c28740eaa947bccbc914e703c12d8f822d"
+      },
+      "newMeaningReason": "New selected meaning: định; có ý định. Existing headword entries teach: có nghĩa là.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-82523faea1b0f2-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "có nghĩa là",
+          "definitionEn": "denote or connote"
+        }
+      ],
+      "secondContext": {
+        "wordId": "mean-verb-intend-01",
+        "en": "We mean to finish the repairs before the guests arrive.",
+        "vi": "Chúng tôi định sửa xong trước khi khách đến.",
+        "phrase": "mean to finish",
+        "phraseExplanation": "Mean to nêu ý định thực hiện một việc.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-b10529ca0e544c29",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "042f88ca43455c0d48fc2a7e742143c28740eaa947bccbc914e703c12d8f822d"
+    },
+    {
+      "word": {
+        "id": "mean-verb-entail-01",
+        "word": "mean",
+        "part_of_speech": "verb",
+        "meaning_vi": "đồng nghĩa với; kéo theo một kết quả",
+        "definition_en": "to involve a result or make something necessary or likely",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "Leaving earlier would mean missing the final speech.",
+        "example_vi": "Rời đi sớm hơn đồng nghĩa với việc bỏ lỡ bài phát biểu cuối.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "mean",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__261 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-024764c3cb6eb43b",
+        "receiptId": "r-015e9a21b4ff64ef0d55",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1",
+        "status": 200,
+        "title": "mean verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-22",
+        "sha256": "299d4055772a5deba2d6e6216fcb1c95141fb9fee8a68a1eb1e35ba67d00d8c1",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "mean_1__261",
+        "senseBlockId": "mean_1__260",
+        "selectedDefinitionId": "mean_1__261",
+        "selectedDefinitionSha256": "714dee445621ee3c1f0864aa4c5a5b44bf132ddc03e062c9aaa84d6922b395a2",
+        "cachedBodyPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/mean.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/usage-context-2026-10/group-a/mean.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "0c18d6f955b9d9a12c9cca15e42e3b1dc35efd2d38592eef1593db44f7bc908b"
+      },
+      "newMeaningReason": "New selected meaning: đồng nghĩa với; kéo theo một kết quả. Existing headword entries teach: có nghĩa là.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-82523faea1b0f2-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "có nghĩa là",
+          "definitionEn": "denote or connote"
+        }
+      ],
+      "secondContext": {
+        "wordId": "mean-verb-entail-01",
+        "en": "A larger apartment may mean that we spend more on heating.",
+        "vi": "Một căn hộ lớn hơn có thể đồng nghĩa với việc chúng tôi tốn thêm tiền sưởi ấm.",
+        "phrase": "mean that we spend more",
+        "phraseExplanation": "Mean nêu hệ quả có thể xảy ra của việc ở căn hộ lớn hơn.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-024764c3cb6eb43b",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "0c18d6f955b9d9a12c9cca15e42e3b1dc35efd2d38592eef1593db44f7bc908b"
+    },
+    {
+      "word": {
+        "id": "have-verb-experience-01",
+        "word": "have",
+        "part_of_speech": "verb",
+        "meaning_vi": "trải qua; có một trải nghiệm",
+        "definition_en": "to experience an event, situation, or feeling",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "I hope you have a wonderful time at the festival.",
+        "example_vi": "Tôi hy vọng bạn có khoảng thời gian thật vui ở lễ hội.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "have",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__366 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-7a99708de4de65af",
+        "receiptId": "r-048efb43304828b7ed4b",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1",
+        "status": 200,
+        "title": "have verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T19:00:14.624852+00:00",
+        "sha256": "7ab26ca5bb52bc77eb767db1e5cca27ac0b3c0535eb2b26d3d4f24476143e56a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "have_1__366",
+        "senseBlockId": "have_1__363",
+        "selectedDefinitionId": "have_1__366",
+        "selectedDefinitionSha256": "67e1864f42ad193c89bc087bbb03cedc3886fce4a94e937808e5ecef6929db1e",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/have-got-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/have-got-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "e3578fe19cebb27288d2b8cbe4b23d8aa638a9d9fef5244cff0a0d1f8d3fd2b3"
+      },
+      "newMeaningReason": "New selected meaning: trải qua; có một trải nghiệm. Existing headword entries teach: có; sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-193c45b5281908-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "có; sở hữu",
+          "definitionEn": "have ownership or possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "have-verb-experience-01",
+        "en": "Do you ever have trouble sleeping before an important interview?",
+        "vi": "Bạn có bao giờ khó ngủ trước một cuộc phỏng vấn quan trọng không?",
+        "phrase": "have trouble sleeping",
+        "phraseExplanation": "Have trouble diễn tả trải nghiệm gặp khó khăn khi ngủ.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-7a99708de4de65af",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "e3578fe19cebb27288d2b8cbe4b23d8aa638a9d9fef5244cff0a0d1f8d3fd2b3"
+    },
+    {
+      "word": {
+        "id": "have-verb-consume-01",
+        "word": "have",
+        "part_of_speech": "verb",
+        "meaning_vi": "ăn; uống; dùng một món",
+        "definition_en": "to eat food or drink a beverage",
+        "ipa": "",
+        "level": "",
+        "topics": "daily life",
+        "collections": "common-senses",
+        "collocation": "",
+        "example_en": "We usually have breakfast together before work.",
+        "example_vi": "Chúng tôi thường ăn sáng cùng nhau trước khi đi làm.",
+        "audio_word": "",
+        "audio_example": "",
+        "accepted_answers": "have",
+        "source": "Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__398 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.",
+        "note": "Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.",
+        "content_status": "draft",
+        "example_type": "authored",
+        "register": "",
+        "region": "General; đối chiếu Oxford American",
+        "case_sensitive": "",
+        "frequency_zipf": "",
+        "frequency_source": "",
+        "expression_type": "",
+        "news_source": "",
+        "news_title": "",
+        "news_url": "",
+        "news_date": "",
+        "news_excerpt": "",
+        "news_context_vi": "",
+        "news_source_type": "",
+        "learning_status": "needs-review",
+        "learning_note": "Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.",
+        "source_fact_index": "",
+        "definition_source": "authored"
+      },
+      "source": {
+        "sourceId": "s-7525eb4d4db2b3fc",
+        "receiptId": "r-048efb43304828b7ed4b",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1",
+        "status": 200,
+        "title": "have verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-25T19:00:14.624852+00:00",
+        "sha256": "7ab26ca5bb52bc77eb767db1e5cca27ac0b3c0535eb2b26d3d4f24476143e56a",
+        "scope": "selected-meaning-and-POS",
+        "sourceIdentity": "have_1__398",
+        "senseBlockId": "have_1__395",
+        "selectedDefinitionId": "have_1__398",
+        "selectedDefinitionSha256": "95cee1445a128741c92965bed4434904ba4fbc7dceddbaf8b6109a64e1475d57",
+        "cachedBodyPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/have-got-american.html"
+        ],
+        "cachedReceiptPaths": [
+          "/workspace/scratch/learning-fixes-2026-10-25/sources/have-got-american.receipt.json"
+        ],
+        "editorialReadAt": "2026-10-30"
+      },
+      "authorId": "add_common_senses",
+      "review": {
+        "verdict": "approved",
+        "reviewerId": "finish_offline_deadlines",
+        "reviewedAt": "2026-10-31T17:57:07.932318+00:00",
+        "contentSha256": "ec05b169a25c38e99bb703af89b252ff1e9ed5c7ac41fa714fe92a1ac89ed0e2"
+      },
+      "newMeaningReason": "New selected meaning: ăn; uống; dùng một món. Existing headword entries teach: có; sở hữu.",
+      "existingHeadwordEntries": [
+        {
+          "id": "ox-193c45b5281908-01",
+          "partOfSpeech": "verb",
+          "meaningVi": "có; sở hữu",
+          "definitionEn": "have ownership or possession of"
+        }
+      ],
+      "secondContext": {
+        "wordId": "have-verb-consume-01",
+        "en": "Would you like to have some soup before the main course?",
+        "vi": "Bạn có muốn dùng một ít súp trước món chính không?",
+        "phrase": "have some soup",
+        "phraseExplanation": "Have chỉ việc ăn hoặc dùng súp, không phải sở hữu súp.",
+        "note": "Cụm được minh họa trong câu do nhóm biên soạn tự soạn; nguồn từ điển dùng để đối chiếu nghĩa đã chọn.",
+        "sourceId": "s-7525eb4d4db2b3fc",
+        "authorId": "add_common_senses"
+      },
+      "contentSha256": "ec05b169a25c38e99bb703af89b252ff1e9ed5c7ac41fa714fe92a1ac89ed0e2"
+    }
+  ],
+  "reviewArtifact": "data/authoring/common-senses-review-2026-11-01.json"
+}

@@ -40,6 +40,37 @@ const contextualRows = (
 const contextEvidence = JSON.parse(
   await readFile("data/usage-contexts/evidence.json", "utf8"),
 );
+const meaningQuestions = JSON.parse(
+  await readFile("data/meaning-checks/common-senses.json", "utf8"),
+);
+async function checkMeaning(page) {
+  await page.getByRole("button", { name: "Luyện tập", exact: true }).click();
+  const panel = page.locator(".meaning-practice");
+  await panel
+    .getByRole("button", { name: "Luyện phân biệt nghĩa", exact: true })
+    .click();
+  const en = await panel.locator(".meaning-sentence").innerText();
+  const question = meaningQuestions.find((q) => q.en === en);
+  assert.ok(question, "Production bundle contains a reviewed meaning question");
+  assert.equal(await panel.getByText(question.vi, { exact: true }).count(), 0);
+  await panel
+    .getByRole("radio", {
+      name: question.options.find((o) => o.id === question.correctOptionId)
+        .text,
+      exact: true,
+    })
+    .check();
+  await panel
+    .getByRole("button", { name: "Kiểm tra nghĩa", exact: true })
+    .click();
+  await panel
+    .getByRole("status")
+    .filter({ hasText: "Đúng với ngữ cảnh này" })
+    .waitFor();
+  assert.ok(
+    (await panel.getByRole("status").innerText()).includes(question.vi),
+  );
+}
 async function checkGrammar(page) {
   await page
     .getByRole("button", { name: "Tra cứu ngữ pháp", exact: true })
@@ -87,7 +118,10 @@ async function checkUsage(page) {
     .selectOption("usage");
   assert.equal(
     Number(await page.locator(".word-grid").getAttribute("data-total-items")),
-    usageEntries.length + contextualRows.length,
+    new Set([
+      ...usageEntries.map((entry) => entry.wordId),
+      ...contextualRows.map((row) => row.wordId),
+    ]).size,
   );
   for (const headword of [
     "suggest",
@@ -143,7 +177,9 @@ async function checkUsage(page) {
     );
     await page.getByRole("button", { name: "Đóng", exact: true }).click();
   }
-  assert.equal(contextualRows.length, expectedCount - usageEntries.length);
+  const preservedLegacy = usageEntries.filter((entry) => !entry.review);
+  assert.equal(preservedLegacy.length, 203);
+  assert.equal(contextualRows.length, expectedCount - preservedLegacy.length);
   for (const row of [contextualRows[0], contextualRows.at(-1)]) {
     const sense = contextEvidence.senses[row.sourceId];
     assert.ok(sense && sense.wordId === row.wordId);
@@ -235,7 +271,7 @@ async function checkListening(page) {
     .selectOption("");
   assert.equal(
     await picker.locator('option[value]:not([value=""])').count(),
-    44,
+    56,
   );
 }
 const mime = {
@@ -300,6 +336,7 @@ try {
     await checkGrammar(page);
     await checkUsage(page);
     await checkListening(page);
+    await checkMeaning(page);
     assert.deepEqual(errors, []);
     console.log(
       `PASS: production ${path} renders, loads ${expectedCount} entries, reloads without error`,
@@ -380,6 +417,7 @@ try {
     await checkGrammar(page);
     await checkUsage(page);
     await checkListening(page);
+    await checkMeaning(page);
     assert.deepEqual(errors, []);
     await page.goto(`${appURL}?utm_source=bookmark`);
     await page
@@ -391,7 +429,7 @@ try {
       expectedCount,
     );
     console.log(
-      `PASS: production ${path} reloads offline at canonical and UTM bookmark URLs with ${expectedCount} entries, grammar and source-reviewed usage; private/API requests are not cached`,
+      `PASS: production ${path} reloads offline at canonical and UTM bookmark URLs with ${expectedCount} entries, grammar, reviewed usage and meaning-recognition saving; private/API requests are not cached`,
     );
     await page.close();
   }

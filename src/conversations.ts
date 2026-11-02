@@ -1,6 +1,7 @@
 import { canPractice, contentKey, type State } from "./core";
 import listeningA from "../data/conversations/listening-a.json" with { type: "json" };
 import listeningB from "../data/conversations/listening-b.json" with { type: "json" };
+import commonSenseListening from "../data/conversations/listening-common-senses.json" with { type: "json" };
 import type {
   ConversationAnswer,
   ConversationAttempt,
@@ -1437,6 +1438,7 @@ const originalDialogues: Dialogue[] = [
 export const listeningDialogues: Dialogue[] = [
   ...(listeningA as Dialogue[]),
   ...(listeningB as Dialogue[]),
+  ...(commonSenseListening.dialogues as Dialogue[]),
 ];
 export const dialogues: Dialogue[] = [
   ...originalDialogues,

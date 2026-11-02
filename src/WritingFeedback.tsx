@@ -9,6 +9,7 @@ import {
   makeWritingAttempt,
   validateWritingText,
   writingCategories,
+  writingRuleSources,
 } from "./writing";
 import "./writing-feedback.css";
 import {
@@ -361,6 +362,20 @@ export default function WritingFeedback({
                   </span>
                   <h4>{issue.message}</h4>
                   <p>{issue.explanation}</p>
+                  {writingRuleSources(issue).map((source) => (
+                    <p key={source.url}>
+                      <small>
+                        Tham khảo cấu trúc:{" "}
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {source.title}
+                        </a>
+                      </small>
+                    </p>
+                  ))}
                   {issue.suggestion !== undefined && (
                     <p className="writing-replacement">
                       <span lang="en">

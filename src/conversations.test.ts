@@ -46,14 +46,14 @@ const result = (wordId: string, overrides: Partial<Result> = {}): Result => ({
 });
 
 describe("Authored contextual conversation practice", () => {
-  it("keeps all 14 existing texts and adds 30 complete listening lessons bound to reviewed senses", () => {
+  it("keeps the original 44 texts and adds 12 listening lessons bound to reviewed common senses", () => {
     const state = source();
     expect(dialogues.filter((d) => !d.id.startsWith("listen-"))).toHaveLength(
       14,
     );
-    expect(listeningDialogues).toHaveLength(30);
-    expect(availableDialogues(state)).toHaveLength(44);
-    expect(new Set(dialogues.map((d) => d.id)).size).toBe(44);
+    expect(listeningDialogues).toHaveLength(42);
+    expect(availableDialogues(state)).toHaveLength(56);
+    expect(new Set(dialogues.map((d) => d.id)).size).toBe(56);
     for (const d of dialogues) {
       expect(d.targets.length).toBeGreaterThanOrEqual(3);
       expect(d.targets.length).toBeLessThanOrEqual(7);

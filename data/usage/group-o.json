@@ -1,0 +1,3604 @@
+[
+  {
+    "wordId": "environment-01",
+    "headword": "environment",
+    "partOfSpeech": "noun",
+    "meaningVi": "môi trường",
+    "patterns": [
+      {
+        "form": "the environment",
+        "explanation": "Dùng the environment khi nói về môi trường tự nhiên nói chung."
+      }
+    ],
+    "note": "Trong nghĩa môi trường tự nhiên, Oxford ghi the environment ở số ít. A working environment lại nói về điều kiện làm việc cụ thể.",
+    "example": {
+      "id": "deep-noun-2:environment-01",
+      "en": "The factory is changing its processes to reduce harm to the environment.",
+      "vi": "Nhà máy đang thay đổi quy trình để giảm tác hại đối với môi trường.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-environment-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "environment",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Nghĩa môi trường tự nhiên dùng the environment [số ít]; nghĩa điều kiện sinh hoạt hoặc làm việc có thể đếm được.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-environment-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-environment-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-environment-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-environment-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "1932c25288299a5cc8873443b08dc320360a6f156a3c1add4091592c298a8d4b"
+    }
+  },
+  {
+    "wordId": "revision-01",
+    "headword": "revision",
+    "partOfSpeech": "noun",
+    "meaningVi": "việc ôn tập trước kỳ thi",
+    "patterns": [
+      {
+        "form": "do revision; revision for an exam",
+        "explanation": "Do revision là ôn bài; dùng for để nói kỳ thi cần chuẩn bị."
+      }
+    ],
+    "note": "Nghĩa ôn tập này là cách dùng Anh–Anh. Trong phần đối chiếu, Oxford dùng review cho động từ ôn bài trong Anh–Mỹ.",
+    "example": {
+      "id": "deep-noun-2:revision-01",
+      "en": "I need to do some revision for my chemistry exam tonight.",
+      "vi": "Tối nay tôi cần ôn một ít bài cho kỳ thi hóa học.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-revision-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/revision",
+        "title": "revision noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "944319b7b997e9c2632486852e904ba2960b5cb9ca9639286475503a74099e2e",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "revision",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong nghĩa ôn tập: some revision; không dùng a revision để chỉ một buổi ôn bài.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-revision-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-revision-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-revision-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-revision-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "ede14323ca5e93423da65f5c4e838963660d819c8fb8558a9db2389292fe7393"
+    }
+  },
+  {
+    "wordId": "salary-01",
+    "headword": "salary",
+    "partOfSpeech": "noun",
+    "meaningVi": "lương cố định theo tháng hoặc năm",
+    "patterns": [
+      {
+        "form": "a salary of + số tiền; earn a salary",
+        "explanation": "Dùng of để nêu mức lương và earn để nói việc nhận lương từ công việc."
+      }
+    ],
+    "note": "Mức salary thường được nêu theo năm dù tiền có thể được trả một hoặc hai lần mỗi tháng; số nhiều là salaries.",
+    "example": {
+      "id": "deep-noun-2:salary-01",
+      "en": "The laboratory offers a starting salary of fifty thousand dollars a year.",
+      "vi": "Phòng thí nghiệm đưa ra mức lương khởi điểm năm mươi nghìn đô la mỗi năm.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-salary-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/salary",
+        "title": "salary noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "55a3615b192eabba6acb23919d73282d95aa33f9e2e8370cb228c922c1f6c7e5",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "salary",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a salary; số nhiều salaries.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-salary-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-salary-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-salary-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-salary-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "2b04c7817f569e52513cced3845fc7a8ed24cb46a0f93cd6ff841ec779d1307f"
+    }
+  },
+  {
+    "wordId": "privacy-01",
+    "headword": "privacy",
+    "partOfSpeech": "noun",
+    "meaningVi": "quyền riêng tư",
+    "patterns": [
+      {
+        "form": "the right to privacy; an invasion of privacy",
+        "explanation": "To đi sau right trong quyền riêng tư; of đi sau invasion khi nói sự xâm phạm."
+      }
+    ],
+    "note": "Privacy chỉ trạng thái được riêng tư hoặc không bị công chúng chú ý; không thêm -s để nói nhiều quyền riêng tư.",
+    "example": {
+      "id": "deep-noun-2:privacy-01",
+      "en": "Residents said the new cameras were an invasion of their privacy.",
+      "vi": "Cư dân nói rằng những camera mới xâm phạm quyền riêng tư của họ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-privacy-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/privacy",
+        "title": "privacy noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b5b0afc1b2f406508be33376af0f892b46831730533b63acfa6367d49c89bc91",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "privacy",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong các nghĩa được nêu: privacy, some privacy; không dùng a privacy.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-privacy-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-privacy-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-privacy-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-privacy-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "73b11fb3449389581c59314fd9feffb0f4915bdd9d10a1b0f242efaef4f43a35"
+    }
+  },
+  {
+    "wordId": "broadband-01",
+    "headword": "broadband",
+    "partOfSpeech": "noun",
+    "meaningVi": "kết nối Internet băng thông rộng",
+    "patterns": [
+      {
+        "form": "have broadband; a broadband connection",
+        "explanation": "Broadband có thể đứng sau have; khi cần một kết nối riêng lẻ, dùng connection."
+      }
+    ],
+    "note": "Broadband chỉ dịch vụ hoặc phương thức kết nối. Trong a broadband connection, từ được đếm là connection.",
+    "example": {
+      "id": "deep-noun-2:broadband-01",
+      "en": "We finally have broadband in the village, so video calls are much easier.",
+      "vi": "Cuối cùng làng chúng tôi cũng có Internet băng thông rộng nên gọi video dễ hơn nhiều.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-broadband-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/broadband",
+        "title": "broadband noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a45ec67b3294bdcd11a02b27ef1be3eda7e2f67f469ed283a1dd83bd0e82930f",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "broadband",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được: broadband. Có thể nói a broadband connection khi đếm một kết nối.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-broadband-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-broadband-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-broadband-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-broadband-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "03a2440a18307c2fc3625561c2a0895702b4150343719a375f2f6b1ccbb3625d"
+    }
+  },
+  {
+    "wordId": "ox-b3e123b35578e3-01",
+    "headword": "AIDS",
+    "partOfSpeech": "noun",
+    "meaningVi": "hội chứng suy giảm miễn dịch mắc phải",
+    "patterns": [
+      {
+        "form": "AIDS research; AIDS education",
+        "explanation": "AIDS đứng trước danh từ để nêu hoạt động nghiên cứu hoặc giáo dục về bệnh này."
+      }
+    ],
+    "note": "AIDS là tên viết tắt của Acquired Immune Deficiency Syndrome. Giữ chữ hoa; chữ s cuối không làm từ này thành danh từ số nhiều.",
+    "example": {
+      "id": "deep-noun-2:ox-b3e123b35578e3-01",
+      "en": "The charity raises money for AIDS research and patient support.",
+      "vi": "Tổ chức từ thiện gây quỹ cho nghiên cứu về AIDS và hỗ trợ bệnh nhân.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-b3e123b35578e3-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/aids",
+        "title": "AIDS noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c8986ff156eb86f498342ff2e22c5683fb38b94d446488a7146c6cf6b208c692",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "AIDS",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Tên bệnh không đếm được: AIDS; không dùng an AIDS để chỉ bệnh này.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b3e123b35578e3-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b3e123b35578e3-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b3e123b35578e3-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b3e123b35578e3-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "a96b963be97107f460ec0f47e86c9f3bbb2c25d91172b9ac15b4382242dc817f"
+    }
+  },
+  {
+    "wordId": "ox-a172cedcae4747-01",
+    "headword": "app",
+    "partOfSpeech": "noun",
+    "meaningVi": "ứng dụng trên điện thoại hoặc máy tính",
+    "patterns": [
+      {
+        "form": "download an app; download apps",
+        "explanation": "Download đi trực tiếp với app để nói tải ứng dụng xuống thiết bị."
+      }
+    ],
+    "note": "Oxford dùng apps cho nhiều ứng dụng. Câu ví dụ mới minh họa một ứng dụng cụ thể bằng an app.",
+    "example": {
+      "id": "deep-noun-2:ox-a172cedcae4747-01",
+      "en": "You can download an app that identifies the birds in your garden.",
+      "vi": "Bạn có thể tải một ứng dụng nhận diện những loài chim trong vườn nhà.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-a172cedcae4747-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/app",
+        "title": "app noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5508850c63a47196a044ec80fe93d97c504ce57adc596701408ee1303df4a529",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "app",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được trong cách dùng ứng dụng riêng lẻ; số nhiều apps được ghi trong ví dụ của nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-a172cedcae4747-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-a172cedcae4747-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-a172cedcae4747-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-a172cedcae4747-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "cf6e8a6befff1e8128f71db9e4dd479dad71726a09327da3cfda3fecc4d3b128"
+    }
+  },
+  {
+    "wordId": "ox-2ca82203124aaa-01",
+    "headword": "bacteria",
+    "partOfSpeech": "noun",
+    "meaningVi": "vi khuẩn; dạng số nhiều của bacterium",
+    "patterns": [
+      {
+        "form": "bacteria grow / spread / multiply",
+        "explanation": "Bacteria là số nhiều; dùng động từ phù hợp với chủ ngữ số nhiều."
+      }
+    ],
+    "note": "Một vi khuẩn là a bacterium; nhiều vi khuẩn là bacteria. Không thêm -s vào bacteria để tạo số nhiều.",
+    "example": {
+      "id": "deep-noun-2:ox-2ca82203124aaa-01",
+      "en": "These bacteria grow quickly in warm water.",
+      "vi": "Những vi khuẩn này phát triển nhanh trong nước ấm.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-2ca82203124aaa-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bacteria",
+        "title": "bacteria noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "d6b5f8fa90e93380a2288eb4a2394bebf6a1a79f9568088ccc3699b06a3a80d4",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "bacteria",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Danh từ số nhiều bất quy tắc: bacterium → bacteria.",
+    "mistake": {
+      "incorrect": "These bacteria grows quickly.",
+      "correct": "These bacteria grow quickly.",
+      "explanation": "Bacteria đã là số nhiều; nguồn ghi [plural] và dùng Bacteria exist, nên động từ ở đây là grow."
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2ca82203124aaa-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2ca82203124aaa-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2ca82203124aaa-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2ca82203124aaa-01"
+          ],
+          "scope": "usage"
+        },
+        "mistake": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2ca82203124aaa-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "60e6300aa0b1227eb775b06960a23100e6a9b6faaf8ee166ea188e7e5249c492"
+    }
+  },
+  {
+    "wordId": "ox-660f2dd5a2e102-01",
+    "headword": "biscuit",
+    "partOfSpeech": "noun",
+    "meaningVi": "bánh mì nhỏ nở mềm kiểu Mỹ",
+    "patterns": [
+      {
+        "form": "a biscuit; biscuits",
+        "explanation": "Dùng a biscuit cho một chiếc bánh mì nhỏ mềm trong nghĩa Anh–Mỹ đang học."
+      }
+    ],
+    "note": "Mục từ Mỹ định nghĩa biscuit là bánh mì nhỏ mềm, thường ăn với gravy; không tự chuyển sang nghĩa bánh quy của Anh–Anh.",
+    "example": {
+      "id": "deep-noun-2:ox-660f2dd5a2e102-01",
+      "en": "I split a biscuit and spread a little butter inside.",
+      "vi": "Tôi tách một chiếc bánh mì nhỏ rồi phết một ít bơ vào bên trong.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-660f2dd5a2e102-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/biscuit",
+        "title": "biscuit noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "17b9a2a7d6c94ae950880a761db53c5830935d344d93945d5a4a4ed6f7541439",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "biscuit",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được trong nghĩa chiếc bánh mì nhỏ: a biscuit; biscuits.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-660f2dd5a2e102-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-660f2dd5a2e102-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-660f2dd5a2e102-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-660f2dd5a2e102-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "9535744be0ecc52129bd79bd88ebefa9dd5d1d3805458e9b7ad84890d3588be0"
+    }
+  },
+  {
+    "wordId": "ox-d7cea7305a333d-01",
+    "headword": "chip",
+    "partOfSpeech": "noun",
+    "meaningVi": "lát khoai tây chiên giòn",
+    "patterns": [
+      {
+        "form": "potato chips",
+        "explanation": "Potato đứng trước chips để chỉ các lát khoai tây chiên giòn."
+      }
+    ],
+    "note": "Nghĩa trong mục từ Mỹ là lát mỏng chiên giòn, ăn nguội và thường bán trong túi; các nghĩa mảnh vỡ hay vi mạch được tách riêng.",
+    "example": {
+      "id": "deep-noun-2:ox-d7cea7305a333d-01",
+      "en": "A potato chip fell onto the plate as she opened the bag.",
+      "vi": "Một lát khoai tây chiên giòn rơi xuống đĩa khi cô ấy mở túi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-d7cea7305a333d-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/chip_1",
+        "title": "chip noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6d9d6e0bc985c726842cc4b8c06083535a4ee0d451cb04a221eb4a76d0114544",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "chip",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm các lát riêng lẻ bằng chip/chips; nguồn dùng số nhiều chips cho món ăn này.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d7cea7305a333d-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d7cea7305a333d-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d7cea7305a333d-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d7cea7305a333d-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "6ffd6e1e4039fa07a42b8b870e407d1ab0845270026a525f8e13c128cd6bd973"
+    }
+  },
+  {
+    "wordId": "ox-b815843425f6ac-01",
+    "headword": "cinema",
+    "partOfSpeech": "noun",
+    "meaningVi": "rạp chiếu phim",
+    "patterns": [
+      {
+        "form": "the local cinema",
+        "explanation": "The local cinema nói về rạp chiếu phim cụ thể ở địa phương."
+      }
+    ],
+    "note": "Nguồn tách nghĩa địa điểm là theater khỏi nghĩa ngành hoặc nghệ thuật điện ảnh. Câu mới chỉ dùng nghĩa rạp chiếu phim.",
+    "example": {
+      "id": "deep-noun-2:ox-b815843425f6ac-01",
+      "en": "The local cinema is showing a documentary about ocean life.",
+      "vi": "Rạp chiếu phim ở địa phương đang chiếu một phim tài liệu về sinh vật biển.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-b815843425f6ac-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/cinema",
+        "title": "cinema noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b97564f6e5355fbff03dfa9ededa3e9f7fd3c3a0a9dad67178a6038d01b724dc",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "cinema",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b815843425f6ac-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b815843425f6ac-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b815843425f6ac-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "4262ba5c27bacbd83beb289fa22e45a28be1b2c9b0559623cc27e203d1a53036"
+    }
+  },
+  {
+    "wordId": "ox-9d96e17fd46eb9-01",
+    "headword": "clause",
+    "partOfSpeech": "noun",
+    "meaningVi": "mệnh đề; đơn vị ngữ pháp có chủ ngữ và động từ",
+    "patterns": [
+      {
+        "form": "main clause; subordinate clause",
+        "explanation": "Main clause là mệnh đề chính; subordinate clause là mệnh đề phụ."
+      }
+    ],
+    "note": "Nguồn minh họa clause bằng các mệnh đề có chủ ngữ và động từ, có thể tạo thành cả câu hoặc chỉ là một phần của câu. Trong câu mới, phần bắt đầu bằng because giải thích lý do.",
+    "example": {
+      "id": "deep-noun-2:ox-9d96e17fd46eb9-01",
+      "en": "The clause after because explains why the road was closed.",
+      "vi": "Mệnh đề sau because giải thích vì sao con đường bị đóng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-9d96e17fd46eb9-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/clause",
+        "title": "clause noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ae42db4bbade63dfcb5cc0ad2a34aec584586fd17b7d405e06f0d9ecce38e535",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "clause",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9d96e17fd46eb9-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9d96e17fd46eb9-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9d96e17fd46eb9-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "ad995b66b527121164b444e93a91844f4a9987f433fc1368572100d620f53f86"
+    }
+  },
+  {
+    "wordId": "ox-b1c02b717c94bd-01",
+    "headword": "cop",
+    "partOfSpeech": "noun",
+    "meaningVi": "cảnh sát, cách gọi thân mật",
+    "patterns": [
+      {
+        "form": "call the cops",
+        "explanation": "Call the cops là gọi cảnh sát trong lối nói thân mật."
+      }
+    ],
+    "note": "Oxford đánh dấu cop là informal. Dạng số nhiều cops được dùng khi nói đến nhiều cảnh sát.",
+    "example": {
+      "id": "deep-noun-2:ox-b1c02b717c94bd-01",
+      "en": "A cop arrived at the shop shortly after the alarm went off.",
+      "vi": "Một cảnh sát đến cửa hàng ngay sau khi chuông báo động vang lên.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-b1c02b717c94bd-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/cop_1",
+        "title": "cop noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "39f8ff324364160d87461af48789684f3bd2adf448abf87f85b2facb4fa7f442",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "cop",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: cop; số nhiều cops được ghi trong nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b1c02b717c94bd-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b1c02b717c94bd-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b1c02b717c94bd-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-b1c02b717c94bd-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "057082d223ddc5132718e8fd6dcdd9b5dab41ca3cfc27228486ffdc3e3dbe60b"
+    }
+  },
+  {
+    "wordId": "ox-8de65c884945d1-01",
+    "headword": "decision-making",
+    "partOfSpeech": "noun",
+    "meaningVi": "quá trình ra quyết định",
+    "patterns": [
+      {
+        "form": "the decision-making process",
+        "explanation": "Decision-making đứng trước process để chỉ quá trình ra quyết định."
+      }
+    ],
+    "note": "Khi chỉ hoạt động ra quyết định nói chung, dùng decision-making. Nguồn còn ghi responsibility for decision-making.",
+    "example": {
+      "id": "deep-noun-2:ox-8de65c884945d1-01",
+      "en": "The committee wants students to take part in the decision-making process.",
+      "vi": "Ủy ban muốn sinh viên tham gia vào quá trình ra quyết định.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-8de65c884945d1-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/decision-making",
+        "title": "decision-making noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "909b6cd226ccd49ca020a3f3536d26f0d3ca9ca63f2e02eb5fc197b975ac8d76",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "decision-making",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được khi nói hoạt động ra quyết định. Trong the decision-making process, process là danh từ chính.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8de65c884945d1-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8de65c884945d1-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8de65c884945d1-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8de65c884945d1-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "bbf0ac91f59f9808fc6a549972844809e6278a558656213055ce9ec27b20a4e1"
+    }
+  },
+  {
+    "wordId": "ox-3dbd9cd5e1fb3e-01",
+    "headword": "faculty",
+    "partOfSpeech": "noun",
+    "meaningVi": "toàn thể giảng viên của một trường",
+    "patterns": [
+      {
+        "form": "the faculty; faculty members",
+        "explanation": "The faculty chỉ tập thể giảng viên; faculty members chỉ các thành viên của tập thể đó."
+      }
+    ],
+    "note": "Ở nghĩa tập thể giảng viên, Oxford cho cả cách dùng đếm được và không đếm được. Đừng lấy nghĩa khoa hoặc năng lực của cùng từ để giải thích câu này.",
+    "example": {
+      "id": "deep-noun-2:ox-3dbd9cd5e1fb3e-01",
+      "en": "Several faculty members will meet the new students on Friday.",
+      "vi": "Một số giảng viên sẽ gặp các sinh viên mới vào thứ Sáu.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-3dbd9cd5e1fb3e-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/faculty",
+        "title": "faculty noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "eca637770774f1ea6c4c431ca88765d5137afa06fd065ac751d5dcf78b0c5a28",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "faculty",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Oxford ghi [countable, uncountable] cho nghĩa tập thể giảng viên; dùng faculty members khi nói rõ từng thành viên.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-3dbd9cd5e1fb3e-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-3dbd9cd5e1fb3e-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-3dbd9cd5e1fb3e-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-3dbd9cd5e1fb3e-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "57b3e9835c581e17afae0a3f0bfeddf4674d49e00211f9996771115eb2215069"
+    }
+  },
+  {
+    "wordId": "ox-889393fb69a5b3-01",
+    "headword": "figure",
+    "partOfSpeech": "noun",
+    "meaningVi": "con số; số liệu",
+    "patterns": [
+      {
+        "form": "figures for + thời gian; sales figures",
+        "explanation": "Dùng for để gắn số liệu với kỳ báo cáo; sales figures là số liệu bán hàng."
+      }
+    ],
+    "note": "Nghĩa con số hoặc số liệu được ghi là đếm được và thường ở số nhiều. Một giá trị cụ thể vẫn có thể là a figure.",
+    "example": {
+      "id": "deep-noun-2:ox-889393fb69a5b3-01",
+      "en": "The figure for July includes sales from the new store.",
+      "vi": "Con số của tháng Bảy bao gồm doanh số từ cửa hàng mới.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-889393fb69a5b3-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/figure_1",
+        "title": "figure noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7ebdad3f4e1dcdc868454defbf20428f72cb559f57c66184c4683476c2dbb045",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "figure",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được, thường ở số nhiều khi nói các số liệu: figures; một giá trị là a figure.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-889393fb69a5b3-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-889393fb69a5b3-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-889393fb69a5b3-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-889393fb69a5b3-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "7b073fedd1dbd63e4b55ce0f8ee0f93f45678775d465b8da01f46fbceb3c24d2"
+    }
+  },
+  {
+    "wordId": "ox-5dc27af287fa55-01",
+    "headword": "flat",
+    "partOfSpeech": "noun",
+    "meaningVi": "căn hộ (cách gọi Anh–Anh)",
+    "patterns": [
+      {
+        "form": "live in a flat; a block of flats",
+        "explanation": "Dùng in để nói sống trong căn hộ; a block of flats là một tòa nhà gồm các căn hộ."
+      }
+    ],
+    "note": "Flat trong nghĩa này được đánh dấu Anh–Anh; nguồn đối chiếu apartment là cách dùng phổ biến ở Bắc Mỹ.",
+    "example": {
+      "id": "deep-noun-2:ox-5dc27af287fa55-01",
+      "en": "We found a two-bedroom flat near the train station.",
+      "vi": "Chúng tôi tìm được một căn hộ hai phòng ngủ gần ga xe lửa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-5dc27af287fa55-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/flat_1",
+        "title": "flat noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "eda6e84d19c0819e5e9d1b82ef40ac770b70b02325b06652465556c66f166748",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "flat",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a flat; flats.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-5dc27af287fa55-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-5dc27af287fa55-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-5dc27af287fa55-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-5dc27af287fa55-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "fa738bb6e4a56812c99c098117f6faa4acb7e75f8836dd9086586437e83f12e2"
+    }
+  },
+  {
+    "wordId": "ox-6382deaf1f5dc6-01",
+    "headword": "football",
+    "partOfSpeech": "noun",
+    "meaningVi": "bóng bầu dục Mỹ",
+    "patterns": [
+      {
+        "form": "play football; a football game",
+        "explanation": "Play football nói chơi môn thể thao; a football game nói một trận đấu."
+      }
+    ],
+    "note": "Nghĩa đang học là bóng bầu dục Mỹ. Nguồn tách football chỉ môn chơi khỏi a football chỉ quả bóng.",
+    "example": {
+      "id": "deep-noun-2:ox-6382deaf1f5dc6-01",
+      "en": "Our school has a football game against the neighboring town on Saturday.",
+      "vi": "Trường chúng tôi có một trận bóng bầu dục Mỹ với đội của thị trấn bên cạnh vào thứ Bảy.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-6382deaf1f5dc6-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/football",
+        "title": "football noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7ddce4001384151e31dce70ab9d51ef37ae3d3485d3a11b6b5c963a826dfcf87",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "football",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được khi chỉ môn thể thao; a football là một quả bóng, một nghĩa khác.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6382deaf1f5dc6-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6382deaf1f5dc6-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6382deaf1f5dc6-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6382deaf1f5dc6-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "8a4e77184cc3c9c9f32313e86adc071fa619d91f661d04dcd144d0f53e42b0cb"
+    }
+  },
+  {
+    "wordId": "ox-65fc87903cb2ce-01",
+    "headword": "fundraising",
+    "partOfSpeech": "noun",
+    "meaningVi": "hoạt động gây quỹ",
+    "patterns": [
+      {
+        "form": "a fundraising event",
+        "explanation": "Fundraising đứng trước event để nói một sự kiện gây quỹ."
+      }
+    ],
+    "note": "Danh từ fundraising chỉ hoạt động gây quỹ; một sự kiện riêng lẻ được diễn đạt bằng a fundraising event.",
+    "example": {
+      "id": "deep-noun-2:ox-65fc87903cb2ce-01",
+      "en": "The volunteers are planning a fundraising event for the animal shelter.",
+      "vi": "Các tình nguyện viên đang lên kế hoạch cho một sự kiện gây quỹ cho trạm cứu hộ động vật.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-65fc87903cb2ce-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/fundraising",
+        "title": "fundraising noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3c2e60c0c946af757127b58060b8436d42707d841ae645756aa0b346fe00d250",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "fundraising",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được khi nói hoạt động; dùng a fundraising event để đếm một sự kiện.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-65fc87903cb2ce-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-65fc87903cb2ce-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-65fc87903cb2ce-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-65fc87903cb2ce-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "44fddb4f818f578b0cba3f5fbb6a4c563328b5ae059b7c181b471ad799c265b4"
+    }
+  },
+  {
+    "wordId": "ox-8517b64a7dfada-01",
+    "headword": "gaming",
+    "partOfSpeech": "noun",
+    "meaningVi": "hoạt động chơi trò chơi điện tử",
+    "patterns": [
+      {
+        "form": "gaming",
+        "explanation": "Gaming dùng như danh từ chỉ hoạt động chơi trò chơi điện tử."
+      }
+    ],
+    "note": "Trong mục từ này, nhãn không đếm được áp dụng cho danh từ. Nghĩa playing computer games được tách khỏi nghĩa cũ hoặc pháp lý là gambling.",
+    "example": {
+      "id": "deep-noun-2:ox-8517b64a7dfada-01",
+      "en": "Gaming helps my brother relax after a busy day at work.",
+      "vi": "Chơi trò chơi điện tử giúp anh trai tôi thư giãn sau một ngày làm việc bận rộn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-8517b64a7dfada-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/gaming",
+        "title": "gaming noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "eb2d3cdc8fc396e78a8c869e80c7f43004e1312751c3a19ecb668441c1df9cc0",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "gaming",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được khi nói hoạt động chơi; games là các trò chơi riêng lẻ, không phải dạng số nhiều của gaming.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8517b64a7dfada-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8517b64a7dfada-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8517b64a7dfada-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8517b64a7dfada-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "e2084f02a257232461dab13a08504a0f8ae44f7e52851d0b740f8c017fc2a327"
+    }
+  },
+  {
+    "wordId": "ox-de9feaea8b66f7-01",
+    "headword": "gender",
+    "partOfSpeech": "noun",
+    "meaningVi": "giới xét theo khác biệt xã hội và văn hóa",
+    "patterns": [
+      {
+        "form": "gender differences / roles",
+        "explanation": "Gender đứng trước differences hoặc roles để nói khác biệt hoặc vai trò về giới."
+      }
+    ],
+    "note": "Nghĩa đang học xét giới theo khác biệt xã hội và văn hóa. Nguồn tách nghĩa này khỏi gender trong ngữ pháp.",
+    "example": {
+      "id": "deep-noun-2:ox-de9feaea8b66f7-01",
+      "en": "The workshop explores how gender roles change across generations.",
+      "vi": "Buổi hội thảo tìm hiểu cách vai trò giới thay đổi qua các thế hệ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-de9feaea8b66f7-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/gender_1",
+        "title": "gender noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0a01e3b0d7ebb4113cc5f927df5f79a08bd13706a9a5e34efd07877b080d2611",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "gender",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Oxford ghi có cả cách dùng đếm được và không đếm được; trong gender roles, gender bổ nghĩa cho roles.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-de9feaea8b66f7-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-de9feaea8b66f7-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-de9feaea8b66f7-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-de9feaea8b66f7-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "9dcaab743bf4e998b3f92ca3592deec93ab1ba88d79a00077e6a8a72b31e8d87"
+    }
+  },
+  {
+    "wordId": "ox-2c50624bea38c5-01",
+    "headword": "pants",
+    "partOfSpeech": "noun",
+    "meaningVi": "quần dài (cách dùng Anh–Mỹ)",
+    "patterns": [
+      {
+        "form": "a pair of pants",
+        "explanation": "Dùng a pair of pants khi nói một chiếc quần dài."
+      }
+    ],
+    "note": "Pants được ghi là danh từ số nhiều trong mục từ Mỹ. Pair là đơn vị để đếm một chiếc quần.",
+    "example": {
+      "id": "deep-noun-2:ox-2c50624bea38c5-01",
+      "en": "Please pack an extra pair of pants in case it rains.",
+      "vi": "Hãy mang thêm một chiếc quần dài phòng khi trời mưa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-2c50624bea38c5-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/pants",
+        "title": "pants noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0bdbd158b934e56416c2698bc571b901a00086c0ba186d9792b69de73d86011d",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "pants",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Danh từ số nhiều: pants. Một chiếc quần là a pair of pants.",
+    "mistake": {
+      "incorrect": "I need a pants for work.",
+      "correct": "I need a pair of pants for work.",
+      "explanation": "Pants có nhãn số nhiều; dùng a pair of pants để chỉ một chiếc quần."
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2c50624bea38c5-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2c50624bea38c5-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2c50624bea38c5-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2c50624bea38c5-01"
+          ],
+          "scope": "usage"
+        },
+        "mistake": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-2c50624bea38c5-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "b6725154cd1f7b4e89847e60acfed78b5c171e7f96cc953ec8bd5ceceaf01edf"
+    }
+  },
+  {
+    "wordId": "ox-45fa5047ae71ed-01",
+    "headword": "personnel",
+    "partOfSpeech": "noun",
+    "meaningVi": "nhân viên; nhân sự",
+    "patterns": [
+      {
+        "form": "medical / security personnel",
+        "explanation": "Dùng personnel với từ chỉ chuyên môn để nói nhóm nhân viên y tế hoặc an ninh."
+      }
+    ],
+    "note": "Nghĩa nhân viên được ghi [plural]. Nghĩa phòng nhân sự lại được ghi [uncountable], như works in personnel.",
+    "example": {
+      "id": "deep-noun-2:ox-45fa5047ae71ed-01",
+      "en": "Medical personnel are checking every passenger before departure.",
+      "vi": "Các nhân viên y tế đang kiểm tra từng hành khách trước khi khởi hành.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-45fa5047ae71ed-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/personnel",
+        "title": "personnel noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b4e43f7dd3e5a9ca70175ff08884b4327222f421fa276ef9d115a9153a3b786b",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "personnel",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Nghĩa những người làm việc cho một tổ chức là số nhiều: personnel; không dùng a personnel để chỉ một nhân viên.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-45fa5047ae71ed-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-45fa5047ae71ed-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-45fa5047ae71ed-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-45fa5047ae71ed-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "097a305be660225f17df532f0cb801a56e24496921c2d5f4007c859e9acb65ac"
+    }
+  },
+  {
+    "wordId": "ox-cb5815fe5c3c9d-01",
+    "headword": "planet",
+    "partOfSpeech": "noun",
+    "meaningVi": "hành tinh",
+    "patterns": [
+      {
+        "form": "the planet + tên",
+        "explanation": "Có thể đặt tên hành tinh sau the planet, như the planet Mars."
+      }
+    ],
+    "note": "Khi chỉ một thiên thể quay quanh một ngôi sao, planet đếm được. The planet còn có nghĩa riêng là Trái Đất trong ngữ cảnh môi trường.",
+    "example": {
+      "id": "deep-noun-2:ox-cb5815fe5c3c9d-01",
+      "en": "The telescope will help us study the atmosphere of the planet Venus.",
+      "vi": "Kính thiên văn sẽ giúp chúng ta nghiên cứu bầu khí quyển của hành tinh Sao Kim.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-cb5815fe5c3c9d-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/planet",
+        "title": "planet noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b0f66db1eedbaed33af7b0f43a92bccd0a7e89c9a0452500a3d22dadd2cf7851",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "planet",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được trong nghĩa hành tinh: a planet; planets.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-cb5815fe5c3c9d-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-cb5815fe5c3c9d-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-cb5815fe5c3c9d-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-cb5815fe5c3c9d-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "18da1c58bab5d52a8ce75346b2d786785ab6192e0488fe61e372ea97d1e21c3a"
+    }
+  },
+  {
+    "wordId": "ox-6449cf6fe83d25-01",
+    "headword": "poem",
+    "partOfSpeech": "noun",
+    "meaningVi": "bài thơ",
+    "patterns": [
+      {
+        "form": "write / read / translate a poem",
+        "explanation": "Dùng a poem khi nói một bài thơ riêng lẻ."
+      }
+    ],
+    "note": "Nguồn đặt a poem cạnh các tác phẩm riêng lẻ và dùng poetry cho thơ nói chung; hai từ không thay nhau trong mọi câu.",
+    "example": {
+      "id": "deep-noun-2:ox-6449cf6fe83d25-01",
+      "en": "The children will read a poem together at the end of the lesson.",
+      "vi": "Các em sẽ cùng đọc một bài thơ vào cuối buổi học.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-6449cf6fe83d25-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/poem",
+        "title": "poem noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "39cff6095ba6f4b881f68ed6decee0804e5a15e3e9d0f6506740dd7be8bda1ba",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "poem",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được khi chỉ một bài: a poem. Poetry chỉ thơ nói chung trong cách đối chiếu của nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6449cf6fe83d25-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6449cf6fe83d25-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6449cf6fe83d25-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-6449cf6fe83d25-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "f1e8b4baf4d7f68cd78a3cee445a57f99cc1a39f8717855ff6b9674bdf581991"
+    }
+  },
+  {
+    "wordId": "ox-81c320ebd209dd-01",
+    "headword": "poetry",
+    "partOfSpeech": "noun",
+    "meaningVi": "thơ; thi ca",
+    "patterns": [
+      {
+        "form": "write / read poetry",
+        "explanation": "Write poetry và read poetry nói viết hoặc đọc thơ nói chung."
+      }
+    ],
+    "note": "Poetry chỉ thơ hoặc tập hợp các bài thơ; muốn nói một bài riêng lẻ, nguồn dùng a poem.",
+    "example": {
+      "id": "deep-noun-2:ox-81c320ebd209dd-01",
+      "en": "She began to write poetry while she was living by the sea.",
+      "vi": "Cô ấy bắt đầu viết thơ khi đang sống bên bờ biển.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-81c320ebd209dd-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/poetry",
+        "title": "poetry noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b9b7ff38b36bbf12143e4ba09a10dfc1bd48d1a30ad39a25ab84ed86287ae921",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "poetry",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong nghĩa thơ nói chung: poetry. Một bài thơ là a poem.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-81c320ebd209dd-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-81c320ebd209dd-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-81c320ebd209dd-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-81c320ebd209dd-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "592bfa05241fdbbd6839eddc4156073808e406e74c92934a20608ddb1ce0e91b"
+    }
+  },
+  {
+    "wordId": "ox-68c2f9ee314749-01",
+    "headword": "precision",
+    "partOfSpeech": "noun",
+    "meaningVi": "độ chính xác, sự tỉ mỉ",
+    "patterns": [
+      {
+        "form": "with precision",
+        "explanation": "Dùng with precision để nói làm việc gì một cách chính xác, tỉ mỉ."
+      }
+    ],
+    "note": "Nguồn dùng with mathematical precision và with any degree of precision để diễn tả mức độ chính xác.",
+    "example": {
+      "id": "deep-noun-2:ox-68c2f9ee314749-01",
+      "en": "The technician adjusted the tiny lens with remarkable precision.",
+      "vi": "Kỹ thuật viên điều chỉnh thấu kính nhỏ với độ chính xác đáng kinh ngạc.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-68c2f9ee314749-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/precision",
+        "title": "precision noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "84cb372e4c8346eaa2b255936171af7dc032fe1362e9e8a57a2320c3f7e32c3c",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "precision",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong nghĩa độ chính xác hoặc sự tỉ mỉ.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-68c2f9ee314749-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-68c2f9ee314749-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-68c2f9ee314749-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-68c2f9ee314749-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "2bed617f04baccd8ab5fb03732f2f3958913a56cc4b89d97173a1a20b92185e2"
+    }
+  },
+  {
+    "wordId": "ox-59cc3cb8a42973-01",
+    "headword": "rape",
+    "partOfSpeech": "noun",
+    "meaningVi": "tội hiếp dâm; hành vi xâm hại tình dục nghiêm trọng không có sự đồng thuận",
+    "patterns": [
+      {
+        "form": "charged with rape",
+        "explanation": "Dùng with sau charged để nói bị buộc tội hiếp dâm."
+      }
+    ],
+    "note": "Nguồn phân biệt rape nói về tội hoặc hành vi nói chung với rapes nói về những vụ riêng lẻ.",
+    "example": {
+      "id": "deep-noun-2:ox-59cc3cb8a42973-01",
+      "en": "The article explains how people charged with rape are brought to trial.",
+      "vi": "Bài viết giải thích cách những người bị buộc tội hiếp dâm được đưa ra xét xử.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-59cc3cb8a42973-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/rape_1",
+        "title": "rape noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "259d243e77c340e0359a2db43d9c8415c0dd6954be5a76966e80ffca531a8437",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "rape",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Có cả cách dùng không đếm được và đếm được: rape cho tội nói chung; rapes cho các vụ riêng lẻ.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-59cc3cb8a42973-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-59cc3cb8a42973-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-59cc3cb8a42973-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-59cc3cb8a42973-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "ecc4a27ac290d729d83628cd5081b330aa53f9743ec6ec7916a2a6dd978f6362"
+    }
+  },
+  {
+    "wordId": "ox-618d663af0f1ec-01",
+    "headword": "rose",
+    "partOfSpeech": "noun",
+    "meaningVi": "hoa hồng",
+    "patterns": [
+      {
+        "form": "a bunch of roses; a rose bush",
+        "explanation": "A bunch of roses là một bó hoa hồng; rose bush là bụi hoa hồng."
+      }
+    ],
+    "note": "Rose chỉ hoa là danh từ đếm được; nguồn còn có nghĩa màu hồng không đếm được, được tách riêng.",
+    "example": {
+      "id": "deep-noun-2:ox-618d663af0f1ec-01",
+      "en": "A single white rose was growing beside the gate.",
+      "vi": "Một bông hồng trắng duy nhất đang mọc bên cổng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-618d663af0f1ec-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/rose_1",
+        "title": "rose noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "18478bffa0c90bb9244f147c8bb264d477cdcba0938d6db7275937a2dd5c8399",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "rose",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được khi chỉ hoa: a rose; roses.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-618d663af0f1ec-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-618d663af0f1ec-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-618d663af0f1ec-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-618d663af0f1ec-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "40e767bda20402ec3963b20c6b3f8f7ee3c630cf04bbc151d307bf30475a695c"
+    }
+  },
+  {
+    "wordId": "ox-132a0519893f35-01",
+    "headword": "ruling",
+    "partOfSpeech": "noun",
+    "meaningVi": "phán quyết hoặc quyết định chính thức",
+    "patterns": [
+      {
+        "form": "a ruling on + vụ việc",
+        "explanation": "Dùng on để nói phán quyết liên quan đến vấn đề hoặc vụ việc nào."
+      }
+    ],
+    "note": "Nguồn cũng dùng a ruling that + mệnh đề để nêu nội dung phán quyết.",
+    "example": {
+      "id": "deep-noun-2:ox-132a0519893f35-01",
+      "en": "The judge will deliver a ruling on the land dispute tomorrow.",
+      "vi": "Ngày mai thẩm phán sẽ đưa ra phán quyết về tranh chấp đất đai.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-132a0519893f35-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ruling",
+        "title": "ruling noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7d7c7c5f84798403456683d196ba05716d872be58b18c616a69d07a99aaa2541",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "ruling",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-132a0519893f35-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-132a0519893f35-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-132a0519893f35-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "12b81ede4f4288474dbb6d3c7187f712cb45582e98853cad3c22977a6429bc10"
+    }
+  },
+  {
+    "wordId": "ox-d17bd922ea9dd1-01",
+    "headword": "sacrifice",
+    "partOfSpeech": "noun",
+    "meaningVi": "sự hy sinh điều có giá trị để đạt điều quan trọng hơn",
+    "patterns": [
+      {
+        "form": "make a sacrifice; sacrifice of + thứ phải đánh đổi",
+        "explanation": "Make a sacrifice nói thực hiện sự hy sinh; of nêu thứ bị đánh đổi."
+      }
+    ],
+    "note": "Nguồn dùng sacrifices cho các điều phải hy sinh riêng lẻ và no sacrifice of quality cho việc không đánh đổi chất lượng.",
+    "example": {
+      "id": "deep-noun-2:ox-d17bd922ea9dd1-01",
+      "en": "Giving up her vacation to care for her father was a sacrifice she willingly made.",
+      "vi": "Từ bỏ kỳ nghỉ để chăm sóc cha là sự hy sinh mà cô ấy sẵn lòng chấp nhận.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-d17bd922ea9dd1-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sacrifice_1",
+        "title": "sacrifice noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fa759471bf4624ea8cbe7141abd477dc304175997825883e922e2e41f847fa6c",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "sacrifice",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Có thể đếm được hoặc không đếm được trong nghĩa hy sinh: a sacrifice, sacrifices; no sacrifice of quality.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d17bd922ea9dd1-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d17bd922ea9dd1-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d17bd922ea9dd1-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-d17bd922ea9dd1-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "b5c376beefadc6151460640a53e0a5c6a1aaa1db4bcf0c624c648c9a64a47cec"
+    }
+  },
+  {
+    "wordId": "ox-856e8bd358ece3-01",
+    "headword": "safety",
+    "partOfSpeech": "noun",
+    "meaningVi": "sự an toàn",
+    "patterns": [
+      {
+        "form": "in safety; for your own safety",
+        "explanation": "In safety là trong sự an toàn; for your own safety là vì an toàn của chính bạn."
+      }
+    ],
+    "note": "Nghĩa sự an toàn không đếm được; safeties trong các nghĩa thiết bị hoặc vị trí cầu thủ không phải số nhiều của nghĩa đang học.",
+    "example": {
+      "id": "deep-noun-2:ox-856e8bd358ece3-01",
+      "en": "For your own safety, stay behind the barrier until the train stops.",
+      "vi": "Vì sự an toàn của chính bạn, hãy đứng sau rào chắn cho đến khi tàu dừng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-856e8bd358ece3-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/safety_1",
+        "title": "safety noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "942d658137a758620a66bf208c03305f66e3d6170f86d69340e9a13c8eaf62c6",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "safety",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong nghĩa sự an toàn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-856e8bd358ece3-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-856e8bd358ece3-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-856e8bd358ece3-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-856e8bd358ece3-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "343315cfdbb37352445e347101d0fd1b6e8ea73ea48d6292466fa25b6871d039"
+    }
+  },
+  {
+    "wordId": "ox-218a50ed2bfb1e-01",
+    "headword": "sanction",
+    "partOfSpeech": "noun",
+    "meaningVi": "biện pháp trừng phạt hoặc hạn chế chính thức",
+    "patterns": [
+      {
+        "form": "sanctions against + đối tượng; impose / lift sanctions",
+        "explanation": "Dùng against để nêu đối tượng chịu trừng phạt; impose là áp đặt, lift là dỡ bỏ."
+      }
+    ],
+    "note": "Nghĩa biện pháp trừng phạt được ghi là đếm được, thường ở số nhiều. Nghĩa sự chấp thuận chính thức là một nghĩa khác, không đếm được.",
+    "example": {
+      "id": "deep-noun-2:ox-218a50ed2bfb1e-01",
+      "en": "The new sanction against the company restricts its overseas sales.",
+      "vi": "Biện pháp trừng phạt mới đối với công ty hạn chế việc bán hàng ở nước ngoài của công ty đó.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-218a50ed2bfb1e-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sanction_1",
+        "title": "sanction noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6154523c9aab929e24d35158a12b8e1efb7a5cd2f0747abc38ccd42831e5e220",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "sanction",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được, thường ở số nhiều khi chỉ biện pháp trừng phạt: a sanction; sanctions.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-218a50ed2bfb1e-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-218a50ed2bfb1e-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-218a50ed2bfb1e-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-218a50ed2bfb1e-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "00f3839d2c1d3207b56b827f0bb38ce156ccee380550f489df536069a68129d7"
+    }
+  },
+  {
+    "wordId": "ox-9557070a43b1b8-01",
+    "headword": "sexuality",
+    "partOfSpeech": "noun",
+    "meaningVi": "tình dục, cảm xúc và hoạt động liên quan đến ham muốn tình dục",
+    "patterns": [
+      {
+        "form": "human sexuality; questions about sexuality",
+        "explanation": "Human sexuality nói về tình dục và các cảm xúc, hoạt động tình dục của con người."
+      }
+    ],
+    "note": "Nguồn dùng about sau confused để nói băn khoăn về sexuality của bản thân; câu mới chỉ chủ đề thảo luận nói chung.",
+    "example": {
+      "id": "deep-noun-2:ox-9557070a43b1b8-01",
+      "en": "The course encourages respectful discussion of human sexuality.",
+      "vi": "Khóa học khuyến khích thảo luận tôn trọng về tình dục của con người.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-9557070a43b1b8-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sexuality",
+        "title": "sexuality noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fadb3b6c4469a000d6d94d885e4b0dce5f06fd82c73cad4c8f96d6ec332c55da",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "sexuality",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được trong nghĩa cảm xúc và hoạt động liên quan đến ham muốn tình dục.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9557070a43b1b8-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9557070a43b1b8-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9557070a43b1b8-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-9557070a43b1b8-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "288476cf64cdc963915e2396ca2cbeb1202ecf366c2dc2c96f038e28bd45718b"
+    }
+  },
+  {
+    "wordId": "ox-8f27f432fcbaa4-01",
+    "headword": "soccer",
+    "partOfSpeech": "noun",
+    "meaningVi": "bóng đá dùng bóng tròn, mỗi đội 11 người",
+    "patterns": [
+      {
+        "form": "a soccer field / team / match",
+        "explanation": "Soccer đứng trước field, team hoặc match để chỉ sân, đội hay trận bóng đá."
+      }
+    ],
+    "note": "Nghĩa được chọn là môn bóng dùng bóng tròn, khác football trong mục từ Mỹ dùng bóng bầu dục.",
+    "example": {
+      "id": "deep-noun-2:ox-8f27f432fcbaa4-01",
+      "en": "The school is building a soccer field behind the gym.",
+      "vi": "Trường đang xây một sân bóng đá phía sau nhà thể chất.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-8f27f432fcbaa4-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/soccer",
+        "title": "soccer noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a74c8f540129d310da9d0449fe9f2548b1ac8789181cf3eb80d2cf192b8ce258",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "soccer",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Không đếm được khi chỉ môn thể thao. A soccer match đếm một trận đấu bằng match.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8f27f432fcbaa4-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8f27f432fcbaa4-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8f27f432fcbaa4-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-8f27f432fcbaa4-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "042fc047e06e7497a04dac4a1b3e58fb9fe717de13aaf019504f4aff01469468"
+    }
+  },
+  {
+    "wordId": "ox-747a8f398395dd-01",
+    "headword": "website",
+    "partOfSpeech": "noun",
+    "meaningVi": "website, tập hợp các trang thông tin trên Internet",
+    "patterns": [
+      {
+        "form": "on a website",
+        "explanation": "Dùng on để nói thông tin được đăng hoặc tìm thấy trên website."
+      }
+    ],
+    "note": "Nguồn dùng a website và số nhiều websites; cũng ghi a link to a website khi nói một đường dẫn tới website.",
+    "example": {
+      "id": "deep-noun-2:ox-747a8f398395dd-01",
+      "en": "You can check the bus timetable on the company website.",
+      "vi": "Bạn có thể xem lịch xe buýt trên website của công ty.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-747a8f398395dd-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/website",
+        "title": "website noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6253e40e897542895e474adf7889186d6b219de5fbad2bb6baa4f4b66175dc99",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "website",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a website; websites, như các ví dụ được ghi trong nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-747a8f398395dd-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-747a8f398395dd-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-747a8f398395dd-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-747a8f398395dd-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "e49d8e954f2094bcaee6ea0216e345f24e282e62e1ff3f62785a637972c11fea"
+    }
+  },
+  {
+    "wordId": "software-01",
+    "headword": "software",
+    "partOfSpeech": "noun",
+    "meaningVi": "phần mềm",
+    "patterns": [
+      {
+        "form": "download / upload software",
+        "explanation": "Download software là tải phần mềm xuống; upload software là tải phần mềm lên."
+      }
+    ],
+    "note": "Trong bảng kết hợp từ về Internet, Oxford đặt software sau download/upload. Đây là mẫu kết hợp được ghi ở nguồn; câu mới tự biên soạn.",
+    "example": {
+      "id": "deep-noun-2:software-01",
+      "en": "You can download software from the university portal after signing in.",
+      "vi": "Bạn có thể tải phần mềm từ cổng thông tin của trường đại học sau khi đăng nhập.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-software-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/broadband",
+        "title": "broadband noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a45ec67b3294bdcd11a02b27ef1be3eda7e2f67f469ed283a1dd83bd0e82930f",
+        "status": 200,
+        "scope": "usage: explicit named target in the source article topic collocations; primary article is broadband",
+        "identity": {
+          "headword": "software",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-software-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-software-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-software-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "5febe824f334dd5d91c7a8be47c583ecadf8d2e29e3cce7f73a36ea76adb25eb"
+    }
+  },
+  {
+    "wordId": "ox-381cfb6e1e4284-01",
+    "headword": "energy",
+    "partOfSpeech": "noun",
+    "meaningVi": "năng lượng",
+    "patterns": [
+      {
+        "form": "conserve / save / consume / waste energy",
+        "explanation": "Conserve hoặc save là tiết kiệm năng lượng; consume là tiêu thụ, waste là lãng phí."
+      }
+    ],
+    "note": "Bảng kết hợp từ của Oxford nêu các động từ dùng với energy và cụm renewable energy cho năng lượng tái tạo.",
+    "example": {
+      "id": "deep-noun-2:ox-381cfb6e1e4284-01",
+      "en": "Closing the windows while the heater is on can help save energy.",
+      "vi": "Đóng cửa sổ khi máy sưởi đang bật có thể giúp tiết kiệm năng lượng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-381cfb6e1e4284-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "status": 200,
+        "scope": "usage: explicit named target in the source article topic collocations; primary article is environment",
+        "identity": {
+          "headword": "energy",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-381cfb6e1e4284-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-381cfb6e1e4284-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-381cfb6e1e4284-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "7987d9973d4e35201a3400d24041eb3ae4d91bf640f651279b76d246da4215c5"
+    }
+  },
+  {
+    "wordId": "ox-ae80c184961f86-01",
+    "headword": "electricity",
+    "partOfSpeech": "noun",
+    "meaningVi": "điện năng",
+    "patterns": [
+      {
+        "form": "generate / produce electricity from + nguồn",
+        "explanation": "Dùng generate hoặc produce với electricity; from nêu nguồn tạo ra điện."
+      }
+    ],
+    "note": "Oxford ghi get/obtain/generate/produce electricity from wind, solar, and wave power trong bảng kết hợp từ về năng lượng.",
+    "example": {
+      "id": "deep-noun-2:ox-ae80c184961f86-01",
+      "en": "The new turbines will generate electricity from wind along the coast.",
+      "vi": "Những tua-bin mới sẽ tạo ra điện từ gió dọc bờ biển.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-ox-ae80c184961f86-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "status": 200,
+        "scope": "usage: explicit named target in the source article topic collocations; primary article is environment",
+        "identity": {
+          "headword": "electricity",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-ae80c184961f86-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-ae80c184961f86-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-ox-ae80c184961f86-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "8cdce1347f2b9ee0776fd9ee267c7eaf52ccd2f9a024cb23543a86caae9ed56b"
+    }
+  },
+  {
+    "wordId": "slang-couch-potato-inactive-tv-watcher-01",
+    "headword": "couch potato",
+    "partOfSpeech": "noun",
+    "meaningVi": "người dành quá nhiều thời gian ngồi xem ti-vi, ít vận động",
+    "patterns": [
+      {
+        "form": "a couch potato; couch potatoes",
+        "explanation": "Couch potato chỉ người ít vận động, đặc biệt là người xem ti-vi nhiều."
+      }
+    ],
+    "note": "Nguồn ghi số nhiều bất quy tắc ở phần cuối cụm: couch potatoes; potato đổi thành potatoes.",
+    "example": {
+      "id": "deep-noun-2:slang-couch-potato-inactive-tv-watcher-01",
+      "en": "After months of being a couch potato, I joined a walking group.",
+      "vi": "Sau nhiều tháng chỉ ngồi xem ti-vi và ít vận động, tôi tham gia một nhóm đi bộ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-couch-potato-inactive-tv-watcher-01",
+        "url": "https://www.merriam-webster.com/dictionary/couch%20potato",
+        "title": "COUCH POTATO Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "1bb3b57e423e462946011309016e9a031dc34ee224b6a670e5071c785a4ca32b",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "couch potato",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a couch potato; số nhiều couch potatoes.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-couch-potato-inactive-tv-watcher-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-couch-potato-inactive-tv-watcher-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-couch-potato-inactive-tv-watcher-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-couch-potato-inactive-tv-watcher-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "fa95af1729221212d6f9c1cdd868d53747624a5d81267d23b168e16a7180c450"
+    }
+  },
+  {
+    "wordId": "slang-quid-pounds-01",
+    "headword": "quid",
+    "partOfSpeech": "noun",
+    "meaningVi": "bảng Anh",
+    "patterns": [
+      {
+        "form": "số tiền + quid",
+        "explanation": "Quid là tên gọi bảng Anh; dùng sau con số để nêu một khoản tiền."
+      }
+    ],
+    "note": "Merriam-Webster ghi đây là cách dùng British. Số nhiều quid được ghi trước quids; không kết luận quids luôn sai.",
+    "example": {
+      "id": "deep-noun-2:slang-quid-pounds-01",
+      "en": "The taxi ride cost twenty quid, including the tip.",
+      "vi": "Chuyến taxi tốn hai mươi bảng Anh, kể cả tiền boa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-quid-pounds-01",
+        "url": "https://www.merriam-webster.com/dictionary/quid",
+        "title": "QUID Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "8d20bf1d3b1fe8ba798565c9a11611cf51ec967d84db73326843bcfe84016be5",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "quid",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được; nguồn ghi hai dạng số nhiều quid và quids.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-quid-pounds-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-quid-pounds-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-quid-pounds-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-quid-pounds-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "d7c987d5d56970a5fabcfd23d5360f635fa9fb7e037ae840d8bac4d235d73d96"
+    }
+  },
+  {
+    "wordId": "slang-dude-man-01",
+    "headword": "dude",
+    "partOfSpeech": "noun",
+    "meaningVi": "anh chàng; gã",
+    "patterns": [
+      {
+        "form": "dude dùng để gọi một người",
+        "explanation": "Dude có thể dùng như lời gọi trực tiếp trong hội thoại thân mật."
+      }
+    ],
+    "note": "Nguồn đánh dấu nghĩa fellow/guy là informal và nêu cách dùng làm lời gọi; chọn ngữ cảnh thân mật phù hợp.",
+    "example": {
+      "id": "deep-noun-2:slang-dude-man-01",
+      "en": "Hey, dude, is this your backpack on the bench?",
+      "vi": "Này anh bạn, chiếc ba lô trên ghế có phải của cậu không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-dude-man-01",
+        "url": "https://www.merriam-webster.com/dictionary/dude",
+        "title": "DUDE Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "840e10c2ffeb1bf33d3994cc28b427fe0ccf773e7c9b151d45b1d9e08f19ca1e",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "dude",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dude-man-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dude-man-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dude-man-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "7b5a5d40f33a422be35ca2335e0a27f59422099e778442147d04de7c9584f71f"
+    }
+  },
+  {
+    "wordId": "slang-bro-friendly-address-01",
+    "headword": "bro",
+    "partOfSpeech": "noun",
+    "meaningVi": "ông bạn; anh bạn",
+    "patterns": [
+      {
+        "form": "bro dùng để gọi thân mật",
+        "explanation": "Bro có thể là lời gọi thân thiện với một người nam trong hội thoại."
+      }
+    ],
+    "note": "Merriam-Webster ghi nghĩa gọi thân thiện trong mục US slang. Bro còn có nghĩa brother; ở câu này nó là lời gọi.",
+    "example": {
+      "id": "deep-noun-2:slang-bro-friendly-address-01",
+      "en": "Bro, can you hold the door while I carry these boxes?",
+      "vi": "Ông bạn, giữ cửa giúp tôi khi tôi bê những chiếc hộp này được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-bro-friendly-address-01",
+        "url": "https://www.merriam-webster.com/dictionary/bro",
+        "title": "BRO Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "12083baab9a7d016a07754940c985e76306aa78e39084b53c748e9886829fcef",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "bro",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bro-friendly-address-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bro-friendly-address-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bro-friendly-address-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "efd60c1f7c37004f6ca6898a076f4d5283681ab4f01dec4c6dd802b9926ccde4"
+    }
+  },
+  {
+    "wordId": "slang-bestie-best-friend-01",
+    "headword": "bestie",
+    "partOfSpeech": "noun",
+    "meaningVi": "bạn thân nhất",
+    "patterns": [
+      {
+        "form": "my / your bestie",
+        "explanation": "Từ sở hữu đứng trước bestie để nói bạn thân nhất của ai."
+      }
+    ],
+    "note": "Nguồn đánh dấu bestie là informal và dùng my bestie; phù hợp với trò chuyện thân mật.",
+    "example": {
+      "id": "deep-noun-2:slang-bestie-best-friend-01",
+      "en": "My bestie sent me a postcard from her first trip abroad.",
+      "vi": "Bạn thân nhất của tôi gửi cho tôi một tấm bưu thiếp từ chuyến đi nước ngoài đầu tiên của cô ấy.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-bestie-best-friend-01",
+        "url": "https://www.merriam-webster.com/dictionary/bestie",
+        "title": "BESTIE Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "6b35d2cba15bd1a6fbd2934fec6241efa76a8d65e433e85d89d1e62269ce1782",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "bestie",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bestie-best-friend-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bestie-best-friend-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bestie-best-friend-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "8ff90739f95ff96925d5003f9eade6f398b946f519c43264fa3b341fd556c591"
+    }
+  },
+  {
+    "wordId": "slang-bff-best-friend-01",
+    "headword": "BFF",
+    "partOfSpeech": "noun",
+    "meaningVi": "bạn thân nhất mãi mãi (cách nói thân mật, thường mang tính cường điệu)",
+    "patterns": [
+      {
+        "form": "a BFF; BFFs",
+        "explanation": "BFF dùng như danh từ chỉ một người bạn rất thân; số nhiều là BFFs."
+      }
+    ],
+    "note": "Merriam-Webster ghi informal. Giữ BFF viết hoa trong dạng đầu từ được chọn; nguồn ghi số nhiều với s thường.",
+    "example": {
+      "id": "deep-noun-2:slang-bff-best-friend-01",
+      "en": "My BFF is the first person I call when I have exciting news.",
+      "vi": "Bạn thân nhất của tôi là người đầu tiên tôi gọi khi có tin vui.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-bff-best-friend-01",
+        "url": "https://www.merriam-webster.com/dictionary/BFF",
+        "title": "BFF Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "617b728eda8888ccb5edfab7d001e78989c48fdbeed6ed01cafb4fd00d7fb62a",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "BFF",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a BFF; số nhiều BFFs.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bff-best-friend-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bff-best-friend-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bff-best-friend-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-bff-best-friend-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "912978a12b8b9e60011ad27502825fc0f65ab3fe48770fe5222f06056eb708c3"
+    }
+  },
+  {
+    "wordId": "slang-dm-private-message-01",
+    "headword": "DM",
+    "partOfSpeech": "noun",
+    "meaningVi": "tin nhắn riêng trên một nền tảng trực tuyến",
+    "patterns": [
+      {
+        "form": "send someone a DM",
+        "explanation": "Send someone a DM là gửi cho ai một tin nhắn riêng trên mạng xã hội."
+      }
+    ],
+    "note": "Nguồn phân biệt DM danh từ chỉ tin nhắn với DM động từ chỉ gửi tin nhắn. Câu này dùng DM là danh từ.",
+    "example": {
+      "id": "deep-noun-2:slang-dm-private-message-01",
+      "en": "I sent the organizer a DM to ask whether tickets were still available.",
+      "vi": "Tôi gửi cho người tổ chức một tin nhắn riêng để hỏi còn vé hay không.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-dm-private-message-01",
+        "url": "https://www.merriam-webster.com/dictionary/DM",
+        "title": "DM Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "5f679800083c7d15576d56f2b0d53160bf427da3ccb53df7c1d350db5dd17ca0",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "DM",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a DM; số nhiều DMs.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dm-private-message-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dm-private-message-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dm-private-message-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-dm-private-message-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "a59375d070406bfbba9732b3e0a963c056c3becdf33e4c5210ea15fbc2ef7eb6"
+    }
+  },
+  {
+    "wordId": "slang-nerd-enthusiast-01",
+    "headword": "nerd",
+    "partOfSpeech": "noun",
+    "meaningVi": "người rất say mê và am hiểu một lĩnh vực",
+    "patterns": [
+      {
+        "form": "a + lĩnh vực + nerd",
+        "explanation": "Đặt tên lĩnh vực trước nerd để nói người say mê và am hiểu lĩnh vực đó."
+      }
+    ],
+    "note": "Nguồn nêu computer nerd, theater nerd và snow nerd. Nghĩa người say mê một lĩnh vực được tách khỏi nghĩa người vụng về xã hội.",
+    "example": {
+      "id": "deep-noun-2:slang-nerd-enthusiast-01",
+      "en": "As a history nerd, she loves visiting small local museums.",
+      "vi": "Là người rất mê lịch sử, cô ấy thích đến thăm các bảo tàng nhỏ ở địa phương.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-nerd-enthusiast-01",
+        "url": "https://www.merriam-webster.com/dictionary/nerd",
+        "title": "NERD Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "158a45bea346ee4cd1cd1e075f4023e57fcfb66d4d555ab7fc6ffd6236bd8474",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "nerd",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a nerd; số nhiều nerds.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-nerd-enthusiast-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-nerd-enthusiast-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-nerd-enthusiast-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-nerd-enthusiast-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "2435d0b00f401e784d46157912cd5498d01281fd067183e6f422eaa8fbdd9483"
+    }
+  },
+  {
+    "wordId": "slang-newbie-beginner-01",
+    "headword": "newbie",
+    "partOfSpeech": "noun",
+    "meaningVi": "người mới; người mới bắt đầu",
+    "patterns": [
+      {
+        "form": "a newbie; newbies",
+        "explanation": "Newbie là người mới bắt đầu; số nhiều newbies xuất hiện trong ví dụ của nguồn."
+      }
+    ],
+    "note": "Merriam-Webster đánh dấu newbie là informal. Nguồn cũng cho phép newbie đứng trước danh từ, như newbie politicians.",
+    "example": {
+      "id": "deep-noun-2:slang-newbie-beginner-01",
+      "en": "The guide explains each step slowly enough for a newbie to follow.",
+      "vi": "Tài liệu hướng dẫn giải thích từng bước đủ chậm để một người mới bắt đầu làm theo.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-newbie-beginner-01",
+        "url": "https://www.merriam-webster.com/dictionary/newbie",
+        "title": "NEWBIE Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "d8d14185007cdfe9507dbc323ae045c62cfb79c428941e7b3c9e40d70eb6b47d",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "newbie",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được; số nhiều newbies được ghi trong ví dụ của nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-newbie-beginner-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-newbie-beginner-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-newbie-beginner-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-newbie-beginner-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "970029c4e5df00cb656e347d685646ae946ae17219a65c07b2294d4c95cc5e92"
+    }
+  },
+  {
+    "wordId": "slang-stan-devoted-fan-01",
+    "headword": "stan",
+    "partOfSpeech": "noun",
+    "meaningVi": "fan cực kỳ nhiệt thành",
+    "patterns": [
+      {
+        "form": "a stan; stans",
+        "explanation": "Stan là danh từ chỉ một fan cực kỳ nhiệt thành; số nhiều là stans."
+      }
+    ],
+    "note": "Nguồn đánh dấu slang, often disparaging: từ này có thể mang ý chê sự hâm mộ quá mức, nên cần chú ý giọng điệu.",
+    "example": {
+      "id": "deep-noun-2:slang-stan-devoted-fan-01",
+      "en": "As a devoted stan, he knows every song the singer has released.",
+      "vi": "Là một fan cực kỳ nhiệt thành, anh ấy biết mọi bài hát mà ca sĩ đó đã phát hành.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-stan-devoted-fan-01",
+        "url": "https://www.merriam-webster.com/dictionary/stan",
+        "title": "STAN Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "1fba48ea8ea21074374c666a16316893b970fa3b485debc6e3df8d2d1865254c",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "stan",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Đếm được: a stan; số nhiều stans.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-stan-devoted-fan-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-stan-devoted-fan-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-stan-devoted-fan-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-stan-devoted-fan-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "622f22813f4a790da46d66e22cb0181b146e4ce1174f2c03c1e39f5a25507872"
+    }
+  },
+  {
+    "wordId": "slang-vibes-atmosphere-01",
+    "headword": "vibes",
+    "partOfSpeech": "noun",
+    "meaningVi": "bầu không khí hoặc cảm giác mà một nơi hay một người mang lại",
+    "patterns": [
+      {
+        "form": "good / bad vibes; give off vibes",
+        "explanation": "Good hoặc bad bổ nghĩa cho vibes; give off nói phát ra hoặc tạo cảm giác đó."
+      }
+    ],
+    "note": "Merriam-Webster ghi vibe thường dùng ở số nhiều trong nghĩa cảm giác hoặc bầu không khí. Mục đang học chọn dạng vibes.",
+    "example": {
+      "id": "deep-noun-2:slang-vibes-atmosphere-01",
+      "en": "The bright room gives off cheerful vibes even on rainy days.",
+      "vi": "Căn phòng sáng sủa tạo cảm giác vui tươi ngay cả vào những ngày mưa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "deep-noun-slang-vibes-atmosphere-01",
+        "url": "https://www.merriam-webster.com/dictionary/vibes",
+        "title": "VIBES Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "9e28b306344ae0277303619d310d23b60c9f56e8276793f98828b9f6ac0ed0bb",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "vibes",
+          "partOfSpeech": "noun"
+        }
+      }
+    ],
+    "countability": "Dạng được chọn là số nhiều vibes; dạng số ít tương ứng là a vibe theo nguồn.",
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage_countability",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-vibes-atmosphere-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-vibes-atmosphere-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-vibes-atmosphere-01"
+          ],
+          "scope": "usage"
+        },
+        "countability": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-noun-slang-vibes-atmosphere-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "finish_usage_depth",
+      "reviewedAt": "2026-10-31T17:58:00+00:00",
+      "contentSha256": "50faffd01ccff7275b7eac28c494c0ebcba06ef87cb5b8bbb943b8b2d3de62b0"
+    }
+  }
+]

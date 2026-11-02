@@ -206978,3 +206978,1335 @@ learning_status: ready
 learning_note: Nghĩa nền tảng bổ sung đã đối chiếu trực tiếp Oxford American; đây là một nghĩa được chọn, không phải toàn bộ mục từ.
 source_fact_index:
 definition_source: authored
+---
+id: run-verb-manage-01
+word: run
+part_of_speech: verb
+meaning_vi: điều hành; quản lý
+definition_en: to manage a business, organization, or activity
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: My cousins run a small bakery near the station.
+example_vi: Các anh chị họ của tôi điều hành một tiệm bánh nhỏ gần nhà ga.
+audio_word:
+audio_example:
+accepted_answers: run
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__162 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: run-verb-function-01
+word: run
+part_of_speech: verb
+meaning_vi: hoạt động; vận hành
+definition_en: to work or operate, or to make a machine do so
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The backup generator can run for eight hours without stopping.
+example_vi: Máy phát điện dự phòng có thể hoạt động liên tục trong tám giờ.
+audio_word:
+audio_example:
+accepted_answers: run
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__221 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: run-verb-flow-01
+word: run
+part_of_speech: verb
+meaning_vi: chảy
+definition_en: to flow in a particular direction
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: After heavy rain, water can run down these steps.
+example_vi: Sau mưa lớn, nước có thể chảy xuống những bậc thang này.
+audio_word:
+audio_example:
+accepted_answers: run
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__444 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: run-verb-election-01
+word: run
+part_of_speech: verb
+meaning_vi: tranh cử
+definition_en: to compete in an election for a public position
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: She plans to run for mayor next spring.
+example_vi: Cô ấy dự định tranh cử thị trưởng vào mùa xuân tới.
+audio_word:
+audio_example:
+accepted_answers: run
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__615 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-carry-01
+word: take
+part_of_speech: verb
+meaning_vi: mang đi; đem đến
+definition_en: to carry something with you or move it to another place
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Please take these empty bottles to the recycling center.
+example_vi: Hãy mang những chai rỗng này đến trung tâm tái chế.
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__42 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-consume-01
+word: take
+part_of_speech: verb
+meaning_vi: uống; dùng thuốc, thức ăn hoặc đồ uống
+definition_en: to swallow medicine or consume food or drink
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I take this medicine after breakfast, as my doctor instructed.
+example_vi: Tôi uống thuốc này sau bữa sáng theo chỉ dẫn của bác sĩ.
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__274 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-require-time-01
+word: take
+part_of_speech: verb
+meaning_vi: mất; cần một khoảng thời gian
+definition_en: to need a particular amount of time
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The repairs will take about two hours.
+example_vi: Việc sửa chữa sẽ mất khoảng hai giờ.
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__719 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-transport-01
+word: take
+part_of_speech: verb
+meaning_vi: đi bằng; sử dụng phương tiện hoặc đường đi
+definition_en: to use a vehicle or follow a route to reach a place
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: We take the bus to the museum every Saturday.
+example_vi: Chúng tôi đi xe buýt đến bảo tàng vào mỗi thứ Bảy.
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__916 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-photograph-01
+word: take
+part_of_speech: verb
+meaning_vi: chụp ảnh
+definition_en: to make a photograph of someone or something
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: May I take a photo of the view from your balcony?
+example_vi: Tôi có thể chụp một bức ảnh phong cảnh từ ban công của bạn không?
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__338 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: take-verb-exam-01
+word: take
+part_of_speech: verb
+meaning_vi: dự thi; làm bài thi
+definition_en: to do an examination or test
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I will take my driving test at the end of the month.
+example_vi: Tôi sẽ thi lái xe vào cuối tháng.
+audio_word:
+audio_example:
+accepted_answers: take
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__902 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: get-verb-become-01
+word: get
+part_of_speech: verb
+meaning_vi: trở nên; trở thành
+definition_en: to become a particular way or enter a particular condition
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The kitchen can get very hot when both ovens are on.
+example_vi: Nhà bếp có thể trở nên rất nóng khi cả hai lò đều đang bật.
+audio_word:
+audio_example:
+accepted_answers: get
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__254 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: get-verb-understand-01
+word: get
+part_of_speech: verb
+meaning_vi: hiểu
+definition_en: to understand the meaning of someone or something
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I finally get the joke after your explanation.
+example_vi: Cuối cùng tôi cũng hiểu câu đùa sau lời giải thích của bạn.
+audio_word:
+audio_example:
+accepted_answers: get
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__610 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register: informal
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: get-verb-arrive-01
+word: get
+part_of_speech: verb
+meaning_vi: đến; tới nơi
+definition_en: to arrive at a place or reach a point
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: We should get to the theater before the doors open.
+example_vi: Chúng ta nên đến nhà hát trước khi mở cửa.
+audio_word:
+audio_example:
+accepted_answers: get
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__444 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: get-verb-fetch-01
+word: get
+part_of_speech: verb
+meaning_vi: đi lấy; đi đón
+definition_en: to go somewhere and bring a person or thing back
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Could you get a towel from the bathroom for me?
+example_vi: Bạn có thể vào phòng tắm lấy giúp tôi một chiếc khăn không?
+audio_word:
+audio_example:
+accepted_answers: get
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__127 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: go-verb-become-01
+word: go
+part_of_speech: verb
+meaning_vi: trở nên; chuyển sang một trạng thái
+definition_en: to change into a different condition, often an unpleasant one
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Milk can go sour quickly if you leave it in a warm room.
+example_vi: Sữa có thể nhanh bị chua nếu bạn để trong phòng ấm.
+audio_word:
+audio_example:
+accepted_answers: go
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__361 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: go-verb-belong-place-01
+word: go
+part_of_speech: verb
+meaning_vi: được đặt; thuộc về một vị trí
+definition_en: to belong in a particular place or have a usual position there
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The clean bowls go in the cupboard above the sink.
+example_vi: Những chiếc bát sạch được để trong tủ phía trên bồn rửa.
+audio_word:
+audio_example:
+accepted_answers: go
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__267 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: keep-verb-remain-state-01
+word: keep
+part_of_speech: verb
+meaning_vi: giữ; duy trì một trạng thái
+definition_en: to remain in a condition or make someone or something remain in it
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Please keep the hallway clear so everyone can get through.
+example_vi: Hãy giữ hành lang thông thoáng để mọi người có thể đi qua.
+audio_word:
+audio_example:
+accepted_answers: keep
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__38 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: keep-verb-continue-01
+word: keep
+part_of_speech: verb
+meaning_vi: tiếp tục; làm đi làm lại
+definition_en: to continue an activity or do it repeatedly
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Please keep reading while I write the new words on the board.
+example_vi: Hãy tiếp tục đọc trong khi tôi viết những từ mới lên bảng.
+audio_word:
+audio_example:
+accepted_answers: keep
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__78 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: keep-verb-store-01
+word: keep
+part_of_speech: verb
+meaning_vi: cất; để ở một nơi
+definition_en: to store something in a particular place
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: We keep the spare keys in a small box by the door.
+example_vi: Chúng tôi cất những chiếc chìa khóa dự phòng trong một hộp nhỏ cạnh cửa.
+audio_word:
+audio_example:
+accepted_answers: keep
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__136 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: keep-verb-honor-promise-01
+word: keep
+part_of_speech: verb
+meaning_vi: giữ lời; thực hiện điều đã hứa hoặc hẹn
+definition_en: to do what you promised or attend something you agreed to attend
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I intend to keep my promise to help her move.
+example_vi: Tôi định giữ lời hứa giúp cô ấy chuyển nhà.
+audio_word:
+audio_example:
+accepted_answers: keep
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__231 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: leave-verb-let-remain-01
+word: leave
+part_of_speech: verb
+meaning_vi: để; cứ để ở một trạng thái
+definition_en: to let someone or something remain in a place or condition
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Please leave the window open while the paint dries.
+example_vi: Hãy để cửa sổ mở trong lúc sơn khô.
+audio_word:
+audio_example:
+accepted_answers: leave
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__117 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: leave-verb-leave-behind-01
+word: leave
+part_of_speech: verb
+meaning_vi: để lại; bỏ quên
+definition_en: to go away without taking someone or something with you
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Please do not leave your bags on the train.
+example_vi: Xin đừng để quên túi trên tàu.
+audio_word:
+audio_example:
+accepted_answers: leave
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__191 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: leave-verb-entrust-01
+word: leave
+part_of_speech: verb
+meaning_vi: giao; để cho ai lo liệu
+definition_en: to put someone in charge of dealing with something
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: You can leave the travel arrangements to me.
+example_vi: Bạn có thể để tôi lo việc sắp xếp chuyến đi.
+audio_word:
+audio_example:
+accepted_answers: leave
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__264 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: find-verb-consider-01
+word: find
+part_of_speech: verb
+meaning_vi: thấy; cảm thấy; cho là
+definition_en: to have a particular opinion or feeling about someone or something
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I find this chair more comfortable than the old one.
+example_vi: Tôi thấy chiếc ghế này thoải mái hơn chiếc cũ.
+audio_word:
+audio_example:
+accepted_answers: find
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__151 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: find-verb-discover-fact-01
+word: find
+part_of_speech: verb
+meaning_vi: phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm
+definition_en: to discover a fact through experience, study, or testing
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: We often find that a short break helps us solve the problem.
+example_vi: Chúng tôi thường nhận ra rằng nghỉ một lát giúp giải quyết vấn đề.
+audio_word:
+audio_example:
+accepted_answers: find
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__119 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: give-verb-cause-feeling-01
+word: give
+part_of_speech: verb
+meaning_vi: gây cho; đem lại một cảm giác
+definition_en: to cause someone to have a particular feeling or physical condition
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Bright flashing lights can give me a headache.
+example_vi: Đèn sáng nhấp nháy có thể khiến tôi đau đầu.
+audio_word:
+audio_example:
+accepted_answers: give
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/give_1#give_1__308 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: bring-verb-cause-01
+word: bring
+part_of_speech: verb
+meaning_vi: mang lại; gây ra
+definition_en: to cause an event, change, or situation to happen
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The new bus route should bring major changes to the neighborhood.
+example_vi: Tuyến xe buýt mới hẳn sẽ mang lại những thay đổi lớn cho khu phố.
+audio_word:
+audio_example:
+accepted_answers: bring
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/bring#bring__81 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: come-verb-available-form-01
+word: come
+part_of_speech: verb
+meaning_vi: có; được cung cấp ở một dạng
+definition_en: to be available in a particular form or variety
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: These notebooks come in three sizes and six colors.
+example_vi: Những cuốn sổ này có ba kích cỡ và sáu màu.
+audio_word:
+audio_example:
+accepted_answers: come
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/come_1#come_1__286 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: make-verb-cause-state-01
+word: make
+part_of_speech: verb
+meaning_vi: làm cho; khiến trở nên
+definition_en: to cause a person or thing to have a particular quality or condition
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Fresh flowers can make a plain room more welcoming.
+example_vi: Hoa tươi có thể khiến một căn phòng đơn sơ trở nên ấm cúng hơn.
+audio_word:
+audio_example:
+accepted_answers: make
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__173 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: make-verb-cause-action-01
+word: make
+part_of_speech: verb
+meaning_vi: khiến; làm cho thực hiện một hành động
+definition_en: to cause someone or something to do an action
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Funny animal videos always make my brother laugh.
+example_vi: Những video hài hước về động vật luôn khiến em trai tôi bật cười.
+audio_word:
+audio_example:
+accepted_answers: make
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__202 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: make-verb-force-01
+word: make
+part_of_speech: verb
+meaning_vi: bắt; buộc phải
+definition_en: to force someone to do something
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: The coach will make us repeat the exercise if we rush.
+example_vi: Huấn luyện viên sẽ bắt chúng tôi tập lại bài nếu làm vội.
+audio_word:
+audio_example:
+accepted_answers: make
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__270 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: make-verb-earn-01
+word: make
+part_of_speech: verb
+meaning_vi: kiếm được; thu được tiền hoặc lợi nhuận
+definition_en: to earn money or gain a financial return
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: She hopes to make enough money to pay for the course.
+example_vi: Cô ấy hy vọng kiếm đủ tiền để trả học phí khóa học.
+audio_word:
+audio_example:
+accepted_answers: make
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__372 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: mean-verb-intend-01
+word: mean
+part_of_speech: verb
+meaning_vi: định; có ý định
+definition_en: to intend to do something or have a particular purpose
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I did not mean to interrupt your meeting.
+example_vi: Tôi không có ý ngắt lời cuộc họp của bạn.
+audio_word:
+audio_example:
+accepted_answers: mean
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__164 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: mean-verb-entail-01
+word: mean
+part_of_speech: verb
+meaning_vi: đồng nghĩa với; kéo theo một kết quả
+definition_en: to involve a result or make something necessary or likely
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: Leaving earlier would mean missing the final speech.
+example_vi: Rời đi sớm hơn đồng nghĩa với việc bỏ lỡ bài phát biểu cuối.
+audio_word:
+audio_example:
+accepted_answers: mean
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__261 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: have-verb-experience-01
+word: have
+part_of_speech: verb
+meaning_vi: trải qua; có một trải nghiệm
+definition_en: to experience an event, situation, or feeling
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: I hope you have a wonderful time at the festival.
+example_vi: Tôi hy vọng bạn có khoảng thời gian thật vui ở lễ hội.
+audio_word:
+audio_example:
+accepted_answers: have
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__366 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored
+---
+id: have-verb-consume-01
+word: have
+part_of_speech: verb
+meaning_vi: ăn; uống; dùng một món
+definition_en: to eat food or drink a beverage
+ipa:
+level:
+topics: daily life
+collections: common-senses
+collocation:
+example_en: We usually have breakfast together before work.
+example_vi: Chúng tôi thường ăn sáng cùng nhau trước khi đi làm.
+audio_word:
+audio_example:
+accepted_answers: have
+source: Đối chiếu nghĩa/từ loại Mỹ: https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__398 | Định nghĩa và hai ngữ cảnh Anh–Việt do nhóm biên soạn Jeongyeon tự soạn. Chưa gán CEFR hoặc tần suất cho nghĩa riêng.
+note: Nghĩa bổ sung được chọn; không đại diện cho mọi nghĩa của đầu từ.
+content_status: reviewed
+example_type: authored
+register:
+region: General; đối chiếu Oxford American
+case_sensitive:
+frequency_zipf:
+frequency_source:
+expression_type:
+news_source:
+news_title:
+news_url:
+news_date:
+news_excerpt:
+news_context_vi:
+news_source_type:
+learning_status: ready
+learning_note: Nghĩa bổ sung có hai ngữ cảnh Anh–Việt tự biên soạn, gắn với một nghĩa từ điển cụ thể.
+source_fact_index:
+definition_source: authored

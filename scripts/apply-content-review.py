@@ -89,7 +89,9 @@ def main():
     assert [row["id"] for row in records[:len(original_rows)]] == [row["id"] for row in original_rows]
     essential = SOURCE_UPDATE["ESSENTIAL_SENSES"]["load_essential_senses"]()
     essential_count = len(essential["entries"]) if SOURCE_UPDATE["ESSENTIAL_SENSES"]["applies_to"](records, essential) else 0
-    assert len(records) == 5162 + (len(source_update.get("additions", [])) if source_update else 0) + essential_count
+    common_manifest = SOURCE_UPDATE['COMMON_SENSES']['load_common_senses']()
+    common_count = len(common_manifest['entries']) if len(records) > common_manifest['baseline']['entryCount'] else 0
+    assert len(records) == 5162 + (len(source_update.get("additions", [])) if source_update else 0) + essential_count + common_count
     assert len(all_facts) == 5323
     assert sum("oxford-" in row.get("collections", "") for row in records) == 4955
     assert all(any(char.isalpha() for char in row.get("meaning_vi", "")) for row in records if row["learning_status"] == "ready")

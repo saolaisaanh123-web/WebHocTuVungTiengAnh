@@ -47,12 +47,14 @@ class CorpusQualityTests(unittest.TestCase):
         additions = self.source_update.get("additions", []) if self.source_update else []
         essential = SOURCE_UPDATE["ESSENTIAL_SENSES"]["load_essential_senses"]()
         senses = [entry["word"] for entry in essential["entries"]]
-        self.assertEqual(len(self.rows), 5162 + len(additions) + len(senses))
-        self.assertEqual(len(self.by_id), 5162 + len(additions) + len(senses))
+        common_api = SOURCE_UPDATE['COMMON_SENSES']
+        common = [common_api['published_word'](entry) for entry in common_api['load_common_senses']()['entries']]
+        self.assertEqual(len(self.rows), 5162 + len(additions) + len(senses) + len(common))
+        self.assertEqual(len(self.by_id), 5162 + len(additions) + len(senses) + len(common))
         if self.source_update:
             self.assertEqual(self.source_update["baseline"]["entryCount"], 5162)
             self.assertEqual(SOURCE_UPDATE["ids_digest"](self.rows[:5162]), self.source_update["baseline"]["idsSha256"])
-            self.assertEqual([row["id"] for row in self.rows[5162:]], [row["id"] for row in additions + senses])
+            self.assertEqual([row["id"] for row in self.rows[5162:]], [row["id"] for row in additions + senses + common])
         self.assertEqual(sum("oxford-" in row.get("collections", "") for row in self.rows), 4955)
         self.assertEqual(sum("phrasal-verbs" in row.get("collections", "").split(",") for row in self.rows), 100 + sum("phrasal-verbs" in row["collections"].split(",") for row in additions))
         self.assertEqual(sum("slang" in row.get("collections", "").split(",") for row in self.rows), 107 + sum("slang" in row["collections"].split(",") for row in additions))

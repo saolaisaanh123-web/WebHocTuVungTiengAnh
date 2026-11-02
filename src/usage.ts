@@ -530,7 +530,7 @@ export const normalizeVocabularyLookup = (value: string) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[đĐ]/g, "d")
-    .toLocaleLowerCase("vi-VN")
+    .toLowerCase()
     .replace(/[’‘]/g, "'")
     .trim()
     .replace(/\s+/g, " ");
@@ -630,7 +630,43 @@ export function exerciseWord(
     : undefined;
 }
 
-/** Called only for a newly created session. Alternation is based on the last
+/** Keep independently reviewed examples when a deeper usage layer is added.
+ * Deduplicate sentences, require the current sense and exercise suitability. */
+export function getStudyContexts(word: Word): StudyContext[] {
+  const version = contentKey(word, 4);
+  const seen = new Set([word.example_en.trim().toLowerCase()]);
+  const contexts: StudyContext[] = [];
+  // The bulk context keeps its place; a later deep note adds variety instead
+  // of replacing that previously available sentence.
+  const candidates = [...(byId.get(word.id) || [])].sort(
+    (a, b) =>
+      Number(b.example.id.startsWith("context-2:")) -
+        Number(a.example.id.startsWith("context-2:")) ||
+      a.example.id.localeCompare(b.example.id),
+  );
+  for (const candidate of candidates) {
+    if (!matchesUsage(candidate, word) || !readyUsage(candidate, word))
+      continue;
+    const key = candidate.example.en.trim().toLowerCase();
+    if (seen.has(key)) continue;
+    const context: StudyContext = {
+      id: candidate.example.id,
+      en: candidate.example.en,
+      vi: candidate.example.vi,
+      targetVersion: version,
+      ...(candidate.example.alternatives
+        ? { alternatives: [...candidate.example.alternatives] }
+        : {}),
+    };
+    if (exerciseWord(word, context)) {
+      contexts.push(context);
+      seen.add(key);
+    }
+  }
+  return contexts;
+}
+
+/** Called only for a newly created session. Rotation is based on the last
  * first attempt, not reload time or randomness. Retries keep the frozen task. */
 export function attachStudyContexts(
   state: State,
@@ -640,8 +676,9 @@ export function attachStudyContexts(
     if (task.skill !== 4 || task.context !== undefined) return task;
     const word = state.entries[task.id]?.word;
     if (!word) return task;
-    const usage = getUsage(word);
-    if (!usage || !canPractice(word, 4)) return task;
+    if (!canPractice(word, 4)) return task;
+    const contexts = getStudyContexts(word);
+    if (!contexts.length) return task;
     const version = contentKey(word, 4);
     const previous = state.history
       .filter(
@@ -652,16 +689,14 @@ export function attachStudyContexts(
           r.contentVersion === version,
       )
       .sort((a, b) => b.time - a.time || a.id.localeCompare(b.id))[0];
-    if (!previous || previous.context?.id === usage.example.id) return task;
-    const context: StudyContext = {
-      id: usage.example.id,
-      en: usage.example.en,
-      vi: usage.example.vi,
-      targetVersion: version,
-      ...(usage.example.alternatives
-        ? { alternatives: [...usage.example.alternatives] }
-        : {}),
-    };
-    return exerciseWord(word, context) ? { ...task, context } : task;
+    if (!previous) return task;
+    const previousIndex = previous.context
+      ? contexts.findIndex((context) => context.id === previous.context!.id)
+      : -1;
+    // Original → second → third (when verified) → original. A retired context
+    // returns to the original rather than silently substituting mid-session.
+    if (previous.context && previousIndex < 0) return task;
+    const context = contexts[previousIndex + 1];
+    return context ? { ...task, context } : task;
   });
 }

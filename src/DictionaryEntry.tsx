@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { BookOpen, ExternalLink, Volume2 } from "lucide-react";
 import {
   type State,
@@ -16,6 +16,8 @@ import {
 import UsageNotes from "./UsageNotes";
 import { selectLearningEvidence } from "./evidence";
 import { pronunciationPrompt } from "./pronunciation";
+import { getVerifiedAmericanPronunciation } from "./verified-pronunciation";
+import { getAmericanExample } from "./american-examples";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
 
 type DictionaryEntryProps = {
@@ -77,6 +79,9 @@ export default function DictionaryEntry({
   onExposeWrittenForms,
 }: DictionaryEntryProps) {
   const w = entry.word;
+  const verifiedPronunciation = getVerifiedAmericanPronunciation(w);
+  const americanExample =
+    state.voice === "en-US" ? getAmericanExample(w) : undefined;
   const evidence = useMemo(() => selectLearningEvidence(state), [state]);
   const headword = preferredHeadword(w, state.voice);
   const usHeadword = preferredHeadword(w, "en-US");
@@ -258,8 +263,13 @@ export default function DictionaryEntry({
           </div>
         )}
         <div className="dict-pronunciation">
-          <span className="dict-ipa" lang={w.ipa ? "en" : "vi"}>
-            {w.ipa || "IPA chưa đối chiếu"}
+          <span
+            className="dict-ipa"
+            lang={w.ipa || verifiedPronunciation ? "en" : "vi"}
+          >
+            {w.ipa ||
+              verifiedPronunciation?.pronunciations.join(" · ") ||
+              "IPA chưa đối chiếu"}
           </span>
           <button
             className="dict-audio"
@@ -288,6 +298,24 @@ export default function DictionaryEntry({
             ? "Âm thanh theo URL của mục từ; giọng tổng hợp dự phòng nếu không phát được."
             : "Giọng tổng hợp của trình duyệt; không phải bản ghi phát âm Oxford."}
         </p>
+        {verifiedPronunciation && (
+          <p className="dict-muted">
+            IPA Anh–Mỹ đối chiếu từ{" "}
+            <a
+              href={verifiedPronunciation.source.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Oxford American
+            </a>{" "}
+            (bản nguồn ngày{" "}
+            {sourceDate(verifiedPronunciation.source.checkedAt.slice(0, 10))}).
+            {verifiedPronunciation.pronunciations.length > 1
+              ? " Nguồn ghi nhận nhiều cách phát âm."
+              : ""}{" "}
+            Giọng tổng hợp của thiết bị có thể khác phiên âm này.
+          </p>
+        )}
         <p className="dict-muted">
           {pronunciation.usesContext &&
             "Từ này có nhiều từ loại trong kho. Nghe câu ví dụ giúp nhận biết ngữ cảnh của nghĩa đang xem; giọng tổng hợp vẫn có thể đọc sai trọng âm. "}
@@ -378,6 +406,26 @@ export default function DictionaryEntry({
             <p className="dict-example-vi" lang="vi">
               {w.example_vi}
             </p>
+            {americanExample && (
+              <details className="dict-american-example">
+                <summary>Cách viết Anh–Mỹ của câu ví dụ</summary>
+                <p lang="en">{americanExample.americanEn}</p>
+                <p>{americanExample.vi}</p>
+                <p className="dict-muted">{americanExample.note}</p>
+                <p className="dict-muted">
+                  Đối chiếu cách viết:{" "}
+                  {americanExample.sources.map((source, i) => (
+                    <Fragment key={source.id}>
+                      {i > 0 ? " · " : ""}
+                      <a href={source.url} target="_blank" rel="noreferrer">
+                        {source.title.split(" - ")[0]}
+                      </a>{" "}
+                      ({sourceDate(source.checkedAt.slice(0, 10))})
+                    </Fragment>
+                  ))}
+                </p>
+              </details>
+            )}
             <p className="dict-muted">
               {authoredReference
                 ? "Giải nghĩa, bản dịch và ví dụ do Jeongyeon biên soạn theo phạm vi nguồn đã ghi; không phải nội dung trích nguyên văn hoặc toàn bộ mục từ của Cambridge/Oxford."
@@ -694,8 +742,20 @@ export default function DictionaryEntry({
                   : "Tự viết"}
               {result.hint ? " · Có hỗ trợ" : ""}
               <br />
-              Trả lời: {result.answer || "(tự đánh giá)"} ·{" "}
-              {Math.round(result.elapsed / 1000)}s · cách lần trước{" "}
+              {result.meaningCheck && (
+                <>
+                  <span lang="en">{result.meaningCheck.en}</span>
+                  <br />
+                  Nhận biết nghĩa (trắc nghiệm) ·{" "}
+                </>
+              )}
+              Trả lời:{" "}
+              {result.meaningCheck?.options.find(
+                (option) => option.id === result.answer,
+              )?.text ||
+                result.answer ||
+                "(tự đánh giá)"}{" "}
+              · {Math.round(result.elapsed / 1000)}s · cách lần trước{" "}
               {(result.gap / 86400000).toFixed(1)} ngày
             </p>
           ))}

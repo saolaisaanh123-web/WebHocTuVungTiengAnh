@@ -5,6 +5,7 @@ import { canPractice, cloze, contentKey, empty, merge, parse } from "./core";
 import {
   attachStudyContexts,
   getUsage,
+  getStudyContexts,
   inspectUsageEntry,
   usageCoverage,
   usageEntries,
@@ -14,7 +15,12 @@ import {
 const txt = readFileSync("public/data/vocabulary.txt");
 const words = parse(txt.toString("utf8"));
 const byId = new Map(words.map((word) => [word.id, word]));
-const newEntries = usageEntries.filter((entry) => entry.review !== undefined);
+const newEntries = usageEntries.filter((entry) =>
+  entry.example.id.startsWith("context-2:"),
+);
+const deepEntries = usageEntries.filter(
+  (entry) => entry.review && !entry.example.id.startsWith("context-2:"),
+);
 const authorKeys = [
   "wordId",
   "en",
@@ -33,23 +39,81 @@ const rows: Record<string, string>[] = readdirSync("data/usage-contexts")
 
 describe("Whole selected-sense contextual coverage", () => {
   it("covers every existing selected ID/POS/meaning without replacing the 203 deeper supplements", () => {
-    expect(words).toHaveLength(5586);
-    expect(newEntries).toHaveLength(5383);
-    expect(rows).toHaveLength(5383);
-    expect(usageEntries).toHaveLength(5586);
-    expect(new Set(usageEntries.map((entry) => entry.wordId)).size).toBe(5586);
+    expect(words).toHaveLength(5622);
+    expect(newEntries).toHaveLength(5419);
+    expect(deepEntries).toHaveLength(108);
+    expect(rows).toHaveLength(5419);
+    expect(usageEntries).toHaveLength(5730);
+    expect(new Set(usageEntries.map((entry) => entry.wordId)).size).toBe(5622);
     expect(usageCoverage(words)).toMatchObject({
-      total: 5586,
-      ready: 5586,
+      total: 5622,
+      ready: 5622,
       missing: 0,
       incomplete: 0,
       mismatch: 0,
     });
-    expect(createHash("sha256").update(txt).digest("hex")).toBe(
-      "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
-    );
+    expect(
+      createHash("sha256").update(txt.subarray(0, 8916954)).digest("hex"),
+    ).toBe("bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb");
     // This validates readiness and exact sense bindings across the entire corpus.
   }, 20_000);
+
+  it("adds independently reviewed deep notes without discarding existing contexts or changing current senses", () => {
+    for (const entry of deepEntries) {
+      const word = byId.get(entry.wordId)!;
+      expect(inspectUsageEntry(entry, word).status, entry.wordId).toBe("ready");
+      expect(getUsage(word), entry.wordId).toBe(entry);
+      expect(entry.review!.reviewerId).not.toBe(entry.review!.authorId);
+      expect(cloze({ ...word, example_en: entry.example.en })).not.toBe(
+        entry.example.en,
+      );
+      expect(
+        getUsage({ ...word, meaning_vi: "một nghĩa khác" }),
+      ).toBeUndefined();
+      const contexts = getStudyContexts(word);
+      expect(
+        contexts.map((c) => c.id),
+        word.id,
+      ).toContain(entry.example.id);
+      expect(
+        contexts.some((c) => c.id.startsWith("context-2:")),
+        word.id,
+      ).toBe(true);
+      expect(new Set(contexts.map((c) => c.en.toLowerCase())).size).toBe(
+        contexts.length,
+      );
+      const state = merge(empty(), [word], "default");
+      const task = { id: word.id, skill: 4, review: "new-context-cycle" };
+      expect(attachStudyContexts(state, [task])[0].context).toBeUndefined();
+      for (const previousContext of [undefined, ...contexts]) {
+        state.history = [
+          {
+            id: "last",
+            wordId: word.id,
+            time: 100,
+            skill: 4,
+            answer: word.word,
+            correct: true,
+            hint: false,
+            method: "rule",
+            elapsed: 1,
+            session: "last",
+            review: "last",
+            gap: 0,
+            first: true,
+            contentVersion: contentKey(word, 4),
+            ...(previousContext ? { context: previousContext } : {}),
+          },
+        ];
+        const next = attachStudyContexts(state, [task])[0];
+        const i = previousContext
+          ? contexts.findIndex((c) => c.id === previousContext.id)
+          : -1;
+        expect(next.context).toEqual(contexts[i + 1]);
+        expect(attachStudyContexts(state, [next])).toEqual([next]);
+      }
+    }
+  });
 
   it("binds the actual reviewed original sentence, translation and phrase to a different reviewer", () => {
     for (const row of rows) {
@@ -79,7 +143,8 @@ describe("Whole selected-sense contextual coverage", () => {
   it("keeps lexical evidence distinct from authored illustrations and cannot inherit publisher grammar authority", () => {
     for (const entry of newEntries) {
       const word = byId.get(entry.wordId)!;
-      expect(getUsage(word), entry.wordId).toBe(entry);
+      expect(inspectUsageEntry(entry, word).status, entry.wordId).toBe("ready");
+      expect(getUsage(word)).toBeDefined();
       expect(entry.example.origin).toBe("authored");
       expect(entry.example.translationOrigin).toBe("authored");
       expect(entry.example.en).not.toBe(word.example_en);
@@ -119,7 +184,10 @@ describe("Whole selected-sense contextual coverage", () => {
   });
 
   it("rejects a missing/self review, stale source identity and an unattested countability rule", () => {
-    const entry = newEntries[0];
+    const entry = newEntries.find(
+      (candidate) =>
+        !deepEntries.some((deep) => deep.wordId === candidate.wordId),
+    )!;
     expect(entry).toBeDefined();
     if (!entry) return;
     const word = byId.get(entry.wordId)!;

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import vm from "node:vm";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 const scope = "https://example.test/jeongyeon/";
 function worker() {
@@ -9,6 +9,7 @@ function worker() {
   const legacy = new Map<string, Response>();
   const previous = new Map<string, Response>();
   const network = new Map<string, Response>();
+  const held = new Map<string, Promise<Response>>();
   let failedWrite: ((url: string) => boolean) | undefined;
   const prefix = "jeongyeon-offline:%2Fjeongyeon%2F:";
   const stores = new Map<string, Map<string, Response>>([
@@ -27,6 +28,8 @@ function worker() {
     async put(value: string | { url: string }, response: Response) {
       if (failedWrite?.(key(value)))
         throw new Error("QuotaExceededError: injected cache write failure");
+      // Browser Cache.put resolves after the response body has been consumed.
+      await response.clone().arrayBuffer();
       data.set(key(value), response.clone());
     },
     async keys() {
@@ -46,6 +49,8 @@ function worker() {
     Uint8Array,
     Set,
     Error,
+    setTimeout,
+    clearTimeout,
     caches: {
       async open(name: string) {
         if (!stores.has(name)) stores.set(name, new Map());
@@ -60,6 +65,8 @@ function worker() {
     },
     fetch: async (value: string | { url: string }) => {
       if (!online) throw Error("offline");
+      const delayed = held.get(key(value));
+      if (delayed) return (await delayed).clone();
       return (
         network.get(key(value))?.clone() || new Response("/* public asset */")
       );
@@ -81,6 +88,32 @@ function worker() {
     readFileSync(new URL("../public/sw.js", import.meta.url), "utf8"),
     context,
   );
+  function beginRequest(
+    url: string,
+    headers: Record<string, string> = {},
+    onlineRequest = false,
+  ) {
+    online = onlineRequest;
+    let response: Promise<Response> | undefined;
+    const pending: Promise<unknown>[] = [];
+    handlers.fetch({
+      clientId: "opening",
+      resultingClientId: "opening",
+      request: {
+        method: "GET",
+        mode: "navigate",
+        url,
+        headers: new Headers(headers),
+      },
+      respondWith(value: Promise<Response>) {
+        response = value;
+      },
+      waitUntil(value: Promise<unknown>) {
+        pending.push(value);
+      },
+    });
+    return { response, background: () => Promise.all(pending) };
+  }
   return {
     data,
     legacy,
@@ -115,31 +148,37 @@ function worker() {
       context.replacing = replacing;
       await vm.runInContext("cacheShell(response, replacing)", context);
     },
+    beginRequest,
     async request(
       url: string,
       headers: Record<string, string> = {},
       onlineRequest = false,
     ) {
-      online = onlineRequest;
-      let response: Promise<Response> | undefined;
-      const pending: Promise<unknown>[] = [];
-      handlers.fetch({
-        request: {
-          method: "GET",
-          mode: "navigate",
-          url,
-          headers: new Headers(headers),
+      const request = beginRequest(url, headers, onlineRequest);
+      const response = await request.response;
+      await request.background();
+      return response;
+    },
+    hold(url: string) {
+      let resolve!: (response: Response) => void;
+      let reject!: (error: Error) => void;
+      held.set(
+        url,
+        new Promise<Response>((yes, no) => {
+          resolve = yes;
+          reject = no;
+        }),
+      );
+      return {
+        resolve(response: Response) {
+          held.delete(url);
+          resolve(response);
         },
-        respondWith(value: Promise<Response>) {
-          response = value;
+        reject(error = Error("late network failure")) {
+          held.delete(url);
+          reject(error);
         },
-        waitUntil(value: Promise<unknown>) {
-          pending.push(value);
-        },
-      });
-      const result = await response;
-      await Promise.all(pending);
-      return result;
+      };
     },
   };
 }
@@ -368,5 +407,312 @@ describe("atomic offline vocabulary updates", () => {
     expect(await w.ready()).toBe(false);
     expect(w.data.has(corpusURL)).toBe(false);
     expect((await w.request(corpusURL))?.type).toBe("error");
+  });
+});
+
+describe("bounded network waits with a verified offline cache", () => {
+  const html = (hash: string) =>
+    `<title>Jeongyeon</title><div id="root"></div><script src="./assets/index-${hash}.js"></script>`;
+
+  it.each([scope, `${scope}?utm_source=bookmark`])(
+    "opens the cached shell while navigation hangs: %s",
+    async (url) => {
+      vi.useFakeTimers();
+      try {
+        const w = worker();
+        await w.shell("aaaaaa");
+        await w.corpus(oldBody);
+        w.clients.push({ id: "opening", url: scope });
+        const held = w.hold(url);
+        const request = w.beginRequest(url, {}, true);
+        await vi.advanceTimersByTimeAsync(3001);
+        expect(await (await request.response)?.text()).toContain(
+          "index-aaaaaa.js",
+        );
+        expect(await w.ready()).toBe(true);
+        held.resolve(new Response(html("bbbbbb")));
+        await request.background();
+        expect(await w.data.get(scope)?.clone().text()).toContain(
+          "index-bbbbbb.js",
+        );
+        expect(w.data.has(`${scope}assets/index-aaaaaa.js`)).toBe(true);
+        expect(w.data.has(`${scope}assets/index-bbbbbb.js`)).toBe(true);
+        expect([...w.data.keys()].some((value) => new URL(value).search)).toBe(
+          false,
+        );
+      } finally {
+        vi.useRealTimers();
+      }
+    },
+  );
+
+  it("also falls back when headers arrived but the HTML body is stalled", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      w.clients.push({ id: "opening", url: scope });
+      let body!: ReadableStreamDefaultController<Uint8Array>;
+      const text = html("bbbbbb");
+      w.network.set(
+        scope,
+        new Response(
+          new ReadableStream<Uint8Array>({
+            start(controller) {
+              body = controller;
+              body.enqueue(new TextEncoder().encode(text.slice(0, 20)));
+            },
+          }),
+          { headers: { "content-type": "text/html" } },
+        ),
+      );
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toContain(
+        "index-aaaaaa.js",
+      );
+      body.enqueue(new TextEncoder().encode(text.slice(20)));
+      body.close();
+      await request.background();
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-bbbbbb.js",
+      );
+      expect(w.data.has(`${scope}assets/index-aaaaaa.js`)).toBe(true);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("keeps the old complete shell when new HTML is quick but its new bundle hangs", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      await w.corpus(oldBody);
+      // Even before a new window appears in client enumeration, preparation
+      // cannot retire assets belonging to the cached foreground response.
+      w.network.set(scope, new Response(html("bbbbbb")));
+      const bundle = w.hold(`${scope}assets/index-bbbbbb.js`);
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toContain(
+        "index-aaaaaa.js",
+      );
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-aaaaaa.js",
+      );
+      expect(await w.ready()).toBe(true);
+      bundle.resolve(new Response("/* completed new bundle */"));
+      await request.background();
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-bbbbbb.js",
+      );
+      expect(w.data.has(`${scope}assets/index-aaaaaa.js`)).toBe(true);
+      expect(w.data.has(`${scope}assets/index-bbbbbb.js`)).toBe(true);
+      expect(await w.ready()).toBe(true);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("does not publish new HTML before its bundle body finishes caching", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      w.network.set(scope, new Response(html("bbbbbb")));
+      let body!: ReadableStreamDefaultController<Uint8Array>;
+      w.network.set(
+        `${scope}assets/index-bbbbbb.js`,
+        new Response(
+          new ReadableStream<Uint8Array>({
+            start(controller) {
+              body = controller;
+              controller.enqueue(new TextEncoder().encode("/* part"));
+            },
+          }),
+        ),
+      );
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toContain(
+        "index-aaaaaa.js",
+      );
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-aaaaaa.js",
+      );
+      body.close();
+      await request.background();
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-bbbbbb.js",
+      );
+      expect(w.data.has(`${scope}assets/index-aaaaaa.js`)).toBe(true);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("offers the bounded retry page when an uncached shell's new dependency never arrives", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      w.network.set(scope, new Response(html("bbbbbb")));
+      const bundle = w.hold(`${scope}assets/index-bbbbbb.js`);
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(10001);
+      expect((await request.response)?.status).toBe(503);
+      expect(w.data.has(scope)).toBe(false);
+      bundle.reject();
+      await request.background();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("keeps the matching cached vocabulary pair during a stall and atomically publishes a late valid update", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      await w.corpus(oldBody);
+      const corpus = w.hold(corpusURL),
+        manifest = w.hold(manifestURL);
+      const bodyRequest = w.beginRequest(corpusURL, {}, true);
+      const manifestRequest = w.beginRequest(manifestURL, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await bodyRequest.response)?.text()).toBe(oldBody);
+      expect(await (await manifestRequest.response)?.json()).toEqual(
+        await manifestResponse(oldBody).json(),
+      );
+      manifest.resolve(manifestResponse(newBody));
+      w.network.set(manifestURL, manifestResponse(newBody));
+      corpus.resolve(new Response(newBody));
+      await Promise.all([
+        bodyRequest.background(),
+        manifestRequest.background(),
+      ]);
+      await expectOfflinePair(w, newBody);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("retains the previous pair when a late body and manifest do not match", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      await w.corpus(oldBody);
+      const held = w.hold(corpusURL);
+      w.network.set(manifestURL, manifestResponse(oldBody));
+      const request = w.beginRequest(corpusURL, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toBe(oldBody);
+      held.resolve(new Response(newBody));
+      await request.background();
+      await expectOfflinePair(w, oldBody);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("does not publish a partial vocabulary body even after its headers arrive", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      await w.corpus(oldBody);
+      let body!: ReadableStreamDefaultController<Uint8Array>;
+      w.network.set(
+        corpusURL,
+        new Response(
+          new ReadableStream<Uint8Array>({
+            start(controller) {
+              body = controller;
+              body.enqueue(new TextEncoder().encode(newBody.slice(0, 10)));
+            },
+          }),
+        ),
+      );
+      w.network.set(manifestURL, manifestResponse(newBody));
+      const request = w.beginRequest(corpusURL, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toBe(oldBody);
+      expect(await w.data.get(corpusURL)?.clone().text()).toBe(oldBody);
+      body.error(Error("connection dropped after partial response"));
+      await expect(request.background()).resolves.toEqual([undefined]);
+      await expectOfflinePair(w, oldBody);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("returns a bounded network error for uncached vocabulary without storing incomplete data", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      const held = w.hold(corpusURL);
+      const request = w.beginRequest(corpusURL, {}, true);
+      await vi.advanceTimersByTimeAsync(10001);
+      expect((await request.response)?.type).toBe("error");
+      expect(w.data.has(corpusURL)).toBe(false);
+      expect(await w.ready()).toBe(false);
+      held.reject();
+      await request.background();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("handles a rejected late response without losing the cached shell or leaving a rejected background job", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      await w.shell("aaaaaa");
+      const held = w.hold(scope);
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(3001);
+      expect(await (await request.response)?.text()).toContain(
+        "index-aaaaaa.js",
+      );
+      held.reject();
+      await expect(request.background()).resolves.toEqual([undefined]);
+      expect(await w.data.get(scope)?.clone().text()).toContain(
+        "index-aaaaaa.js",
+      );
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("still retires replaced assets after an ordinary prompt network navigation", async () => {
+    const w = worker();
+    await w.shell("aaaaaa");
+    w.clients.push({ id: "opening", url: scope });
+    w.network.set(scope, new Response(html("bbbbbb")));
+    const request = w.beginRequest(scope, {}, true);
+    expect(await (await request.response)?.text()).toContain("index-bbbbbb.js");
+    await request.background();
+    expect(w.data.has(`${scope}assets/index-aaaaaa.js`)).toBe(false);
+    expect(w.data.has(`${scope}assets/index-bbbbbb.js`)).toBe(true);
+  });
+
+  it("returns a bounded retry page when there is no valid cached shell, without claiming readiness", async () => {
+    vi.useFakeTimers();
+    try {
+      const w = worker();
+      const held = w.hold(scope);
+      const request = w.beginRequest(scope, {}, true);
+      await vi.advanceTimersByTimeAsync(10001);
+      const response = await request.response;
+      expect(response?.status).toBe(503);
+      expect(await response?.text()).toContain("Thử tải lại");
+      expect(w.data.has(scope)).toBe(false);
+      expect(await w.ready()).toBe(false);
+      held.reject();
+      await request.background();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

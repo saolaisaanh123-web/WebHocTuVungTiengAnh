@@ -81,7 +81,10 @@ import {
   planScheduledStudy,
   estimateStudyMinutes,
 } from "./session-planning";
-import { freshForPreference, chosenStudySkills } from "./learning-preferences";
+import {
+  freshForPreference,
+  hasChosenStudySkill,
+} from "./learning-preferences";
 import CollectionBrowser from "./CollectionBrowser";
 import {
   rankNewWords,
@@ -93,6 +96,8 @@ import { LearningInsights } from "./LearningInsights";
 import ConversationPractice from "./ConversationPractice";
 import { dialogues, listeningDialogues } from "./conversations";
 import WritingFeedback from "./WritingFeedback";
+import MeaningPractice from "./MeaningPractice";
+import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
 import SyncSettings from "./SyncSettings";
 import { useVisibleExposure } from "./useVisibleExposure";
@@ -102,6 +107,7 @@ import GrammarReference from "./GrammarReference";
 import { grammarArticles, grammarGroups } from "./grammar-data";
 import { preferredHeadword, selectEnglishVoice } from "./american-english";
 import { clearSyncBinding } from "./sync";
+import { fetchPublicAssetText } from "./startup-assets";
 import { pronunciationPrompt } from "./pronunciation";
 import {
   registerOffline,
@@ -116,6 +122,7 @@ import {
 } from "./practice-data";
 const uid = () => crypto.randomUUID();
 const collectionLabels: Record<string, string> = {
+  "common-senses": "Nghĩa thông dụng bổ sung",
   academic: "Oxford OPAL · Học thuật",
   "opal-written": "OPAL · Văn viết học thuật",
   "opal-spoken": "OPAL · Văn nói học thuật",
@@ -160,6 +167,9 @@ async function corpusVersion(text: string) {
 function App() {
   const [state, setState] = useState<State>(empty),
     [loaded, setLoaded] = useState(false),
+    [loadingMessage, setLoadingMessage] = useState(
+      "Đang mở dữ liệu đã lưu trên thiết bị…",
+    ),
     [page, setPage] = useState("today"),
     [notice, setNotice] = useState(""),
     [search, setSearch] = useState(""),
@@ -481,6 +491,8 @@ function App() {
   }, [libraryPage]);
   useEffect(() => {
     let alive = true;
+    const transfer = new AbortController();
+    setLoadingMessage("Đang mở dữ liệu đã lưu trên thiết bị…");
     (async () => {
       try {
         let s = await read();
@@ -494,29 +506,42 @@ function App() {
         try {
           let version: string | undefined;
           try {
-            const manifest = await fetch(
+            const manifest = await fetchPublicAssetText(
               import.meta.env.BASE_URL + "data/vocabulary-version.json",
-              { cache: "no-cache" },
+              { timeoutMs: 4_000, signal: transfer.signal },
             );
-            if (manifest.ok) {
-              const data = await manifest.json();
-              version =
-                typeof data.version === "string" ? data.version : undefined;
-            }
+            const data = JSON.parse(manifest);
+            version =
+              typeof data.version === "string" ? data.version : undefined;
           } catch {
             /* Old deployments and imported test files can omit the manifest. */
           }
-          if (alive) setSourceVersion(version);
+          if (!alive) return;
+          setSourceVersion(version);
           if (!isEmpty && version && s.sourceVersion === version) return;
-          const res = await fetch(
+          if (isEmpty)
+            setLoadingMessage(
+              "Lần đầu cần tải kho từ về thiết bị. Hãy giữ kết nối; những lần sau sẽ mở từ dữ liệu đã lưu.",
+            );
+          const text = await fetchPublicAssetText(
             import.meta.env.BASE_URL + "data/vocabulary.txt",
-            { cache: "no-cache" },
+            { signal: transfer.signal },
           );
-          if (!res.ok) throw Error("Không tải được vocabulary.txt");
-          const text = await res.text();
+          if (!alive) return;
+          if (isEmpty) {
+            setLoadingMessage(
+              "Đã tải kho từ. Đang kiểm tra và lưu để học ngoại tuyến…",
+            );
+            // Let the progress text paint before the bounded parse/save work.
+            await new Promise<void>((resolve) =>
+              requestAnimationFrame(() => resolve()),
+            );
+          }
+          if (!alive) return;
           const incoming = parse(text);
           version = await corpusVersion(text);
-          if (alive) setSourceVersion(version);
+          if (!alive) return;
+          setSourceVersion(version);
           if (isEmpty) {
             const base = s;
             s = await save(
@@ -553,6 +578,7 @@ function App() {
     })();
     return () => {
       alive = false;
+      transfer.abort();
     };
   }, [loadAttempt]);
   useEffect(
@@ -656,8 +682,7 @@ function App() {
         state,
         freshForPreference(active, state.learningFloor).filter(
           (e) =>
-            (!level || e.word.level === level) &&
-            chosenStudySkills(state, e).length > 0,
+            (!level || e.word.level === level) && hasChosenStudySkill(state, e),
         ),
         learningMode,
         now,
@@ -706,21 +731,27 @@ function App() {
       ];
   const estimatedMinutes = estimateStudyMinutes(estimatedTasks);
   const forecast = reviewForecast(state, now);
-  const lookupIndex = useMemo(
-    () =>
-      new Map(
-        active.map((entry) => [
-          entry.word.id,
-          vocabularyLookupText(entry.word),
-        ]),
-      ),
-    [active],
-  );
   const lookupQuery = normalizeVocabularyLookup(search);
+  const needsLookupIndex = !!lookupQuery;
+  const lookupIndex = useMemo(
+    // An empty query matches every entry without reading its usage/cloze.
+    // Build the full reference index only after the learner starts a search.
+    () =>
+      needsLookupIndex
+        ? new Map(
+            active.map((entry) => [
+              entry.word.id,
+              vocabularyLookupText(entry.word),
+            ]),
+          )
+        : new Map<string, string>(),
+    [active, needsLookupIndex],
+  );
   const filtered = prioritizeExactVocabularyMatches(
     active.filter(
       (e) =>
-        (lookupIndex.get(e.word.id) || "").includes(lookupQuery) &&
+        (!lookupQuery ||
+          (lookupIndex.get(e.word.id) || "").includes(lookupQuery)) &&
         (!topic || (e.word.topics || "").split(",").includes(topic)) &&
         (!collection ||
           (e.word.collections || "").split(",").includes(collection)) &&
@@ -953,7 +984,7 @@ function App() {
           freshForPreference(planningActive, base.learningFloor).filter(
             (item) =>
               (!level || item.word.level === level) &&
-              chosenStudySkills(base, item).length > 0,
+              hasChosenStudySkill(base, item),
           ),
           base.learningMode || "smart",
           planningNow,
@@ -1485,6 +1516,7 @@ function App() {
       <main className="loading">
         <Leaf />
         <h2>Đang chuẩn bị góc học của bạn…</h2>
+        <p role="status">{loadingMessage}</p>
         <p role="alert">{notice}</p>
         {notice && (
           <>
@@ -2369,6 +2401,21 @@ function App() {
               <div className="eyebrow">CHỦ ĐỘNG NHỚ LẠI</div>
               <h1 tabIndex={-1}>Luyện một chút, nhớ lâu hơn.</h1>
               <p>Luyện tự do có lưu bằng chứng nhưng không thay đổi lịch ôn.</p>
+              <AudioCheck voice={state.voice} rate={state.rate} />
+              <MeaningPractice
+                state={state}
+                onSave={async (result) => {
+                  const nextState = record(current.current, result, false);
+                  if (
+                    !nextState.history.some((answer) => answer.id === result.id)
+                  )
+                    throw Error(
+                      "Mục từ không còn đủ điều kiện. Kết quả chưa được lưu.",
+                    );
+                  await commit(nextState);
+                }}
+                speak={speak}
+              />
               <section className="panel">
                 <h3>Hội thoại thực tế</h3>
                 <p>

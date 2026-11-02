@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "meaning:run-verb-manage-01:1",
+    "wordId": "run-verb-manage-01",
+    "headword": "run",
+    "partOfSpeech": "verb",
+    "meaningVi": "điều hành; quản lý",
+    "en": "Who will run the clinic while its director is away?",
+    "vi": "Ai sẽ điều hành phòng khám khi giám đốc đi vắng?",
+    "options": [
+      {
+        "id": "a",
+        "text": "điều hành một tổ chức"
+      },
+      {
+        "id": "b",
+        "text": "chạy bộ bằng chân"
+      },
+      {
+        "id": "c",
+        "text": "chảy như chất lỏng"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Run the clinic là điều hành hoạt động của phòng khám.",
+    "sourceIds": [
+      "s-b5842654f3d5c370"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "530dcc1522bc1ff9137d083d4ff33c7bc4f44be1c6ee9412018fa5ddbf091cd4"
+    },
+    "contentSha256": "530dcc1522bc1ff9137d083d4ff33c7bc4f44be1c6ee9412018fa5ddbf091cd4"
+  },
+  {
+    "id": "meaning:run-verb-function-01:1",
+    "wordId": "run-verb-function-01",
+    "headword": "run",
+    "partOfSpeech": "verb",
+    "meaningVi": "hoạt động; vận hành",
+    "en": "This old refrigerator can still run on solar power.",
+    "vi": "Chiếc tủ lạnh cũ này vẫn có thể hoạt động bằng năng lượng mặt trời.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tranh cử một chức vụ"
+      },
+      {
+        "id": "b",
+        "text": "hoạt động, vận hành"
+      },
+      {
+        "id": "c",
+        "text": "điều hành một tổ chức"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Tủ lạnh run tức là nó hoạt động; solar power nêu nguồn năng lượng.",
+    "sourceIds": [
+      "s-72007f548c4e9295"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "10fab84f0bf7fc9c573f85236c05c01bd7d703e3ba4620d57adb17002cc1d0c6"
+    },
+    "contentSha256": "10fab84f0bf7fc9c573f85236c05c01bd7d703e3ba4620d57adb17002cc1d0c6"
+  },
+  {
+    "id": "meaning:run-verb-flow-01:1",
+    "wordId": "run-verb-flow-01",
+    "headword": "run",
+    "partOfSpeech": "verb",
+    "meaningVi": "chảy",
+    "en": "Do not let water run into the open suitcase.",
+    "vi": "Đừng để nước chảy vào chiếc va li đang mở.",
+    "options": [
+      {
+        "id": "a",
+        "text": "điều hành một công việc"
+      },
+      {
+        "id": "b",
+        "text": "tranh cử một chức vụ"
+      },
+      {
+        "id": "c",
+        "text": "chảy vào một nơi"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Chủ thể water và hướng into cho biết run diễn tả nước chảy.",
+    "sourceIds": [
+      "s-e5021f3bb63e612f"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "dbe028511f67164cd8ba195af4363e39f6ebda77f30759fe701aeae337f04827"
+    },
+    "contentSha256": "dbe028511f67164cd8ba195af4363e39f6ebda77f30759fe701aeae337f04827"
+  },
+  {
+    "id": "meaning:run-verb-election-01:1",
+    "wordId": "run-verb-election-01",
+    "headword": "run",
+    "partOfSpeech": "verb",
+    "meaningVi": "tranh cử",
+    "en": "Our neighbor may run for Congress next year.",
+    "vi": "Người hàng xóm của chúng tôi có thể tranh cử vào Quốc hội năm tới.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tranh cử một chức vụ"
+      },
+      {
+        "id": "b",
+        "text": "điều hành một doanh nghiệp"
+      },
+      {
+        "id": "c",
+        "text": "chạy bộ để tập thể dục"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Run for Congress là ứng cử vào Quốc hội Hoa Kỳ.",
+    "sourceIds": [
+      "s-f4a712305238ec27"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "3b886085647b19e43c48bc4b4a3a250d1067c08f1f700d9c42c30524f2a2720e"
+    },
+    "contentSha256": "3b886085647b19e43c48bc4b4a3a250d1067c08f1f700d9c42c30524f2a2720e"
+  },
+  {
+    "id": "meaning:take-verb-carry-01:1",
+    "wordId": "take-verb-carry-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "mang đi; đem đến",
+    "en": "Can you take this signed form to the front desk?",
+    "vi": "Bạn có thể mang tờ mẫu đã ký này đến quầy lễ tân không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "mất một khoảng thời gian"
+      },
+      {
+        "id": "b",
+        "text": "mang một vật đến nơi khác"
+      },
+      {
+        "id": "c",
+        "text": "uống một loại thuốc"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Take this form to the front desk là mang tờ mẫu đến quầy lễ tân.",
+    "sourceIds": [
+      "s-0f9c90504112bfd2"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "b4548e41eea75713f011a9deb2357eaadad22718295950965c171a3760431ecf"
+    },
+    "contentSha256": "b4548e41eea75713f011a9deb2357eaadad22718295950965c171a3760431ecf"
+  },
+  {
+    "id": "meaning:take-verb-consume-01:1",
+    "wordId": "take-verb-consume-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "uống; dùng thuốc, thức ăn hoặc đồ uống",
+    "en": "You should take the tablet with a full glass of water.",
+    "vi": "Bạn nên uống viên thuốc với một cốc nước đầy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "chụp một bức ảnh"
+      },
+      {
+        "id": "b",
+        "text": "dự một kỳ thi"
+      },
+      {
+        "id": "c",
+        "text": "uống hoặc dùng thuốc"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Take the tablet trong câu nói về việc uống thuốc, không phải chỉ cầm viên thuốc lên.",
+    "sourceIds": [
+      "s-17fd2e30d402bd86"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "4f796dc72206bb1092993fee66200232b4e75fb35abee7c40f6e860dde78504c"
+    },
+    "contentSha256": "4f796dc72206bb1092993fee66200232b4e75fb35abee7c40f6e860dde78504c"
+  },
+  {
+    "id": "meaning:take-verb-require-time-01:1",
+    "wordId": "take-verb-require-time-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "mất; cần một khoảng thời gian",
+    "en": "The security check may take longer than expected.",
+    "vi": "Việc kiểm tra an ninh có thể mất nhiều thời gian hơn dự kiến.",
+    "options": [
+      {
+        "id": "a",
+        "text": "mất một khoảng thời gian"
+      },
+      {
+        "id": "b",
+        "text": "đi bằng một phương tiện"
+      },
+      {
+        "id": "c",
+        "text": "chụp một bức ảnh"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Longer than expected nói về thời gian mà việc kiểm tra cần đến.",
+    "sourceIds": [
+      "s-2c49a81b515cbf0a"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "f295f4aead71dc9ee6fef2fc63ef0872e9a3fb8ecbf8e6b18d564c6938573056"
+    },
+    "contentSha256": "f295f4aead71dc9ee6fef2fc63ef0872e9a3fb8ecbf8e6b18d564c6938573056"
+  },
+  {
+    "id": "meaning:take-verb-transport-01:1",
+    "wordId": "take-verb-transport-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "đi bằng; sử dụng phương tiện hoặc đường đi",
+    "en": "Should we take the subway or walk to the stadium?",
+    "vi": "Chúng ta nên đi tàu điện ngầm hay đi bộ đến sân vận động?",
+    "options": [
+      {
+        "id": "a",
+        "text": "chụp một bức ảnh"
+      },
+      {
+        "id": "b",
+        "text": "đi bằng một phương tiện"
+      },
+      {
+        "id": "c",
+        "text": "dùng thuốc hoặc đồ uống"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Take the subway là dùng tàu điện ngầm để di chuyển.",
+    "sourceIds": [
+      "s-419d2409c02b8554"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "edcb2aff7c379a86eef1f94c932d17f0022c796023f5cef8353102a42683eec6"
+    },
+    "contentSha256": "edcb2aff7c379a86eef1f94c932d17f0022c796023f5cef8353102a42683eec6"
+  },
+  {
+    "id": "meaning:take-verb-photograph-01:1",
+    "wordId": "take-verb-photograph-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "chụp ảnh",
+    "en": "Visitors may take photographs in the courtyard.",
+    "vi": "Khách tham quan có thể chụp ảnh trong sân.",
+    "options": [
+      {
+        "id": "a",
+        "text": "làm bài thi"
+      },
+      {
+        "id": "b",
+        "text": "mất một khoảng thời gian"
+      },
+      {
+        "id": "c",
+        "text": "chụp ảnh"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Take photographs có nghĩa là chụp ảnh.",
+    "sourceIds": [
+      "s-b9c66a85386a4402"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "bb85d7b95363c96fcea5205961faca16833b9d8e3fccdfa0e73060c46f9599cb"
+    },
+    "contentSha256": "bb85d7b95363c96fcea5205961faca16833b9d8e3fccdfa0e73060c46f9599cb"
+  },
+  {
+    "id": "meaning:take-verb-exam-01:1",
+    "wordId": "take-verb-exam-01",
+    "headword": "take",
+    "partOfSpeech": "verb",
+    "meaningVi": "dự thi; làm bài thi",
+    "en": "You must take the entrance test before you enroll.",
+    "vi": "Bạn phải làm bài kiểm tra đầu vào trước khi ghi danh.",
+    "options": [
+      {
+        "id": "a",
+        "text": "làm hoặc dự một bài thi"
+      },
+      {
+        "id": "b",
+        "text": "chụp ảnh một vật"
+      },
+      {
+        "id": "c",
+        "text": "uống thuốc"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Take the entrance test là làm bài kiểm tra đầu vào, chưa nói đến đậu hay trượt.",
+    "sourceIds": [
+      "s-2c3a291ddb4f7e84"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "f0aaccdbd6b6add7a842e98bf719c577b1d3aa7a4ae4b7cfef92bdbd5a0cfdc3"
+    },
+    "contentSha256": "f0aaccdbd6b6add7a842e98bf719c577b1d3aa7a4ae4b7cfef92bdbd5a0cfdc3"
+  },
+  {
+    "id": "meaning:get-verb-become-01:1",
+    "wordId": "get-verb-become-01",
+    "headword": "get",
+    "partOfSpeech": "verb",
+    "meaningVi": "trở nên; trở thành",
+    "en": "The roads can get slippery after sunset.",
+    "vi": "Đường có thể trở nên trơn trượt sau hoàng hôn.",
+    "options": [
+      {
+        "id": "a",
+        "text": "đến một địa điểm"
+      },
+      {
+        "id": "b",
+        "text": "trở nên ở một trạng thái"
+      },
+      {
+        "id": "c",
+        "text": "hiểu một lời giải thích"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Get slippery diễn tả sự thay đổi sang trạng thái trơn trượt.",
+    "sourceIds": [
+      "s-ce5366c295df8cbb"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "9cf42af3911c04731dc1076fe45bcabb72e177a9adbee325d31ba4232512ba0c"
+    },
+    "contentSha256": "9cf42af3911c04731dc1076fe45bcabb72e177a9adbee325d31ba4232512ba0c"
+  },
+  {
+    "id": "meaning:get-verb-understand-01:1",
+    "wordId": "get-verb-understand-01",
+    "headword": "get",
+    "partOfSpeech": "verb",
+    "meaningVi": "hiểu",
+    "en": "I do not get why the instructions mention two cables.",
+    "vi": "Tôi không hiểu tại sao hướng dẫn lại nhắc đến hai sợi cáp.",
+    "options": [
+      {
+        "id": "a",
+        "text": "đến một địa điểm"
+      },
+      {
+        "id": "b",
+        "text": "trở nên ở một trạng thái"
+      },
+      {
+        "id": "c",
+        "text": "hiểu một điều gì"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Get why là hiểu lý do; cách dùng get với nghĩa hiểu mang tính thân mật.",
+    "sourceIds": [
+      "s-371573fa560fe1dd"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "8abad9018d716aa4811dd1d745d0413ca2e5640279f2ea8b16003eff5e544ae7"
+    },
+    "contentSha256": "8abad9018d716aa4811dd1d745d0413ca2e5640279f2ea8b16003eff5e544ae7"
+  },
+  {
+    "id": "meaning:get-verb-arrive-01:1",
+    "wordId": "get-verb-arrive-01",
+    "headword": "get",
+    "partOfSpeech": "verb",
+    "meaningVi": "đến; tới nơi",
+    "en": "Will you get to the airport before noon?",
+    "vi": "Bạn có đến sân bay trước buổi trưa không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "đến một địa điểm"
+      },
+      {
+        "id": "b",
+        "text": "hiểu một lời giải thích"
+      },
+      {
+        "id": "c",
+        "text": "trở nên ở một trạng thái"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Get to the airport là đến sân bay.",
+    "sourceIds": [
+      "s-8cd1639efb0039c8"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "b9ef91965024491356f0b97636b32c51b0d7f1e0f866241b26d494c8ad972a27"
+    },
+    "contentSha256": "b9ef91965024491356f0b97636b32c51b0d7f1e0f866241b26d494c8ad972a27"
+  },
+  {
+    "id": "meaning:get-verb-fetch-01:1",
+    "wordId": "get-verb-fetch-01",
+    "headword": "get",
+    "partOfSpeech": "verb",
+    "meaningVi": "đi lấy; đi đón",
+    "en": "Please go downstairs and get the parcel for me.",
+    "vi": "Làm ơn xuống tầng dưới lấy giúp tôi bưu kiện.",
+    "options": [
+      {
+        "id": "a",
+        "text": "trở nên ở một trạng thái"
+      },
+      {
+        "id": "b",
+        "text": "đi lấy rồi mang về"
+      },
+      {
+        "id": "c",
+        "text": "hiểu một lời giải thích"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Go downstairs cho biết người nghe cần đến nơi khác để lấy bưu kiện mang lại.",
+    "sourceIds": [
+      "s-6a46a0bcbff2b65f"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "96dfcead84857a435c552564e6634aa1ee2a9bbcc4d638282027049b946bc9cb"
+    },
+    "contentSha256": "96dfcead84857a435c552564e6634aa1ee2a9bbcc4d638282027049b946bc9cb"
+  },
+  {
+    "id": "meaning:go-verb-become-01:1",
+    "wordId": "go-verb-become-01",
+    "headword": "go",
+    "partOfSpeech": "verb",
+    "meaningVi": "trở nên; chuyển sang một trạng thái",
+    "en": "Fruit can go bad in a hot car.",
+    "vi": "Trái cây có thể bị hỏng trong một chiếc xe nóng.",
+    "options": [
+      {
+        "id": "a",
+        "text": "được cất ở đúng vị trí"
+      },
+      {
+        "id": "b",
+        "text": "di chuyển đến một nơi"
+      },
+      {
+        "id": "c",
+        "text": "chuyển sang một trạng thái"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Go bad diễn tả sự chuyển sang trạng thái hỏng, không nói về việc di chuyển.",
+    "sourceIds": [
+      "s-78dd5254e7bb63e5"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "784e5ed10b9e0a370dc852f96fd200eca3702f0a74eb95932b08ae6ba3d4591b"
+    },
+    "contentSha256": "784e5ed10b9e0a370dc852f96fd200eca3702f0a74eb95932b08ae6ba3d4591b"
+  },
+  {
+    "id": "meaning:go-verb-belong-place-01:1",
+    "wordId": "go-verb-belong-place-01",
+    "headword": "go",
+    "partOfSpeech": "verb",
+    "meaningVi": "được đặt; thuộc về một vị trí",
+    "en": "The red folders go on the top shelf, not in the drawer.",
+    "vi": "Những bìa hồ sơ màu đỏ được cất trên ngăn kệ trên cùng, không phải trong ngăn kéo.",
+    "options": [
+      {
+        "id": "a",
+        "text": "có vị trí cất hoặc đặt phù hợp"
+      },
+      {
+        "id": "b",
+        "text": "chuyển sang trạng thái xấu"
+      },
+      {
+        "id": "c",
+        "text": "rời đi để đến nơi khác"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Câu quy định vị trí đúng để đặt hồ sơ; go không diễn tả chuyển động của hồ sơ.",
+    "sourceIds": [
+      "s-e04d754627004219"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "42c34d244be553ea5715bb09a801bb4fa583b877229bff557860c707dfaf0ee5"
+    },
+    "contentSha256": "42c34d244be553ea5715bb09a801bb4fa583b877229bff557860c707dfaf0ee5"
+  },
+  {
+    "id": "meaning:keep-verb-remain-state-01:1",
+    "wordId": "keep-verb-remain-state-01",
+    "headword": "keep",
+    "partOfSpeech": "verb",
+    "meaningVi": "giữ; duy trì một trạng thái",
+    "en": "These curtains help keep the bedroom cool.",
+    "vi": "Những tấm rèm này giúp giữ cho phòng ngủ mát.",
+    "options": [
+      {
+        "id": "a",
+        "text": "thực hiện lời hứa"
+      },
+      {
+        "id": "b",
+        "text": "duy trì một trạng thái"
+      },
+      {
+        "id": "c",
+        "text": "tiếp tục làm một hành động"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Keep the bedroom cool là duy trì trạng thái mát của phòng ngủ.",
+    "sourceIds": [
+      "s-af5b4b0c743adb7a"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "cabedb2461d29cae7d315fd7a1b22d18aad4f1e4dda28abaef3b26ac64df8895"
+    },
+    "contentSha256": "cabedb2461d29cae7d315fd7a1b22d18aad4f1e4dda28abaef3b26ac64df8895"
+  },
+  {
+    "id": "meaning:keep-verb-continue-01:1",
+    "wordId": "keep-verb-continue-01",
+    "headword": "keep",
+    "partOfSpeech": "verb",
+    "meaningVi": "tiếp tục; làm đi làm lại",
+    "en": "Please keep practicing even when the song feels difficult.",
+    "vi": "Hãy tiếp tục tập ngay cả khi bạn thấy bài hát khó.",
+    "options": [
+      {
+        "id": "a",
+        "text": "cất đồ ở một nơi"
+      },
+      {
+        "id": "b",
+        "text": "thực hiện một lời hứa"
+      },
+      {
+        "id": "c",
+        "text": "tiếp tục một hành động"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Keep practicing có nghĩa là tiếp tục tập luyện.",
+    "sourceIds": [
+      "s-16ad8442e715a58f"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "e1a2f437e9ea92c7a11ae7a67360f6e1e225a297ae2242186a8351a0184f75bd"
+    },
+    "contentSha256": "e1a2f437e9ea92c7a11ae7a67360f6e1e225a297ae2242186a8351a0184f75bd"
+  },
+  {
+    "id": "meaning:keep-verb-store-01:1",
+    "wordId": "keep-verb-store-01",
+    "headword": "keep",
+    "partOfSpeech": "verb",
+    "meaningVi": "cất; để ở một nơi",
+    "en": "We keep the flour in an airtight container.",
+    "vi": "Chúng tôi cất bột mì trong hộp kín.",
+    "options": [
+      {
+        "id": "a",
+        "text": "cất hoặc bảo quản ở một nơi"
+      },
+      {
+        "id": "b",
+        "text": "tiếp tục một hành động"
+      },
+      {
+        "id": "c",
+        "text": "giữ lời đã hứa"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Keep the flour in a container nêu nơi cất và bảo quản bột mì.",
+    "sourceIds": [
+      "s-ec926f6e731f053e"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "1fa65ee01c5741c6ef8d2203f82df7642ee6afbbf9bf76ca49eb12659d613f46"
+    },
+    "contentSha256": "1fa65ee01c5741c6ef8d2203f82df7642ee6afbbf9bf76ca49eb12659d613f46"
+  },
+  {
+    "id": "meaning:keep-verb-honor-promise-01:1",
+    "wordId": "keep-verb-honor-promise-01",
+    "headword": "keep",
+    "partOfSpeech": "verb",
+    "meaningVi": "giữ lời; thực hiện điều đã hứa hoặc hẹn",
+    "en": "Can I trust you to keep your word about the deadline?",
+    "vi": "Tôi có thể tin bạn sẽ giữ lời về hạn chót không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "tiếp tục một hành động"
+      },
+      {
+        "id": "b",
+        "text": "thực hiện điều đã hứa"
+      },
+      {
+        "id": "c",
+        "text": "cất một vật ở nơi nào đó"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Keep your word là giữ lời, thực hiện điều đã hứa.",
+    "sourceIds": [
+      "s-f00af2aef28c620c"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "8e1cc79e5bcde78465975c92f6ce1e9fae04b59ad644a2639ba8a312bf863ac5"
+    },
+    "contentSha256": "8e1cc79e5bcde78465975c92f6ce1e9fae04b59ad644a2639ba8a312bf863ac5"
+  },
+  {
+    "id": "meaning:leave-verb-let-remain-01:1",
+    "wordId": "leave-verb-let-remain-01",
+    "headword": "leave",
+    "partOfSpeech": "verb",
+    "meaningVi": "để; cứ để ở một trạng thái",
+    "en": "Please leave the lights on until the last guest arrives.",
+    "vi": "Hãy để đèn bật cho đến khi vị khách cuối cùng đến.",
+    "options": [
+      {
+        "id": "a",
+        "text": "rời đi mà bỏ quên đồ"
+      },
+      {
+        "id": "b",
+        "text": "giao công việc cho ai lo liệu"
+      },
+      {
+        "id": "c",
+        "text": "để tiếp tục ở một trạng thái"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Leave the lights on là cứ để đèn ở trạng thái bật.",
+    "sourceIds": [
+      "s-4637728e991a38ac"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "47ea8572d3816c00c6cd1b675a3ded77a99a6822d8cbd6026a37d3bcc84e1a45"
+    },
+    "contentSha256": "47ea8572d3816c00c6cd1b675a3ded77a99a6822d8cbd6026a37d3bcc84e1a45"
+  },
+  {
+    "id": "meaning:leave-verb-leave-behind-01:1",
+    "wordId": "leave-verb-leave-behind-01",
+    "headword": "leave",
+    "partOfSpeech": "verb",
+    "meaningVi": "để lại; bỏ quên",
+    "en": "Do not leave your passport in the hotel safe when you check out.",
+    "vi": "Đừng để quên hộ chiếu trong két của khách sạn khi trả phòng.",
+    "options": [
+      {
+        "id": "a",
+        "text": "rời đi mà không mang theo"
+      },
+      {
+        "id": "b",
+        "text": "giao công việc cho người khác"
+      },
+      {
+        "id": "c",
+        "text": "để tiếp tục ở một trạng thái"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "When you check out làm rõ việc rời khách sạn mà không mang hộ chiếu theo.",
+    "sourceIds": [
+      "s-f8b3f9e6fefd297d"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "762c6e6c339d3667850e7885ab300c8a59d3ea495d7811c2ec4a77e5d118e67f"
+    },
+    "contentSha256": "762c6e6c339d3667850e7885ab300c8a59d3ea495d7811c2ec4a77e5d118e67f"
+  },
+  {
+    "id": "meaning:leave-verb-entrust-01:1",
+    "wordId": "leave-verb-entrust-01",
+    "headword": "leave",
+    "partOfSpeech": "verb",
+    "meaningVi": "giao; để cho ai lo liệu",
+    "en": "You can leave the catering arrangements to our event coordinator.",
+    "vi": "Bạn có thể để điều phối viên sự kiện của chúng tôi lo việc ăn uống.",
+    "options": [
+      {
+        "id": "a",
+        "text": "để một đồ vật ở một trạng thái"
+      },
+      {
+        "id": "b",
+        "text": "giao việc cho ai lo liệu"
+      },
+      {
+        "id": "c",
+        "text": "rời đi mà bỏ quên đồ"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Leave the arrangements to someone là giao cho người đó chịu trách nhiệm sắp xếp.",
+    "sourceIds": [
+      "s-8380bf8f877c80e7"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "ec1a62d4ba79382eb0cce5bc860c0b1d0755b0118f218043a8be5acd3198279a"
+    },
+    "contentSha256": "ec1a62d4ba79382eb0cce5bc860c0b1d0755b0118f218043a8be5acd3198279a"
+  },
+  {
+    "id": "meaning:find-verb-consider-01:1",
+    "wordId": "find-verb-consider-01",
+    "headword": "find",
+    "partOfSpeech": "verb",
+    "meaningVi": "thấy; cảm thấy; cho là",
+    "en": "I find her explanation easy to follow.",
+    "vi": "Tôi thấy lời giải thích của cô ấy dễ theo dõi.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tìm thấy một vật bị mất"
+      },
+      {
+        "id": "b",
+        "text": "phát hiện một sự thật qua thử nghiệm"
+      },
+      {
+        "id": "c",
+        "text": "thấy hoặc có đánh giá về điều gì"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Find her explanation easy to follow nêu cảm nhận, đánh giá của người nói.",
+    "sourceIds": [
+      "s-5559438396b34fbf"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "f8c053b749f4fb126999f144e2196a0f7165fc0642dc7ec427217c3fa115a4f9"
+    },
+    "contentSha256": "f8c053b749f4fb126999f144e2196a0f7165fc0642dc7ec427217c3fa115a4f9"
+  },
+  {
+    "id": "meaning:find-verb-discover-fact-01:1",
+    "wordId": "find-verb-discover-fact-01",
+    "headword": "find",
+    "partOfSpeech": "verb",
+    "meaningVi": "phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm",
+    "en": "After several tests, engineers find that the battery lasts ten hours.",
+    "vi": "Sau nhiều lần thử nghiệm, các kỹ sư xác định rằng pin dùng được mười giờ.",
+    "options": [
+      {
+        "id": "a",
+        "text": "phát hiện một sự thật qua kiểm tra"
+      },
+      {
+        "id": "b",
+        "text": "tìm thấy một vật bị mất"
+      },
+      {
+        "id": "c",
+        "text": "có cảm nhận chủ quan về một người"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "After several tests cho biết đây là kết quả xác định qua thử nghiệm.",
+    "sourceIds": [
+      "s-2a2e1dde5e7bfa28"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "337a7488bfc0168a75f2c2829e7778ec22da88d2c24947b53204c6310e7a3a5e"
+    },
+    "contentSha256": "337a7488bfc0168a75f2c2829e7778ec22da88d2c24947b53204c6310e7a3a5e"
+  },
+  {
+    "id": "meaning:give-verb-cause-feeling-01:1",
+    "wordId": "give-verb-cause-feeling-01",
+    "headword": "give",
+    "partOfSpeech": "verb",
+    "meaningVi": "gây cho; đem lại một cảm giác",
+    "en": "The unexpected message can give her hope.",
+    "vi": "Tin nhắn bất ngờ có thể đem lại cho cô ấy hy vọng.",
+    "options": [
+      {
+        "id": "a",
+        "text": "tặng tiền cho một tổ chức"
+      },
+      {
+        "id": "b",
+        "text": "gây ra một cảm giác hoặc tình trạng"
+      },
+      {
+        "id": "c",
+        "text": "trao một đồ vật cho người khác"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Give her hope diễn tả tác động khiến cô ấy cảm thấy có hy vọng.",
+    "sourceIds": [
+      "s-72ec11d939a81ac6"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "ceb2b906ace8726a75c9969b061e1526eb589191cbce40841c29cf078e44e2d8"
+    },
+    "contentSha256": "ceb2b906ace8726a75c9969b061e1526eb589191cbce40841c29cf078e44e2d8"
+  },
+  {
+    "id": "meaning:bring-verb-cause-01:1",
+    "wordId": "bring-verb-cause-01",
+    "headword": "bring",
+    "partOfSpeech": "verb",
+    "meaningVi": "mang lại; gây ra",
+    "en": "The new policy may bring relief to small businesses.",
+    "vi": "Chính sách mới có thể đem lại sự nhẹ nhõm cho các doanh nghiệp nhỏ.",
+    "options": [
+      {
+        "id": "a",
+        "text": "mang một đồ vật đến nơi nào đó"
+      },
+      {
+        "id": "b",
+        "text": "dẫn một người đến một địa điểm"
+      },
+      {
+        "id": "c",
+        "text": "gây ra hoặc đem lại một kết quả"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Bring relief là tạo ra sự nhẹ nhõm, không phải mang một vật hữu hình.",
+    "sourceIds": [
+      "s-48615555ab1a8c80"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "6657263760ccfa1236e65c4cba1f4383f1ec45ce640fdc283568ee1927bd6246"
+    },
+    "contentSha256": "6657263760ccfa1236e65c4cba1f4383f1ec45ce640fdc283568ee1927bd6246"
+  },
+  {
+    "id": "meaning:come-verb-available-form-01:1",
+    "wordId": "come-verb-available-form-01",
+    "headword": "come",
+    "partOfSpeech": "verb",
+    "meaningVi": "có; được cung cấp ở một dạng",
+    "en": "Does this software come in a version for older computers?",
+    "vi": "Phần mềm này có phiên bản dành cho máy tính cũ không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "có sẵn ở một dạng hoặc phiên bản"
+      },
+      {
+        "id": "b",
+        "text": "đến gần một người hoặc một nơi"
+      },
+      {
+        "id": "c",
+        "text": "xảy ra vào một thời điểm"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Come in a version hỏi sản phẩm có được cung cấp dưới phiên bản đó hay không.",
+    "sourceIds": [
+      "s-77cd7855bc7eff34"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "17884487a55f23175444256b90995c8b0a64625ff3406dc8d4a4b76333c57db6"
+    },
+    "contentSha256": "17884487a55f23175444256b90995c8b0a64625ff3406dc8d4a4b76333c57db6"
+  },
+  {
+    "id": "meaning:make-verb-cause-state-01:1",
+    "wordId": "make-verb-cause-state-01",
+    "headword": "make",
+    "partOfSpeech": "verb",
+    "meaningVi": "làm cho; khiến trở nên",
+    "en": "A clear diagram can make a complex idea easier to understand.",
+    "vi": "Một sơ đồ rõ ràng có thể khiến một ý tưởng phức tạp dễ hiểu hơn.",
+    "options": [
+      {
+        "id": "a",
+        "text": "kiếm được tiền"
+      },
+      {
+        "id": "b",
+        "text": "khiến có một đặc điểm hoặc trạng thái"
+      },
+      {
+        "id": "c",
+        "text": "sản xuất ra một đồ vật"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Make an idea easier to understand nêu tác động khiến ý tưởng trở nên dễ hiểu hơn.",
+    "sourceIds": [
+      "s-47f78d05a5baae5d"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "6513ea70aee73d74b431ac0c7591a5cb1010062200026f3a48e3fbf856035bd1"
+    },
+    "contentSha256": "6513ea70aee73d74b431ac0c7591a5cb1010062200026f3a48e3fbf856035bd1"
+  },
+  {
+    "id": "meaning:make-verb-cause-action-01:1",
+    "wordId": "make-verb-cause-action-01",
+    "headword": "make",
+    "partOfSpeech": "verb",
+    "meaningVi": "khiến; làm cho thực hiện một hành động",
+    "en": "That silly joke can make even quiet people smile.",
+    "vi": "Câu đùa ngớ ngẩn đó có thể khiến cả người ít nói cũng mỉm cười.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sản xuất ra một đồ vật"
+      },
+      {
+        "id": "b",
+        "text": "kiếm được tiền"
+      },
+      {
+        "id": "c",
+        "text": "khiến ai thực hiện một hành động"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Câu đùa gây ra hành động mỉm cười; đây không phải hành động ép buộc.",
+    "sourceIds": [
+      "s-f93d31974526d27c"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "9fd93007ebac0e2c585ebc6f76b69c00324101ea39a0627704e9377067e29a78"
+    },
+    "contentSha256": "9fd93007ebac0e2c585ebc6f76b69c00324101ea39a0627704e9377067e29a78"
+  },
+  {
+    "id": "meaning:make-verb-force-01:1",
+    "wordId": "make-verb-force-01",
+    "headword": "make",
+    "partOfSpeech": "verb",
+    "meaningVi": "bắt; buộc phải",
+    "en": "The teacher will make us rewrite the report if we copy it.",
+    "vi": "Giáo viên sẽ bắt chúng tôi viết lại báo cáo nếu chúng tôi sao chép nó.",
+    "options": [
+      {
+        "id": "a",
+        "text": "bắt buộc ai làm một việc"
+      },
+      {
+        "id": "b",
+        "text": "sản xuất ra một đồ vật"
+      },
+      {
+        "id": "c",
+        "text": "kiếm được tiền"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Make us rewrite diễn tả giáo viên buộc người học viết lại báo cáo.",
+    "sourceIds": [
+      "s-a37fb75122d619ac"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "aabfe3150155ed37bb70b8054b5a745f8e559f7726ba1bdd742f4c81f6ab4c6d"
+    },
+    "contentSha256": "aabfe3150155ed37bb70b8054b5a745f8e559f7726ba1bdd742f4c81f6ab4c6d"
+  },
+  {
+    "id": "meaning:make-verb-earn-01:1",
+    "wordId": "make-verb-earn-01",
+    "headword": "make",
+    "partOfSpeech": "verb",
+    "meaningVi": "kiếm được; thu được tiền hoặc lợi nhuận",
+    "en": "Can a small shop make enough to cover its rent?",
+    "vi": "Một cửa hàng nhỏ có thể kiếm đủ tiền trả tiền thuê không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "sản xuất ra một đồ vật"
+      },
+      {
+        "id": "b",
+        "text": "kiếm được một khoản tiền"
+      },
+      {
+        "id": "c",
+        "text": "bắt buộc ai làm một việc"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Make enough to cover its rent nói đến số tiền kiếm được để trang trải tiền thuê.",
+    "sourceIds": [
+      "s-a35315913a0c69fc"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "51f91b9a0ef1c70fbe65ae1ba64866da8b4445f20a81ec211ab2a7ce6b5eae1a"
+    },
+    "contentSha256": "51f91b9a0ef1c70fbe65ae1ba64866da8b4445f20a81ec211ab2a7ce6b5eae1a"
+  },
+  {
+    "id": "meaning:mean-verb-intend-01:1",
+    "wordId": "mean-verb-intend-01",
+    "headword": "mean",
+    "partOfSpeech": "verb",
+    "meaningVi": "định; có ý định",
+    "en": "Did you mean to send that message to everyone?",
+    "vi": "Bạn có định gửi tin nhắn đó cho tất cả mọi người không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "kéo theo một kết quả"
+      },
+      {
+        "id": "b",
+        "text": "mang nghĩa của một ký hiệu"
+      },
+      {
+        "id": "c",
+        "text": "có ý định thực hiện điều gì"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Mean to send hỏi việc gửi tin nhắn có phải là chủ ý hay không.",
+    "sourceIds": [
+      "s-b10529ca0e544c29"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "392ab279607f701c7a32863fe6d7a3dfaa02035f88d28decc8bdb3b926754371"
+    },
+    "contentSha256": "392ab279607f701c7a32863fe6d7a3dfaa02035f88d28decc8bdb3b926754371"
+  },
+  {
+    "id": "meaning:mean-verb-entail-01:1",
+    "wordId": "mean-verb-entail-01",
+    "headword": "mean",
+    "partOfSpeech": "verb",
+    "meaningVi": "đồng nghĩa với; kéo theo một kết quả",
+    "en": "Taking the night shift would mean working until six in the morning.",
+    "vi": "Nhận ca đêm đồng nghĩa với việc phải làm đến sáu giờ sáng.",
+    "options": [
+      {
+        "id": "a",
+        "text": "kéo theo một hệ quả"
+      },
+      {
+        "id": "b",
+        "text": "có ý định thực hiện điều gì"
+      },
+      {
+        "id": "c",
+        "text": "giải thích nghĩa của một từ"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Mean working nêu hệ quả đi kèm với việc nhận ca đêm.",
+    "sourceIds": [
+      "s-024764c3cb6eb43b"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "29cbfe21842fd415fb4b37832852efbf7f839383ff64352fcf78163b44cbcfe7"
+    },
+    "contentSha256": "29cbfe21842fd415fb4b37832852efbf7f839383ff64352fcf78163b44cbcfe7"
+  },
+  {
+    "id": "meaning:have-verb-experience-01:1",
+    "wordId": "have-verb-experience-01",
+    "headword": "have",
+    "partOfSpeech": "verb",
+    "meaningVi": "trải qua; có một trải nghiệm",
+    "en": "I sometimes have difficulty concentrating in noisy rooms.",
+    "vi": "Đôi khi tôi gặp khó khăn khi tập trung trong những căn phòng ồn ào.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ăn hoặc uống một món"
+      },
+      {
+        "id": "b",
+        "text": "trải qua hoặc gặp một tình trạng"
+      },
+      {
+        "id": "c",
+        "text": "sở hữu một đồ vật"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Have difficulty diễn tả việc gặp khó khăn, không phải sở hữu hay ăn uống.",
+    "sourceIds": [
+      "s-7a99708de4de65af"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "6129464c8398c462d2a2fa3f6ed11265a262d99f9a60ad077dedc14feb3c425e"
+    },
+    "contentSha256": "6129464c8398c462d2a2fa3f6ed11265a262d99f9a60ad077dedc14feb3c425e"
+  },
+  {
+    "id": "meaning:have-verb-consume-01:1",
+    "wordId": "have-verb-consume-01",
+    "headword": "have",
+    "partOfSpeech": "verb",
+    "meaningVi": "ăn; uống; dùng một món",
+    "en": "Would you like to have dinner before the concert?",
+    "vi": "Bạn có muốn ăn tối trước buổi hòa nhạc không?",
+    "options": [
+      {
+        "id": "a",
+        "text": "sở hữu một đồ vật"
+      },
+      {
+        "id": "b",
+        "text": "trải qua một khó khăn"
+      },
+      {
+        "id": "c",
+        "text": "ăn hoặc uống một món"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Have dinner là ăn tối.",
+    "sourceIds": [
+      "s-7525eb4d4db2b3fc"
+    ],
+    "authorId": "finish_common_senses",
+    "review": {
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "contentSha256": "dfbce98b3f4db84ce5988f1daf92a90ff495c6e67472541ae8d147d4dae480bc"
+    },
+    "contentSha256": "dfbce98b3f4db84ce5988f1daf92a90ff495c6e67472541ae8d147d4dae480bc"
+  }
+]

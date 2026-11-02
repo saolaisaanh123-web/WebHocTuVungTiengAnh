@@ -173,13 +173,16 @@ class EssentialSenseTests(unittest.TestCase):
         cls.records = read_records(ROOT / "public/data/vocabulary.txt")
         cls.size = cls.review["baseline"]["entryCount"]
         cls.batches = cls.review["_batches"]
+        cls.essential_end = cls.size + len(cls.review['entries'])
 
     def test_only_declared_senses_are_appended_without_changing_any_previous_byte(self):
         self.assertEqual(hashlib.sha256((ROOT / "data/authoring/essential-senses-2026-10-22.json").read_bytes()).hexdigest(), "85b802bb0f2c197358d98a0d8f5f82f99b53be332a871301900545f4af6e51d2")
         prefix = serialize_records(self.records[:self.size]).encode()
         self.assertEqual(hashlib.sha256(prefix).hexdigest(), self.review["baseline"]["vocabularySha256"])
         self.assertEqual(self.api["ids_digest"](self.records[:self.size]), self.review["baseline"]["idsSha256"])
-        self.assertEqual(self.records[self.size:], [entry["word"] for entry in self.review["entries"]])
+        # Later common-sense additions have their own reviewed source layer;
+        # keep the original essential28 check at its exact historical boundary.
+        self.assertEqual(self.records[self.size:self.essential_end], [entry["word"] for entry in self.review["entries"]])
         self.assertEqual([row["id"] for row in self.records[self.size:self.size + 2]], ["like-verb-enjoy-01", "lie-horizontal-01"])
         # Check the actual TXT bytes at every batch boundary, including the
         # complete 5,560-record corpus that predates the 2026-10-24 additions.
@@ -250,7 +253,7 @@ class EssentialSenseTests(unittest.TestCase):
         self.assertEqual(result, changed)
         self.assertEqual(self.api["apply_essential_senses"](result, self.review), changed)
         self.assertEqual(OLD["apply_source_update"](changed, OLD["load_source_update"]()), changed)
-        for position, field, value in ((0, "id", "renamed-existing-id"), (-1, "manual_extra_field", "undeclared essential edit")):
+        for position, field, value in ((0, "id", "renamed-existing-id"), (self.essential_end-1, "manual_extra_field", "undeclared essential edit")):
             bad = deepcopy(changed)
             bad[position][field] = value
             with self.subTest(position=position), self.assertRaises(ValueError):
@@ -264,7 +267,7 @@ class EssentialSenseTests(unittest.TestCase):
             root = Path(directory)
             scripts = root / "scripts"
             scripts.mkdir()
-            for name in ("apply-essential-senses.py", "apply-source-update.py", "apply-full-review.py", "corpus_io.py"):
+            for name in ("apply-essential-senses.py", "apply-common-senses.py", "apply-source-update.py", "apply-full-review.py", "corpus_io.py"):
                 shutil.copy2(ROOT / "scripts" / name, scripts / name)
             (root / "data").symlink_to(ROOT / "data", target_is_directory=True)
             data = root / "public/data"
@@ -307,7 +310,8 @@ class EssentialSenseTests(unittest.TestCase):
         prior = self.api["apply_essential_senses"](self.records[:self.size], old)
         self.assertEqual(len(prior), self.size + 2)
         latest = self.api["apply_essential_senses"](prior, self.review)
-        self.assertEqual(latest, self.records)
+        self.assertEqual(latest, self.records[:self.essential_end])
+        self.assertEqual(OLD['COMMON_SENSES']['apply_common_senses'](latest), self.records)
         self.assertEqual(self.api["apply_essential_senses"](latest, self.review), latest)
         self.assertEqual(serialize_records(latest[:len(prior)]), serialize_records(prior))
 
@@ -350,10 +354,11 @@ class EssentialSenseTests(unittest.TestCase):
         ):
             with self.assertRaises(ValueError):
                 self.api["apply_essential_senses"](records, self.review)
-        changed = deepcopy(self.records)
-        changed[-1]["meaning_vi"] = "unreviewed replacement"
-        with self.assertRaises(ValueError):
-            self.api["apply_essential_senses"](changed, self.review)
+        for position in (self.essential_end-1, -1):
+            changed = deepcopy(self.records)
+            changed[position]["meaning_vi"] = "unreviewed replacement"
+            with self.subTest(position=position), self.assertRaises(ValueError):
+                self.api["apply_essential_senses"](changed, self.review)
 
     def test_exact_american_fact_receipts_are_checked_without_british_fact_index_fabrication(self):
         facts = json.loads((ROOT / "data/lexicons/american-oxford-2026-10.json").read_text())["facts"]

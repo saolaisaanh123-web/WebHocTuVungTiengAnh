@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "review": {
+    "status": "reviewed",
+    "authorId": "american_example_notes",
+    "contentSha256": "1c1029e07b871146e84249c027792a1aa69965f4dfd86dda4cdd54bfa3dae422",
+    "reviewerId": "root-independent-review",
+    "reviewedAt": "2026-11-02T03:32:59.240424+00:00",
+    "scope": "All19 original sentences and19 spelling-only alternatives independently read; exact current sentence/meaning/POS binding, explicit previously reviewed spelling aliases and original receipts checked. No fresh publisher-read claim or grammar correction. One unverified organised form omitted."
+  },
+  "entries": [
+    {
+      "wordId": "improve-01",
+      "headword": "improve",
+      "partOfSpeech": "verb",
+      "meaningVi": "cải thiện",
+      "originalEn": "I practise every day to improve my writing.",
+      "originalVi": "Tôi luyện tập hằng ngày để cải thiện kỹ năng viết.",
+      "americanEn": "I practice every day to improve my writing.",
+      "vi": "Tôi luyện tập hằng ngày để cải thiện kỹ năng viết.",
+      "changes": [
+        {
+          "from": "practise",
+          "to": "practice",
+          "sourceIds": [
+            "oxford-spelling-practise",
+            "oxford-practice-verb"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "neighbour-01",
+      "headword": "neighbour",
+      "partOfSpeech": "noun",
+      "meaningVi": "người hàng xóm",
+      "originalEn": "Our neighbour grows flowers in her garden.",
+      "originalVi": "Người hàng xóm của chúng tôi trồng hoa trong vườn của bà ấy.",
+      "americanEn": "Our neighbor grows flowers in her garden.",
+      "vi": "Người hàng xóm của chúng tôi trồng hoa trong vườn của bà ấy.",
+      "changes": [
+        {
+          "from": "neighbour",
+          "to": "neighbor",
+          "sourceIds": [
+            "oxford-spelling-neighbour"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "practise-01",
+      "headword": "practise",
+      "partOfSpeech": "verb",
+      "meaningVi": "luyện tập; thực hành",
+      "originalEn": "We practise speaking English for ten minutes each day.",
+      "originalVi": "Chúng tôi luyện nói tiếng Anh mười phút mỗi ngày.",
+      "americanEn": "We practice speaking English for ten minutes each day.",
+      "vi": "Chúng tôi luyện nói tiếng Anh mười phút mỗi ngày.",
+      "changes": [
+        {
+          "from": "practise",
+          "to": "practice",
+          "sourceIds": [
+            "oxford-spelling-practise",
+            "oxford-practice-verb"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "rehabilitation-01",
+      "headword": "rehabilitation",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự phục hồi chức năng",
+      "originalEn": "The rehabilitation programme helped him walk more confidently after his injury.",
+      "originalVi": "Chương trình phục hồi chức năng đã giúp anh ấy đi lại tự tin hơn sau chấn thương.",
+      "americanEn": "The rehabilitation program helped him walk more confidently after his injury.",
+      "vi": "Chương trình phục hồi chức năng đã giúp anh ấy đi lại tự tin hơn sau chấn thương.",
+      "changes": [
+        {
+          "from": "programme",
+          "to": "program",
+          "sourceIds": [
+            "oxford-spelling-programme"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "software-01",
+      "headword": "software",
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm",
+      "originalEn": "The school installed software that helps pupils practise pronunciation.",
+      "originalVi": "Nhà trường đã cài đặt phần mềm giúp học sinh luyện phát âm.",
+      "americanEn": "The school installed software that helps pupils practice pronunciation.",
+      "vi": "Nhà trường đã cài đặt phần mềm giúp học sinh luyện phát âm.",
+      "changes": [
+        {
+          "from": "practise",
+          "to": "practice",
+          "sourceIds": [
+            "oxford-spelling-practise",
+            "oxford-practice-verb"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "immigration-01",
+      "headword": "immigration",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhập cư",
+      "originalEn": "The government is reviewing its immigration policy to address labour shortages.",
+      "originalVi": "Chính phủ đang xem xét lại chính sách nhập cư để giải quyết tình trạng thiếu lao động.",
+      "americanEn": "The government is reviewing its immigration policy to address labor shortages.",
+      "vi": "Chính phủ đang xem xét lại chính sách nhập cư để giải quyết tình trạng thiếu lao động.",
+      "changes": [
+        {
+          "from": "labour",
+          "to": "labor",
+          "sourceIds": [
+            "oxford-spelling-labour"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "diversity-01",
+      "headword": "diversity",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đa dạng",
+      "originalEn": "The festival celebrates the cultural diversity of the neighbourhood.",
+      "originalVi": "Lễ hội tôn vinh sự đa dạng văn hóa của khu dân cư.",
+      "americanEn": "The festival celebrates the cultural diversity of the neighborhood.",
+      "vi": "Lễ hội tôn vinh sự đa dạng văn hóa của khu dân cư.",
+      "changes": [
+        {
+          "from": "neighbourhood",
+          "to": "neighborhood",
+          "sourceIds": [
+            "oxford-spelling-neighbourhood"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "punishment-01",
+      "headword": "punishment",
+      "partOfSpeech": "noun",
+      "meaningVi": "hình phạt",
+      "originalEn": "The court must decide what punishment is appropriate for the offence.",
+      "originalVi": "Tòa án phải quyết định hình phạt nào phù hợp với hành vi phạm tội.",
+      "americanEn": "The court must decide what punishment is appropriate for the offense.",
+      "vi": "Tòa án phải quyết định hình phạt nào phù hợp với hành vi phạm tội.",
+      "changes": [
+        {
+          "from": "offence",
+          "to": "offense",
+          "sourceIds": [
+            "oxford-spelling-offence"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "audience-01",
+      "headword": "audience",
+      "partOfSpeech": "noun",
+      "meaningVi": "khán giả",
+      "originalEn": "The programme uses simple explanations to reach a younger audience.",
+      "originalVi": "Chương trình sử dụng những lời giải thích đơn giản để tiếp cận khán giả trẻ hơn.",
+      "americanEn": "The program uses simple explanations to reach a younger audience.",
+      "vi": "Chương trình sử dụng những lời giải thích đơn giản để tiếp cận khán giả trẻ hơn.",
+      "changes": [
+        {
+          "from": "programme",
+          "to": "program",
+          "sourceIds": [
+            "oxford-spelling-programme"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-d41852293ee0e1-01",
+      "headword": "analyse",
+      "partOfSpeech": "verb",
+      "meaningVi": "phân tích",
+      "originalEn": "We need to analyse the results before making a decision.",
+      "originalVi": "Chúng ta cần phân tích kết quả trước khi đưa ra quyết định.",
+      "americanEn": "We need to analyze the results before making a decision.",
+      "vi": "Chúng ta cần phân tích kết quả trước khi đưa ra quyết định.",
+      "changes": [
+        {
+          "from": "analyse",
+          "to": "analyze",
+          "sourceIds": [
+            "oxford-spelling-analyse"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-775cf3abc9be67-01",
+      "headword": "favourite",
+      "partOfSpeech": "adjective",
+      "meaningVi": "được yêu thích nhất",
+      "originalEn": "Blue is my favourite color.",
+      "originalVi": "Màu xanh dương là màu tôi yêu thích nhất.",
+      "americanEn": "Blue is my favorite color.",
+      "vi": "Màu xanh dương là màu tôi yêu thích nhất.",
+      "changes": [
+        {
+          "from": "favourite",
+          "to": "favorite",
+          "sourceIds": [
+            "oxford-spelling-favourite"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-67fc36385bb47d-01",
+      "headword": "grey",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có màu xám",
+      "originalEn": "The sky turned grey.",
+      "originalVi": "Bầu trời chuyển sang màu xám.",
+      "americanEn": "The sky turned gray.",
+      "vi": "Bầu trời chuyển sang màu xám.",
+      "changes": [
+        {
+          "from": "grey",
+          "to": "gray",
+          "sourceIds": [
+            "oxford-spelling-grey"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-8178ac72b28d77-01",
+      "headword": "licence",
+      "partOfSpeech": "noun",
+      "meaningVi": "giấy phép",
+      "originalEn": "You need a valid licence to drive here.",
+      "originalVi": "Bạn cần có giấy phép hợp lệ để lái xe ở đây.",
+      "americanEn": "You need a valid license to drive here.",
+      "vi": "Bạn cần có giấy phép hợp lệ để lái xe ở đây.",
+      "changes": [
+        {
+          "from": "licence",
+          "to": "license",
+          "sourceIds": [
+            "oxford-spelling-licence"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-b35ce4fd7c8fbe-01",
+      "headword": "metre",
+      "partOfSpeech": "noun",
+      "meaningVi": "mét",
+      "originalEn": "The table is one metre wide.",
+      "originalVi": "Chiếc bàn rộng một mét.",
+      "americanEn": "The table is one meter wide.",
+      "vi": "Chiếc bàn rộng một mét.",
+      "changes": [
+        {
+          "from": "metre",
+          "to": "meter",
+          "sourceIds": [
+            "oxford-spelling-metre"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-d221bc0442edd1-01",
+      "headword": "neighbourhood",
+      "partOfSpeech": "noun",
+      "meaningVi": "khu dân cư; khu phố",
+      "originalEn": "We live in a quiet neighbourhood.",
+      "originalVi": "Chúng tôi sống trong một khu phố yên tĩnh.",
+      "americanEn": "We live in a quiet neighborhood.",
+      "vi": "Chúng tôi sống trong một khu phố yên tĩnh.",
+      "changes": [
+        {
+          "from": "neighbourhood",
+          "to": "neighborhood",
+          "sourceIds": [
+            "oxford-spelling-neighbourhood"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-dd04d87829718f-01",
+      "headword": "offence",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành vi phạm pháp",
+      "originalEn": "Driving without a licence is an offence.",
+      "originalVi": "Lái xe không có giấy phép là hành vi phạm pháp.",
+      "americanEn": "Driving without a license is an offense.",
+      "vi": "Lái xe không có giấy phép là hành vi phạm pháp.",
+      "changes": [
+        {
+          "from": "licence",
+          "to": "license",
+          "sourceIds": [
+            "oxford-spelling-licence"
+          ]
+        },
+        {
+          "from": "offence",
+          "to": "offense",
+          "sourceIds": [
+            "oxford-spelling-offence"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-2c6ed1182b4176-01",
+      "headword": "programme",
+      "partOfSpeech": "noun",
+      "meaningVi": "chương trình truyền hình hoặc phát thanh",
+      "originalEn": "The programme features interviews with local artists.",
+      "originalVi": "Chương trình có các cuộc phỏng vấn với nghệ sĩ địa phương.",
+      "americanEn": "The program features interviews with local artists.",
+      "vi": "Chương trình có các cuộc phỏng vấn với nghệ sĩ địa phương.",
+      "changes": [
+        {
+          "from": "programme",
+          "to": "program",
+          "sourceIds": [
+            "oxford-spelling-programme"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "ox-85738f8f9a7f1b-01",
+      "headword": "whatever",
+      "partOfSpeech": "determiner",
+      "meaningVi": "bất kỳ điều hoặc loại nào",
+      "originalEn": "Choose whatever colour you prefer.",
+      "originalVi": "Hãy chọn bất kỳ màu nào bạn thích.",
+      "americanEn": "Choose whatever color you prefer.",
+      "vi": "Hãy chọn bất kỳ màu nào bạn thích.",
+      "changes": [
+        {
+          "from": "colour",
+          "to": "color",
+          "sourceIds": [
+            "oxford-spelling-colour"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    },
+    {
+      "wordId": "pv-keep-on-repeat-persist-01",
+      "headword": "keep on",
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "cứ tiếp tục hoặc lặp đi lặp lại một hành động",
+      "originalEn": "If you keep on practising, the sounds will become easier.",
+      "originalVi": "Nếu bạn tiếp tục luyện tập, các âm sẽ trở nên dễ phát âm hơn.",
+      "americanEn": "If you keep on practicing, the sounds will become easier.",
+      "vi": "Nếu bạn tiếp tục luyện tập, các âm sẽ trở nên dễ phát âm hơn.",
+      "changes": [
+        {
+          "from": "practising",
+          "to": "practicing",
+          "sourceIds": [
+            "oxford-spelling-practise",
+            "oxford-practice-verb"
+          ]
+        }
+      ],
+      "note": "Câu gốc dùng cách viết Anh–Anh hợp lệ. Đây là phiên bản cùng ý với cách viết ưu tiên Anh–Mỹ, do Jeongyeon biên soạn; không phải sửa một lỗi ngữ pháp."
+    }
+  ],
+  "sources": [
+    {
+      "id": "oxford-spelling-practise",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/practise",
+      "title": "practise verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "f10751eedc80567d79d9e5df32a0b233240fbd22d9c09297cf69bdf13d26b695",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "practise",
+        "american": "practice",
+        "partOfSpeech": "verb",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "practise-01"
+      },
+      "americanFact": {
+        "word": "practice",
+        "pos": "n., v.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 3,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "practice n., v."
+      }
+    },
+    {
+      "id": "oxford-spelling-neighbour",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/neighbour_1",
+      "title": "neighbour noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "f9e22c04ba72f7870128a779b1d89442e6a010991bdf565b02cf85fa4faea0f0",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "neighbour",
+        "american": "neighbor",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "neighbour-01"
+      },
+      "americanFact": {
+        "word": "neighbor",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 2,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "neighbor n."
+      }
+    },
+    {
+      "id": "oxford-spelling-programme",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/programme_1",
+      "title": "programme noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "9b9e3300801e8374491a5e24fce4de0b15ed02c04b883cfe10fcc567ca7bcfd2",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "programme",
+        "american": "program",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-2c6ed1182b4176-01"
+      },
+      "americanFact": {
+        "word": "program",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 3,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "program n."
+      }
+    },
+    {
+      "id": "oxford-spelling-labour",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/labour_1",
+      "title": "labour noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "8181a95232c5113dcab355b0070a286fc0db8e3fb71973282a1fe0ea00042135",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "labour",
+        "american": "labor",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-63bff13fdc934a-01"
+      },
+      "americanFact": {
+        "word": "labor",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 11,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "labor n."
+      }
+    },
+    {
+      "id": "oxford-spelling-neighbourhood",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/neighbourhood",
+      "title": "neighbourhood noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "35fe4033587b4165d644eccff17d9ca26d559e1581fde44992e4f75ca927af36",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "neighbourhood",
+        "american": "neighborhood",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-d221bc0442edd1-01"
+      },
+      "americanFact": {
+        "word": "neighborhood",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 2,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "neighborhood n."
+      }
+    },
+    {
+      "id": "oxford-spelling-offence",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/offence",
+      "title": "offence noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "c307e47f75a63642506d65a93f53684f76fb36484a2bc6c921687e07ecf63bfd",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "offence",
+        "american": "offense",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-dd04d87829718f-01"
+      },
+      "americanFact": {
+        "word": "offense",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 11,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "offense n."
+      }
+    },
+    {
+      "id": "oxford-spelling-analyse",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/analyse",
+      "title": "analyse verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "2e9d37102d43c7cfab44769e33cfb28a60fb6b22b0596b5a2ab04743ce907222",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "analyse",
+        "american": "analyze",
+        "partOfSpeech": "verb",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-d41852293ee0e1-01"
+      },
+      "americanFact": {
+        "word": "analyze",
+        "pos": "v.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 4,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "analyze v."
+      }
+    },
+    {
+      "id": "oxford-spelling-favourite",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/favourite_1",
+      "title": "favourite adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "455cfc55bbcb2c69f3c104a6aa1407c2fcb54d22137971b32b5579ab05ede4fa",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "favourite",
+        "american": "favorite",
+        "partOfSpeech": "adjective",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-775cf3abc9be67-01"
+      },
+      "americanFact": {
+        "word": "favorite",
+        "pos": "adj., n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 2,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "favorite adj., n."
+      }
+    },
+    {
+      "id": "oxford-spelling-grey",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/grey_1",
+      "title": "grey adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "264497006c7edc46939fff0f14338274bf26e2be15af606bdecc01b2af5d0f33",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "grey",
+        "american": "gray",
+        "partOfSpeech": "adjective",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-67fc36385bb47d-01"
+      },
+      "americanFact": {
+        "word": "gray",
+        "pos": "adj., n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 2,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "gray adj., n."
+      }
+    },
+    {
+      "id": "oxford-spelling-licence",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/licence",
+      "title": "licence noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "813c5d7ef6ffb4b3c1599894d54ab9c8444f832ff4f5045b85d389727d6d8c91",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "licence",
+        "american": "license",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-8178ac72b28d77-01"
+      },
+      "americanFact": {
+        "word": "license",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 11,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "license n."
+      }
+    },
+    {
+      "id": "oxford-spelling-metre",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/metre",
+      "title": "metre noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "fcc5e85651677c028041202123c294a7c6939b02963c672e1527d99436c01696",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "metre",
+        "american": "meter",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-b35ce4fd7c8fbe-01"
+      },
+      "americanFact": {
+        "word": "meter",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 2,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "meter n."
+      }
+    },
+    {
+      "id": "oxford-spelling-colour",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/colour_1",
+      "title": "colour noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-20",
+      "sha256": "7acfaae3a318c072ae240e5eefec186940f14061f98270d48ecf2f38f3e8a451",
+      "status": 200,
+      "sourceCheck": "historical-receipt-only",
+      "scope": "Chỉ đối chiếu cách viết tương đương và từ loại; không chứng nhận toàn bộ câu ví dụ.",
+      "aliasEvidence": {
+        "british": "colour",
+        "american": "color",
+        "partOfSpeech": "noun",
+        "reviewRecord": "data/authoring/source-update-2026-10.json",
+        "wordId": "ox-d6838c357444c5-01"
+      },
+      "americanFact": {
+        "word": "color",
+        "pos": "n.",
+        "source": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000_by_CEFR_level.pdf",
+        "page": 1,
+        "pdfSha256": "393971c674d7eba72b40a77c84bc0b7b350dd4241b26154cfe30d0720f9d303e",
+        "source_row": "color n."
+      }
+    },
+    {
+      "id": "oxford-practice-verb",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/practice_1",
+      "title": "practice verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+      "checkedAt": "2026-10-22",
+      "sha256": "f3b9815b442c46b6e1c575a2c14174a7248e9d5e3e4865ede9f9e7247903acca",
+      "status": 200,
+      "sourceCheck": "cached-body-hash-matched",
+      "scope": "Đầu mục practice (verb) và -ing form practicing được đọc trực tiếp trong HTML lưu, giữ ngày đọc gốc.",
+      "literalForms": [
+        "practice",
+        "practicing"
+      ],
+      "formAnchor": "practice_1__33"
+    }
+  ]
+}

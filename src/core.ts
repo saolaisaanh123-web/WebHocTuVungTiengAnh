@@ -62,6 +62,45 @@ export type StudyTask = {
   review: string;
   context?: StudyContext;
 };
+/** A frozen closed-choice recognition question; never a productive-use claim. */
+export type MeaningCheck = {
+  questionId: string;
+  presentedAt: number;
+  en: string;
+  vi: string;
+  options: { id: string; text: string }[];
+  correctOptionId: string;
+  selectedOptionId: string;
+  explanation: string;
+  targetVersion: string;
+};
+export function validMeaningCheck(value: unknown): value is MeaningCheck {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
+  const q = value as MeaningCheck;
+  const text = (s: unknown): s is string =>
+    typeof s === "string" && s.trim().length > 0 && s.length <= 4000;
+  return (
+    Number.isFinite(q.presentedAt) &&
+    q.presentedAt >= 0 &&
+    [
+      q.questionId,
+      q.en,
+      q.vi,
+      q.correctOptionId,
+      q.selectedOptionId,
+      q.explanation,
+      q.targetVersion,
+    ].every(text) &&
+    Array.isArray(q.options) &&
+    q.options.length >= 2 &&
+    q.options.length <= 6 &&
+    q.options.every((o) => o && text(o.id) && text(o.text)) &&
+    new Set(q.options.map((o) => o.id)).size === q.options.length &&
+    new Set(q.options.map((o) => o.text.trim())).size === q.options.length &&
+    q.options.some((o) => o.id === q.correctOptionId) &&
+    q.options.some((o) => o.id === q.selectedOptionId)
+  );
+}
 export type Result = {
   id: string;
   wordId: string;
@@ -84,6 +123,7 @@ export type Result = {
   exposureGap?: number;
   assessmentNote?: string;
   context?: StudyContext;
+  meaningCheck?: MeaningCheck;
 };
 export type Schedule = {
   due: number;
@@ -390,10 +430,21 @@ export const grade = (answer: string, w: Word) =>
 export function cloze(w: Word) {
   const answers = answerForms(w).sort((a, b) => b.length - a.length);
   let text = w.example_en || "";
+  // Compiling thousands of distinct Unicode-property regexes can stall a
+  // mobile browser. For wholly ASCII inputs the exact same letter/number
+  // boundaries and case folding use a much cheaper expression. Any non-ASCII
+  // example OR answer retains the full Unicode rule (including K/ſ folding).
+  const ascii =
+    !/[^\x00-\x7f]/.test(text) &&
+    answers.every((answer) => !/[^\x00-\x7f]/.test(answer));
+  const boundary = ascii ? "a-z0-9" : "\\p{L}\\p{N}";
   for (const answer of answers) {
     const escaped = answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     text = text.replace(
-      new RegExp("(?<![\\p{L}\\p{N}])" + escaped + "(?![\\p{L}\\p{N}])", "giu"),
+      new RegExp(
+        `(?<![${boundary}])${escaped}(?![${boundary}])`,
+        ascii ? "gi" : "giu",
+      ),
       "________",
     );
   }
@@ -682,6 +733,20 @@ export function record(state: State, r: Result, scheduled: boolean) {
   if (!canPractice(state.entries[r.wordId].word, r.skill)) return state;
   const version = contentKey(state.entries[r.wordId].word, r.skill);
   if (
+    r.meaningCheck !== undefined &&
+    (!validMeaningCheck(r.meaningCheck) ||
+      state.entries[r.wordId].archived ||
+      r.skill !== 0 ||
+      scheduled ||
+      r.method !== "rule" ||
+      r.meaningCheck.presentedAt > r.time ||
+      r.meaningCheck.targetVersion !== version ||
+      r.answer !== r.meaningCheck.selectedOptionId ||
+      r.correct !==
+        (r.meaningCheck.selectedOptionId === r.meaningCheck.correctOptionId))
+  )
+    throw Error("Câu phân biệt nghĩa không hợp lệ hoặc không còn khớp mục từ.");
+  if (
     r.context !== undefined &&
     (r.skill !== 4 ||
       !validStudyContext(r.context) ||
@@ -726,13 +791,24 @@ export function record(state: State, r: Result, scheduled: boolean) {
     scheduled,
     contentVersion: version,
     gap: previous ? r.time - previous : 0,
-    exposureGap: lastExposure ? Math.max(0, r.time - lastExposure) : undefined,
+    exposureGap: lastExposure
+      ? Math.max(0, (r.meaningCheck?.presentedAt ?? r.time) - lastExposure)
+      : undefined,
     ...(r.evidenceVersion === 2
       ? {
           independent:
             r.independent === true &&
             !r.hint &&
             first &&
+            (!r.meaningCheck ||
+              (independence(
+                state,
+                r.wordId,
+                r.meaningCheck.presentedAt,
+                r.skill,
+              ) &&
+                (!lastExposure ||
+                  lastExposure <= r.meaningCheck.presentedAt))) &&
             independence(state, r.wordId, r.time, r.skill),
         }
       : {}),
@@ -926,6 +1002,17 @@ export function validateBackup(x: unknown): State {
         typeof r.assessmentNote !== "string") ||
       (r.context !== undefined &&
         (r.skill !== 4 || !validStudyContext(r.context))) ||
+      (r.meaningCheck !== undefined &&
+        (!validMeaningCheck(r.meaningCheck) ||
+          r.skill !== 0 ||
+          r.method !== "rule" ||
+          r.scheduled !== false ||
+          r.meaningCheck.presentedAt > r.time ||
+          r.answer !== r.meaningCheck.selectedOptionId ||
+          r.contentVersion !== r.meaningCheck.targetVersion ||
+          r.correct !==
+            (r.meaningCheck.selectedOptionId ===
+              r.meaningCheck.correctOptionId))) ||
       (r.exposureGap !== undefined &&
         (!Number.isFinite(r.exposureGap) || r.exposureGap < 0))
     )

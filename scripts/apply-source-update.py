@@ -29,6 +29,7 @@ MEMBERSHIP_GROUPS = {
 }
 FULL_REVIEW = runpy.run_path(str(ROOT / "scripts/apply-full-review.py"))
 ESSENTIAL_SENSES = runpy.run_path(str(ROOT / "scripts/apply-essential-senses.py"))
+COMMON_SENSES = runpy.run_path(str(ROOT / "scripts/apply-common-senses.py"))
 
 
 def digest(data):
@@ -149,6 +150,7 @@ def apply_source_update(records, update):
     validate_source_update(update)
     # The historical source update owns only its pinned prefix and additions.
     # A newer declared tail is validated separately, then replayed last.
+    records, _common_tail = COMMON_SENSES["separate_common_senses"](records)
     records, _essential_tail = ESSENTIAL_SENSES["separate_essential_senses"](records)
     latest_review = FULL_REVIEW["applicable_full_review"](records)
     newer = {row["id"]: row for row in latest_review["entries"]} if latest_review else {}
@@ -208,7 +210,10 @@ def apply_source_update(records, update):
     if [row["id"] for row in records] != [*current_ids[:size], *expected_ids]:
         raise ValueError("Source update changed the stable vocabulary ID order")
     records = FULL_REVIEW["apply_full_review"](records, latest_review) if latest_review else records
-    return ESSENTIAL_SENSES["apply_essential_senses"](records + _essential_tail)
+    records = ESSENTIAL_SENSES["apply_essential_senses"](records + _essential_tail)
+    if len(records) >= COMMON_SENSES['load_common_senses']()['baseline']['entryCount']:
+        records = COMMON_SENSES['apply_common_senses'](records + _common_tail)
+    return records
 
 
 def corpus_coverage(records, previous):
@@ -301,7 +306,8 @@ def update_provenance(records, text, update, metadata, frequency, review, overla
     }
     latest_review = FULL_REVIEW["applicable_full_review"](records)
     documents = FULL_REVIEW["update_documents"](records, text, latest_review, documents) if latest_review else documents
-    return ESSENTIAL_SENSES["add_provenance"](documents, records, text)
+    documents = ESSENTIAL_SENSES["add_provenance"](documents, records, text)
+    return COMMON_SENSES['add_provenance'](documents, records, text)
 
 
 def main():

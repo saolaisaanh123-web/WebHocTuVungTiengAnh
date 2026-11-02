@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Read-only checks for the exact Oxford American sources in usage supplements.
+"""Read-only checks for the original a–n Oxford usage supplements.
+
+New o–q field-reviewed supplements include explicitly named cross-headword
+collocations and Merriam-Webster sources. Use check-deep-usage.py for that
+separate evidence contract; this checker retains its strict primary-article
+identity requirement.
 
 Examples:
   python3 scripts/check-usage-sources.py --offline
@@ -287,7 +292,10 @@ def main():
     args = parser.parse_args()
     paths = [
         (path if path.is_absolute() else ROOT / path).resolve()
-        for path in (args.files or sorted((ROOT / "data/usage").glob("*.json")))
+        for path in (args.files or [
+            ROOT / "data/usage" / f"group-{group}.json"
+            for group in "abcdefghijklmn"
+        ])
     ]
     if not paths or args.timeout <= 0:
         parser.error("Provide source files and a positive timeout")

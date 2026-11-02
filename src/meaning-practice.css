@@ -1,0 +1,41 @@
+.meaning-practice fieldset {
+  border: 0;
+  padding: 0;
+  margin: 1rem 0;
+  min-width: 0;
+}
+.meaning-practice legend {
+  font-weight: 600;
+  margin-bottom: 0.65rem;
+}
+.meaning-practice fieldset label {
+  min-height: 48px;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.8rem;
+  margin: 0.4rem 0;
+  border: 1px solid var(--border, #dde5dc);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.meaning-practice input[type="radio"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+}
+.meaning-practice button {
+  margin: 0.4rem 0.5rem 0.4rem 0;
+}
+.meaning-sentence {
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+.meaning-feedback {
+  border-left: 3px solid var(--green, #39745b);
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  overflow-wrap: anywhere;
+}

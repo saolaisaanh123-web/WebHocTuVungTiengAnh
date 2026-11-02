@@ -341,6 +341,8 @@ export function LearningInsights({
                 )}
               </div>
               <p className="insight-note">
+                {s.skill === 0 &&
+                  "Bài phân biệt nghĩa là nhận biết qua lựa chọn; không chứng nhận tự viết hoặc tự dùng từ. "}
                 {s.self} tự đánh giá · {s.ungraded} chưa chấm · {s.excluded}{" "}
                 lượt lịch sử ngoài mẫu kiểm tra hợp lệ.
                 {s.supported > 0 &&

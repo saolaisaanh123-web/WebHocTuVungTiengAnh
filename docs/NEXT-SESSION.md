@@ -1,5 +1,19 @@
 # Jeongyeon — ghi nhớ cho phiên sửa tiếp theo
 
+Mốc hiện hành **02/11/2026** — hoàn tất đợt sửa theo yêu cầu tiếp tục của người dùng. Xem [báo cáo đầy đủ](learning-depth-and-reliability-2026-11-02.md).
+
+- 5.622 ID/nghĩa/POS; 36 nghĩa mới của 13 động từ, 2 ngữ cảnh mỗi mục, 311 bài cách dùng sâu. Prefix 5.586 mục/8.916.954 byte cũ SHA bfedc903… giữ nguyên. TXT mới SHA 9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8.
+- 36 câu trắc nghiệm nghĩa có nguồn/rà độc lập, snapshot `meaningCheck` + `presentedAt`; không SRS/tự dùng chủ động. Quiet gap đo trước khi trình bày và bị hủy tín nhiệm nếu có tiếp xúc khác đến muộn; không hồi tố sửa lịch sử gốc. Nháp tab cũ không xóa câu mới ở tab khác.
+- Thêm 12 bài nghe, tổng 56/42 nghe trước; 44 bài cũ byte/version không đổi. 120 lượt thoại/48 câu hỏi/12 trả lời mở, đủ 36 nghĩa mới. Phản hồi viết 35 mẫu giới hạn (7 cũ + 28 mới); không phát hiện mẫu lỗi vẫn chưa chấm.
+- Thêm 105 IPA Mỹ literal, tổng 477 hiển thị; loại 35 ứng viên rút gọn thiếu nhãn. 19 ghi chú cách viết Mỹ của câu, không thay TXT/đáp án. Nguồn cache SHA/phiếu cũ, không gán lượt đọc web mới. Không suy CEFR/tần suất cho 36 nghĩa.
+- Offline giới hạn 3 giây có cache/10 giây không cache; HTML mới chỉ dùng sau khi đủ JS/CSS/font. Cặp TXT/manifest atomic và asset cũ giữ khi còn dùng. Startup bỏ quét không cần; cloze ASCII tương đương cả kho, không worker/dependency mới. Giữ SRS/ID/history/queue.
+- 668 unit/44 tệp, 60 data, 174 browser đã được kiểm (170 toàn lượt + 9 chạy lại cho 4 selector/số đếm cũ), production gốc/con/offline/UTM/ngữ pháp/lưu nghĩa đạt; 6 TCP treo thật. Xem báo cáo để biết giới hạn và kết quả triển khai.
+- Supabase: người dùng chọn **chuẩn bị cấu hình/hướng dẫn, sẽ tự tạo project sau**. Không hỏi lại hoặc tuyên bố auth/RLS/hai thiết bị thật đã thử; `.env.example` và link hướng dẫn/schema trong Cài đặt. Không phí hoặc API bí mật frontend.
+- Đợt này đóng phạm vi sau kiểm thử/triển khai. Không tự bắt đầu vòng mở rộng nội dung hoặc audit mới nếu chưa có yêu cầu.
+
+Các mốc sau là lịch sử:
+
+
 Đã hoàn tất yêu cầu ngày 30/10; kiểm thử và bàn giao **31/10/2026**. Báo cáo hiện hành: [whole-vocabulary-contexts-2026-10-30.md](whole-vocabulary-contexts-2026-10-30.md).
 
 - Toàn bộ **5.586 ID/nghĩa/POS** có ngữ cảnh thứ hai: 203 bài sâu cũ giữ nguyên + 5.383 câu Anh–Việt/cụm minh họa mới, đã rà độc lập bằng mô hình và ràng buộc hash. 0 mục thiếu. Không gọi nguồn định nghĩa là chứng nhận mọi quy tắc ngữ pháp.

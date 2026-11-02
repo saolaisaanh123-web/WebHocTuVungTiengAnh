@@ -20,6 +20,7 @@ from corpus_io import read_records, serialize_records
 ROOT = Path(__file__).resolve().parents[1]
 UPDATE = ROOT / "data/authoring/essential-senses-2026-10-22.json"
 VOCABULARY = ROOT / "public/data/vocabulary.txt"
+COMMON_SENSES = runpy.run_path(str(ROOT / "scripts/apply-common-senses.py"))
 
 
 def digest(value):
@@ -203,6 +204,7 @@ def apply_essential_senses(records, review=None):
         if review and len(records) >= review["baseline"]["entryCount"]:
             raise ValueError("Essential sense stable-ID baseline has drifted")
         return deepcopy(records)
+    records, common_tail = COMMON_SENSES['separate_common_senses'](records)
     base, tail = separate_essential_senses(records, review)
     # Older overlays may temporarily replace reviewed fields before replaying
     # the latest review. Check vocabulary bytes only when additions are pending;
@@ -212,13 +214,16 @@ def apply_essential_senses(records, review=None):
     declared = [entry["word"] for entry in review["entries"]]
     if any(row["id"] in by_id for row in declared):
         raise ValueError("Essential sense ID collides with an existing stable ID")
-    return base + tail + deepcopy(declared[len(tail):])
+    return base + tail + deepcopy(declared[len(tail):]) + common_tail
 
 
 def add_provenance(documents, records, text, review=None):
     review = review or load_essential_senses()
     if not applies_to(records, review):
         return documents
+    # A later reviewed layer has its own source proof; it is never passed to
+    # the historical essential-tail validator or silently rewritten here.
+    records, _common_tail = COMMON_SENSES['separate_common_senses'](records)
     # Validate the declared series before describing it as applied evidence.
     base, tail = separate_essential_senses(records, review)
     _validate_checkpoints(base, review, tail)
@@ -250,6 +255,8 @@ def add_provenance(documents, records, text, review=None):
         "reviews": [dict(batch, entries=deepcopy(authored["entries"]))
                     for batch, authored in zip(batches, _batches(review))],
     }
+    if _common_tail:
+        return COMMON_SENSES['add_provenance'](documents, records + _common_tail, text)
     return documents
 
 
@@ -268,8 +275,12 @@ def main():
         raise ValueError("Canonical TXT has noncanonical bytes; refusing to normalize the existing prefix while appending")
     if not applies_to(records, review):
         raise ValueError("Essential senses cannot apply to an unrelated or shorter corpus")
+    previous_count = len(records)
     records = apply_essential_senses(records, review)
-    text = serialize_records(records) if pending else before.decode("utf-8")
+    common_manifest = COMMON_SENSES['load_common_senses']()
+    if len(records) >= common_manifest['baseline']['entryCount']:
+        records = COMMON_SENSES['apply_common_senses'](records, common_manifest)
+    text = serialize_records(records) if pending or len(records) != previous_count else before.decode("utf-8")
     source_update = runpy.run_path(str(ROOT / "scripts/apply-source-update.py"))
     update = source_update["load_source_update"]()
     names = ("oxford-provenance.json", "frequency-provenance.json", "content-review-provenance.json")

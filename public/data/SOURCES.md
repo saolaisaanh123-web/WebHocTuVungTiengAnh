@@ -2,9 +2,17 @@
 
 Kho mặc định hiện chứa **toàn bộ phạm vi Oxford 3000 và phần bổ sung Oxford 5000 theo hai PDF đã đối chiếu**, cộng bộ cụm động từ và Slang/thành ngữ/khẩu ngữ ban đầu, gồm 27 thành ngữ có ngữ cảnh báo chí. Kho từ chính nằm trong file UTF-8 `vocabulary.txt`; ngữ pháp và các ngữ cảnh bổ sung nằm trong các tệp dữ liệu riêng, không viết cứng trong mã giao diện.
 
+## Bổ sung ngày 02/11/2026
+
+Kho hiện có **5.622 ID/nghĩa/từ loại**. Thêm 36 nghĩa thông dụng của 13 động từ theo đúng đoạn nghĩa Oxford American đã lưu; giữ nguyên 8.916.954 byte/5.586 mục cũ. 36 mục mới có hai ngữ cảnh tự biên soạn và một câu hỏi nhận biết nghĩa ở tình huống khác, có lượt rà độc lập bằng mô hình; không giả là nhà xuất bản duyệt. Chưa gán CEFR/tần suất/IPA cho 36 nghĩa mới khi nguồn chưa xác nhận riêng.
+
+Có 311 mục cách dùng sâu (203 cũ + 108 mới); lớp mới ghi chứng cứ theo từng trường, phân biệt bài nguồn trực tiếp với bảng nguồn gọi đích danh một từ khác. Thêm 105 phiên âm Mỹ literal từ vùng NAmE của bài Oxford American, nâng độ phủ hiển thị lên 477; giữ nguyên 372 IPA trong TXT. Loại 35 ứng viên có dạng rút gọn thiếu nhãn ngữ cảnh thay vì trình bày như các cách đọc độc lập. 19 ví dụ có ghi chú cách viết Mỹ ở lớp hiển thị, không thay byte câu cũ hoặc đáp án.
+
+Nguồn Oxford/Merriam-Webster của đợt này được đọc từ HTML lưu có hash khớp, giữ ngày đọc gốc 20–27/10. Các phiếu cách viết chỉ còn metadata được ghi rõ historical-receipt-only. Không gọi đó là truy cập web mới; các yêu cầu mở trực tiếp gần đây bị proxy 403. Xem [báo cáo phạm vi và kiểm thử](../../docs/learning-depth-and-reliability-2026-11-02.md).
+
 ## Ngữ cảnh cho toàn bộ kho — 30/10/2026
 
-Kho hiện có **5.586 mục theo ID/nghĩa/từ loại**. Toàn bộ có ngữ cảnh Anh–Việt thứ hai: giữ 203 bài sâu cũ và thêm 5.383 câu tự biên soạn, cụm minh họa cùng giải thích theo ngữ cảnh, qua lượt biên tập độc lập thứ hai bằng mô hình. Không giả là chuyên gia hoặc nhà xuất bản kiểm duyệt.
+Tại mốc 30/10, kho có **5.586 mục theo ID/nghĩa/từ loại**. Toàn bộ có ngữ cảnh Anh–Việt thứ hai: giữ 203 bài sâu cũ và thêm 5.383 câu tự biên soạn, cụm minh họa cùng giải thích theo ngữ cảnh, qua lượt biên tập độc lập thứ hai bằng mô hình. Không giả là chuyên gia hoặc nhà xuất bản kiểm duyệt.
 
 Nguồn của phần mới xác nhận **nghĩa và từ loại được chọn**, không chứng nhận câu mới hoặc toàn bộ ngữ pháp/kết hợp từ. Metadata giữ ngày đọc/hash gốc; nguồn OEWN khóa phiên bản, Oxford American, Merriam-Webster, Cambridge Blog và những bài từ điển khác gắn theo đúng mục. Có bản lưu khớp hash thì đối chiếu bản lưu; thiếu body thì ghi phiếu xác minh lịch sử, không giả lượt đọc mới. Ngày 30/10 đã tải lại 44 tệp OEWN chính thức và xác nhận đúng hash; trang mẫu Oxford/Cambridge vẫn bị proxy403.
 
@@ -13,7 +21,7 @@ Nội dung ở `data/usage-contexts` được đóng gói vào ứng dụng đ�
 
 ## Rà toàn bộ nội dung học ngày 21/10/2026
 
-Đợt này đã rà **5.558 mục theo nghĩa/từ loại, đều đủ nội dung để luyện**. Hoàn thiện 4.497 mục trước đây chỉ tra cứu và đối chiếu lại 1.061 mục vốn đã học được; không chỉ đổi cờ `ready`. Mỗi mục có nghĩa Việt, giải nghĩa Anh, câu tiếng Anh hoàn chỉnh và bản dịch Việt. Một mục vẫn chỉ học một nghĩa được chọn, không bao gồm mọi nghĩa của đầu từ. Sau bổ sung hai nghĩa nền tảng ngày 23/10, kho đạt 5.560 mục. Đợt từ loại ngày 24/10 thêm 21 mục động từ có nguồn riêng, tổng tại mốc đó là 5.581 mục; sau các bổ sung tiếp theo kho hiện có 5.586 mục.
+Đợt này đã rà **5.558 mục theo nghĩa/từ loại, đều đủ nội dung để luyện**. Hoàn thiện 4.497 mục trước đây chỉ tra cứu và đối chiếu lại 1.061 mục vốn đã học được; không chỉ đổi cờ `ready`. Mỗi mục có nghĩa Việt, giải nghĩa Anh, câu tiếng Anh hoàn chỉnh và bản dịch Việt. Một mục vẫn chỉ học một nghĩa được chọn, không bao gồm mọi nghĩa của đầu từ. Sau bổ sung hai nghĩa nền tảng ngày 23/10, kho đạt 5.560 mục. Đợt từ loại ngày 24/10 thêm 21 mục động từ có nguồn riêng, tổng tại mốc đó là 5.581 mục; sau các bổ sung tiếp theo kho tại mốc 30/10 có 5.586 mục.
 
 - **Open English WordNet**, phiên bản khóa `45fdb60396dc804526b85f21a23c59983c2c396a`: chọn nghĩa và từ loại cụ thể qua synset/lemma. Nguồn này phát triển từ Princeton WordNet, dùng để đối chiếu ngữ nghĩa; không lấy thứ tự nghĩa làm bằng chứng thông dụng, CEFR hoặc ưu tiên Mỹ.
 - **Oxford American/Academic/Learner’s**: đọc các nghĩa phù hợp cho từ chức năng, nghĩa WordNet chưa bao phủ tốt, từ loại và khác biệt Anh–Mỹ. **Merriam-Webster** cùng các nguồn từ điển bổ sung được đọc cho tiếng lóng/cách dùng hiện đại; từng nguồn thật nằm trong bằng chứng của từng ID.

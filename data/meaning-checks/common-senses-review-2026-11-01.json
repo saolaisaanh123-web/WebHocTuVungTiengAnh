@@ -1,0 +1,476 @@
+{
+  "reviewId": "common-senses-meaning-check-review-2026-11-01",
+  "reviewerId": "finish_offline_deadlines",
+  "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+  "scope": "Independent second-agent editorial review of all 36 authored English/Vietnamese alternate-context recognition questions, each three options and one keyed answer. Checked source-sense binding against the separately reviewed Oxford American entries. All question sentences differ from both teaching contexts. This does not certify that a learner has never encountered a sentence, nor productive use or publisher authorship. Translation and explanation must stay hidden until submission.",
+  "entries": [
+    {
+      "id": "meaning:run-verb-manage-01:1",
+      "contentSha256": "530dcc1522bc1ff9137d083d4ff33c7bc4f44be1c6ee9412018fa5ddbf091cd4",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-b5842654f3d5c370"
+      ],
+      "comments": [
+        "Run the clinic while the director is away unambiguously concerns management; running and liquid flow distractors are incompatible."
+      ]
+    },
+    {
+      "id": "meaning:run-verb-function-01:1",
+      "contentSha256": "10fab84f0bf7fc9c573f85236c05c01bd7d703e3ba4620d57adb17002cc1d0c6",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-72007f548c4e9295"
+      ],
+      "comments": [
+        "A refrigerator on solar power operates; neither candidacy nor directing an organization applies."
+      ]
+    },
+    {
+      "id": "meaning:run-verb-flow-01:1",
+      "contentSha256": "dbe028511f67164cd8ba195af4363e39f6ebda77f30759fe701aeae337f04827",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-e5021f3bb63e612f"
+      ],
+      "comments": [
+        "Water plus into the open suitcase establishes literal liquid flow."
+      ]
+    },
+    {
+      "id": "meaning:run-verb-election-01:1",
+      "contentSha256": "3b886085647b19e43c48bc4b4a3a250d1067c08f1f700d9c42c30524f2a2720e",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-f4a712305238ec27"
+      ],
+      "comments": [
+        "Run for Congress identifies election candidacy in a clear American public-office context."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-carry-01:1",
+      "contentSha256": "b4548e41eea75713f011a9deb2357eaadad22718295950965c171a3760431ecf",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-0f9c90504112bfd2"
+      ],
+      "comments": [
+        "The signed form and to the front desk establish carrying to a destination, not duration or medicine."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-consume-01:1",
+      "contentSha256": "4f796dc72206bb1092993fee66200232b4e75fb35abee7c40f6e860dde78504c",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-17fd2e30d402bd86"
+      ],
+      "comments": [
+        "Tablet with a glass of water establishes taking medicine; Vietnamese translation and feedback match."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-require-time-01:1",
+      "contentSha256": "f295f4aead71dc9ee6fef2fc63ef0872e9a3fb8ecbf8e6b18d564c6938573056",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-2c49a81b515cbf0a"
+      ],
+      "comments": [
+        "The security check taking longer identifies duration without copying either taught time example."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-transport-01:1",
+      "contentSha256": "edcb2aff7c379a86eef1f94c932d17f0022c796023f5cef8353102a42683eec6",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-419d2409c02b8554"
+      ],
+      "comments": [
+        "Subway versus walking makes transport choice explicit; American subway usage is natural."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-photograph-01:1",
+      "contentSha256": "bb85d7b95363c96fcea5205961faca16833b9d8e3fccdfa0e73060c46f9599cb",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-b9c66a85386a4402"
+      ],
+      "comments": [
+        "Take photographs is a clear photography collocation; courtyard translation is appropriate."
+      ]
+    },
+    {
+      "id": "meaning:take-verb-exam-01:1",
+      "contentSha256": "f0aaccdbd6b6add7a842e98bf719c577b1d3aa7a4ae4b7cfef92bdbd5a0cfdc3",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-2c3a291ddb4f7e84"
+      ],
+      "comments": [
+        "Entrance test before enrollment identifies taking an examination and makes no passing claim."
+      ]
+    },
+    {
+      "id": "meaning:get-verb-become-01:1",
+      "contentSha256": "9cf42af3911c04731dc1076fe45bcabb72e177a9adbee325d31ba4232512ba0c",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-ce5366c295df8cbb"
+      ],
+      "comments": [
+        "Get slippery with roads expresses a change of state; arrival and understanding do not fit."
+      ]
+    },
+    {
+      "id": "meaning:get-verb-understand-01:1",
+      "contentSha256": "8abad9018d716aa4811dd1d745d0413ca2e5640279f2ea8b16003eff5e544ae7",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-371573fa560fe1dd"
+      ],
+      "comments": [
+        "Do not get why naturally expresses informal understanding; feedback preserves the informal-register warning."
+      ]
+    },
+    {
+      "id": "meaning:get-verb-arrive-01:1",
+      "contentSha256": "b9ef91965024491356f0b97636b32c51b0d7f1e0f866241b26d494c8ad972a27",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-8cd1639efb0039c8"
+      ],
+      "comments": [
+        "Get to the airport before noon expresses arrival; no alternative selected meaning fits."
+      ]
+    },
+    {
+      "id": "meaning:get-verb-fetch-01:1",
+      "contentSha256": "96dfcead84857a435c552564e6634aa1ee2a9bbcc4d638282027049b946bc9cb",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-6a46a0bcbff2b65f"
+      ],
+      "comments": [
+        "Go downstairs and get the parcel makes fetching and return-for-speaker clear enough for the provided choices."
+      ]
+    },
+    {
+      "id": "meaning:go-verb-become-01:1",
+      "contentSha256": "784e5ed10b9e0a370dc852f96fd200eca3702f0a74eb95932b08ae6ba3d4591b",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-78dd5254e7bb63e5"
+      ],
+      "comments": [
+        "Fruit can go bad in a hot car expresses deterioration, not movement or storage location."
+      ]
+    },
+    {
+      "id": "meaning:go-verb-belong-place-01:1",
+      "contentSha256": "42c34d244be553ea5715bb09a801bb4fa583b877229bff557860c707dfaf0ee5",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-e04d754627004219"
+      ],
+      "comments": [
+        "Top shelf versus drawer establishes the prescribed storage location, distinguishing from literal motion."
+      ]
+    },
+    {
+      "id": "meaning:keep-verb-remain-state-01:1",
+      "contentSha256": "cabedb2461d29cae7d315fd7a1b22d18aad4f1e4dda28abaef3b26ac64df8895",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-af5b4b0c743adb7a"
+      ],
+      "comments": [
+        "Curtains keeping the room cool maintains a condition, rather than a repeated action or promise."
+      ]
+    },
+    {
+      "id": "meaning:keep-verb-continue-01:1",
+      "contentSha256": "e1a2f437e9ea92c7a11ae7a67360f6e1e225a297ae2242186a8351a0184f75bd",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-16ad8442e715a58f"
+      ],
+      "comments": [
+        "Keep practicing naturally expresses continuation, using American practicing spelling."
+      ]
+    },
+    {
+      "id": "meaning:keep-verb-store-01:1",
+      "contentSha256": "1fa65ee01c5741c6ef8d2203f82df7642ee6afbbf9bf76ca49eb12659d613f46",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-ec926f6e731f053e"
+      ],
+      "comments": [
+        "Flour in an airtight container establishes storage; continued action and honoring promises are incompatible."
+      ]
+    },
+    {
+      "id": "meaning:keep-verb-honor-promise-01:1",
+      "contentSha256": "8e1cc79e5bcde78465975c92f6ce1e9fae04b59ad644a2639ba8a312bf863ac5",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-f00af2aef28c620c"
+      ],
+      "comments": [
+        "Keep your word about a deadline clearly concerns honoring a promise."
+      ]
+    },
+    {
+      "id": "meaning:leave-verb-let-remain-01:1",
+      "contentSha256": "47ea8572d3816c00c6cd1b675a3ded77a99a6822d8cbd6026a37d3bcc84e1a45",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-4637728e991a38ac"
+      ],
+      "comments": [
+        "Leave the lights on until arrival maintains a state, without forgotten objects or delegated arrangements."
+      ]
+    },
+    {
+      "id": "meaning:leave-verb-leave-behind-01:1",
+      "contentSha256": "762c6e6c339d3667850e7885ab300c8a59d3ea495d7811c2ec4a77e5d118e67f",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-f8b3f9e6fefd297d"
+      ],
+      "comments": [
+        "Passport in hotel safe when checking out clearly establishes departing without possessions; feedback names that cue."
+      ]
+    },
+    {
+      "id": "meaning:leave-verb-entrust-01:1",
+      "contentSha256": "ec1a62d4ba79382eb0cce5bc860c0b1d0755b0118f218043a8be5acd3198279a",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-8380bf8f877c80e7"
+      ],
+      "comments": [
+        "Catering arrangements to the coordinator clearly delegates responsibility."
+      ]
+    },
+    {
+      "id": "meaning:find-verb-consider-01:1",
+      "contentSha256": "f8c053b749f4fb126999f144e2196a0f7165fc0642dc7ec427217c3fa115a4f9",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-5559438396b34fbf"
+      ],
+      "comments": [
+        "Find an explanation easy to follow expresses an opinion/assessment; the deliberately narrower other options are distinct."
+      ]
+    },
+    {
+      "id": "meaning:find-verb-discover-fact-01:1",
+      "contentSha256": "337a7488bfc0168a75f2c2829e7778ec22da88d2c24947b53204c6310e7a3a5e",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-2a2e1dde5e7bfa28"
+      ],
+      "comments": [
+        "Several tests and battery lifetime establish an empirically discovered fact, rather than a lost object or opinion about a person."
+      ]
+    },
+    {
+      "id": "meaning:give-verb-cause-feeling-01:1",
+      "contentSha256": "ceb2b906ace8726a75c9969b061e1526eb589191cbce40841c29cf078e44e2d8",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-72ec11d939a81ac6"
+      ],
+      "comments": [
+        "A message giving hope produces a feeling; donation and physical-object transfer are distinct."
+      ]
+    },
+    {
+      "id": "meaning:bring-verb-cause-01:1",
+      "contentSha256": "6657263760ccfa1236e65c4cba1f4383f1ec45ce640fdc283568ee1927bd6246",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-48615555ab1a8c80"
+      ],
+      "comments": [
+        "Policy bringing relief expresses a caused result; the abstract relief excludes literal carrying or escorting."
+      ]
+    },
+    {
+      "id": "meaning:come-verb-available-form-01:1",
+      "contentSha256": "17884487a55f23175444256b90995c8b0a64625ff3406dc8d4a4b76333c57db6",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-77cd7855bc7eff34"
+      ],
+      "comments": [
+        "Software coming in a version establishes product availability; movement and occurrence distractors do not fit."
+      ]
+    },
+    {
+      "id": "meaning:make-verb-cause-state-01:1",
+      "contentSha256": "6513ea70aee73d74b431ac0c7591a5cb1010062200026f3a48e3fbf856035bd1",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-47f78d05a5baae5d"
+      ],
+      "comments": [
+        "Make an idea easier to understand causes a quality/state; no earnings or manufacturing interpretation fits."
+      ]
+    },
+    {
+      "id": "meaning:make-verb-cause-action-01:1",
+      "contentSha256": "9fd93007ebac0e2c585ebc6f76b69c00324101ea39a0627704e9377067e29a78",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-f93d31974526d27c"
+      ],
+      "comments": [
+        "A joke making quiet people smile causes an action naturally; feedback avoids labeling the effect coercion."
+      ]
+    },
+    {
+      "id": "meaning:make-verb-force-01:1",
+      "contentSha256": "aabfe3150155ed37bb70b8054b5a745f8e559f7726ba1bdd742f4c81f6ab4c6d",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-a37fb75122d619ac"
+      ],
+      "comments": [
+        "Teacher making students rewrite a copied report clearly requires an action, not earnings/manufacturing."
+      ]
+    },
+    {
+      "id": "meaning:make-verb-earn-01:1",
+      "contentSha256": "51f91b9a0ef1c70fbe65ae1ba64866da8b4445f20a81ec211ab2a7ce6b5eae1a",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-a35315913a0c69fc"
+      ],
+      "comments": [
+        "Make enough to cover rent clearly implies financial earnings in this shop context."
+      ]
+    },
+    {
+      "id": "meaning:mean-verb-intend-01:1",
+      "contentSha256": "392ab279607f701c7a32863fe6d7a3dfaa02035f88d28decc8bdb3b926754371",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-b10529ca0e544c29"
+      ],
+      "comments": [
+        "Mean to send asks whether sending was intended; it contrasts accurately with entailment and symbol meaning."
+      ]
+    },
+    {
+      "id": "meaning:mean-verb-entail-01:1",
+      "contentSha256": "29cbfe21842fd415fb4b37832852efbf7f839383ff64352fcf78163b44cbcfe7",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-024764c3cb6eb43b"
+      ],
+      "comments": [
+        "Mean working until morning states the consequence of taking a shift, contrasting with mean to/intention."
+      ]
+    },
+    {
+      "id": "meaning:have-verb-experience-01:1",
+      "contentSha256": "6129464c8398c462d2a2fa3f6ed11265a262d99f9a60ad077dedc14feb3c425e",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-7a99708de4de65af"
+      ],
+      "comments": [
+        "Have difficulty concentrating expresses experiencing a problem, not possession or consumption."
+      ]
+    },
+    {
+      "id": "meaning:have-verb-consume-01:1",
+      "contentSha256": "dfbce98b3f4db84ce5988f1daf92a90ff495c6e67472541ae8d147d4dae480bc",
+      "reviewerId": "finish_offline_deadlines",
+      "reviewedAt": "2026-10-31T17:59:52.671167+00:00",
+      "verdict": "approved",
+      "sourceIds": [
+        "s-7525eb4d4db2b3fc"
+      ],
+      "comments": [
+        "Have dinner unambiguously means eat dinner; feedback and translation agree."
+      ]
+    }
+  ]
+}

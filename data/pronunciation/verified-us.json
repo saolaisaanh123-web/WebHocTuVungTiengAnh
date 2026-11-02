@@ -1,0 +1,2797 @@
+{
+  "schemaVersion": 1,
+  "review": {
+    "status": "reviewed",
+    "authorId": "finish_startup",
+    "contentSha256": "c4943aa186e38f4d3d0cb64dfd9f35923719ccad8d10b677c4b17b0473003ca8",
+    "reviewerId": "root-independent-review",
+    "reviewedAt": "2026-10-31T18:06:34.640120+00:00",
+    "scope": "Exact primary NAmE phonetic spans, article headword/POS and selected-sense anchor cross-checked against cached bodies and original SHA receipts. Excluded35 rows with unlabelled reductions/context variants. Does not certify browser TTS or provide recorded audio."
+  },
+  "entries": [
+    {
+      "wordId": "broadband-01",
+      "headword": "broadband",
+      "partOfSpeech": "noun",
+      "meaningVi": "kết nối Internet băng thông rộng",
+      "pronunciations": [
+        "/ˈbrɔdbænd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/broadband",
+        "title": "broadband noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a45ec67b3294bdcd11a02b27ef1be3eda7e2f67f469ed283a1dd83bd0e82930f",
+        "status": 200,
+        "articleHeadword": "broadband",
+        "articlePartOfSpeech": "noun",
+        "senseId": "broadband__25",
+        "phonemes": [
+          {
+            "elementId": "broadband__8",
+            "literal": "ˈbrɔdbænd",
+            "ipa": "/ˈbrɔdbænd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "environment-01",
+      "headword": "environment",
+      "partOfSpeech": "noun",
+      "meaningVi": "môi trường",
+      "pronunciations": [
+        "/ɪnˈvaɪərnmənt/",
+        "/ɪnˈvaɪrənmənt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "status": 200,
+        "articleHeadword": "environment",
+        "articlePartOfSpeech": "noun",
+        "senseId": "environment__37",
+        "phonemes": [
+          {
+            "elementId": "environment__8",
+            "literal": "ɪnˈvaɪərnmənt",
+            "ipa": "/ɪnˈvaɪərnmənt/"
+          },
+          {
+            "elementId": "environment__10",
+            "literal": "ɪnˈvaɪrənmənt",
+            "ipa": "/ɪnˈvaɪrənmənt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-031af55b1821e7-01",
+      "headword": "including",
+      "partOfSpeech": "preposition",
+      "meaningVi": "bao gồm cả",
+      "pronunciations": [
+        "/ɪnˈkludɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/including",
+        "title": "including preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "25f6eea45bd992327860aaef0b07d4975baa045936eb4bd16635d9855075f44c",
+        "status": 200,
+        "articleHeadword": "including",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "including__15",
+        "phonemes": [
+          {
+            "elementId": "including__8",
+            "literal": "ɪnˈkludɪŋ",
+            "ipa": "/ɪnˈkludɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-038468518ad812-01",
+      "headword": "my",
+      "partOfSpeech": "determiner",
+      "meaningVi": "của tôi (từ hạn định sở hữu)",
+      "pronunciations": [
+        "/maɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/my",
+        "title": "my determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "d5c8025bba51d33616b2eed6bd5bbc43b34dad9b828ff0115d84e38ee40a701d",
+        "status": 200,
+        "articleHeadword": "my",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "my__14",
+        "phonemes": [
+          {
+            "elementId": "my__8",
+            "literal": "maɪ",
+            "ipa": "/maɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-0695b563acde46-01",
+      "headword": "with",
+      "partOfSpeech": "preposition",
+      "meaningVi": "cùng với, trong sự có mặt của",
+      "pronunciations": [
+        "/wɪθ/",
+        "/wɪð/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/with",
+        "title": "with preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "65716ef18f16ce850e0713096865a9793f4bb272a9c83444aa8c4a10ccb4d706",
+        "status": 200,
+        "articleHeadword": "with",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "with__14",
+        "phonemes": [
+          {
+            "elementId": "with__8",
+            "literal": "wɪθ",
+            "ipa": "/wɪθ/"
+          },
+          {
+            "elementId": "with__10",
+            "literal": "wɪð",
+            "ipa": "/wɪð/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-07a8750738828f-01",
+      "headword": "while",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "trong lúc một việc khác đang diễn ra",
+      "pronunciations": [
+        "/waɪl/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/while_1",
+        "title": "while conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0fd05568e2d12ffbc0116ce7582e129037fb7f8d4aa9acd042c5502638225004",
+        "status": 200,
+        "articleHeadword": "while",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "while_1__20",
+        "phonemes": [
+          {
+            "elementId": "while_1__8",
+            "literal": "waɪl",
+            "ipa": "/waɪl/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-0822963756ce70-01",
+      "headword": "born",
+      "partOfSpeech": "verb",
+      "meaningVi": "được sinh ra (dùng với be)",
+      "pronunciations": [
+        "/bɔrn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/born_1",
+        "title": "born verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5ad3d6d27d133fc4bd70edb92844094e561021dd65004f9ed678b257555a902c",
+        "status": 200,
+        "articleHeadword": "born",
+        "articlePartOfSpeech": "verb",
+        "senseId": "born_1__17",
+        "phonemes": [
+          {
+            "elementId": "born_1__8",
+            "literal": "bɔrn",
+            "ipa": "/bɔrn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-1137b15c7797aa-01",
+      "headword": "many",
+      "partOfSpeech": "determiner",
+      "meaningVi": "nhiều (đi với danh từ đếm được số nhiều)",
+      "pronunciations": [
+        "/ˈmɛni/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/many",
+        "title": "many determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "1672de17fe8f617501e5d00f9c6ae36b4630643dbaa8da3735af0911ac7f6305",
+        "status": 200,
+        "articleHeadword": "many",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "many__13",
+        "phonemes": [
+          {
+            "elementId": "many__9",
+            "literal": "ˈmɛni",
+            "ipa": "/ˈmɛni/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-1216b2a88975f9-01",
+      "headword": "without",
+      "partOfSpeech": "preposition",
+      "meaningVi": "không có, thiếu thứ được nêu ra",
+      "pronunciations": [
+        "/wɪˈðaʊt/",
+        "/wɪˈθaʊt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/without_1",
+        "title": "without preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "1be0c35d88bce4040e7b88afc8f8a66088e49c0cfcead2a4fadbff352dd7b826",
+        "status": 200,
+        "articleHeadword": "without",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "without_1__17",
+        "phonemes": [
+          {
+            "elementId": "without_1__8",
+            "literal": "wɪˈðaʊt",
+            "ipa": "/wɪˈðaʊt/"
+          },
+          {
+            "elementId": "without_1__10",
+            "literal": "wɪˈθaʊt",
+            "ipa": "/wɪˈθaʊt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-132a0519893f35-01",
+      "headword": "ruling",
+      "partOfSpeech": "noun",
+      "meaningVi": "phán quyết hoặc quyết định chính thức",
+      "pronunciations": [
+        "/ˈrulɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ruling",
+        "title": "ruling noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7d7c7c5f84798403456683d196ba05716d872be58b18c616a69d07a99aaa2541",
+        "status": 200,
+        "articleHeadword": "ruling",
+        "articlePartOfSpeech": "noun",
+        "senseId": "ruling_1__13",
+        "phonemes": [
+          {
+            "elementId": "ruling_1__8",
+            "literal": "ˈrulɪŋ",
+            "ipa": "/ˈrulɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-140bedbf9c3f6d-01",
+      "headword": "none",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "không một người hoặc vật nào trong số đã nhắc đến",
+      "pronunciations": [
+        "/nʌn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+        "title": "none pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c3544aa3791b3e136c4534d913ba689a9f29b669d88f3705b3c55f84b3cc1ba8",
+        "status": 200,
+        "articleHeadword": "none",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "none_1__12",
+        "phonemes": [
+          {
+            "elementId": "none_1__8",
+            "literal": "nʌn",
+            "ipa": "/nʌn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-151e58a8313069-01",
+      "headword": "they",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "họ hoặc chúng làm chủ ngữ",
+      "pronunciations": [
+        "/ðeɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/they",
+        "title": "they pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2462d2adf16858849391bffcf13449410271b254d78474bb2bc0f12860f47d85",
+        "status": 200,
+        "articleHeadword": "they",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "they__13",
+        "phonemes": [
+          {
+            "elementId": "they__8",
+            "literal": "ðeɪ",
+            "ipa": "/ðeɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-1785cfc3bc6ac7-01",
+      "headword": "nothing",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "không có gì",
+      "pronunciations": [
+        "/ˈnʌθɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/nothing",
+        "title": "nothing pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "1fb99485ccbe764788b4b74114bf66cab8b63c8630a2e77114a41730d77db8cf",
+        "status": 200,
+        "articleHeadword": "nothing",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "nothing__12",
+        "phonemes": [
+          {
+            "elementId": "nothing__8",
+            "literal": "ˈnʌθɪŋ",
+            "ipa": "/ˈnʌθɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-218a50ed2bfb1e-01",
+      "headword": "sanction",
+      "partOfSpeech": "noun",
+      "meaningVi": "biện pháp trừng phạt hoặc hạn chế chính thức",
+      "pronunciations": [
+        "/ˈsæŋkʃn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sanction_1",
+        "title": "sanction noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6154523c9aab929e24d35158a12b8e1efb7a5cd2f0747abc38ccd42831e5e220",
+        "status": 200,
+        "articleHeadword": "sanction",
+        "articlePartOfSpeech": "noun",
+        "senseId": "sanction_1__13",
+        "phonemes": [
+          {
+            "elementId": "sanction_1__8",
+            "literal": "ˈsæŋkʃn",
+            "ipa": "/ˈsæŋkʃn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2740e59ffb8c5e-01",
+      "headword": "several",
+      "partOfSpeech": "determiner",
+      "meaningVi": "một vài; nhiều hơn hai nhưng không nhiều",
+      "pronunciations": [
+        "/ˈsɛvrəl/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/several_1",
+        "title": "several determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "4cf44671961b038935ea5bd57d459738017fe06b1daaf17972727b92d15130b5",
+        "status": 200,
+        "articleHeadword": "several",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "several_1__13",
+        "phonemes": [
+          {
+            "elementId": "several_1__9",
+            "literal": "ˈsɛvrəl",
+            "ipa": "/ˈsɛvrəl/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2744ccd10c7533-01",
+      "headword": "me",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "tôi; tân ngữ của I",
+      "pronunciations": [
+        "/mi/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/me_1",
+        "title": "me pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "7be922d54b746eeb15567a617caecb11424fe03c1711f17a5a1c3d6dc27645bb",
+        "status": 200,
+        "articleHeadword": "me",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "me_1__12",
+        "phonemes": [
+          {
+            "elementId": "me_1__8",
+            "literal": "mi",
+            "ipa": "/mi/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2961a6d1c8dcd6-01",
+      "headword": "according to",
+      "partOfSpeech": "preposition",
+      "meaningVi": "theo lời hoặc thông tin từ một nguồn",
+      "pronunciations": [
+        "/əˈkɔrdɪŋ tə/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/according-to",
+        "title": "according to preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "95c2632144f444a3b860900aabf3d5900c106d8d93f482a4e52b18c8672c6de1",
+        "status": 200,
+        "articleHeadword": "according to",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "according-to__10",
+        "phonemes": [
+          {
+            "elementId": "according-to__8",
+            "literal": "əˈkɔrdɪŋ tə",
+            "ipa": "/əˈkɔrdɪŋ tə/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2a59d59e3809f8-01",
+      "headword": "someone",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "ai đó, một người không nêu rõ",
+      "pronunciations": [
+        "/ˈsʌmwʌn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/someone",
+        "title": "someone pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "13aec97cf9d03d4bfb1f7714827c7798bbee3786870aa9b051c94b02c9785ec8",
+        "status": 200,
+        "articleHeadword": "someone",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "someone__15",
+        "phonemes": [
+          {
+            "elementId": "someone__8",
+            "literal": "ˈsʌmwʌn",
+            "ipa": "/ˈsʌmwʌn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2ad8a7049d7c55-01",
+      "headword": "it",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "nó; đại từ thay cho một vật, sự việc hoặc con vật đã được nhắc đến",
+      "pronunciations": [
+        "/ɪt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/it_1",
+        "title": "it pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b3d82130ae69f945a2861216ff8ea7ecd56d385ae3438fb8ebffa212cb60df49",
+        "status": 200,
+        "articleHeadword": "it",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "it_1__13",
+        "phonemes": [
+          {
+            "elementId": "it_1__8",
+            "literal": "ɪt",
+            "ipa": "/ɪt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2be23c585f15e5-01",
+      "headword": "why",
+      "partOfSpeech": "adverb",
+      "meaningVi": "tại sao hoặc vì lý do gì",
+      "pronunciations": [
+        "/waɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/why_1",
+        "title": "why adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "95038925fc5395ea16bd023e3e2830e83ce9508d4fde0ab76350212472ad1e63",
+        "status": 200,
+        "articleHeadword": "why",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "why_1__12",
+        "phonemes": [
+          {
+            "elementId": "why_1__8",
+            "literal": "waɪ",
+            "ipa": "/waɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2c50624bea38c5-01",
+      "headword": "pants",
+      "partOfSpeech": "noun",
+      "meaningVi": "quần dài (cách dùng Anh–Mỹ)",
+      "pronunciations": [
+        "/pænts/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/pants",
+        "title": "pants noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0bdbd158b934e56416c2698bc571b901a00086c0ba186d9792b69de73d86011d",
+        "status": 200,
+        "articleHeadword": "pants",
+        "articlePartOfSpeech": "noun",
+        "senseId": "pants__14",
+        "phonemes": [
+          {
+            "elementId": "pants__8",
+            "literal": "pænts",
+            "ipa": "/pænts/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2ca82203124aaa-01",
+      "headword": "bacteria",
+      "partOfSpeech": "noun",
+      "meaningVi": "vi khuẩn; dạng số nhiều của bacterium",
+      "pronunciations": [
+        "/bækˈtɪriə/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bacteria",
+        "title": "bacteria noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "d6b5f8fa90e93380a2288eb4a2394bebf6a1a79f9568088ccc3699b06a3a80d4",
+        "status": 200,
+        "articleHeadword": "bacteria",
+        "articlePartOfSpeech": "noun",
+        "senseId": "bacteria__18",
+        "phonemes": [
+          {
+            "elementId": "bacteria__8",
+            "literal": "bækˈtɪriə",
+            "ipa": "/bækˈtɪriə/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2cda85e504e155-01",
+      "headword": "she",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "cô ấy, bà ấy, đại từ làm chủ ngữ",
+      "pronunciations": [
+        "/ʃi/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/she_1",
+        "title": "she pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "65f1e05f4b552c5d794c59e0dda3b9edb65748c2221036b999a8543d928a2fb4",
+        "status": 200,
+        "articleHeadword": "she",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "she_1__12",
+        "phonemes": [
+          {
+            "elementId": "she_1__8",
+            "literal": "ʃi",
+            "ipa": "/ʃi/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-2e1d76579d44d7-01",
+      "headword": "although",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "mặc dù",
+      "pronunciations": [
+        "/ɔlˈðoʊ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/although",
+        "title": "although conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "6fb0e770fd567359901eb6012dc7d2b04e2fe9a3099601130a3f2d1e02b5ca2f",
+        "status": 200,
+        "articleHeadword": "although",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "although__12",
+        "phonemes": [
+          {
+            "elementId": "although__8",
+            "literal": "ɔlˈðoʊ",
+            "ipa": "/ɔlˈðoʊ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-3fc9b689459d73-01",
+      "headword": "something",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "cái gì đó, điều không nêu rõ",
+      "pronunciations": [
+        "/ˈsʌmθɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/something_1",
+        "title": "something pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "d0a5a7615a5b3059a3b7db5de7c5f8e5dfeb831dfe6b7937d2882cf60c86cfd4",
+        "status": 200,
+        "articleHeadword": "something",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "something_1__12",
+        "phonemes": [
+          {
+            "elementId": "something_1__8",
+            "literal": "ˈsʌmθɪŋ",
+            "ipa": "/ˈsʌmθɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-3fd30542fe3f61-01",
+      "headword": "mine",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "của tôi (đại từ sở hữu)",
+      "pronunciations": [
+        "/maɪn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mine_1",
+        "title": "mine pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "66e5be1f74c3fa45b6cef5414718c8f61bd26fc65349a7009b9c2f20f00bc71d",
+        "status": 200,
+        "articleHeadword": "mine",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "mine_1__12",
+        "phonemes": [
+          {
+            "elementId": "mine_1__8",
+            "literal": "maɪn",
+            "ipa": "/maɪn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-4469b61507b9c6-01",
+      "headword": "relieved",
+      "partOfSpeech": "adjective",
+      "meaningVi": "cảm thấy nhẹ nhõm",
+      "pronunciations": [
+        "/rɪˈlivd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/relieved",
+        "title": "relieved adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+        "status": 200,
+        "articleHeadword": "relieved",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "relieved__12",
+        "phonemes": [
+          {
+            "elementId": "relieved__8",
+            "literal": "rɪˈlivd",
+            "ipa": "/rɪˈlivd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-45fa5047ae71ed-01",
+      "headword": "personnel",
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên; nhân sự",
+      "pronunciations": [
+        "/ˌpərsəˈnɛl/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/personnel",
+        "title": "personnel noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b4e43f7dd3e5a9ca70175ff08884b4327222f421fa276ef9d115a9153a3b786b",
+        "status": 200,
+        "articleHeadword": "personnel",
+        "articlePartOfSpeech": "noun",
+        "senseId": "personnel__12",
+        "phonemes": [
+          {
+            "elementId": "personnel__8",
+            "literal": "ˌpərsəˈnɛl",
+            "ipa": "/ˌpərsəˈnɛl/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-4c55a8552a2c72-01",
+      "headword": "theirs",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "của họ, dạng sở hữu đứng độc lập",
+      "pronunciations": [
+        "/ðɛrz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/theirs",
+        "title": "theirs pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "88387c2be879d2d88dbfa19b0c653f095cce2c4fee1083aa5e8046fde7132753",
+        "status": 200,
+        "articleHeadword": "theirs",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "theirs__12",
+        "phonemes": [
+          {
+            "elementId": "theirs__8",
+            "literal": "ðɛrz",
+            "ipa": "/ðɛrz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-4d327af41f96c2-01",
+      "headword": "via",
+      "partOfSpeech": "preposition",
+      "meaningVi": "qua một địa điểm trên đường đi",
+      "pronunciations": [
+        "/ˈviə/",
+        "/ˈvaɪə/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/via",
+        "title": "via preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2210a2138d835addc2e7c3d4f2147eda82ce558b4dca7097129f23a733386018",
+        "status": 200,
+        "articleHeadword": "via",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "via__14",
+        "phonemes": [
+          {
+            "elementId": "via__8",
+            "literal": "ˈviə",
+            "ipa": "/ˈviə/"
+          },
+          {
+            "elementId": "via__10",
+            "literal": "ˈvaɪə",
+            "ipa": "/ˈvaɪə/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-5bcaffed4d27f7-01",
+      "headword": "beside",
+      "partOfSpeech": "preposition",
+      "meaningVi": "bên cạnh",
+      "pronunciations": [
+        "/bɪˈsaɪd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/beside",
+        "title": "beside preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "352c282565d34396eb88fa95282ceda2fe56700ba3e1af70287a424453bda357",
+        "status": 200,
+        "articleHeadword": "beside",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "beside__12",
+        "phonemes": [
+          {
+            "elementId": "beside__8",
+            "literal": "bɪˈsaɪd",
+            "ipa": "/bɪˈsaɪd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-5e8818d1dd1914-01",
+      "headword": "beyond",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ở phía bên kia; xa hơn",
+      "pronunciations": [
+        "/bɪˈyɑnd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/beyond_1",
+        "title": "beyond preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "14317ce6b399f8f08572b93265910543aa17bcdd7a650906323b19b879f6e16e",
+        "status": 200,
+        "articleHeadword": "beyond",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "beyond_1__12",
+        "phonemes": [
+          {
+            "elementId": "beyond_1__8",
+            "literal": "bɪˈyɑnd",
+            "ipa": "/bɪˈyɑnd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-618d663af0f1ec-01",
+      "headword": "rose",
+      "partOfSpeech": "noun",
+      "meaningVi": "hoa hồng",
+      "pronunciations": [
+        "/roʊz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/rose_1",
+        "title": "rose noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "18478bffa0c90bb9244f147c8bb264d477cdcba0938d6db7275937a2dd5c8399",
+        "status": 200,
+        "articleHeadword": "rose",
+        "articlePartOfSpeech": "noun",
+        "senseId": "rose_1__16",
+        "phonemes": [
+          {
+            "elementId": "rose_1__8",
+            "literal": "roʊz",
+            "ipa": "/roʊz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6449cf6fe83d25-01",
+      "headword": "poem",
+      "partOfSpeech": "noun",
+      "meaningVi": "bài thơ",
+      "pronunciations": [
+        "/ˈpoʊəm/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/poem",
+        "title": "poem noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "39cff6095ba6f4b881f68ed6decee0804e5a15e3e9d0f6506740dd7be8bda1ba",
+        "status": 200,
+        "articleHeadword": "poem",
+        "articlePartOfSpeech": "noun",
+        "senseId": "poem__13",
+        "phonemes": [
+          {
+            "elementId": "poem__8",
+            "literal": "ˈpoʊəm",
+            "ipa": "/ˈpoʊəm/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-66a424a9a958b1-01",
+      "headword": "every",
+      "partOfSpeech": "determiner",
+      "meaningVi": "mọi; mỗi (trong toàn bộ một nhóm)",
+      "pronunciations": [
+        "/ˈɛvri/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/every",
+        "title": "every determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2361e07fd92996423f33a8123605648d3a4e91f14ff73d05c54eac3a9c4d6330",
+        "status": 200,
+        "articleHeadword": "every",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "every__12",
+        "phonemes": [
+          {
+            "elementId": "every__8",
+            "literal": "ˈɛvri",
+            "ipa": "/ˈɛvri/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-68c2f9ee314749-01",
+      "headword": "precision",
+      "partOfSpeech": "noun",
+      "meaningVi": "độ chính xác, sự tỉ mỉ",
+      "pronunciations": [
+        "/prɪˈsɪʒn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/precision",
+        "title": "precision noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "84cb372e4c8346eaa2b255936171af7dc032fe1362e9e8a57a2320c3f7e32c3c",
+        "status": 200,
+        "articleHeadword": "precision",
+        "articlePartOfSpeech": "noun",
+        "senseId": "precision__14",
+        "phonemes": [
+          {
+            "elementId": "precision__8",
+            "literal": "prɪˈsɪʒn",
+            "ipa": "/prɪˈsɪʒn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-69dabc67d286f8-01",
+      "headword": "amid",
+      "partOfSpeech": "preposition",
+      "meaningVi": "giữa; trong bối cảnh",
+      "pronunciations": [
+        "/əˈmɪd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/amid",
+        "title": "amid preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "8576d8a4f29a2b24b64d88b1491043a1dfc35fc312868368a1ad36855446ed52",
+        "status": 200,
+        "articleHeadword": "amid",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "amid__22",
+        "phonemes": [
+          {
+            "elementId": "amid__8",
+            "literal": "əˈmɪd",
+            "ipa": "/əˈmɪd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6b5a3ded016ab7-01",
+      "headword": "since",
+      "partOfSpeech": "preposition",
+      "meaningVi": "kể từ một mốc thời gian",
+      "pronunciations": [
+        "/sɪns/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/since_1",
+        "title": "since preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "043904ed09c4ca771860a12576abb0b60fdc74782af73b4668ca29bf1d7d543e",
+        "status": 200,
+        "articleHeadword": "since",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "since_1__12",
+        "phonemes": [
+          {
+            "elementId": "since_1__8",
+            "literal": "sɪns",
+            "ipa": "/sɪns/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6db7d803e74f1f-01",
+      "headword": "before",
+      "partOfSpeech": "preposition",
+      "meaningVi": "trước; trước khi",
+      "pronunciations": [
+        "/bɪˈfɔr/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/before_1",
+        "title": "before preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "e09b5135270c5c68e7bd3d3fa33d9bbba009411cc0d56047bfe756402e5a85b9",
+        "status": 200,
+        "articleHeadword": "before",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "before_1__12",
+        "phonemes": [
+          {
+            "elementId": "before_1__8",
+            "literal": "bɪˈfɔr",
+            "ipa": "/bɪˈfɔr/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6dbefb4fe02322-01",
+      "headword": "despite",
+      "partOfSpeech": "preposition",
+      "meaningVi": "mặc dù; bất chấp",
+      "pronunciations": [
+        "/dɪˈspaɪt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/despite",
+        "title": "despite preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "ff72ebbf815c854a795da5b3244659eb2627f33aff43913dbb30ecd602dba929",
+        "status": 200,
+        "articleHeadword": "despite",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "despite__12",
+        "phonemes": [
+          {
+            "elementId": "despite__8",
+            "literal": "dɪˈspaɪt",
+            "ipa": "/dɪˈspaɪt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6ec327522ee89b-01",
+      "headword": "sack",
+      "partOfSpeech": "verb",
+      "meaningVi": "sa thải, cách nói thân mật",
+      "pronunciations": [
+        "/sæk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sack_2",
+        "title": "sack verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "9478ef9c5414e9ae149583a4df3825868a3b5444408d209601c8bd3fa33c6a74",
+        "status": 200,
+        "articleHeadword": "sack",
+        "articlePartOfSpeech": "verb",
+        "senseId": "sack_2__32",
+        "phonemes": [
+          {
+            "elementId": "sack_2__8",
+            "literal": "sæk",
+            "ipa": "/sæk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-6ed8919ce20490-01",
+      "headword": "audio",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc âm thanh hoặc việc ghi âm",
+      "pronunciations": [
+        "/ˈɔdiˌoʊ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/audio_1",
+        "title": "audio adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7f0cba4d283591e085a7d4422a5aa870ee6c8dce32da3e915e3a2e825325ae37",
+        "status": 200,
+        "articleHeadword": "audio",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "audio_1__14",
+        "phonemes": [
+          {
+            "elementId": "audio_1__8",
+            "literal": "ˈɔdiˌoʊ",
+            "ipa": "/ˈɔdiˌoʊ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-72f7c894ad6c4c-01",
+      "headword": "plastic",
+      "partOfSpeech": "adjective",
+      "meaningVi": "làm bằng nhựa",
+      "pronunciations": [
+        "/ˈplæstɪk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/plastic_2",
+        "title": "plastic adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "e93bbffad73536898ac4cd083f1dcda9fd640c6b1fb80600dafaf03679497942",
+        "status": 200,
+        "articleHeadword": "plastic",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "plastic_2__12",
+        "phonemes": [
+          {
+            "elementId": "plastic_2__8",
+            "literal": "ˈplæstɪk",
+            "ipa": "/ˈplæstɪk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-745c9326c6e9f0-01",
+      "headword": "besides",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ngoài; ngoài ra còn",
+      "pronunciations": [
+        "/bɪˈsaɪdz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/besides_1",
+        "title": "besides preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "99d9da0235dafa128864da2e62d38e06dcefeb3d97abd9375f41aa9ee2495ccd",
+        "status": 200,
+        "articleHeadword": "besides",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "besides_1__12",
+        "phonemes": [
+          {
+            "elementId": "besides_1__8",
+            "literal": "bɪˈsaɪdz",
+            "ipa": "/bɪˈsaɪdz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-76658a7ce8e611-01",
+      "headword": "diplomatic",
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc ngoại giao",
+      "pronunciations": [
+        "/ˌdɪpləˈmæt̮ɪk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/diplomatic",
+        "title": "diplomatic adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "267b855eb6dcec418c8ecd212b2cfe4d71b2dc8537d5db902eba6fe1d78d19aa",
+        "status": 200,
+        "articleHeadword": "diplomatic",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "diplomatic__12",
+        "phonemes": [
+          {
+            "elementId": "diplomatic__8",
+            "literal": "ˌdɪpləˈmæt̮ɪk",
+            "ipa": "/ˌdɪpləˈmæt̮ɪk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-76678e40cf8bdb-01",
+      "headword": "during",
+      "partOfSpeech": "preposition",
+      "meaningVi": "trong suốt; trong thời gian",
+      "pronunciations": [
+        "/ˈdʊrɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/during",
+        "title": "during preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "9fdf6fcd16b766f99e15f24eb6d4abc99b353594f3c6a3c704d2186500a7971f",
+        "status": 200,
+        "articleHeadword": "during",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "during__12",
+        "phonemes": [
+          {
+            "elementId": "during__8",
+            "literal": "ˈdʊrɪŋ",
+            "ipa": "/ˈdʊrɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-766c1d13a3e06c-01",
+      "headword": "among",
+      "partOfSpeech": "preposition",
+      "meaningVi": "giữa; trong một nhóm",
+      "pronunciations": [
+        "/əˈmʌŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/among",
+        "title": "among preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "cfa13d8ed77808734bddbd3f1edcd43acc9d25856a1635523647e1a9b18587d0",
+        "status": 200,
+        "articleHeadword": "among",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "among__18",
+        "phonemes": [
+          {
+            "elementId": "among__8",
+            "literal": "əˈmʌŋ",
+            "ipa": "/əˈmʌŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-768c49c9383c77-01",
+      "headword": "along",
+      "partOfSpeech": "preposition",
+      "meaningVi": "dọc theo",
+      "pronunciations": [
+        "/əˈlɔŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/along_1",
+        "title": "along preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "d84629f6f239b1d141653b4749f0d2474a88171c0ce696130d7cb34cd06d88b9",
+        "status": 200,
+        "articleHeadword": "along",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "along_1__24",
+        "phonemes": [
+          {
+            "elementId": "along_1__8",
+            "literal": "əˈlɔŋ",
+            "ipa": "/əˈlɔŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-77bc06c55d29ee-01",
+      "headword": "which",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "cái nào hoặc người nào trong nhóm xác định",
+      "pronunciations": [
+        "/wɪtʃ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/which",
+        "title": "which pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0665bd7606d02c262997e69cd3a1ab6afdcabed2d13f57ac18bd1fc8c545f097",
+        "status": 200,
+        "articleHeadword": "which",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "which__13",
+        "phonemes": [
+          {
+            "elementId": "which__9",
+            "literal": "wɪtʃ",
+            "ipa": "/wɪtʃ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-7aa4f5c396342c-01",
+      "headword": "blonde",
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tóc vàng hoặc vàng nhạt",
+      "pronunciations": [
+        "/blɑnd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/blonde_1",
+        "title": "blonde adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6af6013f380943aa348ff885208f8c991be59e28ee0e79021d9256ffb5d41556",
+        "status": 200,
+        "articleHeadword": "blonde",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "blonde_1__20",
+        "phonemes": [
+          {
+            "elementId": "blonde_1__8",
+            "literal": "blɑnd",
+            "ipa": "/blɑnd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-7dd530c4d36da4-01",
+      "headword": "else",
+      "partOfSpeech": "adverb",
+      "meaningVi": "khác; nữa",
+      "pronunciations": [
+        "/ɛls/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/else",
+        "title": "else adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ab91e38eb5e777d5b02de4b30b9375532d22b430e09074b88cf5235e1c4b1bfd",
+        "status": 200,
+        "articleHeadword": "else",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "else__17",
+        "phonemes": [
+          {
+            "elementId": "else__8",
+            "literal": "ɛls",
+            "ipa": "/ɛls/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-81c320ebd209dd-01",
+      "headword": "poetry",
+      "partOfSpeech": "noun",
+      "meaningVi": "thơ; thi ca",
+      "pronunciations": [
+        "/ˈpoʊətri/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/poetry",
+        "title": "poetry noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b9b7ff38b36bbf12143e4ba09a10dfc1bd48d1a30ad39a25ab84ed86287ae921",
+        "status": 200,
+        "articleHeadword": "poetry",
+        "articlePartOfSpeech": "noun",
+        "senseId": "poetry__12",
+        "phonemes": [
+          {
+            "elementId": "poetry__8",
+            "literal": "ˈpoʊətri",
+            "ipa": "/ˈpoʊətri/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-82b5f777009797-01",
+      "headword": "plenty",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "rất nhiều; nhiều hơn mức cần thiết",
+      "pronunciations": [
+        "/ˈplɛnti/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/plenty_1",
+        "title": "plenty pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "177d4c479ea57116e12375166b0a7890b19cfb8984f6844590c355f5d7188dd8",
+        "status": 200,
+        "articleHeadword": "plenty",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "plenty_1__12",
+        "phonemes": [
+          {
+            "elementId": "plenty_1__8",
+            "literal": "ˈplɛnti",
+            "ipa": "/ˈplɛnti/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-856e8bd358ece3-01",
+      "headword": "safety",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự an toàn",
+      "pronunciations": [
+        "/ˈseɪfti/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/safety_1",
+        "title": "safety noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "942d658137a758620a66bf208c03305f66e3d6170f86d69340e9a13c8eaf62c6",
+        "status": 200,
+        "articleHeadword": "safety",
+        "articlePartOfSpeech": "noun",
+        "senseId": "safety__15",
+        "phonemes": [
+          {
+            "elementId": "safety__8",
+            "literal": "ˈseɪfti",
+            "ipa": "/ˈseɪfti/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-88c7f08d0be540-01",
+      "headword": "above",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ở phía trên",
+      "pronunciations": [
+        "/əˈbʌv/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/above_1",
+        "title": "above preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "32e5df40eb835220bb0f086652833fbe6f600bc43e10a991441e036a3f2051e4",
+        "status": 200,
+        "articleHeadword": "above",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "above_1__12",
+        "phonemes": [
+          {
+            "elementId": "above_1__8",
+            "literal": "əˈbʌv",
+            "ipa": "/əˈbʌv/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-8e5efdde68f006-01",
+      "headword": "whom",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "ai ở vị trí tân ngữ, thường trang trọng",
+      "pronunciations": [
+        "/hum/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whom",
+        "title": "whom pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ea6c4b35ad789f73f962ec773bf782f2053c37c91004975be02993de032e5d57",
+        "status": 200,
+        "articleHeadword": "whom",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "whom__14",
+        "phonemes": [
+          {
+            "elementId": "whom__8",
+            "literal": "hum",
+            "ipa": "/hum/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-8e7fc0236af43d-01",
+      "headword": "that",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "đó, cái hoặc người được chỉ ở xa hơn",
+      "pronunciations": [
+        "/ðæt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/that_2",
+        "title": "that pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8b8fb2c6f96326aae4d8984feec5f2e9d8412b195381b88db7dccd411c3160a8",
+        "status": 200,
+        "articleHeadword": "that",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "that_2__21",
+        "phonemes": [
+          {
+            "elementId": "that_2__8",
+            "literal": "ðæt",
+            "ipa": "/ðæt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-8f27f432fcbaa4-01",
+      "headword": "soccer",
+      "partOfSpeech": "noun",
+      "meaningVi": "bóng đá dùng bóng tròn, mỗi đội 11 người",
+      "pronunciations": [
+        "/ˈsɑkər/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/soccer",
+        "title": "soccer noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a74c8f540129d310da9d0449fe9f2548b1ac8789181cf3eb80d2cf192b8ce258",
+        "status": 200,
+        "articleHeadword": "soccer",
+        "articlePartOfSpeech": "noun",
+        "senseId": "soccer__14",
+        "phonemes": [
+          {
+            "elementId": "soccer__8",
+            "literal": "ˈsɑkər",
+            "ipa": "/ˈsɑkər/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-94a23dc9d73e8e-01",
+      "headword": "whereby",
+      "partOfSpeech": "adverb",
+      "meaningVi": "qua đó hoặc bằng cách đó",
+      "pronunciations": [
+        "/wɛrˈbaɪ/",
+        "/ˈwɛrbaɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whereby",
+        "title": "whereby adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ffa10b62ed6ddda16fdf9564b073517f7e856b3c7dd2df3bf33276307ee3d06e",
+        "status": 200,
+        "articleHeadword": "whereby",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "whereby__16",
+        "phonemes": [
+          {
+            "elementId": "whereby__8",
+            "literal": "wɛrˈbaɪ",
+            "ipa": "/wɛrˈbaɪ/"
+          },
+          {
+            "elementId": "whereby__10",
+            "literal": "ˈwɛrbaɪ",
+            "ipa": "/ˈwɛrbaɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-9557070a43b1b8-01",
+      "headword": "sexuality",
+      "partOfSpeech": "noun",
+      "meaningVi": "tình dục, cảm xúc và hoạt động liên quan đến ham muốn tình dục",
+      "pronunciations": [
+        "/ˌsɛkʃuˈælət̮i/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sexuality",
+        "title": "sexuality noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fadb3b6c4469a000d6d94d885e4b0dce5f06fd82c73cad4c8f96d6ec332c55da",
+        "status": 200,
+        "articleHeadword": "sexuality",
+        "articlePartOfSpeech": "noun",
+        "senseId": "sexuality__15",
+        "phonemes": [
+          {
+            "elementId": "sexuality__8",
+            "literal": "ˌsɛkʃuˈælət̮i",
+            "ipa": "/ˌsɛkʃuˈælət̮i/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-97519f7c288b36-01",
+      "headword": "anyway",
+      "partOfSpeech": "adverb",
+      "meaningVi": "dù vậy; bất chấp điều vừa được nhắc đến",
+      "pronunciations": [
+        "/ˈɛniˌweɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anyway",
+        "title": "anyway adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "785b7601884c38184f49758cd41bf8f9e2aeae435ea00f6f776caa8e91aaf93a",
+        "status": 200,
+        "articleHeadword": "anyway",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "anyway__34",
+        "phonemes": [
+          {
+            "elementId": "anyway__8",
+            "literal": "ˈɛniˌweɪ",
+            "ipa": "/ˈɛniˌweɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-9c6725dc269a48-01",
+      "headword": "through",
+      "partOfSpeech": "preposition",
+      "meaningVi": "qua hoặc xuyên từ bên này sang bên kia",
+      "pronunciations": [
+        "/θru/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/through_1",
+        "title": "through preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "146b4c9a4c1a349df40fadb275968d67709387102431d6ec3a6007965456f253",
+        "status": 200,
+        "articleHeadword": "through",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "through_1__12",
+        "phonemes": [
+          {
+            "elementId": "through_1__8",
+            "literal": "θru",
+            "ipa": "/θru/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-9d96e17fd46eb9-01",
+      "headword": "clause",
+      "partOfSpeech": "noun",
+      "meaningVi": "mệnh đề; đơn vị ngữ pháp có chủ ngữ và động từ",
+      "pronunciations": [
+        "/klɔz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/clause",
+        "title": "clause noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ae42db4bbade63dfcb5cc0ad2a34aec584586fd17b7d405e06f0d9ecce38e535",
+        "status": 200,
+        "articleHeadword": "clause",
+        "articlePartOfSpeech": "noun",
+        "senseId": "clause__13",
+        "phonemes": [
+          {
+            "elementId": "clause__8",
+            "literal": "klɔz",
+            "ipa": "/klɔz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a0a44ed8cfc32b-01",
+      "headword": "everything",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "mọi thứ",
+      "pronunciations": [
+        "/ˈɛvriˌθɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/everything",
+        "title": "everything pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "8c70b2a613393cdd6f1595b908c679bd53353b110ee6636417044cc8e9e0610f",
+        "status": 200,
+        "articleHeadword": "everything",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "everything__13",
+        "phonemes": [
+          {
+            "elementId": "everything__8",
+            "literal": "ˈɛvriˌθɪŋ",
+            "ipa": "/ˈɛvriˌθɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a172cedcae4747-01",
+      "headword": "app",
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng dụng trên điện thoại hoặc máy tính",
+      "pronunciations": [
+        "/æp/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/app",
+        "title": "app noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5508850c63a47196a044ec80fe93d97c504ce57adc596701408ee1303df4a529",
+        "status": 200,
+        "articleHeadword": "app",
+        "articlePartOfSpeech": "noun",
+        "senseId": "app__13",
+        "phonemes": [
+          {
+            "elementId": "app__8",
+            "literal": "æp",
+            "ipa": "/æp/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a511aeeeb8a119-01",
+      "headword": "because",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "bởi vì",
+      "pronunciations": [
+        "/bɪˈkʌz/",
+        "/bɪˈkɔz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/because",
+        "title": "because conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "f92696dffa346e29b1d5f8f65054b60245f3b6bb8b9a038cb7fbec1e2354893b",
+        "status": 200,
+        "articleHeadword": "because",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "because__14",
+        "phonemes": [
+          {
+            "elementId": "because__8",
+            "literal": "bɪˈkʌz",
+            "ipa": "/bɪˈkʌz/"
+          },
+          {
+            "elementId": "because__10",
+            "literal": "bɪˈkɔz",
+            "ipa": "/bɪˈkɔz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a5bfb753e5e8ac-01",
+      "headword": "versus",
+      "partOfSpeech": "preposition",
+      "meaningVi": "đấu với hoặc đối đầu với",
+      "pronunciations": [
+        "/ˈvərsəs/",
+        "/ˈvərsəz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/versus",
+        "title": "versus preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c2cabea528713fc05db76f614652f47fd32b6323d8474ab1e2d98a8bb7d30257",
+        "status": 200,
+        "articleHeadword": "versus",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "versus__19",
+        "phonemes": [
+          {
+            "elementId": "versus__8",
+            "literal": "ˈvərsəs",
+            "ipa": "/ˈvərsəs/"
+          },
+          {
+            "elementId": "versus__10",
+            "literal": "ˈvərsəz",
+            "ipa": "/ˈvərsəz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a5c935d142e9fa-01",
+      "headword": "such",
+      "partOfSpeech": "determiner",
+      "meaningVi": "như thế; thuộc loại vừa được nhắc đến",
+      "pronunciations": [
+        "/sʌtʃ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/such",
+        "title": "such determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3f0bdffd26661f93cc12df3e41c53116637ea0dfdc0b78c61144a4ac5d6d7a3a",
+        "status": 200,
+        "articleHeadword": "such",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "such__13",
+        "phonemes": [
+          {
+            "elementId": "such__9",
+            "literal": "sʌtʃ",
+            "ipa": "/sʌtʃ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a718e3e9aefa30-01",
+      "headword": "against",
+      "partOfSpeech": "preposition",
+      "meaningVi": "chống lại; phản đối",
+      "pronunciations": [
+        "/əˈɡɛnst/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/against",
+        "title": "against preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "ed6e148a306e71f5395e35ee733b9985c99ec72e56b1dc4d8e8df13ed3678573",
+        "status": 200,
+        "articleHeadword": "against",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "against__12",
+        "phonemes": [
+          {
+            "elementId": "against__8",
+            "literal": "əˈɡɛnst",
+            "ipa": "/əˈɡɛnst/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a7e2d26e8d1581-01",
+      "headword": "by",
+      "partOfSpeech": "preposition",
+      "meaningVi": "bằng; chỉ phương tiện hoặc cách di chuyển",
+      "pronunciations": [
+        "/baɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/by_1",
+        "title": "by preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2ba65e00de983f157e3e1f444153efc7a3a4abec5cf7b2d88f0ac4c58c9a37a8",
+        "status": 200,
+        "articleHeadword": "by",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "by_1__42",
+        "phonemes": [
+          {
+            "elementId": "by_1__8",
+            "literal": "baɪ",
+            "ipa": "/baɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-a9bbc0222075be-01",
+      "headword": "though",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "mặc dù, dù cho",
+      "pronunciations": [
+        "/ðoʊ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/though_1",
+        "title": "though conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "76e095edfbe205286aba1f85775396da5add09e85e9ada98ff49eb76b22876b9",
+        "status": 200,
+        "articleHeadword": "though",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "though_1__12",
+        "phonemes": [
+          {
+            "elementId": "though_1__8",
+            "literal": "ðoʊ",
+            "ipa": "/ðoʊ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-add339ab9bc935-01",
+      "headword": "albeit",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "mặc dù; dù là",
+      "pronunciations": [
+        "/ɔlˈbiət/",
+        "/ælˈbiət/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/albeit",
+        "title": "albeit conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fb1d30ff824a0d13cdfe5c989fc80e4c0d9bd817155685b600858b8c420f4e32",
+        "status": 200,
+        "articleHeadword": "albeit",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "albeit__16",
+        "phonemes": [
+          {
+            "elementId": "albeit__8",
+            "literal": "ɔlˈbiət",
+            "ipa": "/ɔlˈbiət/"
+          },
+          {
+            "elementId": "albeit__10",
+            "literal": "ælˈbiət",
+            "ipa": "/ælˈbiət/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b11279547bc495-01",
+      "headword": "except",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ngoại trừ",
+      "pronunciations": [
+        "/ɪkˈsɛpt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/except_1",
+        "title": "except preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "169b6cc22afb9ef023ee30bc8c0eae4fdbf12508d0c920abd9fd98d5a7606526",
+        "status": 200,
+        "articleHeadword": "except",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "except_1__15",
+        "phonemes": [
+          {
+            "elementId": "except_1__8",
+            "literal": "ɪkˈsɛpt",
+            "ipa": "/ɪkˈsɛpt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b1b886ce5f5750-01",
+      "headword": "behind",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ở phía sau",
+      "pronunciations": [
+        "/bɪˈhaɪnd/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/behind_1",
+        "title": "behind preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "6ef90eddf0962f94f4501e4e9f59d8e3ca4d362df4a48e2d8e2c6bd8f98fd0bd",
+        "status": 200,
+        "articleHeadword": "behind",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "behind_1__12",
+        "phonemes": [
+          {
+            "elementId": "behind_1__8",
+            "literal": "bɪˈhaɪnd",
+            "ipa": "/bɪˈhaɪnd/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b1c02b717c94bd-01",
+      "headword": "cop",
+      "partOfSpeech": "noun",
+      "meaningVi": "cảnh sát, cách gọi thân mật",
+      "pronunciations": [
+        "/kɑp/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/cop_1",
+        "title": "cop noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "39f8ff324364160d87461af48789684f3bd2adf448abf87f85b2facb4fa7f442",
+        "status": 200,
+        "articleHeadword": "cop",
+        "articlePartOfSpeech": "noun",
+        "senseId": "cop_1__15",
+        "phonemes": [
+          {
+            "elementId": "cop_1__8",
+            "literal": "kɑp",
+            "ipa": "/kɑp/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b3e123b35578e3-01",
+      "headword": "AIDS",
+      "partOfSpeech": "noun",
+      "meaningVi": "hội chứng suy giảm miễn dịch mắc phải",
+      "pronunciations": [
+        "/eɪdz/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/aids",
+        "title": "AIDS noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c8986ff156eb86f498342ff2e22c5683fb38b94d446488a7146c6cf6b208c692",
+        "status": 200,
+        "articleHeadword": "AIDS",
+        "articlePartOfSpeech": "noun",
+        "senseId": "aids__15",
+        "phonemes": [
+          {
+            "elementId": "aids__8",
+            "literal": "eɪdz",
+            "ipa": "/eɪdz/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b427c3dec90459-01",
+      "headword": "per",
+      "partOfSpeech": "preposition",
+      "meaningVi": "mỗi; cho mỗi đơn vị",
+      "pronunciations": [
+        "/pər/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/per",
+        "title": "per preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6cbcc795b57ade922fd61fd7560a90d6b74f53969e3a7d828be6d6bd8c5fc456",
+        "status": 200,
+        "articleHeadword": "per",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "per__12",
+        "phonemes": [
+          {
+            "elementId": "per__8",
+            "literal": "pər",
+            "ipa": "/pər/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b48111c10c65fc-01",
+      "headword": "where",
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở đâu hoặc đến đâu",
+      "pronunciations": [
+        "/wɛr/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/where_1",
+        "title": "where adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8b3335bb6d778e64eecb0e46d90268a2dad9b0a31fb288f1d85a7d7cef09c03f",
+        "status": 200,
+        "articleHeadword": "where",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "where_1__12",
+        "phonemes": [
+          {
+            "elementId": "where_1__8",
+            "literal": "wɛr",
+            "ipa": "/wɛr/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b7b30d6e4f8c86-01",
+      "headword": "lot",
+      "partOfSpeech": "adverb",
+      "meaningVi": "nhiều; rất nhiều",
+      "pronunciations": [
+        "/lɑt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/lot_3",
+        "title": "lot adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "4453066384188949892834beb04a10aa034c9ae86bb7d3c08994afd75b007b5e",
+        "status": 200,
+        "articleHeadword": "lot",
+        "articlePartOfSpeech": "adverb",
+        "senseId": "lot_3__34",
+        "phonemes": [
+          {
+            "elementId": "lot_3__8",
+            "literal": "lɑt",
+            "ipa": "/lɑt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-b8d31e852725af-01",
+      "headword": "on",
+      "partOfSpeech": "preposition",
+      "meaningVi": "trên; chỉ vị trí tiếp xúc hoặc được đỡ bởi một bề mặt",
+      "pronunciations": [
+        "/ɑn/",
+        "/ɔn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/on_1",
+        "title": "on preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ba16010c009c4f81f05c3f0d6c13066ca9bc23aeb38421368fc916b8bb8b13cf",
+        "status": 200,
+        "articleHeadword": "on",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "on_1__14",
+        "phonemes": [
+          {
+            "elementId": "on_1__8",
+            "literal": "ɑn",
+            "ipa": "/ɑn/"
+          },
+          {
+            "elementId": "on_1__10",
+            "literal": "ɔn",
+            "ipa": "/ɔn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-bb5d54010a1c2c-01",
+      "headword": "whoever",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "bất cứ ai hoặc người nào mà",
+      "pronunciations": [
+        "/huˈɛvər/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whoever",
+        "title": "whoever pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "9c0eedc9e2354feddb492ed773f15057f4691c9da32730cd1a74ba2cde59e208",
+        "status": 200,
+        "articleHeadword": "whoever",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "whoever__12",
+        "phonemes": [
+          {
+            "elementId": "whoever__8",
+            "literal": "huˈɛvər",
+            "ipa": "/huˈɛvər/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-bec1687971e36b-01",
+      "headword": "each",
+      "partOfSpeech": "determiner",
+      "meaningVi": "mỗi (xét riêng từng người hoặc vật)",
+      "pronunciations": [
+        "/itʃ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/each",
+        "title": "each determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "885892ef85b69d0a1a87fec756590fcb369095590fb8c157779e4662171ccebd",
+        "status": 200,
+        "articleHeadword": "each",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "each__13",
+        "phonemes": [
+          {
+            "elementId": "each__9",
+            "literal": "itʃ",
+            "ipa": "/itʃ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-cab2644828bcc1-01",
+      "headword": "like",
+      "partOfSpeech": "preposition",
+      "meaningVi": "giống; tương tự",
+      "pronunciations": [
+        "/laɪk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/like_1",
+        "title": "like preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "933d8b6a97d808d653b3263892a56e48d795d1d08dd36005380aff3f3bee3408",
+        "status": 200,
+        "articleHeadword": "like",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "like_1__12",
+        "phonemes": [
+          {
+            "elementId": "like_1__8",
+            "literal": "laɪk",
+            "ipa": "/laɪk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-cb5815fe5c3c9d-01",
+      "headword": "planet",
+      "partOfSpeech": "noun",
+      "meaningVi": "hành tinh",
+      "pronunciations": [
+        "/ˈplænət/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/planet",
+        "title": "planet noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b0f66db1eedbaed33af7b0f43a92bccd0a7e89c9a0452500a3d22dadd2cf7851",
+        "status": 200,
+        "articleHeadword": "planet",
+        "articlePartOfSpeech": "noun",
+        "senseId": "planet__13",
+        "phonemes": [
+          {
+            "elementId": "planet__8",
+            "literal": "ˈplænət",
+            "ipa": "/ˈplænət/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-d00d825bba6ba9-01",
+      "headword": "yourself",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "chính bạn, tân ngữ chỉ lại chủ ngữ you",
+      "pronunciations": [
+        "/yərˈsɛlf/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yourself",
+        "title": "yourself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5f7b6d5c9cdfaa61108dc751ef2eb26fbc99516a8190628405a7008cbb3f2442",
+        "status": 200,
+        "articleHeadword": "yourself",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "yourself__19",
+        "phonemes": [
+          {
+            "elementId": "yourself__8",
+            "literal": "yərˈsɛlf",
+            "ipa": "/yərˈsɛlf/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-d17bd922ea9dd1-01",
+      "headword": "sacrifice",
+      "partOfSpeech": "noun",
+      "meaningVi": "sự hy sinh điều có giá trị để đạt điều quan trọng hơn",
+      "pronunciations": [
+        "/ˈsækrəˌfaɪs/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sacrifice_1",
+        "title": "sacrifice noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fa759471bf4624ea8cbe7141abd477dc304175997825883e922e2e41f847fa6c",
+        "status": 200,
+        "articleHeadword": "sacrifice",
+        "articlePartOfSpeech": "noun",
+        "senseId": "sacrifice_1__13",
+        "phonemes": [
+          {
+            "elementId": "sacrifice_1__8",
+            "literal": "ˈsækrəˌfaɪs",
+            "ipa": "/ˈsækrəˌfaɪs/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-d41d9e05fcfb00-01",
+      "headword": "throughout",
+      "partOfSpeech": "preposition",
+      "meaningVi": "trong suốt toàn bộ khoảng thời gian",
+      "pronunciations": [
+        "/θruˈaʊt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/throughout",
+        "title": "throughout preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "66541069d77c40de6847e3c30908b337a69158dfc64bab19e360b6f36fd744db",
+        "status": 200,
+        "articleHeadword": "throughout",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "throughout__23",
+        "phonemes": [
+          {
+            "elementId": "throughout__8",
+            "literal": "θruˈaʊt",
+            "ipa": "/θruˈaʊt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-d6a7cd2a7371b1-01",
+      "headword": "any",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "bất kỳ cái nào; một chút nào",
+      "pronunciations": [
+        "/ˈɛni/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/any_2",
+        "title": "any pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "769ad5f0f47f6dfd093695a82a68ef5f25110d4501b4d6c59efa8bb455c7d4f1",
+        "status": 200,
+        "articleHeadword": "any",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "any_2__12",
+        "phonemes": [
+          {
+            "elementId": "any_2__8",
+            "literal": "ˈɛni",
+            "ipa": "/ˈɛni/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-d767748a603799-01",
+      "headword": "under",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ở dưới hoặc bên dưới",
+      "pronunciations": [
+        "/ˈʌndər/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/under_1",
+        "title": "under preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8a7b1b523c15d6721416cd2e3bf7337a761ab7443d1c26f43a4f1c28d8303324",
+        "status": 200,
+        "articleHeadword": "under",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "under_1__12",
+        "phonemes": [
+          {
+            "elementId": "under_1__8",
+            "literal": "ˈʌndər",
+            "ipa": "/ˈʌndər/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-daf76895e66d92-01",
+      "headword": "unlike",
+      "partOfSpeech": "preposition",
+      "meaningVi": "khác với, không giống",
+      "pronunciations": [
+        "/ʌnˈlaɪk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/unlike_1",
+        "title": "unlike preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3fd2e8794cb1f68cefe2278927f1c6260b15efdaa0d6db804c6b87f58ae31d83",
+        "status": 200,
+        "articleHeadword": "unlike",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "unlike_1__12",
+        "phonemes": [
+          {
+            "elementId": "unlike_1__8",
+            "literal": "ʌnˈlaɪk",
+            "ipa": "/ʌnˈlaɪk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-dc7c811b956173-01",
+      "headword": "we",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "chúng tôi hoặc chúng ta làm chủ ngữ",
+      "pronunciations": [
+        "/wi/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/we",
+        "title": "we pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a36bb512a92725fadc75e6ea8b21c9fdca6bbd511c0859453d73b04db8ebd5ec",
+        "status": 200,
+        "articleHeadword": "we",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "we__13",
+        "phonemes": [
+          {
+            "elementId": "we__8",
+            "literal": "wi",
+            "ipa": "/wi/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-e06e309b66b354-01",
+      "headword": "myself",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "chính tôi; bản thân tôi",
+      "pronunciations": [
+        "/maɪˈsɛlf/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/myself",
+        "title": "myself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "0efa9d6d37b69790e6007eb7967a1ab4b312b2a083efda7dcd267a7dc02fad9b",
+        "status": 200,
+        "articleHeadword": "myself",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "myself__34",
+        "phonemes": [
+          {
+            "elementId": "myself__8",
+            "literal": "maɪˈsɛlf",
+            "ipa": "/maɪˈsɛlf/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-e2efdd7db924f3-01",
+      "headword": "virtual",
+      "partOfSpeech": "adjective",
+      "meaningVi": "ảo, được tạo ra bằng phần mềm máy tính",
+      "pronunciations": [
+        "/ˈvərtʃuəl/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/virtual",
+        "title": "virtual adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6cb2de32c18e731cb15ce4e43f9ab60fbd1cb5f788140aa4e82b4b4cd29f1aa6",
+        "status": 200,
+        "articleHeadword": "virtual",
+        "articlePartOfSpeech": "adjective",
+        "senseId": "virtual__26",
+        "phonemes": [
+          {
+            "elementId": "virtual__8",
+            "literal": "ˈvərtʃuəl",
+            "ipa": "/ˈvərtʃuəl/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-e5c7ffac26fed6-01",
+      "headword": "click",
+      "partOfSpeech": "verb",
+      "meaningVi": "nhấp chuột; bấm chọn trên màn hình",
+      "pronunciations": [
+        "/klɪk/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/click_1",
+        "title": "click verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "62ba85b5a38e7cd67843d58542955136c0850feb9b6eb51d6910003a95580d17",
+        "status": 200,
+        "articleHeadword": "click",
+        "articlePartOfSpeech": "verb",
+        "senseId": "click_1__64",
+        "phonemes": [
+          {
+            "elementId": "click_1__8",
+            "literal": "klɪk",
+            "ipa": "/klɪk/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-ea103d6cb5c3fb-01",
+      "headword": "its",
+      "partOfSpeech": "determiner",
+      "meaningVi": "của nó (từ hạn định sở hữu)",
+      "pronunciations": [
+        "/ɪts/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/its",
+        "title": "its determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f772d6a4859538328fd13d0cc9b5cf3fa8be8dbc324ce1b1321ad2a47db422a0",
+        "status": 200,
+        "articleHeadword": "its",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "its__12",
+        "phonemes": [
+          {
+            "elementId": "its__8",
+            "literal": "ɪts",
+            "ipa": "/ɪts/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-ee0874170b7f6f-01",
+      "headword": "anything",
+      "partOfSpeech": "pronoun",
+      "meaningVi": "bất kỳ điều gì; thứ gì",
+      "pronunciations": [
+        "/ˈɛniˌθɪŋ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anything",
+        "title": "anything pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "02fa929cd64ff448d77db0d48041e92fbc7effadae4ce65aee1b3ffebf7e61cb",
+        "status": 200,
+        "articleHeadword": "anything",
+        "articlePartOfSpeech": "pronoun",
+        "senseId": "anything__12",
+        "phonemes": [
+          {
+            "elementId": "anything__8",
+            "literal": "ˈɛniˌθɪŋ",
+            "ipa": "/ˈɛniˌθɪŋ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-ee4d988c65de86-01",
+      "headword": "may",
+      "partOfSpeech": "modal verb",
+      "meaningVi": "có thể; có khả năng",
+      "pronunciations": [
+        "/meɪ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/may_1",
+        "title": "may modal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "db5907e4b85928e5a87909c6d7441720de776450bd29094e15464754b6206928",
+        "status": 200,
+        "articleHeadword": "may",
+        "articlePartOfSpeech": "modal verb",
+        "senseId": "may_1__12",
+        "phonemes": [
+          {
+            "elementId": "may_1__8",
+            "literal": "meɪ",
+            "ipa": "/meɪ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-f23be8eed45492-01",
+      "headword": "might",
+      "partOfSpeech": "modal verb",
+      "meaningVi": "có thể; có khả năng",
+      "pronunciations": [
+        "/maɪt/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/might_1",
+        "title": "might modal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "5c85684fb4fdc7e71b890fa9ab03711488edc1b1890dc234fe417690eb381289",
+        "status": 200,
+        "articleHeadword": "might",
+        "articlePartOfSpeech": "modal verb",
+        "senseId": "might_1__23",
+        "phonemes": [
+          {
+            "elementId": "might_1__8",
+            "literal": "maɪt",
+            "ipa": "/maɪt/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-f39592393ef085-01",
+      "headword": "after",
+      "partOfSpeech": "preposition",
+      "meaningVi": "sau; sau khi",
+      "pronunciations": [
+        "/ˈæftər/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/after_1",
+        "title": "after preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "ecbfd26f72fc61974d5162a5a90ef8a17690f537a5899f45bfa93eebec920551",
+        "status": 200,
+        "articleHeadword": "after",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "after_1__12",
+        "phonemes": [
+          {
+            "elementId": "after_1__8",
+            "literal": "ˈæftər",
+            "ipa": "/ˈæftər/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-fb14067bfdd035-01",
+      "headword": "nor",
+      "partOfSpeech": "conjunction",
+      "meaningVi": "cũng không",
+      "pronunciations": [
+        "/nɔr/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/nor",
+        "title": "nor conjunction - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "c2a79110f50ccb357f9a70436e0b74de9462cefcb3e40a91961cf9f7bdd01e48",
+        "status": 200,
+        "articleHeadword": "nor",
+        "articlePartOfSpeech": "conjunction",
+        "senseId": "nor__12",
+        "phonemes": [
+          {
+            "elementId": "nor__8",
+            "literal": "nɔr",
+            "ipa": "/nɔr/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-fbb27fbdc4f4dd-01",
+      "headword": "between",
+      "partOfSpeech": "preposition",
+      "meaningVi": "ở giữa các vị trí hoặc đối tượng riêng biệt",
+      "pronunciations": [
+        "/bɪˈtwin/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/between_1",
+        "title": "between preposition - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "3bfb20d858f9a573e15be63553cc4b24c0a1a5fa211078068bda5f715f72864a",
+        "status": 200,
+        "articleHeadword": "between",
+        "articlePartOfSpeech": "preposition",
+        "senseId": "between_1__12",
+        "phonemes": [
+          {
+            "elementId": "between_1__8",
+            "literal": "bɪˈtwin",
+            "ipa": "/bɪˈtwin/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "ox-ff7772053abf7d-01",
+      "headword": "both",
+      "partOfSpeech": "determiner",
+      "meaningVi": "cả hai",
+      "pronunciations": [
+        "/boʊθ/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/both",
+        "title": "both determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "507b64e73ba1e49af74be3a83477063ac7ea7db7446ec6d57cabbd9ebd45f8b9",
+        "status": 200,
+        "articleHeadword": "both",
+        "articlePartOfSpeech": "determiner",
+        "senseId": "both__13",
+        "phonemes": [
+          {
+            "elementId": "both__9",
+            "literal": "boʊθ",
+            "ipa": "/boʊθ/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "privacy-01",
+      "headword": "privacy",
+      "partOfSpeech": "noun",
+      "meaningVi": "quyền riêng tư",
+      "pronunciations": [
+        "/ˈpraɪvəsi/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/privacy",
+        "title": "privacy noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b5b0afc1b2f406508be33376af0f892b46831730533b63acfa6367d49c89bc91",
+        "status": 200,
+        "articleHeadword": "privacy",
+        "articlePartOfSpeech": "noun",
+        "senseId": "privacy__27",
+        "phonemes": [
+          {
+            "elementId": "privacy__8",
+            "literal": "ˈpraɪvəsi",
+            "ipa": "/ˈpraɪvəsi/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "qualification-01",
+      "headword": "qualification",
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng cấp hoặc chứng chỉ",
+      "pronunciations": [
+        "/ˌkwɑləfəˈkeɪʃn/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/qualification",
+        "title": "qualification noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "d0de58016e3b9706dba36d409c53159b485c0bf4de81596f1b9b781ed65cc159",
+        "status": 200,
+        "articleHeadword": "qualification",
+        "articlePartOfSpeech": "noun",
+        "senseId": "qualification__43",
+        "phonemes": [
+          {
+            "elementId": "qualification__8",
+            "literal": "ˌkwɑləfəˈkeɪʃn",
+            "ipa": "/ˌkwɑləfəˈkeɪʃn/"
+          }
+        ]
+      }
+    },
+    {
+      "wordId": "salary-01",
+      "headword": "salary",
+      "partOfSpeech": "noun",
+      "meaningVi": "lương cố định theo tháng hoặc năm",
+      "pronunciations": [
+        "/ˈsæləri/"
+      ],
+      "source": {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/salary",
+        "title": "salary noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "55a3615b192eabba6acb23919d73282d95aa33f9e2e8370cb228c922c1f6c7e5",
+        "status": 200,
+        "articleHeadword": "salary",
+        "articlePartOfSpeech": "noun",
+        "senseId": "salary__16",
+        "phonemes": [
+          {
+            "elementId": "salary__8",
+            "literal": "ˈsæləri",
+            "ipa": "/ˈsæləri/"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2188 @@
+[
+  {
+    "wordId": "like-verb-enjoy-01",
+    "headword": "like",
+    "partOfSpeech": "verb",
+    "meaningVi": "thích",
+    "patterns": [
+      {
+        "form": "like + V-ing",
+        "explanation": "Nói về việc mình thích làm; động từ sau like có thể ở dạng -ing."
+      },
+      {
+        "form": "like + to V",
+        "explanation": "Nguồn cũng ghi nhận to + động từ nguyên mẫu trong nghĩa yêu thích."
+      }
+    ],
+    "note": "Ở nghĩa thích đang học, like thường diễn tả trạng thái nên thường dùng dạng đơn. Oxford ghi nhận cả like doing và like to do; không cần coi một trong hai là sai.",
+    "example": {
+      "id": "deep-usage-2:like-verb-enjoy-01",
+      "en": "I like reading short stories on the train because the journey feels shorter.",
+      "vi": "Tôi thích đọc truyện ngắn trên tàu vì nhờ vậy chuyến đi có vẻ ngắn hơn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/like_3",
+        "checkedAt": "2026-10-22T11:43:22.360274+00:00",
+        "sha256": "d92b33f2a7b20c297adbba39e2c213d804532ebf27307436bb247b205fcfc3c9",
+        "id": "deep-usage-5fadd1a8b570d3a6",
+        "title": "like verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "like",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "liked",
+      "ing": "liking",
+      "thirdPerson": "likes"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "ac908691de9693924ee4e5bc166c6e5c6dd61cfe2ad1017b48abe8345f4d6eb5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5fadd1a8b570d3a6"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5fadd1a8b570d3a6"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5fadd1a8b570d3a6"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5fadd1a8b570d3a6"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940294+00:00"
+    }
+  },
+  {
+    "wordId": "lie-horizontal-01",
+    "headword": "lie",
+    "partOfSpeech": "verb",
+    "meaningVi": "nằm; ở tư thế nằm ngang",
+    "patterns": [
+      {
+        "form": "lie on your back/side/front",
+        "explanation": "Nằm ngửa, nghiêng hoặc sấp; on nối với tư thế được nói đến."
+      }
+    ],
+    "note": "Lie ở đây là tự nằm hoặc ở tư thế nằm, không nhận tân ngữ chỉ vật được đặt xuống. Quá khứ lay và phân từ lain thuộc nghĩa nằm; lied thuộc động từ nói dối, là một nghĩa khác.",
+    "example": {
+      "id": "deep-usage-2:lie-horizontal-01",
+      "en": "After the long hike, I wanted to lie on my back and watch the clouds.",
+      "vi": "Sau chuyến đi bộ dài, tôi muốn nằm ngửa ngắm mây.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/lie_1",
+        "checkedAt": "2026-10-22T11:42:17.732874+00:00",
+        "sha256": "b7fb76f2c33e5a0db2c89abed769b3cf4b999a7b89f2c387dfb90c54fa909331",
+        "id": "deep-usage-ba8b498ccfd3a263",
+        "title": "lie verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "lie",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "lay",
+      "pastParticiple": "lain",
+      "ing": "lying",
+      "thirdPerson": "lies"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "5162685a05e7246634bbe82b738f515a2e67e39e4f1e23b0abc99b51d3810b9c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-ba8b498ccfd3a263"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-ba8b498ccfd3a263"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-ba8b498ccfd3a263"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-ba8b498ccfd3a263"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940412+00:00"
+    }
+  },
+  {
+    "wordId": "ox-0822963756ce70-01",
+    "headword": "born",
+    "partOfSpeech": "verb",
+    "meaningVi": "được sinh ra (dùng với be)",
+    "patterns": [
+      {
+        "form": "be born in + năm/nơi",
+        "explanation": "Dùng be born để nói thời gian hoặc nơi sinh."
+      },
+      {
+        "form": "be born into + gia đình",
+        "explanation": "Nêu gia đình hoặc hoàn cảnh mà một người được sinh ra trong đó."
+      }
+    ],
+    "note": "Nghĩa được sinh ra dùng với be: was/were born khi kể một lần sinh trong quá khứ. Nguồn ghi rõ cấu trúc này dùng ở dạng bị động và không kèm by để giới thiệu tác nhân.",
+    "example": {
+      "id": "deep-usage-2:ox-0822963756ce70-01",
+      "en": "My grandmother was born in a mountain village before her family moved to the coast.",
+      "vi": "Bà tôi sinh ra ở một ngôi làng miền núi trước khi gia đình bà chuyển xuống vùng ven biển.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/born_1",
+        "checkedAt": "2026-10-21T02:50:59+00:00",
+        "sha256": "5ad3d6d27d133fc4bd70edb92844094e561021dd65004f9ed678b257555a902c",
+        "id": "deep-usage-2aca9409d1cc2bf3",
+        "title": "born verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "born",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "mistake": {
+      "incorrect": "My grandmother born in a mountain village.",
+      "correct": "My grandmother was born in a mountain village.",
+      "explanation": "Khi kể nơi sinh trong quá khứ, cần was/were trước born."
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "cedf7c47bd53b38488487b5b29d1d5d8871d8b7b0c6ef65ee2535f8ff76b2961",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-2aca9409d1cc2bf3"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-2aca9409d1cc2bf3"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-2aca9409d1cc2bf3"
+          ],
+          "scope": "usage"
+        },
+        "mistake": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-2aca9409d1cc2bf3"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940484+00:00"
+    }
+  },
+  {
+    "wordId": "ox-e5c7ffac26fed6-01",
+    "headword": "click",
+    "partOfSpeech": "verb",
+    "meaningVi": "nhấp chuột; bấm chọn trên màn hình",
+    "patterns": [
+      {
+        "form": "click + nút/lựa chọn",
+        "explanation": "Có thể đặt tân ngữ ngay sau click, như click the button."
+      },
+      {
+        "form": "click on + liên kết/biểu tượng",
+        "explanation": "On là một cách nối được ghi nhận khi chọn mục trên màn hình."
+      }
+    ],
+    "note": "Trong nghĩa thao tác máy tính, nguồn ghi nhận cả click something và click on something. Không nên sửa mọi câu có click the button thành click on the button như thể on luôn bắt buộc.",
+    "example": {
+      "id": "deep-usage-2:ox-e5c7ffac26fed6-01",
+      "en": "Click the blue button to save a copy of the completed form.",
+      "vi": "Bấm nút màu xanh để lưu một bản sao của biểu mẫu đã điền.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/click_1",
+        "checkedAt": "2026-10-21T02:44:08+00:00",
+        "sha256": "62ba85b5a38e7cd67843d58542955136c0850feb9b6eb51d6910003a95580d17",
+        "id": "deep-usage-9246af575a5f80ed",
+        "title": "click verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "click",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "clicked",
+      "ing": "clicking",
+      "thirdPerson": "clicks"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "a8104213154538fb2206e3f28bfa0223ff1cb31482fb8f4fdd65333c4776fa00",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-9246af575a5f80ed"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-9246af575a5f80ed"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-9246af575a5f80ed"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-9246af575a5f80ed"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940545+00:00"
+    }
+  },
+  {
+    "wordId": "ox-6ec327522ee89b-01",
+    "headword": "sack",
+    "partOfSpeech": "verb",
+    "meaningVi": "sa thải, cách nói thân mật",
+    "patterns": [
+      {
+        "form": "sack + người",
+        "explanation": "Người bị sa thải là tân ngữ trực tiếp."
+      },
+      {
+        "form": "be sacked for + V-ing",
+        "explanation": "For dẫn lý do sa thải; sau giới từ có thể dùng động từ -ing."
+      }
+    ],
+    "note": "Sack với nghĩa sa thải được nguồn đánh dấu thân mật. Be sacked diễn tả người nhận việc sa thải; for có thể giới thiệu hành vi là lý do.",
+    "example": {
+      "id": "deep-usage-2:ox-6ec327522ee89b-01",
+      "en": "The manager threatened to sack anyone who deliberately damaged the safety equipment.",
+      "vi": "Người quản lý dọa sa thải bất cứ ai cố ý làm hỏng thiết bị an toàn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/sack_2",
+        "checkedAt": "2026-10-21T02:44:10+00:00",
+        "sha256": "9478ef9c5414e9ae149583a4df3825868a3b5444408d209601c8bd3fa33c6a74",
+        "id": "deep-usage-10f1850a50e09b06",
+        "title": "sack verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "sack",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "sacked",
+      "ing": "sacking",
+      "thirdPerson": "sacks"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "9658e05c39c440a61700fe39541a99730f77ca3de9dbfd06bdc35fec9a64e82c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-10f1850a50e09b06"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-10f1850a50e09b06"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-10f1850a50e09b06"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-10f1850a50e09b06"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940598+00:00"
+    }
+  },
+  {
+    "wordId": "slang-chill-relax-01",
+    "headword": "chill",
+    "partOfSpeech": "verb",
+    "meaningVi": "thư giãn; nghỉ cho thoải mái",
+    "patterns": [
+      {
+        "form": "chill",
+        "explanation": "Ở nghĩa thư giãn, chill có thể tự đứng sau chủ ngữ mà không cần tân ngữ."
+      }
+    ],
+    "note": "Ngữ cảnh stay home and chill là nghỉ ngơi, thư giãn. Đừng chuyển nghĩa làm lạnh đồ ăn sang câu chỉ hoạt động nghỉ ngơi của người; nguồn tách cách dùng làm lạnh có tân ngữ khỏi cách dùng này.",
+    "example": {
+      "id": "deep-usage-2:slang-chill-relax-01",
+      "en": "We plan to chill at home after the final exam instead of organizing a party.",
+      "vi": "Chúng tôi định thư giãn ở nhà sau bài thi cuối cùng thay vì tổ chức tiệc.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/chill",
+        "checkedAt": "2026-10-21T09:24:43+00:00",
+        "sha256": "b7b3e32b2285ed1faecf942313de113b056aa3418b228625caf6949971c79dca",
+        "id": "deep-usage-b65e93f9aff33959",
+        "title": "CHILL Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "chill",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "chilled",
+      "pastParticiple": "chilled",
+      "ing": "chilling",
+      "thirdPerson": "chills"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "ada969374d8a96a00573f284964c09cba46d2f589109cf2c29033d16c8b73c0f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b65e93f9aff33959"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b65e93f9aff33959"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b65e93f9aff33959"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b65e93f9aff33959"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940649+00:00"
+    }
+  },
+  {
+    "wordId": "slang-ghost-stop-contact-01",
+    "headword": "ghost",
+    "partOfSpeech": "verb",
+    "meaningVi": "đột ngột cắt liên lạc mà không giải thích",
+    "patterns": [
+      {
+        "form": "ghost + người",
+        "explanation": "Người đột ngột bị cắt liên lạc là tân ngữ trực tiếp."
+      },
+      {
+        "form": "be ghosted",
+        "explanation": "Dạng bị động nói về người bị đối phương cắt liên lạc."
+      }
+    ],
+    "note": "Nghĩa thân mật này nói đến việc cắt liên lạc đột ngột và thường không giải thích, chứ không chỉ trả lời tin nhắn chậm. Ghost somebody dùng tân ngữ trực tiếp.",
+    "example": {
+      "id": "deep-usage-2:slang-ghost-stop-contact-01",
+      "en": "Please tell him you need some space instead of deciding to ghost him.",
+      "vi": "Hãy nói với anh ấy rằng bạn cần chút không gian riêng thay vì quyết định cắt liên lạc mà không giải thích.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/ghost",
+        "checkedAt": "2026-10-21T09:24:42+00:00",
+        "sha256": "1cd25014cc42cd14213a5a546bb5f0e31b13c050cab84bd69bb3df39b2dc79c3",
+        "id": "deep-usage-6a4ff4c90ac865fb",
+        "title": "GHOST Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "ghost",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "ghosted",
+      "pastParticiple": "ghosted",
+      "ing": "ghosting",
+      "thirdPerson": "ghosts"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "5ec04637f6820f5f26c1f3c4c86627317666174ecafc9ba2ec7380600696aade",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-6a4ff4c90ac865fb"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-6a4ff4c90ac865fb"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-6a4ff4c90ac865fb"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-6a4ff4c90ac865fb"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940698+00:00"
+    }
+  },
+  {
+    "wordId": "slang-flex-show-off-01",
+    "headword": "flex",
+    "partOfSpeech": "verb",
+    "meaningVi": "khoe khoang; phô trương thứ mình có hoặc làm được",
+    "patterns": [
+      {
+        "form": "flex on + người/nhóm",
+        "explanation": "On nêu người hoặc nhóm mà người nói muốn khoe hơn, theo cách dùng thân mật của nguồn."
+      }
+    ],
+    "note": "Trong nghĩa khoe khoang, flex được nguồn ghi là thân mật. Flex on somebody nhấn vào đối tượng mà sự phô trương hướng tới; đây là cấu trúc khác với flex a muscle, nghĩa co cơ.",
+    "example": {
+      "id": "deep-usage-2:slang-flex-show-off-01",
+      "en": "He kept trying to flex on his classmates by mentioning the price of his new watch.",
+      "vi": "Cậu ấy cứ cố khoe hơn các bạn cùng lớp bằng cách nhắc giá chiếc đồng hồ mới.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/flex",
+        "checkedAt": "2026-10-21T09:24:43+00:00",
+        "sha256": "e5d14137af6ba8445b2a292b35b176759abbfbe3b4b7c7a90f5c7299bd3ea5d9",
+        "id": "deep-usage-23e28c7329f0d9ce",
+        "title": "FLEX Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "flex",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "flexed",
+      "pastParticiple": "flexed",
+      "ing": "flexing",
+      "thirdPerson": "flexes"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "76e05b064eb4a8e9ffa62866d85ed71428e374ea42fe8b72ea313b1e32eea225",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-23e28c7329f0d9ce"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-23e28c7329f0d9ce"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-23e28c7329f0d9ce"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-23e28c7329f0d9ce"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940747+00:00"
+    }
+  },
+  {
+    "wordId": "slang-crash-sleep-temporarily-01",
+    "headword": "crash",
+    "partOfSpeech": "verb",
+    "meaningVi": "ngủ nhờ tạm",
+    "patterns": [
+      {
+        "form": "crash with + người",
+        "explanation": "Ngủ nhờ hoặc ở tạm cùng người được nêu sau with."
+      }
+    ],
+    "note": "Nguồn đánh dấu nghĩa đi ngủ hoặc ở tạm này là thân mật. Trong crash with friends, with nói người cho ở nhờ; crash the party có tân ngữ trực tiếp lại thuộc nghĩa vào tiệc không được mời.",
+    "example": {
+      "id": "deep-usage-2:slang-crash-sleep-temporarily-01",
+      "en": "Could I crash with you for one night while the heating in my apartment is repaired?",
+      "vi": "Tôi ngủ nhờ nhà bạn một đêm trong lúc người ta sửa hệ thống sưởi ở căn hộ tôi được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/crash",
+        "checkedAt": "2026-10-21T09:24:55+00:00",
+        "sha256": "ac0dacbbc5bf707b07d3c66c9998596b038d2ca94f8fa439d5b8ece27d007ef2",
+        "id": "deep-usage-1f132384681ca8a3",
+        "title": "CRASH Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "crash",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "crashed",
+      "pastParticiple": "crashed",
+      "ing": "crashing",
+      "thirdPerson": "crashes"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "6612c4251607228a732ae0b7ff7f6ce217e592aaff0884a34627e59925d782df",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-1f132384681ca8a3"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-1f132384681ca8a3"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-1f132384681ca8a3"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-1f132384681ca8a3"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940792+00:00"
+    }
+  },
+  {
+    "wordId": "slang-ship-support-romance-01",
+    "headword": "ship",
+    "partOfSpeech": "verb",
+    "meaningVi": "mong hai người thành một cặp",
+    "patterns": [
+      {
+        "form": "ship + hai người/them",
+        "explanation": "Hai người mà người nói mong thành đôi làm tân ngữ trực tiếp."
+      }
+    ],
+    "note": "Nghĩa thân mật này có thể nói về người thật hoặc nhân vật hư cấu. Ship them là mong họ thành đôi, không khẳng định rằng họ đang yêu nhau; nguồn tách nó thành một mục động từ riêng với nghĩa vận chuyển.",
+    "example": {
+      "id": "deep-usage-2:slang-ship-support-romance-01",
+      "en": "Many viewers ship the two detectives even though the series only shows them as friends.",
+      "vi": "Nhiều khán giả mong hai thám tử thành đôi dù bộ phim chỉ thể hiện họ là bạn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/ship",
+        "checkedAt": "2026-10-21T09:25:04+00:00",
+        "sha256": "94d5317e33efddd9bb5e4945e016b295c088b8f69d0f01f22458f52d3726005e",
+        "id": "deep-usage-860e310714923e27",
+        "title": "SHIP Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "ship",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "shipped",
+      "pastParticiple": "shipped",
+      "ing": "shipping",
+      "thirdPerson": "ships"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "22cbad3fddb8ac45c8e4eedffe4f824a7255c65f09fdee51f55f0b05f8682bc7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-860e310714923e27"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-860e310714923e27"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-860e310714923e27"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-860e310714923e27"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940835+00:00"
+    }
+  },
+  {
+    "wordId": "slang-roast-mock-humorously-01",
+    "headword": "roast",
+    "partOfSpeech": "verb",
+    "meaningVi": "chọc quê; trêu chọc bằng lời đùa sắc",
+    "patterns": [
+      {
+        "form": "roast + người",
+        "explanation": "Người bị trêu chọc hoặc châm biếm là tân ngữ trực tiếp trong cách dùng này."
+      }
+    ],
+    "note": "Nguồn có cả sự chỉ trích gay gắt và buổi đùa châm biếm một người bởi bạn bè. Nghĩa đang học là chọc quê bằng lời đùa; ngữ cảnh cần thể hiện tính đùa giỡn để phân biệt với chỉ trích nghiêm túc.",
+    "example": {
+      "id": "deep-usage-2:slang-roast-mock-humorously-01",
+      "en": "Her friends promised to roast her gently about the embarrassing karaoke video.",
+      "vi": "Bạn bè hứa chỉ chọc quê cô ấy nhẹ nhàng về đoạn video hát karaoke ngượng ngùng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/roast",
+        "checkedAt": "2026-10-21T09:25:06+00:00",
+        "sha256": "c33db2703a666a9593c8e71470dce89899254f7c21b570293e0f6f96480da7d8",
+        "id": "deep-usage-43122293b7ca51ed",
+        "title": "ROAST Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "roast",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "roasted",
+      "pastParticiple": "roasted",
+      "ing": "roasting",
+      "thirdPerson": "roasts"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "1565296141ff9859a6a12719d693d2bc560e26e574f170d271bfe64dfd5647dc",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-43122293b7ca51ed"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-43122293b7ca51ed"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-43122293b7ca51ed"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-43122293b7ca51ed"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.940958+00:00"
+    }
+  },
+  {
+    "wordId": "slang-catfish-fake-online-identity-01",
+    "headword": "catfish",
+    "partOfSpeech": "verb",
+    "meaningVi": "lừa người khác trên mạng bằng danh tính giả",
+    "patterns": [
+      {
+        "form": "catfish + người",
+        "explanation": "Người bị lừa bằng hồ sơ giả trên mạng là tân ngữ trực tiếp."
+      },
+      {
+        "form": "be catfished",
+        "explanation": "Dạng bị động dùng khi nhấn vào nạn nhân của danh tính giả."
+      }
+    ],
+    "note": "Catfish trong nghĩa này đòi hỏi yếu tố hồ sơ hoặc danh tính giả trên mạng. Nó không đơn thuần là mọi lời nói dối trực tuyến; nguồn ghi riêng nghĩa động từ này khỏi danh từ chỉ loài cá.",
+    "example": {
+      "id": "deep-usage-2:slang-catfish-fake-online-identity-01",
+      "en": "Scammers sometimes catfish people by copying photographs from a stranger’s profile.",
+      "vi": "Kẻ lừa đảo đôi khi dùng danh tính giả để lừa người khác bằng cách sao chép ảnh từ hồ sơ của một người lạ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/catfish",
+        "checkedAt": "2026-10-21T09:25:07+00:00",
+        "sha256": "1e1f60d5a216191b8c5b9293a4afb9449bb9ef3c83b86266af38112d712018c7",
+        "id": "deep-usage-197250a25b92f0fe",
+        "title": "CATFISH Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "catfish",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "principalParts": {
+      "past": "catfished",
+      "pastParticiple": "catfished",
+      "ing": "catfishing",
+      "thirdPerson": "catfishes"
+    },
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "2bb300d836c1ebea21ec692d551882ad58b217c464ebac4f0f5bf9482ebcc420",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-197250a25b92f0fe"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-197250a25b92f0fe"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-197250a25b92f0fe"
+          ],
+          "scope": "usage"
+        },
+        "principalParts": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-197250a25b92f0fe"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941029+00:00"
+    }
+  },
+  {
+    "wordId": "slang-slay-perform-impressively-01",
+    "headword": "slay",
+    "partOfSpeech": "verb",
+    "meaningVi": "thể hiện cực đỉnh; làm rất xuất sắc",
+    "patterns": [
+      {
+        "form": "slay",
+        "explanation": "Có thể dùng không có tân ngữ để khen ai thể hiện rất xuất sắc."
+      },
+      {
+        "form": "slay + việc/màn trình diễn",
+        "explanation": "Nguồn cũng ghi cách dùng có tân ngữ trong nghĩa gây ấn tượng mạnh."
+      }
+    ],
+    "note": "Nghĩa khen thể hiện xuất sắc được nguồn đánh dấu thân mật và có cả cách dùng có, không có tân ngữ. Bảng bất quy tắc slew/slain của nghĩa giết không được dùng ở đây như quy tắc riêng đã xác nhận cho nghĩa tiếng lóng.",
+    "example": {
+      "id": "deep-usage-2:slang-slay-perform-impressively-01",
+      "en": "Everyone expects her to slay when she performs the final song tonight.",
+      "vi": "Mọi người đều mong cô ấy thể hiện cực đỉnh khi hát bài cuối cùng tối nay.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.merriam-webster.com/dictionary/slay",
+        "checkedAt": "2026-10-21T09:25:09+00:00",
+        "sha256": "0bd5f993ee62b8f8d97f9024f279a78d7f51fceabddf17ef5ae65008200fa0ce",
+        "id": "deep-usage-094b12de1cb9949a",
+        "title": "SLAY Definition & Meaning - Merriam-Webster",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "slay",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "6ccdacd47651107217399f04276569e3524611872ad6257f9a0146b62c61f68c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-094b12de1cb9949a"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-094b12de1cb9949a"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-094b12de1cb9949a"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941123+00:00"
+    }
+  },
+  {
+    "wordId": "understand-01",
+    "headword": "understand",
+    "partOfSpeech": "verb",
+    "meaningVi": "hiểu",
+    "patterns": [
+      {
+        "form": "understand how/why + mệnh đề",
+        "explanation": "How hoặc why mở đầu điều người nói hiểu: cách hoạt động hoặc nguyên nhân."
+      },
+      {
+        "form": "understand + ngôn ngữ/lời hướng dẫn",
+        "explanation": "Có thể dùng trực tiếp với ngôn ngữ hoặc nội dung được nói, viết."
+      }
+    ],
+    "note": "Bảng so sánh trong mục get ghi understand dùng được với ngôn ngữ, từ ngữ và văn bản; không phải mọi từ gần nghĩa như grasp đều thay thế được trong những ngữ cảnh ấy.",
+    "example": {
+      "id": "deep-usage-2:understand-01",
+      "en": "I understand how the machine works now that someone has shown me the controls.",
+      "vi": "Giờ tôi hiểu cách máy hoạt động vì đã có người chỉ cho tôi các nút điều khiển.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get",
+        "checkedAt": "2026-10-27T15:40:24.459748+00:00",
+        "sha256": "0105e9d9993f7854402d14f53a688ae6abc129ab8a06c327b3bb37044c5b4d7e",
+        "id": "deep-usage-d08a97da0cc78c17",
+        "title": "get verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "understand",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "9859aed32685741e487d94e55f5d2092e0a653d17e2744b808f8be4774b12117",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-d08a97da0cc78c17"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-d08a97da0cc78c17"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-d08a97da0cc78c17"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941192+00:00"
+    }
+  },
+  {
+    "wordId": "create-01",
+    "headword": "create",
+    "partOfSpeech": "verb",
+    "meaningVi": "tạo ra",
+    "patterns": [
+      {
+        "form": "create + sản phẩm/thứ mới",
+        "explanation": "Thứ được tạo ra làm tân ngữ trực tiếp."
+      },
+      {
+        "form": "create something from/out of something",
+        "explanation": "From hoặc out of giới thiệu vật liệu hoặc cơ sở dùng để tạo ra thứ mới."
+      }
+    ],
+    "note": "Bảng so sánh trong mục make ghi create a new product và create something from/out of something. Cấu trúc sau phân biệt sản phẩm được tạo ra với chất liệu ban đầu.",
+    "example": {
+      "id": "deep-usage-2:create-01",
+      "en": "Students can create useful storage boxes from old packaging.",
+      "vi": "Học sinh có thể tạo ra những hộp đựng hữu ích từ bao bì cũ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1",
+        "checkedAt": "2026-10-22",
+        "sha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "id": "deep-usage-f8c434fdd58d16a5",
+        "title": "make verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "create",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "90aec45e6d0af9402df71f04fc3b68b4b323dc1cb394ba6880141f7cce8844e7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f8c434fdd58d16a5"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f8c434fdd58d16a5"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f8c434fdd58d16a5"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941250+00:00"
+    }
+  },
+  {
+    "wordId": "ox-e6f07d43b5c21d-01",
+    "headword": "begin",
+    "partOfSpeech": "verb",
+    "meaningVi": "bắt đầu",
+    "patterns": [
+      {
+        "form": "begin with + sự việc",
+        "explanation": "Nêu điều đầu tiên trong một hoạt động."
+      },
+      {
+        "form": "begin by + V-ing",
+        "explanation": "Nêu hành động được làm trước tiên; động từ theo sau by có dạng -ing."
+      }
+    ],
+    "note": "Nguồn nêu rõ begin with something và begin by doing something trong bảng nói về việc bắt đầu. With giới thiệu sự việc hoặc nội dung mở đầu; by giới thiệu hành động mở đầu.",
+    "example": {
+      "id": "deep-usage-2:ox-e6f07d43b5c21d-01",
+      "en": "We will begin by checking that every participant can hear the recording.",
+      "vi": "Chúng tôi sẽ bắt đầu bằng việc kiểm tra xem mọi người tham gia có nghe được bản ghi âm không.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/open_2",
+        "checkedAt": "2026-10-27T08:54:26.789809+00:00",
+        "sha256": "3d4ea9c5dbd5313f72fc6d95a3ebacb1c70ca56f475fa22a43f5dfc444bd6785",
+        "id": "deep-usage-72ab19fd511b09bd",
+        "title": "open verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "begin",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "cbde2ca2ddfead3e0b5716c69b708819a751ef945134654cd1fca76193dfda25",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-72ab19fd511b09bd"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-72ab19fd511b09bd"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-72ab19fd511b09bd"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941296+00:00"
+    }
+  },
+  {
+    "wordId": "ox-3a1b45d4778cc8-01",
+    "headword": "cheat",
+    "partOfSpeech": "verb",
+    "meaningVi": "gian lận; lừa dối",
+    "patterns": [
+      {
+        "form": "cheat on + thuế/bài kiểm tra",
+        "explanation": "On có thể nêu việc mà ai đó gian lận."
+      },
+      {
+        "form": "cheat somebody out of something",
+        "explanation": "Lừa khiến người khác mất thứ đáng lẽ họ được nhận."
+      }
+    ],
+    "note": "Nguồn tách gian lận để giành lợi thế khỏi lừa một người để lấy tiền hoặc thứ khác. Cheat somebody out of something nêu cả người bị lừa và thứ họ mất.",
+    "example": {
+      "id": "deep-usage-2:ox-3a1b45d4778cc8-01",
+      "en": "The company tried to cheat temporary workers out of their final week’s pay.",
+      "vi": "Công ty tìm cách lừa để không trả tiền công tuần cuối cho lao động thời vụ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/lie_2",
+        "checkedAt": "2026-10-22T11:42:18.439329+00:00",
+        "sha256": "b91a5c7daa9dfe2ba6ff692ea5a435e88220b56a8082269f756877255325af8a",
+        "id": "deep-usage-eab0e05f8d27124a",
+        "title": "lie verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "cheat",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "04e00100ebdd7e133dd215256caa4a284482f47f8c95e7f19f509a3c83dd0bbf",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-eab0e05f8d27124a"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-eab0e05f8d27124a"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-eab0e05f8d27124a"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941340+00:00"
+    }
+  },
+  {
+    "wordId": "ox-9d248136bfbecd-01",
+    "headword": "commence",
+    "partOfSpeech": "verb",
+    "meaningVi": "bắt đầu; khởi đầu (trang trọng)",
+    "patterns": [
+      {
+        "form": "commence with + nội dung",
+        "explanation": "Nêu nội dung mở đầu của hoạt động."
+      },
+      {
+        "form": "commence by + V-ing",
+        "explanation": "Nêu hành động khởi đầu bằng by và động từ -ing."
+      }
+    ],
+    "note": "Commence được bảng so sánh đánh dấu trang trọng. Cấu trúc commence by doing something phù hợp khi mô tả bước đầu của một quy trình hoặc nghi thức trong văn phong trang trọng.",
+    "example": {
+      "id": "deep-usage-2:ox-9d248136bfbecd-01",
+      "en": "The committee will commence by reviewing the applications received before the deadline.",
+      "vi": "Ủy ban sẽ bắt đầu bằng việc xem xét những hồ sơ nhận được trước hạn chót.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/open_2",
+        "checkedAt": "2026-10-27T08:54:26.789809+00:00",
+        "sha256": "3d4ea9c5dbd5313f72fc6d95a3ebacb1c70ca56f475fa22a43f5dfc444bd6785",
+        "id": "deep-usage-983f7bc3676721bd",
+        "title": "open verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "commence",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "26a13a24c41482e6e1328cf0b2a4cef7debc855924fe8e7f06a88134c52032fe",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-983f7bc3676721bd"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-983f7bc3676721bd"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-983f7bc3676721bd"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941381+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ffd29b0b05afb8-01",
+    "headword": "conserve",
+    "partOfSpeech": "verb",
+    "meaningVi": "bảo tồn; tiết kiệm",
+    "patterns": [
+      {
+        "form": "conserve energy",
+        "explanation": "Dùng năng lượng tiết kiệm, tránh tiêu hao không cần thiết."
+      },
+      {
+        "form": "conserve natural resources",
+        "explanation": "Bảo tồn các nguồn tài nguyên thiên nhiên."
+      }
+    ],
+    "note": "Bảng chủ đề môi trường ghi conserve energy và conserve natural resources. Energy nhấn vào lượng năng lượng được tiết kiệm; natural resources mở rộng sang tài nguyên cần được giữ gìn.",
+    "example": {
+      "id": "deep-usage-2:ox-ffd29b0b05afb8-01",
+      "en": "Closing unused rooms helps the small hotel conserve energy during the winter.",
+      "vi": "Đóng những phòng không sử dụng giúp khách sạn nhỏ tiết kiệm năng lượng vào mùa đông.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "checkedAt": "2026-10-21T02:45:13+00:00",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "id": "deep-usage-3132f4f627bc3189",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "conserve",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "942d4bdad76db99583a7b5fe204850518f178b7ad9c329c29dd05e9e24729fee",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-3132f4f627bc3189"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-3132f4f627bc3189"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-3132f4f627bc3189"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941424+00:00"
+    }
+  },
+  {
+    "wordId": "ox-389ec5f1112d5e-01",
+    "headword": "crazy",
+    "partOfSpeech": "adjective",
+    "meaningVi": "điên rồ; thiếu hợp lý",
+    "patterns": [
+      {
+        "form": "be crazy to + V",
+        "explanation": "Đánh giá việc làm nào đó là điên rồ hoặc thiếu hợp lý trong ngữ cảnh."
+      }
+    ],
+    "note": "Bảng so sánh dùng be crazy to do something để bình luận rằng một hành động thiếu suy xét. Đây là cách dùng nghĩa điên rồ, không phải crazy about something diễn tả yêu thích.",
+    "example": {
+      "id": "deep-usage-2:ox-389ec5f1112d5e-01",
+      "en": "You would be crazy to cross that flooded road before the water goes down.",
+      "vi": "Bạn sẽ quá liều lĩnh nếu băng qua con đường ngập ấy trước khi nước rút.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mind_1",
+        "checkedAt": "2026-10-22",
+        "sha256": "0372e44a3d5ff423d4596144ab4790a2c90152fd54fa2c3a854d4680fe52e5fc",
+        "id": "deep-usage-a1979b5b0165db3a",
+        "title": "mind noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "crazy",
+          "partOfSpeech": "adjective"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "a004cb7d79dc9e33b942d8c6028e36f99aa091b9f21edba3d74f814cca9e0165",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-a1979b5b0165db3a"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-a1979b5b0165db3a"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-a1979b5b0165db3a"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941464+00:00"
+    }
+  },
+  {
+    "wordId": "ox-f96c94f287038f-01",
+    "headword": "deal",
+    "partOfSpeech": "verb",
+    "meaningVi": "giải quyết; xử lý",
+    "patterns": [
+      {
+        "form": "deal with + vấn đề/tình huống",
+        "explanation": "With nối deal với việc cần xử lý hoặc đối phó."
+      }
+    ],
+    "note": "Bảng dùng deal with health problems để nói xử lý hoặc đối phó các vấn đề sức khỏe. Trong cấu trúc đang học, with giữ vai trò nối với vấn đề; không nhầm với danh từ a deal là thỏa thuận.",
+    "example": {
+      "id": "deep-usage-2:ox-f96c94f287038f-01",
+      "en": "The school needs a clear plan to deal with repeated bullying complaints.",
+      "vi": "Nhà trường cần một kế hoạch rõ ràng để xử lý những phản ánh lặp lại về nạn bắt nạt.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/disability",
+        "checkedAt": "2026-10-21T02:38:27+00:00",
+        "sha256": "809e870b721e9767c19dfe6f9b4090e43a0aca3d059c251154de2792d0a5b8c0",
+        "id": "deep-usage-069fd6bb327b8978",
+        "title": "disability noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "deal",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "c0ce324a21482dcb1dcc8c9824d2972672431f8176727322b80e38c9fe67f3e1",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-069fd6bb327b8978"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-069fd6bb327b8978"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-069fd6bb327b8978"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941507+00:00"
+    }
+  },
+  {
+    "wordId": "ox-0e3c2fa7db9010-01",
+    "headword": "delighted",
+    "partOfSpeech": "adjective",
+    "meaningVi": "rất vui",
+    "patterns": [
+      {
+        "form": "be delighted to + V",
+        "explanation": "Rất vui khi làm hoặc biết điều gì."
+      },
+      {
+        "form": "be delighted that + mệnh đề",
+        "explanation": "Nêu sự việc khiến người nói rất vui."
+      },
+      {
+        "form": "absolutely delighted",
+        "explanation": "Absolutely là từ tăng cường được nguồn ghi nhận cho delighted."
+      }
+    ],
+    "note": "Nguồn so sánh delighted với thrilled và ghi absolutely delighted. Delighted cũng có thể dùng khi vui vẻ nhận lời mời; trong câu đang học, to hear nối với tin vui.",
+    "example": {
+      "id": "deep-usage-2:ox-0e3c2fa7db9010-01",
+      "en": "We were delighted to hear that the community library would remain open.",
+      "vi": "Chúng tôi rất vui khi nghe tin thư viện cộng đồng sẽ tiếp tục mở cửa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/relieved",
+        "checkedAt": "2026-10-21T02:42:24+00:00",
+        "sha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+        "id": "deep-usage-5bc234f3d7562859",
+        "title": "relieved adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "delighted",
+          "partOfSpeech": "adjective"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "5f35b224c91e6d399006a6b3ebfa990b2858188748d48312c46de700b8a0b845",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5bc234f3d7562859"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5bc234f3d7562859"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-5bc234f3d7562859"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941549+00:00"
+    }
+  },
+  {
+    "wordId": "ox-09d3036c1462ad-01",
+    "headword": "dispose",
+    "partOfSpeech": "verb",
+    "meaningVi": "vứt bỏ; xử lý loại bỏ",
+    "patterns": [
+      {
+        "form": "dispose of + rác/chất thải",
+        "explanation": "Dùng cả cụm dispose of khi nói loại bỏ hoặc xử lý rác."
+      }
+    ],
+    "note": "Trong các kết hợp về rác và chất thải, nguồn ghi dispose of. Giữ of khi danh từ chỉ thứ bị loại bỏ đi sau cụm này.",
+    "example": {
+      "id": "deep-usage-2:ox-09d3036c1462ad-01",
+      "en": "The clinic hires a specialist company to dispose of medical waste safely.",
+      "vi": "Phòng khám thuê một công ty chuyên trách xử lý chất thải y tế an toàn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "checkedAt": "2026-10-21T02:45:13+00:00",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "id": "deep-usage-21f53172f5a5ea82",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "dispose",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "ebe0a780655fd994a56fe82f19e60aac6fcda5ddfffe0e32ea5e5ef599fb65e1",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-21f53172f5a5ea82"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-21f53172f5a5ea82"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-21f53172f5a5ea82"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941601+00:00"
+    }
+  },
+  {
+    "wordId": "ox-7062520c5a0ea9-01",
+    "headword": "drive",
+    "partOfSpeech": "verb",
+    "meaningVi": "lái xe",
+    "patterns": [
+      {
+        "form": "drive somebody to + nơi",
+        "explanation": "Lái xe đưa người nào đến một địa điểm."
+      },
+      {
+        "form": "drive somebody home",
+        "explanation": "Home chỉ đích đến trong cấu trúc được nguồn ghi nhận."
+      }
+    ],
+    "note": "Bảng so sánh trong mục take ghi drive somebody to a place và drive somebody home. Người được chở là tân ngữ; to nối với tên địa điểm, còn home dùng trực tiếp trong mẫu này.",
+    "example": {
+      "id": "deep-usage-2:ox-7062520c5a0ea9-01",
+      "en": "I can drive you to the station if the bus does not arrive in time.",
+      "vi": "Tôi có thể lái xe đưa bạn đến ga nếu xe buýt không đến kịp.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1",
+        "checkedAt": "2026-10-27T15:40:24.382612+00:00",
+        "sha256": "d785fa2477e0c937e92b7d7f9de81558581505c28b47e2178ad0873378e1f34f",
+        "id": "deep-usage-b33a4d65b221ac22",
+        "title": "take verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "drive",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "c1e4ba45996fe803fe015d8cfccd66ed3fc1813d39997565cdec38c5e3163101",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b33a4d65b221ac22"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b33a4d65b221ac22"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-b33a4d65b221ac22"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941646+00:00"
+    }
+  },
+  {
+    "wordId": "ox-cf07a76f938476-01",
+    "headword": "earn",
+    "partOfSpeech": "verb",
+    "meaningVi": "kiếm được tiền",
+    "patterns": [
+      {
+        "form": "earn a salary/an income",
+        "explanation": "Nhận được tiền lương hoặc thu nhập qua công việc."
+      },
+      {
+        "form": "earn + số tiền + in wages/salary",
+        "explanation": "Nêu số tiền và loại thu nhập."
+      }
+    ],
+    "note": "Bảng lương và thu nhập ghi earn a salary nhưng earn overtime khi nói tiền làm thêm. Các cụm này mô tả tiền kiếm được, không dùng earn thay cho receive trong mọi trường hợp nhận đồ.",
+    "example": {
+      "id": "deep-usage-2:ox-cf07a76f938476-01",
+      "en": "She hopes to earn enough in wages this summer to pay for a training course.",
+      "vi": "Cô ấy hy vọng kiếm đủ tiền lương trong mùa hè này để trả học phí một khóa đào tạo.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/salary",
+        "checkedAt": "2026-10-21T02:45:13+00:00",
+        "sha256": "55a3615b192eabba6acb23919d73282d95aa33f9e2e8370cb228c922c1f6c7e5",
+        "id": "deep-usage-0991b1021e6a334b",
+        "title": "salary noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "earn",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "3d8e8e9f0d46dbec75e7f1ab4da5c9e7aeaa5ab0cc90792877dd892e766bc850",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-0991b1021e6a334b"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-0991b1021e6a334b"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-0991b1021e6a334b"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941687+00:00"
+    }
+  },
+  {
+    "wordId": "ox-c3c7f93158f6e9-01",
+    "headword": "fond",
+    "partOfSpeech": "adjective",
+    "meaningVi": "yêu thích; có tình cảm với",
+    "patterns": [
+      {
+        "form": "be fond of + người/vật",
+        "explanation": "Of nối với người hoặc thứ mình yêu thích."
+      },
+      {
+        "form": "be fond of + V-ing",
+        "explanation": "Sau of có thể dùng một hoạt động ở dạng -ing."
+      }
+    ],
+    "note": "Nguồn mô tả fond of là có phần trang trọng và thường nói về sự yêu thích đã có trong một thời gian. Giữ of trong cả fond of the house và fond of doing something.",
+    "example": {
+      "id": "deep-usage-2:ox-c3c7f93158f6e9-01",
+      "en": "My aunt is fond of growing herbs on her kitchen windowsill.",
+      "vi": "Dì tôi thích trồng rau thơm bên cửa sổ nhà bếp.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/like_3",
+        "checkedAt": "2026-10-22T11:43:22.360274+00:00",
+        "sha256": "d92b33f2a7b20c297adbba39e2c213d804532ebf27307436bb247b205fcfc3c9",
+        "id": "deep-usage-e9d62511ec833012",
+        "title": "like verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "fond",
+          "partOfSpeech": "adjective"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "eaf41a9f74f86f61f06687dc41c2bf31665f38bdb860d0707a738c5bc73dd847",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-e9d62511ec833012"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-e9d62511ec833012"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-e9d62511ec833012"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941728+00:00"
+    }
+  },
+  {
+    "wordId": "ox-24cacf5004bf68-01",
+    "headword": "generate",
+    "partOfSpeech": "verb",
+    "meaningVi": "tạo ra",
+    "patterns": [
+      {
+        "form": "generate electricity from + nguồn năng lượng",
+        "explanation": "Tạo ra điện từ nguồn năng lượng được nêu sau from."
+      }
+    ],
+    "note": "Cụm trong bảng môi trường phân biệt thứ được tạo ra là electricity với nguồn là wind, solar hoặc wave power. Dùng from để nêu nguồn sản xuất điện trong mẫu này.",
+    "example": {
+      "id": "deep-usage-2:ox-24cacf5004bf68-01",
+      "en": "The island plans to generate electricity from wave power during the winter.",
+      "vi": "Hòn đảo dự định tạo ra điện từ năng lượng sóng vào mùa đông.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/environment",
+        "checkedAt": "2026-10-21T02:45:13+00:00",
+        "sha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+        "id": "deep-usage-f33c2de054a49946",
+        "title": "environment noun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "generate",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "ebb56c788db4d6f18d1ab8f3d6d1ce2f89d06c47310b279a00a864e493040e50",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f33c2de054a49946"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f33c2de054a49946"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-f33c2de054a49946"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941771+00:00"
+    }
+  },
+  {
+    "wordId": "ox-c6aa1595f76142-01",
+    "headword": "glad",
+    "partOfSpeech": "adjective",
+    "meaningVi": "vui; mừng",
+    "patterns": [
+      {
+        "form": "be glad that + mệnh đề",
+        "explanation": "Nêu sự việc khiến mình vui hoặc biết ơn."
+      },
+      {
+        "form": "be glad to + V",
+        "explanation": "Nói mình vui khi làm hoặc biết điều gì."
+      }
+    ],
+    "note": "Nguồn ghi glad thường không đứng trước danh từ và không dùng glad with someone để nói hài lòng về một người. Trong mẫu đang học, đặt glad sau be rồi nêu lý do bằng that hoặc to + động từ.",
+    "example": {
+      "id": "deep-usage-2:ox-c6aa1595f76142-01",
+      "en": "I am glad that we checked the address before leaving the office.",
+      "vi": "Tôi mừng vì chúng ta đã kiểm tra địa chỉ trước khi rời văn phòng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/relieved",
+        "checkedAt": "2026-10-21T02:42:24+00:00",
+        "sha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+        "id": "deep-usage-4e4854a6f7ca50ec",
+        "title": "relieved adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "glad",
+          "partOfSpeech": "adjective"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "be32731084a322882a467d05637fb65d2c85a1a1cae732064f133d8d49177de3",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-4e4854a6f7ca50ec"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-4e4854a6f7ca50ec"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-4e4854a6f7ca50ec"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941812+00:00"
+    }
+  },
+  {
+    "wordId": "ox-489f719cadf919-01",
+    "headword": "happy",
+    "partOfSpeech": "adjective",
+    "meaningVi": "vui; hạnh phúc",
+    "patterns": [
+      {
+        "form": "be happy for + người",
+        "explanation": "Vui cho người khác vì điều tốt đẹp xảy đến với họ."
+      },
+      {
+        "form": "be happy that + mệnh đề",
+        "explanation": "Nêu sự việc khiến mình vui."
+      }
+    ],
+    "note": "Bảng so sánh ghi happy for somebody khi niềm vui hướng đến điều tốt của người khác. Happy that nêu nội dung tin vui; chọn cấu trúc theo điều muốn nói.",
+    "example": {
+      "id": "deep-usage-2:ox-489f719cadf919-01",
+      "en": "I am happy for my sister because she finally found a job she enjoys.",
+      "vi": "Tôi vui cho chị gái vì cuối cùng chị cũng tìm được công việc mình yêu thích.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/relieved",
+        "checkedAt": "2026-10-21T02:42:24+00:00",
+        "sha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+        "id": "deep-usage-69adf9398bb8a934",
+        "title": "relieved adjective - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "happy",
+          "partOfSpeech": "adjective"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "01bb21091ad948b227da8d18c3d3602b943ab0fe53e951262ef6811ad35f425f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-69adf9398bb8a934"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-69adf9398bb8a934"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-69adf9398bb8a934"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941861+00:00"
+    }
+  },
+  {
+    "wordId": "ox-0f780b5c735e70-01",
+    "headword": "identify",
+    "partOfSpeech": "verb",
+    "meaningVi": "nhận diện; xác định danh tính",
+    "patterns": [
+      {
+        "form": "identify somebody by + dấu hiệu",
+        "explanation": "By chỉ căn cứ giúp xác định danh tính."
+      },
+      {
+        "form": "identify somebody as + người/vai trò",
+        "explanation": "As nêu người đó được xác định là ai."
+      }
+    ],
+    "note": "Bảng so sánh phân biệt by là dấu hiệu nhận diện và as là kết luận về danh tính. Chẳng hạn, giọng nói có thể là căn cứ; một vai trò hoặc tên người là kết luận.",
+    "example": {
+      "id": "deep-usage-2:ox-0f780b5c735e70-01",
+      "en": "The witness could identify the caller by his distinctive voice.",
+      "vi": "Nhân chứng có thể nhận diện người gọi nhờ giọng nói đặc trưng của anh ta.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/name_2",
+        "checkedAt": "2026-10-27T08:54:26.724487+00:00",
+        "sha256": "66775c309d8f9f78579a50f066f93dc31aea669a88751877dae684a9542035e1",
+        "id": "deep-usage-99aa5cf018fc4a86",
+        "title": "name verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "status": 200,
+        "scope": "usage",
+        "identity": {
+          "headword": "identify",
+          "partOfSpeech": "verb"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "expand_deep_usage",
+      "contentSha256": "2708effa182ae36ed0507bd710fcc97a0ca3418de49d69275905870ea1643e20",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-99aa5cf018fc4a86"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-99aa5cf018fc4a86"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "deep-usage-99aa5cf018fc4a86"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "root-independent-review",
+      "reviewedAt": "2026-10-31T17:59:05.941911+00:00"
+    }
+  }
+]

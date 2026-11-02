@@ -29,7 +29,7 @@ for (const width of [320, 390, 1366]) {
   test(`new contextual material from every range is readable and meaning-bound at ${width}px without changing learning results`, async ({
     page,
   }) => {
-    expect(examples).toHaveLength(6);
+    expect(examples).toHaveLength(7);
     await page.setViewportSize({ width, height: 800 });
     const text = serialize(words);
     const version = createHash("sha256").update(text).digest("hex");
@@ -63,7 +63,7 @@ for (const width of [320, 390, 1366]) {
       .selectOption("usage");
     await expect(page.locator(".word-grid")).toHaveAttribute(
       "data-total-items",
-      "6",
+      String(examples.length),
     );
     for (const row of examples) {
       await page

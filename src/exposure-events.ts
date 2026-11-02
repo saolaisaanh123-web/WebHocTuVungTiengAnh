@@ -324,7 +324,12 @@ export function deriveResultExposure(
     excludeResultId: result.id,
   });
   const observedGap =
-    previous === undefined ? undefined : Math.max(0, result.time - previous);
+    previous === undefined
+      ? undefined
+      : Math.max(
+          0,
+          (result.meaningCheck?.presentedAt ?? result.time) - previous,
+        );
   const savedGap = isTime(result.exposureGap) ? result.exposureGap : undefined;
   const exposureGap =
     savedGap === undefined

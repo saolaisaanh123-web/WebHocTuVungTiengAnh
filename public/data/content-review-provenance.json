@@ -4,7 +4,7 @@
   "method": "Targeted editorial review of audit findings. Definitions and bilingual practice examples are original app-authored content. Oxford sourceFactIndex identifies the exact pinned headword/POS/homograph fact, not publisher approval of the authored definition.",
   "overlay": "data/authoring/content-review-2026-10.txt",
   "overlaySha256": "85577b9ab62aa1ed2090dee3ad12bbbfc18daf4edd900e23012605d23d96e9b5",
-  "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+  "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
   "reviewedCorrections": [
     {
       "id": "ox-f86b1f62a85542-01",
@@ -237,16 +237,16 @@
   ],
   "coverage": {
     "oxfordHeadwords": 4955,
-    "entryCount": 5586,
-    "reviewed": 5586,
+    "entryCount": 5622,
+    "reviewed": 5622,
     "dictionary": 0,
     "reference": 0,
     "phrasalSenses": 101,
     "slangSenses": 129,
-    "withBilingualContext": 5586,
+    "withBilingualContext": 5622,
     "missingContext": 0,
     "referenceWords": [],
-    "learningReady": 5586,
+    "learningReady": 5622,
     "lookupOnly": 0
   },
   "limitations": [
@@ -345,21 +345,21 @@
   "supplementalSourceReview": {
     "date": "2026-10-20",
     "overlay": "data/authoring/source-update-2026-10.json",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "scope": "Additive source-checked American spelling and list membership, targeted original meaning corrections and selected new senses; not a verification of every historical definition or publisher certification."
   },
-  "sourceUpdateCanonicalHash": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+  "sourceUpdateCanonicalHash": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
   "fullVocabularyReview": {
     "reviewId": "2026-10-full-vocabulary-review",
     "date": "2026-10-21",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "reviewedEntries": 5558,
     "scope": "Explicit selected meanings and original bilingual contexts reviewed against directly read source evidence. Historical word-list facts are preserved separately; this is not publisher certification or a claim to cover every sense."
   },
   "essentialSenses": {
     "reviewId": "essential-senses-2026-10-25",
     "date": "2026-10-25",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "addedEntries": 28,
     "scope": "Ordered additive essential-sense reviews; each batch retains its own baseline, source evidence and editorial scope.",
     "reviewIds": [
@@ -414,5 +414,21 @@
         }
       }
     ]
+  },
+  "commonSenses": {
+    "reviewId": "common-senses-2026-10-31",
+    "date": "2026-10-30",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
+    "baseline": {
+      "entryCount": 5586,
+      "idsSha256": "23ae2061f0d6d8d7ee43639e9fe666f8da9214b32a10c5ec41bfeb0b570e3fcb",
+      "vocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb"
+    },
+    "addedEntries": 36,
+    "scope": "Add 36 selected common meanings of 13 existing frequent verb headwords. Existing IDs, spellings and learner history remain stable. Definitions and bilingual contexts are original editorial content. No sense-level CEFR, frequency or IPA is inferred from headword membership. Independent peer review is required before publication.",
+    "manifest": {
+      "path": "data/authoring/common-senses-2026-10-31.json",
+      "sha256": "d3bc43d3bf60f72cdaca6a7f01cef9d8608198ba8507db8430d63babced881eb"
+    }
   }
 }

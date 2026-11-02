@@ -32,6 +32,22 @@ export function chosenStudySkills(state: State, entry: Entry): number[] {
   );
 }
 
+/** Fast predicate for full-corpus candidate filtering. Preserve exactly the
+ * selected-skill/recognition policy, but stop after the first available skill
+ * rather than constructing every skill (and every cloze) just to test length. */
+export function hasChosenStudySkill(state: State, entry: Entry): boolean {
+  const configured = (state.studySkills || allSkills).filter(
+    (skill) => Number.isInteger(skill) && skill >= 0 && skill <= 5,
+  );
+  const chosen = new Set(configured.length ? configured : allSkills);
+  return allSkills.some(
+    (skill) =>
+      chosen.has(skill) &&
+      (entry.goal !== "recognition" || skill === 0 || skill === 2) &&
+      canPractice(entry.word, skill),
+  );
+}
+
 /** Filters a new pending-skill list, never a list of due reviews. The generic
  * task shape preserves review IDs/context snapshots if the caller adds them. */
 export function filterPendingForPreference<

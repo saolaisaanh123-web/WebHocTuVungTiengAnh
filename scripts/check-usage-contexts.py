@@ -16,11 +16,17 @@ from corpus_io import read_records
 ROOT = Path(__file__).resolve().parents[1]
 COMPILER = runpy.run_path(str(ROOT/'scripts/compile-usage-contexts.py'))
 words = {w['id']:w for w in read_records(ROOT/'public/data/vocabulary.txt')}
-legacy = [r for p in (ROOT/'data/usage').glob('group-*.json') for r in json.loads(p.read_text())]
+legacy = [r for group in 'abcdefghijklmn' for r in json.loads((ROOT/f'data/usage/group-{group}.json').read_text())]
+# Later deep supplements add third contexts to existing senses; they do not replace these203.
+common = json.loads((ROOT/'data/authoring/common-senses-2026-10-31.json').read_text())
 ledger = {r['id']:r['evidence'] for r in json.loads((ROOT/'public/data/full-review-provenance.json').read_text())['entries']}
 for path in (ROOT/'data/authoring').glob('essential-senses-*.json'):
     for row in json.loads(path.read_text())['entries']:
         ledger[row['word']['id']] = [row['source']]
+
+for row in common['entries']:
+    source = row['source']
+    ledger[row['word']['id']] = [{**source, 'sense_ref': source['selectedDefinitionId']}]
 
 evidence = json.loads((ROOT/'data/usage-contexts/evidence.json').read_text())
 rows = [r for p in sorted((ROOT/'data/usage-contexts').glob('range-*.json')) for r in json.loads(p.read_text())]

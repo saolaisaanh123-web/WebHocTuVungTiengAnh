@@ -7,6 +7,10 @@ const corpusManifestHeader = "x-jeongyeon-vocabulary-manifest";
 const shellURL = scope.href;
 const corpusURL = new URL("data/vocabulary.txt", scope).href;
 const manifestURL = new URL("data/vocabulary-version.json", scope).href;
+// A connected socket is not proof that the public server will answer. Keep
+// cached study available even when a mobile connection stalls instead of failing.
+const cachedNetworkWaitMs = 3000;
+const uncachedNetworkWaitMs = 10000;
 
 function assetURL(value, base = scope) {
   try {
@@ -85,13 +89,15 @@ async function verifyCorpus(corpus, manifest) {
 // Cache assets before the matching HTML, so an interrupted update can still
 // reload the previous shell. Only same-origin assets inside this app's scope.
 let shellWork = Promise.resolve();
-function cacheShell(response, replacingClients = []) {
+function cacheShell(response, replacingClients = [], preserveAssets = false) {
   // Concurrent navigations must not prune each other's in-progress assets.
-  const pending = shellWork.then(() => storeShell(response, replacingClients));
+  const pending = shellWork.then(() =>
+    storeShell(response, replacingClients, preserveAssets),
+  );
   shellWork = pending.catch(() => {});
   return pending;
 }
-async function storeShell(response, replacingClients) {
+async function storeShell(response, replacingClients, preserveAssets) {
   if (!usable(response)) throw Error("Application unavailable");
   const html = await response.clone().text();
   if (!html.includes("Jeongyeon") || !/id=["']root["']/.test(html))
@@ -114,6 +120,9 @@ async function storeShell(response, replacingClients) {
     await cache.put(url, asset);
   }
   await cache.put(shellURL, response);
+  // Preparing a possible replacement is not proof that the foreground chose
+  // it. In particular a deadline may still serve the old cached document.
+  if (preserveAssets) return;
   // An old tab can still request a lazy asset after a new shell is published.
   // Only prune when every app window is the document this navigation replaces,
   // or when no app windows remain (installation). Never touch learner storage.
@@ -312,41 +321,132 @@ async function cachedOrError(url) {
   const cached = await (await caches.open(cacheName)).match(url);
   return cached || Response.error();
 }
-async function htmlFirst(request, event) {
+// Navigation and vocabulary are known public responses. Wait for the
+// complete body as well as its headers: a server can send 200 then stall mid-body.
+// The late request may still refresh the cache, but never holds the page open.
+async function completePublicResponse(request) {
   try {
     const response = await fetch(request);
-    if (!usable(response)) return cachedOrError(shellURL);
-    event.waitUntil(
-      cacheShell(
-        response.clone(),
-        [event.clientId, event.resultingClientId].filter(Boolean),
-      ).catch(() => {}),
-    );
-    return response;
+    if (!usable(response)) return response;
+    const body = await response.arrayBuffer();
+    const headers = new Headers(response.headers);
+    // fetch has already decoded transfer compression; the synthetic response
+    // carries decoded bytes and must not retain a compressed length/encoding.
+    headers.delete("content-encoding");
+    headers.delete("content-length");
+    return new Response(body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers,
+    });
   } catch {
-    return cachedOrError(shellURL);
+    // Cache reads (notably verified v2 migration) may await crypto/IO before
+    // attaching their deadline. Consume a fast network rejection immediately.
+    return Response.error();
   }
 }
-async function vocabularyFirst(request, event) {
+async function withinNetworkWait(pending, milliseconds) {
+  let timer;
   try {
-    const response = await fetch(request);
-    if (!usable(response)) return cachedOrError(request.url);
-    if (request.url === corpusURL)
-      event.waitUntil(
-        publicFetch(manifestURL)
-          .then((manifest) => cacheCorpus(response.clone(), manifest))
-          // A failed update keeps the previous complete offline version;
-          // report its availability rather than leaving the UI uninformed.
-          .then(
-            () => notify(),
-            () => notify(),
-          ),
-      );
-    // The manifest is saved together with a verified corpus, never on its own.
-    return response;
-  } catch {
-    return cachedOrError(request.url);
+    return await Promise.race([
+      pending.catch(() => null),
+      new Promise((resolve) => {
+        timer = setTimeout(() => resolve(null), milliseconds);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timer);
   }
+}
+function unavailableShell() {
+  // Do not store this as the application or claim offline readiness. This path
+  // is only for an active worker whose cache is absent/evicted or incomplete.
+  return new Response(
+    '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeongyeon — Chưa tải được ứng dụng</title><body style="font-family:system-ui;max-width:36rem;margin:12vh auto;padding:1.5rem;line-height:1.7"><h1>Chưa tải được Jeongyeon</h1><p>Kết nối đang phản hồi chậm và trình duyệt chưa có bản ứng dụng ngoại tuyến hợp lệ. Hãy kiểm tra mạng rồi tải lại trang. Bạn có thể tải lại mà không cần xóa dữ liệu trình duyệt.</p><button style="font:inherit;padding:.65rem 1rem" onclick="location.reload()">Thử tải lại</button></body></html>',
+    {
+      status: 503,
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-store",
+      },
+    },
+  );
+}
+async function chooseNetworkOrCache(network, cached, unavailable) {
+  const previous = await cached.catch(() => Response.error());
+  const response = await withinNetworkWait(
+    network,
+    usable(previous) ? cachedNetworkWaitMs : uncachedNetworkWaitMs,
+  );
+  if (response && usable(response)) return response;
+  return usable(previous) ? previous : unavailable();
+}
+async function htmlFirst(request, event) {
+  const network = completePublicResponse(request)
+    .then(async (response) => {
+      if (!usable(response)) return response;
+      // A quick HTML response can reference a large new bundle that stalls.
+      // Only offer that document after all matching dependencies are cached;
+      // the same deadline can otherwise fall back to the complete old shell.
+      await cacheShell(response.clone(), [], true);
+      return response;
+    })
+    .catch(() => Response.error());
+  // Clone before the foreground response can be consumed by the navigation.
+  const background = network.then((response) =>
+    usable(response) ? response.clone() : null,
+  );
+  const selected = chooseNetworkOrCache(
+    network,
+    cachedOrError(shellURL),
+    unavailableShell,
+  );
+  event.waitUntil(
+    Promise.all([background, selected, network])
+      .then(([response, foreground, incoming]) => {
+        if (!response) return;
+        // When the timeout served the OLD shell, that new document still needs
+        // its old lazy assets. A late refresh must not retire those assets as if
+        // this client had navigated to the new network shell.
+        if (foreground !== incoming) return;
+        // Publication above retained every old asset. Retire replaced assets
+        // only after this navigation actually chose the fully prepared shell.
+        return cacheShell(
+          response,
+          [event.clientId, event.resultingClientId].filter(Boolean),
+        );
+      })
+      .catch(() => {}),
+  );
+  return selected;
+}
+async function vocabularyFirst(request, event) {
+  const network = completePublicResponse(request);
+  if (request.url === corpusURL) {
+    const background = network.then((response) =>
+      usable(response) ? response.clone() : null,
+    );
+    event.waitUntil(
+      background
+        .then((response) => {
+          if (!response) return;
+          return (
+            publicFetch(manifestURL)
+              .then((manifest) => cacheCorpus(response, manifest))
+              // A failed/interrupted update keeps the previous atomic pair. Never
+              // publish a manifest independently or a partially downloaded corpus.
+              .then(
+                () => notify(),
+                () => notify(),
+              )
+          );
+        })
+        .catch(() => {}),
+    );
+  }
+  return chooseNetworkOrCache(network, cachedOrError(request.url), () =>
+    Response.error(),
+  );
 }
 async function assetFirst(request) {
   const cache = await caches.open(cacheName);

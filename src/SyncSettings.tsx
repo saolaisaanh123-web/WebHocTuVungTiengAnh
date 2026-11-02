@@ -322,11 +322,44 @@ export default function SyncSettings({ state, onMerge }: Props) {
         </p>
       )}
       {!config && (
-        <p>
-          Chưa cấu hình dịch vụ. Cần một project <strong>Supabase Free</strong>{" "}
-          và áp dụng schema được cung cấp. Không cần dịch vụ AI hoặc đăng ký trả
-          phí.
-        </p>
+        <div>
+          <p>
+            Chưa cấu hình dịch vụ. Cần một project{" "}
+            <strong>Supabase Free</strong> và áp dụng schema được cung cấp.
+            Không cần dịch vụ AI hoặc đăng ký trả phí.
+          </p>
+          <ol>
+            <li>Tạo dự án Free bằng tài khoản Supabase của bạn.</li>
+            <li>
+              Áp dụng schema trong SQL Editor, đặt URL quay lại đúng địa chỉ
+              Jeongyeon.
+            </li>
+            <li>
+              Nhập URL và publishable/anon key bên dưới trên từng thiết bị.
+            </li>
+            <li>
+              Xuất JSON dự phòng, đăng nhập rồi chọn liên kết và hợp nhất dữ
+              liệu.
+            </li>
+          </ol>
+          <p>
+            <a
+              href="https://github.com/saolaisaanh123-web/WebHocTuVungTiengAnh/blob/main/docs/services-setup.md"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Hướng dẫn từng bước
+            </a>
+            {" · "}
+            <a
+              href="https://github.com/saolaisaanh123-web/WebHocTuVungTiengAnh/blob/main/supabase/schema.sql"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Mở schema SQL
+            </a>
+          </p>
+        </div>
       )}
       <details>
         <summary>Cấu hình Supabase công khai trên thiết bị này</summary>

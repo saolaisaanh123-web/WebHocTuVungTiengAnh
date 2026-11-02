@@ -66,6 +66,13 @@ const essentialReviews: EssentialReview[] = readdirSync("data/authoring")
   .sort()
   .map((name) => read(`data/authoring/${name}`));
 const essentialEntries = essentialReviews.flatMap((batch) => batch.entries);
+const common = read("data/authoring/common-senses-2026-10-31.json");
+// Source authoring remains draft; publication materializes readiness only after hash-bound independent approval.
+const commonWords: Word[] = common.entries.map(({ word }: { word: Word }) => ({
+  ...word,
+  content_status: "reviewed",
+  learning_status: "ready",
+}));
 const byId = new Map(words.map((word) => [word.id, word]));
 const byWord = new Map<string, Word>();
 for (const word of words)
@@ -92,19 +99,20 @@ describe("Complete source-backed vocabulary review", () => {
     expect(review.expectedEntryCount).toBe(5558);
     expect(reviewed).toHaveLength(review.expectedEntryCount);
     expect(words).toHaveLength(
-      review.baseline.entryCount + essentialEntries.length,
+      review.baseline.entryCount + essentialEntries.length + commonWords.length,
     );
     expect(reviewed).toHaveLength(reviewedWords.length);
     expect(reviewById.size).toBe(reviewedWords.length);
     expect(reviewedWords.map((word) => word.id).sort()).toEqual(
       [...reviewById.keys()].sort(),
     );
-    expect(words.slice(review.baseline.entryCount)).toEqual(
-      essentialEntries.map((entry) => {
+    expect(words.slice(review.baseline.entryCount)).toEqual([
+      ...essentialEntries.map((entry) => {
         // TXT retains every authored field and materializes absent optional fields as absent.
         return entry.word;
       }),
-    );
+      ...commonWords,
+    ]);
     expect(hash(reviewedWords.map((word) => word.id).join("\n"))).toBe(
       review.baseline.idsSha256,
     );

@@ -1,0 +1,717 @@
+{
+  "reviewerId": "root-independent-review",
+  "authorId": "expand_deep_usage",
+  "scope": "Independent model editorial review of original explanations and bilingual examples against preserved source anchors; not publisher certification or live network verification.",
+  "entries": [
+    {
+      "wordId": "like-verb-enjoy-01",
+      "contentSha256": "ac908691de9693924ee4e5bc166c6e5c6dd61cfe2ad1017b48abe8345f4d6eb5",
+      "verdict": "approved",
+      "sourceBodySha256": "d92b33f2a7b20c297adbba39e2c213d804532ebf27307436bb247b205fcfc3c9",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "lie-horizontal-01",
+      "contentSha256": "5162685a05e7246634bbe82b738f515a2e67e39e4f1e23b0abc99b51d3810b9c",
+      "verdict": "approved",
+      "sourceBodySha256": "b7fb76f2c33e5a0db2c89abed769b3cf4b999a7b89f2c387dfb90c54fa909331",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-0822963756ce70-01",
+      "contentSha256": "cedf7c47bd53b38488487b5b29d1d5d8871d8b7b0c6ef65ee2535f8ff76b2961",
+      "verdict": "approved",
+      "sourceBodySha256": "5ad3d6d27d133fc4bd70edb92844094e561021dd65004f9ed678b257555a902c",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "mistake"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-e5c7ffac26fed6-01",
+      "contentSha256": "a8104213154538fb2206e3f28bfa0223ff1cb31482fb8f4fdd65333c4776fa00",
+      "verdict": "approved",
+      "sourceBodySha256": "62ba85b5a38e7cd67843d58542955136c0850feb9b6eb51d6910003a95580d17",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-6ec327522ee89b-01",
+      "contentSha256": "9658e05c39c440a61700fe39541a99730f77ca3de9dbfd06bdc35fec9a64e82c",
+      "verdict": "approved",
+      "sourceBodySha256": "9478ef9c5414e9ae149583a4df3825868a3b5444408d209601c8bd3fa33c6a74",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-chill-relax-01",
+      "contentSha256": "ada969374d8a96a00573f284964c09cba46d2f589109cf2c29033d16c8b73c0f",
+      "verdict": "approved",
+      "sourceBodySha256": "b7b3e32b2285ed1faecf942313de113b056aa3418b228625caf6949971c79dca",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-ghost-stop-contact-01",
+      "contentSha256": "5ec04637f6820f5f26c1f3c4c86627317666174ecafc9ba2ec7380600696aade",
+      "verdict": "approved",
+      "sourceBodySha256": "1cd25014cc42cd14213a5a546bb5f0e31b13c050cab84bd69bb3df39b2dc79c3",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-flex-show-off-01",
+      "contentSha256": "76e05b064eb4a8e9ffa62866d85ed71428e374ea42fe8b72ea313b1e32eea225",
+      "verdict": "approved",
+      "sourceBodySha256": "e5d14137af6ba8445b2a292b35b176759abbfbe3b4b7c7a90f5c7299bd3ea5d9",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-crash-sleep-temporarily-01",
+      "contentSha256": "6612c4251607228a732ae0b7ff7f6ce217e592aaff0884a34627e59925d782df",
+      "verdict": "approved",
+      "sourceBodySha256": "ac0dacbbc5bf707b07d3c66c9998596b038d2ca94f8fa439d5b8ece27d007ef2",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-ship-support-romance-01",
+      "contentSha256": "22cbad3fddb8ac45c8e4eedffe4f824a7255c65f09fdee51f55f0b05f8682bc7",
+      "verdict": "approved",
+      "sourceBodySha256": "94d5317e33efddd9bb5e4945e016b295c088b8f69d0f01f22458f52d3726005e",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-roast-mock-humorously-01",
+      "contentSha256": "1565296141ff9859a6a12719d693d2bc560e26e574f170d271bfe64dfd5647dc",
+      "verdict": "approved",
+      "sourceBodySha256": "c33db2703a666a9593c8e71470dce89899254f7c21b570293e0f6f96480da7d8",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-catfish-fake-online-identity-01",
+      "contentSha256": "2bb300d836c1ebea21ec692d551882ad58b217c464ebac4f0f5bf9482ebcc420",
+      "verdict": "approved",
+      "sourceBodySha256": "1e1f60d5a216191b8c5b9293a4afb9449bb9ef3c83b86266af38112d712018c7",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "principalParts"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "slang-slay-perform-impressively-01",
+      "contentSha256": "6ccdacd47651107217399f04276569e3524611872ad6257f9a0146b62c61f68c",
+      "verdict": "approved",
+      "sourceBodySha256": "0bd5f993ee62b8f8d97f9024f279a78d7f51fceabddf17ef5ae65008200fa0ce",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "understand-01",
+      "contentSha256": "9859aed32685741e487d94e55f5d2092e0a653d17e2744b808f8be4774b12117",
+      "verdict": "approved",
+      "sourceBodySha256": "0105e9d9993f7854402d14f53a688ae6abc129ab8a06c327b3bb37044c5b4d7e",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "create-01",
+      "contentSha256": "90aec45e6d0af9402df71f04fc3b68b4b323dc1cb394ba6880141f7cce8844e7",
+      "verdict": "approved",
+      "sourceBodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-e6f07d43b5c21d-01",
+      "contentSha256": "cbde2ca2ddfead3e0b5716c69b708819a751ef945134654cd1fca76193dfda25",
+      "verdict": "approved",
+      "sourceBodySha256": "3d4ea9c5dbd5313f72fc6d95a3ebacb1c70ca56f475fa22a43f5dfc444bd6785",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-3a1b45d4778cc8-01",
+      "contentSha256": "04e00100ebdd7e133dd215256caa4a284482f47f8c95e7f19f509a3c83dd0bbf",
+      "verdict": "approved",
+      "sourceBodySha256": "b91a5c7daa9dfe2ba6ff692ea5a435e88220b56a8082269f756877255325af8a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-9d248136bfbecd-01",
+      "contentSha256": "26a13a24c41482e6e1328cf0b2a4cef7debc855924fe8e7f06a88134c52032fe",
+      "verdict": "approved",
+      "sourceBodySha256": "3d4ea9c5dbd5313f72fc6d95a3ebacb1c70ca56f475fa22a43f5dfc444bd6785",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-ffd29b0b05afb8-01",
+      "contentSha256": "942d4bdad76db99583a7b5fe204850518f178b7ad9c329c29dd05e9e24729fee",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-389ec5f1112d5e-01",
+      "contentSha256": "a004cb7d79dc9e33b942d8c6028e36f99aa091b9f21edba3d74f814cca9e0165",
+      "verdict": "approved",
+      "sourceBodySha256": "0372e44a3d5ff423d4596144ab4790a2c90152fd54fa2c3a854d4680fe52e5fc",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-f96c94f287038f-01",
+      "contentSha256": "c0ce324a21482dcb1dcc8c9824d2972672431f8176727322b80e38c9fe67f3e1",
+      "verdict": "approved",
+      "sourceBodySha256": "809e870b721e9767c19dfe6f9b4090e43a0aca3d059c251154de2792d0a5b8c0",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-0e3c2fa7db9010-01",
+      "contentSha256": "5f35b224c91e6d399006a6b3ebfa990b2858188748d48312c46de700b8a0b845",
+      "verdict": "approved",
+      "sourceBodySha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-09d3036c1462ad-01",
+      "contentSha256": "ebe0a780655fd994a56fe82f19e60aac6fcda5ddfffe0e32ea5e5ef599fb65e1",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-7062520c5a0ea9-01",
+      "contentSha256": "c1e4ba45996fe803fe015d8cfccd66ed3fc1813d39997565cdec38c5e3163101",
+      "verdict": "approved",
+      "sourceBodySha256": "d785fa2477e0c937e92b7d7f9de81558581505c28b47e2178ad0873378e1f34f",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-cf07a76f938476-01",
+      "contentSha256": "3d8e8e9f0d46dbec75e7f1ab4da5c9e7aeaa5ab0cc90792877dd892e766bc850",
+      "verdict": "approved",
+      "sourceBodySha256": "55a3615b192eabba6acb23919d73282d95aa33f9e2e8370cb228c922c1f6c7e5",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-c3c7f93158f6e9-01",
+      "contentSha256": "eaf41a9f74f86f61f06687dc41c2bf31665f38bdb860d0707a738c5bc73dd847",
+      "verdict": "approved",
+      "sourceBodySha256": "d92b33f2a7b20c297adbba39e2c213d804532ebf27307436bb247b205fcfc3c9",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-24cacf5004bf68-01",
+      "contentSha256": "ebb56c788db4d6f18d1ab8f3d6d1ce2f89d06c47310b279a00a864e493040e50",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-c6aa1595f76142-01",
+      "contentSha256": "be32731084a322882a467d05637fb65d2c85a1a1cae732064f133d8d49177de3",
+      "verdict": "approved",
+      "sourceBodySha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-489f719cadf919-01",
+      "contentSha256": "01bb21091ad948b227da8d18c3d3602b943ab0fe53e951262ef6811ad35f425f",
+      "verdict": "approved",
+      "sourceBodySha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-0f780b5c735e70-01",
+      "contentSha256": "2708effa182ae36ed0507bd710fcc97a0ca3418de49d69275905870ea1643e20",
+      "verdict": "approved",
+      "sourceBodySha256": "66775c309d8f9f78579a50f066f93dc31aea669a88751877dae684a9542035e1",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-e3456bc1f4d270-01",
+      "contentSha256": "28b0c54d31d104262fbb1cd6017e3406b21487c2058fef7564a60954f57db7b9",
+      "verdict": "approved",
+      "sourceBodySha256": "d785fa2477e0c937e92b7d7f9de81558581505c28b47e2178ad0873378e1f34f",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-1198780b3af720-01",
+      "contentSha256": "733664ffea53baafac1d7a352f8de7a0e218c0b8cc1175f48841af6609b873e1",
+      "verdict": "approved",
+      "sourceBodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-680dce633db118-01",
+      "contentSha256": "57a4ed6a6209733a338f5786c6b9f73cbb30ad88b74c2c1d3cb1a9889d5dc687",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-1b00de68c4c961-01",
+      "contentSha256": "0fb6d4d8f189e0d41f6048348f17b497e75b2ca256a6b50f7f4e8a0ed5fcf245",
+      "verdict": "approved",
+      "sourceBodySha256": "66775c309d8f9f78579a50f066f93dc31aea669a88751877dae684a9542035e1",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-ef5988103d7b93-01",
+      "contentSha256": "ab45c88409cafd3425e9515a66af2042249de073adec4bc5b39d8739b2364caf",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-fe099a0620ce97-01",
+      "contentSha256": "f4e5edd922675216dc7a0ecbfa4f2abb488c6c7befd039b6c110f5c131ff7f39",
+      "verdict": "approved",
+      "sourceBodySha256": "e8009417080195902d7ce27f03b29235f7922abce04bc55cc40f4377b5e0e6bd",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "mistake"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-7187f0675eb382-01",
+      "contentSha256": "5b7565c5202b14a8f32675e41249d591a1a8ee23845a73847e2a4a129dd7ec9c",
+      "verdict": "approved",
+      "sourceBodySha256": "f4b53c3ecc9a00fc5e78784abfc32c0678e51d81ae70cd42034a1e5079a8990b",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-cced28c6dc3f99-01",
+      "contentSha256": "d966fe5e124c15a0e6bedd3d3a0c7baf73ad93efe720b469f7f983f5046d25a7",
+      "verdict": "approved",
+      "sourceBodySha256": "3d4ea9c5dbd5313f72fc6d95a3ebacb1c70ca56f475fa22a43f5dfc444bd6785",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-584e2d9ef6aea5-01",
+      "contentSha256": "8b53367139012d67e1d08b5ac56e4d659d281b55e2b7b5ad9b38e2a3fe4ebd0e",
+      "verdict": "approved",
+      "sourceBodySha256": "f022fabe488db903f8b70d866a506a3621a2cd5a91bd07cc792a6d022863b9ee",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Đã đọc câu Anh–Việt, mẫu dùng và điểm neo nguồn. Nhãn vị trí thrilled/virtual/audio/failed/flying đã thu hẹp theo mẫu; không dạy thành cấm đoán tuyệt đối."
+    },
+    {
+      "wordId": "ox-476994559e873a-01",
+      "contentSha256": "9212adf6e2bec9275c2f145ba5144ad4b408261bda9343da0fa5aef90a749cdc",
+      "verdict": "approved",
+      "sourceBodySha256": "5d51d19e8a8fa48167c655ad5c7b2903fdfbacdb09c383a7fa165cd136589af8",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-f7ecefc770b921-01",
+      "contentSha256": "50a6a21104824199fce71b2aa6a71b3c46182527c85d04f60671f3e7235516b6",
+      "verdict": "approved",
+      "sourceBodySha256": "46c5bd5b6e2cabe4d3a0b3c342206a688bedf2d17594281773e367621ec6919c",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "opal-b1f434d0e7a0fc-01",
+      "contentSha256": "66341b0742ea1048c2052302c96088bda5cf6d3e6363e4eebe35d3926040083d",
+      "verdict": "approved",
+      "sourceBodySha256": "e8009417080195902d7ce27f03b29235f7922abce04bc55cc40f4377b5e0e6bd",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn. Root reviewed revised original example with base form view after runtime cloze validation."
+    },
+    {
+      "wordId": "reduce-01",
+      "contentSha256": "596aa32330082a5b22bf42cd7811550dc929eaf26d3627717ea5166bf264be97",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-9ec0375ea56387-01",
+      "contentSha256": "1db6626cbf5c69750c5106cad392b9fb12acdc1a285d25dc75b53ee5b5b7f3ef",
+      "verdict": "approved",
+      "sourceBodySha256": "5ad3d6d27d133fc4bd70edb92844094e561021dd65004f9ed678b257555a902c",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-c2bf4fdc2bc8fe-01",
+      "contentSha256": "b7b9ed64640c2776ce10b5c9e2d181f4318ceace28d93c55034e42c716ba9132",
+      "verdict": "approved",
+      "sourceBodySha256": "5ad3d6d27d133fc4bd70edb92844094e561021dd65004f9ed678b257555a902c",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-96f39e3569ec87-01",
+      "contentSha256": "96c4bc03693d9cf3bf5cc986675a2a4e1304f0b1cf7d2031b969f5ad9a7df816",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-b6ca0868bca6a2-01",
+      "contentSha256": "5929e001afb703da56ca7fe2087266862a3c4e0580bde76b858f25268720b622",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-5c417c6c8127d2-01",
+      "contentSha256": "7c563eb2d7992c4cb9df994afb67d9b4bb82eadb170fb386c1a73cbcd7c636b9",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-75ed840ef93685-01",
+      "contentSha256": "581bd3737a3cc09871370b7cd140d6e15b8ae2fd3a406a1045be9f0d0af3b268",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-ceab38a5bea502-01",
+      "contentSha256": "a2bab9c85b2ff52909cd08737b699937a06c9aee9034c9efc5d320b22a4adc37",
+      "verdict": "approved",
+      "sourceBodySha256": "6526568008698ec347737aec64d859fe399584f52ff37bbeb04b313fe5760c2a",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-6ed8919ce20490-01",
+      "contentSha256": "fcc9ad3f046adab1f524987b9816c358d9e3bdf24e27a1a905bb75454ea74a58",
+      "verdict": "approved",
+      "sourceBodySha256": "7f0cba4d283591e085a7d4422a5aa870ee6c8dce32da3e915e3a2e825325ae37",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Đã đọc câu Anh–Việt, mẫu dùng và điểm neo nguồn. Nhãn vị trí thrilled/virtual/audio/failed/flying đã thu hẹp theo mẫu; không dạy thành cấm đoán tuyệt đối."
+    },
+    {
+      "wordId": "ox-5d28a90f4498a8-01",
+      "contentSha256": "3b7124d26dfc1526a3b1948cbfc56c157bb4832d0e23361a1da53bded8f88606",
+      "verdict": "approved",
+      "sourceBodySha256": "25086b414035c7e31b52147cacaa9d554a9402d728adca9e1c124ca8ece545f5",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Đã đọc câu Anh–Việt, mẫu dùng và điểm neo nguồn. Nhãn vị trí thrilled/virtual/audio/failed/flying đã thu hẹp theo mẫu; không dạy thành cấm đoán tuyệt đối."
+    },
+    {
+      "wordId": "ox-a1f95e4f6e5e4d-01",
+      "contentSha256": "abab4cbfa6ce1d2a2d1c175e71987cf50a9ffc80a2847f16287663f0c2566fa5",
+      "verdict": "approved",
+      "sourceBodySha256": "6afa3e9d1ecaabc02fdf85acf0e7281741253f09e4b839411600cafe86c37e33",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Đã đọc câu Anh–Việt, mẫu dùng và điểm neo nguồn. Nhãn vị trí thrilled/virtual/audio/failed/flying đã thu hẹp theo mẫu; không dạy thành cấm đoán tuyệt đối."
+    },
+    {
+      "wordId": "ox-a20d00f82196c3-01",
+      "contentSha256": "7411cbf7a899c8b2119ddf0fc54e17886b3417c8478959d39fb404a845bda6f8",
+      "verdict": "approved",
+      "sourceBodySha256": "1dc73e3a556f72aeb56a8768a8a5342931d1da9f314d2d3e597b52022874dc19",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example",
+        "mistake"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-72f5fa1cff8609-01",
+      "contentSha256": "f525e0ae9ff98d10569a958fdfd360f827379eb5436f957bf17735251eed6840",
+      "verdict": "approved",
+      "sourceBodySha256": "921e47e63b53e0cd5872d5f1f18503613909cf8b9f1ffde1e5111b2b4600c9da",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-76658a7ce8e611-01",
+      "contentSha256": "8f7f5e439e39e0d017e009c0e88071c094521c20c182c4e43adb0914818eb62a",
+      "verdict": "approved",
+      "sourceBodySha256": "267b855eb6dcec418c8ecd212b2cfe4d71b2dc8537d5db902eba6fe1d78d19aa",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-72f7c894ad6c4c-01",
+      "contentSha256": "91d2f1854a82c58a560af82d302ff10877473748dee8d81555b11c29db768644",
+      "verdict": "approved",
+      "sourceBodySha256": "e93bbffad73536898ac4cd083f1dcda9fd640c6b1fb80600dafaf03679497942",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Nghĩa/POS khớp; nguồn gọi đích danh cấu trúc; câu minh họa tự biên soạn."
+    },
+    {
+      "wordId": "ox-e2efdd7db924f3-01",
+      "contentSha256": "56644cad01f6343fe4f44113c3747fedb79b73158846482f5197697c47369343",
+      "verdict": "approved",
+      "sourceBodySha256": "6cb2de32c18e731cb15ce4e43f9ab60fbd1cb5f788140aa4e82b4b4cd29f1aa6",
+      "reviewedFields": [
+        "patterns",
+        "note",
+        "example"
+      ],
+      "notes": "Đã đọc câu Anh–Việt, mẫu dùng và điểm neo nguồn. Nhãn vị trí thrilled/virtual/audio/failed/flying đã thu hẹp theo mẫu; không dạy thành cấm đoán tuyệt đối."
+    }
+  ]
+}

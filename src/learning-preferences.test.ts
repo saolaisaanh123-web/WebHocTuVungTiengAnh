@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { empty, merge, type Entry, type Word } from "./core";
 import {
   chosenStudySkills,
+  hasChosenStudySkill,
   filterPendingForPreference,
   freshForPreference,
 } from "./learning-preferences";
@@ -70,6 +71,33 @@ describe("Personal preferences for future learning", () => {
     expect(chosenStudySkills(state, noCloze)).toEqual([1]);
     noCloze.word.learning_status = "lookup";
     expect(chosenStudySkills(state, noCloze)).toEqual([]);
+  });
+
+  it("keeps the candidate predicate equivalent for every configured skill subset and readiness", () => {
+    const ready = entry("practice");
+    const noCloze = {
+      ...entry("other"),
+      word: { ...ready.word, id: "other", example_type: "no-cloze" },
+    };
+    const blocked = {
+      ...entry("blocked"),
+      word: { ...ready.word, id: "blocked", learning_status: "lookup" },
+    };
+    for (let mask = 0; mask < 64; mask++) {
+      const state = {
+        ...empty(),
+        studySkills: [0, 1, 2, 3, 4, 5].filter((skill) => mask & (1 << skill)),
+      };
+      for (const candidate of [ready, noCloze, blocked])
+        for (const goal of [undefined, "recognition", "active"] as const) {
+          const item = { ...candidate, goal } as Entry;
+          expect(hasChosenStudySkill(state, item)).toBe(
+            chosenStudySkills(state, item).length > 0,
+          );
+        }
+    }
+    const state = { ...empty(), studySkills: [-1, 99, 1.5, NaN] };
+    expect(hasChosenStudySkill(state, ready)).toBe(true);
   });
 
   it("filters future pending skills without altering due schedules or frozen sessions", () => {

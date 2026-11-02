@@ -75,6 +75,9 @@ describe("Source-checked vocabulary update", () => {
     expect(words.slice(update.baseline.entryCount).map((w) => w.id)).toEqual([
       ...update.additions.map((w) => w.id),
       ...essentialEntries.map(({ word }) => word.id),
+      ...read("data/authoring/common-senses-2026-10-31.json").entries.map(
+        ({ word }: { word: Word }) => word.id,
+      ),
     ]);
     expect(new Set(words.map((w) => w.id)).size).toBe(words.length);
     expect(parse(serialize(words))).toHaveLength(words.length);

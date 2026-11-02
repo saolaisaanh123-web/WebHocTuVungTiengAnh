@@ -30,6 +30,30 @@ describe("Sense-bound vocabulary reference lookup", () => {
     );
   });
 
+  it("folds composed/decomposed Vietnamese and English lookup text without locale-sensitive casing", () => {
+    for (const text of [
+      "ĐIỀU KIỆN",
+      "DƯỠNG",
+      "TÍNH TỪ",
+      "ĐỘNG TỪ",
+      "không đếm được",
+      "I HAVE",
+      "Somebody’s Name",
+      "İ",
+      "ĐƯỢC".normalize("NFD"),
+    ]) {
+      const previous = text
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[đĐ]/g, "d")
+        .toLocaleLowerCase("vi-VN")
+        .replace(/[’‘]/g, "'")
+        .trim()
+        .replace(/\s+/g, " ");
+      expect(normalizeVocabularyLookup(text)).toBe(previous);
+    }
+  });
+
   it("puts the searched headword before incidental phrase matches without changing the remaining library order", () => {
     const entries = words
       .filter((w) => vocabularyLookupText(w).includes("elevator"))

@@ -1,0 +1,297 @@
+{
+  "reviewId": "listening-common-senses-review-2026-11-01",
+  "authorId": "finish_offline_deadlines",
+  "reviewerId": "final_content_review",
+  "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+  "scope": "Independent second-model editorial review of all120 English/Vietnamese turns,48 closed questions and12 ungraded reply prompts. All36 selected-sense/POS/source bindings matched previously source-hash-reviewed Oxford American authoring records. Dictionary receipts verify selected meanings, not publisher authorship or certification of the new dialogues. No fresh network access claimed. Recognition and contextual comprehension only; no productive-use/mastery certification. Original44 dialogues unchanged.",
+  "entries": [
+    {
+      "id": "listen-common-community-cafe",
+      "version": "authored-2026-11-v1:listen-common-community-cafe",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "a430c735987cc7b5426faec8e9b6ca932f716b52c4d5748f4a1d45edf8bf6581",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "run-verb-manage-01": "s-b5842654f3d5c370",
+        "keep-verb-store-01": "s-ec926f6e731f053e",
+        "make-verb-earn-01": "s-a35315913a0c69fc"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Run manage, keep store and make earn clearly distinguished; school-supplies profit use is explicit. All four answers grounded in actual dialogue."
+      ]
+    },
+    {
+      "id": "listen-common-backup-generator",
+      "version": "authored-2026-11-v1:listen-common-backup-generator",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "25d7b31858125e249b854ac8758666d3a5aa4ff5139c24de011c79936814b42f",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "run-verb-function-01": "s-72007f548c4e9295",
+        "get-verb-understand-01": "s-371573fa560fe1dd",
+        "bring-verb-cause-01": "s-48615555ab1a8c80"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Run on fuel, get understand informal conversation, bring cause outage match reviewed senses. Generator remains outside; lines explain hypothetical instructions, not independent safety guidance."
+      ]
+    },
+    {
+      "id": "listen-common-storm-cleanup",
+      "version": "authored-2026-11-v1:listen-common-storm-cleanup",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "5f627415170d001539b8f3a4fb89e2e5d00950ac8d7c6b757c5f9904c31cee52",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "run-verb-flow-01": "s-e5021f3bb63e612f",
+        "go-verb-become-01": "s-78dd5254e7bb63e5",
+        "leave-verb-let-remain-01": "s-4637728e991a38ac"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Literal rain flow, go bad state change and leave door open align exact senses. Wet electrical strip is avoided. Food condition is contextual, no unsupported diagnosis."
+      ]
+    },
+    {
+      "id": "listen-common-school-board-election",
+      "version": "authored-2026-11-v1:listen-common-school-board-election",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "489874300a25f64421e9b37e83ccf033227e9e720d4acfa9aa55f4e4ebc34eb8",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "run-verb-election-01": "s-f4a712305238ec27",
+        "mean-verb-intend-01": "s-b10529ca0e544c29",
+        "keep-verb-honor-promise-01": "s-f00af2aef28c620c"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Run for school board, mean to intend and keep your word honor a promise match source meanings. Corrected parents’ meeting punctuation. Specific November answer explicit."
+      ]
+    },
+    {
+      "id": "listen-common-driving-test-trip",
+      "version": "authored-2026-11-v1:listen-common-driving-test-trip",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "b27a9f7570b3828ecc917d424188b43061b75f5355fbfc3ff172e365e84ff0e8",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "take-verb-transport-01": "s-419d2409c02b8554",
+        "get-verb-arrive-01": "s-8cd1639efb0039c8",
+        "take-verb-exam-01": "s-2c3a291ddb4f7e84"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Take train transport, get to arrive, take test participate distinct. Arrival deadline9:30 inferred from10:00 minus30min; no claim take test means pass."
+      ]
+    },
+    {
+      "id": "listen-common-gallery-visit",
+      "version": "authored-2026-11-v1:listen-common-gallery-visit",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "a9ebcd9d38113e9af29ee1228c70c683e779e749f1ed1b223df4762d7e76273e",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "take-verb-carry-01": "s-0f9c90504112bfd2",
+        "take-verb-photograph-01": "s-b9c66a85386a4402",
+        "find-verb-consider-01": "s-5559438396b34fbf"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Carry invitation, take photos and find a setting overwhelming distinct. Main hall/no flash restriction explicit; large-print guide context natural."
+      ]
+    },
+    {
+      "id": "listen-common-clinic-instructions",
+      "version": "authored-2026-11-v1:listen-common-clinic-instructions",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "fefb09387faf1f8d8ced78ef5dbbf7d1a413c1abcb5403d268edc8906eef41a3",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "take-verb-consume-01": "s-17fd2e30d402bd86",
+        "have-verb-experience-01": "s-7a99708de4de65af",
+        "take-verb-require-time-01": "s-2c49a81b515cbf0a"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Take tablet consume, have trouble experience and process take time match. Dose belongs only to fictional prescription; no advice to change treatment. Correct meaning options distinct."
+      ]
+    },
+    {
+      "id": "listen-common-software-trial",
+      "version": "authored-2026-11-v1:listen-common-software-trial",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "da868ddcbdfac68d23965b4e3c5b06069029862c79efe760f4fbf9b5049a6f49",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "come-verb-available-form-01": "s-77cd7855bc7eff34",
+        "find-verb-discover-fact-01": "s-2a2e1dde5e7bfa28",
+        "make-verb-cause-state-01": "s-47f78d05a5baae5d"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Come in version availability, find that discover by tests, make easier causative state match. Evidence limited to3files; questions follow observed test data."
+      ]
+    },
+    {
+      "id": "listen-common-choir-practice",
+      "version": "authored-2026-11-v1:listen-common-choir-practice",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "a59629af1a6b11161804094d5cd422fb0015e49ef8b62fd46d41b42697553ee8",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "keep-verb-continue-01": "s-16ad8442e715a58f",
+        "make-verb-cause-action-01": "s-f93d31974526d27c",
+        "mean-verb-entail-01": "s-024764c3cb6eb43b"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Keep singing continue, make smile causation, mean staying entail distinct. Additional practice contingent on group availability; no forced acceptance."
+      ]
+    },
+    {
+      "id": "listen-common-new-job-paperwork",
+      "version": "authored-2026-11-v1:listen-common-new-job-paperwork",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "7dad0ae5055c7279a4db3a103ba86fd364bae4cb95d13027649b9b18f67a6f33",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "make-verb-force-01": "s-a37fb75122d619ac",
+        "leave-verb-leave-behind-01": "s-f8b3f9e6fefd297d",
+        "get-verb-fetch-01": "s-6a46a0bcbff2b65f"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Make somebody repeat compulsion, leave ID behind, get it fetch distinguished. Reworded bank details to natural US direct deposit information. No added grammar claim beyond active make+bare verb."
+      ]
+    },
+    {
+      "id": "listen-common-family-dinner",
+      "version": "authored-2026-11-v1:listen-common-family-dinner",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "f40f94ea1fa03ba5577a9df1018d12c5536c910fe1c208af78836e0d8295c63e",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "have-verb-consume-01": "s-7525eb4d4db2b3fc",
+        "get-verb-become-01": "s-ce5366c295df8cbb",
+        "leave-verb-entrust-01": "s-8380bf8f877c80e7"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Have dinner consume, get hungry become, leave salad to somebody entrust clear. Changed dinner arrangement to idiomatic plural arrangements. Chicken timing waits for text, not fixed assumption."
+      ]
+    },
+    {
+      "id": "listen-common-winter-walk",
+      "version": "authored-2026-11-v1:listen-common-winter-walk",
+      "reviewerId": "final_content_review",
+      "verdict": "approved",
+      "contentSha256": "f23f67d8728cfc0101ac5664765277e181664e79fe841fbfa3758917f399bbcf",
+      "reviewedAt": "2026-11-02T03:35:05.714255+00:00",
+      "targetSourceIds": {
+        "keep-verb-remain-state-01": "s-af5b4b0c743adb7a",
+        "go-verb-belong-place-01": "s-e04d754627004219",
+        "give-verb-cause-feeling-01": "s-72ec11d939a81ac6"
+      },
+      "checks": {
+        "allBilingualTurnsRead": true,
+        "senseAndPartOfSpeechBinding": true,
+        "naturalEnglishAndFaithfulVietnamese": true,
+        "questionsAndAnswerKeys": true,
+        "clozeVerbatim": true,
+        "sourceScopeHonest": true
+      },
+      "comments": [
+        "Keep warm state maintenance, gloves go in drawer location, give appetite cause feeling clear. Corrected mainquestion to test warm-gloves reason rather than credit keep-warm from unrelated muddy-route answer."
+      ]
+    }
+  ]
+}

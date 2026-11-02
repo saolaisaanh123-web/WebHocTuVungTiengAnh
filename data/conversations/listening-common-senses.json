@@ -1,0 +1,2299 @@
+{
+  "metadata": {
+    "bankId": "listening-common-senses-2026-11-01",
+    "authorId": "finish_offline_deadlines",
+    "status": "independently-reviewed",
+    "language": "en-US",
+    "audio": "Device text-to-speech, not publisher recordings or an online AI service.",
+    "levelPolicy": "B1/B2 are editorial difficulty suggestions, not external certification or IELTS bands.",
+    "scope": "12 original natural dialogues,120 bilingual turns,48 closed-answer questions and12 optional ungraded reply prompts. All36 newly reviewed common senses used in new situations; source dictionaries establish selected meanings/POS, not authorship of dialogues.",
+    "targetSources": {
+      "run-verb-manage-01": {
+        "headword": "run",
+        "partOfSpeech": "verb",
+        "meaningVi": "điều hành; quản lý",
+        "sourceId": "s-b5842654f3d5c370",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__162",
+        "bodySha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "selectedDefinitionSha256": "0350d6f97105fb6966989382fc4cd9ac127d154e7343b6b76827b8e260fc8a0d",
+        "originalCheckedAt": "2026-10-25T18:58:03.718795+00:00"
+      },
+      "run-verb-function-01": {
+        "headword": "run",
+        "partOfSpeech": "verb",
+        "meaningVi": "hoạt động; vận hành",
+        "sourceId": "s-72007f548c4e9295",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__221",
+        "bodySha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "selectedDefinitionSha256": "2b15a7cd7c2b3ba2b3aa7934b076d8611e40afb0599fee23abc5eb192e862292",
+        "originalCheckedAt": "2026-10-25T18:58:03.718795+00:00"
+      },
+      "run-verb-flow-01": {
+        "headword": "run",
+        "partOfSpeech": "verb",
+        "meaningVi": "chảy",
+        "sourceId": "s-e5021f3bb63e612f",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__444",
+        "bodySha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "selectedDefinitionSha256": "53b118d78ec6a9fd7d9bf110ecbae7b4857314b27b60bbd335c5ec049c8714f5",
+        "originalCheckedAt": "2026-10-25T18:58:03.718795+00:00"
+      },
+      "run-verb-election-01": {
+        "headword": "run",
+        "partOfSpeech": "verb",
+        "meaningVi": "tranh cử",
+        "sourceId": "s-f4a712305238ec27",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/run_1#run_1__615",
+        "bodySha256": "405ae84d31d9910880afb2d116c582017e9221acf4a2f050c0f8e91541b976ee",
+        "selectedDefinitionSha256": "7a34e938c693ba52df6e540a78ce4c60459e954036a227c168e521534195edbd",
+        "originalCheckedAt": "2026-10-25T18:58:03.718795+00:00"
+      },
+      "take-verb-carry-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "mang đi; đem đến",
+        "sourceId": "s-0f9c90504112bfd2",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__42",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "05ef0ded2b1af7cb98662e1fd9e6476ae9312c3fcfdf72e20423e3f99ffba19c",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "take-verb-consume-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "uống; dùng thuốc, thức ăn hoặc đồ uống",
+        "sourceId": "s-17fd2e30d402bd86",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__274",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "a3cef08af99e4dd94da0a1c0ffdd8b622cb680ac97634d648cc80a90776ed7fa",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "take-verb-require-time-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "mất; cần một khoảng thời gian",
+        "sourceId": "s-2c49a81b515cbf0a",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__719",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "ac05843581f1cf77d500f5ca23bc9e392a352f771e90509f5be1e04ba9babeaf",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "take-verb-transport-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "đi bằng; sử dụng phương tiện hoặc đường đi",
+        "sourceId": "s-419d2409c02b8554",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__916",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "b53ba9e43900041d09a1010e8457a331dcc35f3514d6e09157a20f52ce1353e9",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "take-verb-photograph-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "chụp ảnh",
+        "sourceId": "s-b9c66a85386a4402",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__338",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "2880ff40f44d1caf03a3589268994019e698611aa277ed3a9499e6a1f6a1cda6",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "take-verb-exam-01": {
+        "headword": "take",
+        "partOfSpeech": "verb",
+        "meaningVi": "dự thi; làm bài thi",
+        "sourceId": "s-2c3a291ddb4f7e84",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/take_1#take_1__902",
+        "bodySha256": "847133c924240e3a3ca9cfd35344fe1c25c0d63b06f353db1f339f69833048dd",
+        "selectedDefinitionSha256": "7c86122accbd51cc07a30382a417e715e3007f029d902ac8a2c62a9f13498b73",
+        "originalCheckedAt": "2026-10-25T18:58:04.211441+00:00"
+      },
+      "get-verb-become-01": {
+        "headword": "get",
+        "partOfSpeech": "verb",
+        "meaningVi": "trở nên; trở thành",
+        "sourceId": "s-ce5366c295df8cbb",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__254",
+        "bodySha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "selectedDefinitionSha256": "17f9387f3408b7945e05e41f471dfdc145a95ee584775c9e5797daea7b03c09a",
+        "originalCheckedAt": "2026-10-25T18:58:04.870106+00:00"
+      },
+      "get-verb-understand-01": {
+        "headword": "get",
+        "partOfSpeech": "verb",
+        "meaningVi": "hiểu",
+        "sourceId": "s-371573fa560fe1dd",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__610",
+        "bodySha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "selectedDefinitionSha256": "3a0b9d1bbc8cf53406e0f0fe4da6464453f2c6c45756370f8510ef11da2b2282",
+        "originalCheckedAt": "2026-10-25T18:58:04.870106+00:00"
+      },
+      "get-verb-arrive-01": {
+        "headword": "get",
+        "partOfSpeech": "verb",
+        "meaningVi": "đến; tới nơi",
+        "sourceId": "s-8cd1639efb0039c8",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__444",
+        "bodySha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "selectedDefinitionSha256": "c9c771f99b7ed28cfd28c81ddb4ec1ce9941bdeefdb3cbbef2a1c05d088dba72",
+        "originalCheckedAt": "2026-10-25T18:58:04.870106+00:00"
+      },
+      "get-verb-fetch-01": {
+        "headword": "get",
+        "partOfSpeech": "verb",
+        "meaningVi": "đi lấy; đi đón",
+        "sourceId": "s-6a46a0bcbff2b65f",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/get#get__127",
+        "bodySha256": "43e4a85b6638e87956a16351ed23568e0c70fd6603ae1b33c116891c8556d25a",
+        "selectedDefinitionSha256": "3798db56183108d0e8d321baf0767a2e19a1ec233f4958654a26ad61c6d0ea45",
+        "originalCheckedAt": "2026-10-25T18:58:04.870106+00:00"
+      },
+      "go-verb-become-01": {
+        "headword": "go",
+        "partOfSpeech": "verb",
+        "meaningVi": "trở nên; chuyển sang một trạng thái",
+        "sourceId": "s-78dd5254e7bb63e5",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__361",
+        "bodySha256": "4a913c407275c3489782356cb09143981db73f48c17f9fd34ca330b5d6f61ef5",
+        "selectedDefinitionSha256": "a354fd02e6e0d52ce7ce55af5374045e92703443ac4a2048c10c903a96287497",
+        "originalCheckedAt": "2026-10-25T18:58:04.692687+00:00"
+      },
+      "go-verb-belong-place-01": {
+        "headword": "go",
+        "partOfSpeech": "verb",
+        "meaningVi": "được đặt; thuộc về một vị trí",
+        "sourceId": "s-e04d754627004219",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go_1#go_1__267",
+        "bodySha256": "4a913c407275c3489782356cb09143981db73f48c17f9fd34ca330b5d6f61ef5",
+        "selectedDefinitionSha256": "20153631ea2562d0f2d0ddd5e58e2f0c1771eb72a9df409ba326122cdef43a2a",
+        "originalCheckedAt": "2026-10-25T18:58:04.692687+00:00"
+      },
+      "keep-verb-remain-state-01": {
+        "headword": "keep",
+        "partOfSpeech": "verb",
+        "meaningVi": "giữ; duy trì một trạng thái",
+        "sourceId": "s-af5b4b0c743adb7a",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__38",
+        "bodySha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "selectedDefinitionSha256": "dc00d153785a1f60199ddc61c3bf73aa917d79aab386aa95df8e3495b6186764",
+        "originalCheckedAt": "2026-10-27T08:55:20.418869+00:00"
+      },
+      "keep-verb-continue-01": {
+        "headword": "keep",
+        "partOfSpeech": "verb",
+        "meaningVi": "tiếp tục; làm đi làm lại",
+        "sourceId": "s-16ad8442e715a58f",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__78",
+        "bodySha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "selectedDefinitionSha256": "9989d18c50b7bb4f32e2d49a76bedd742471191af82e5523cec064158b71c46e",
+        "originalCheckedAt": "2026-10-27T08:55:20.418869+00:00"
+      },
+      "keep-verb-store-01": {
+        "headword": "keep",
+        "partOfSpeech": "verb",
+        "meaningVi": "cất; để ở một nơi",
+        "sourceId": "s-ec926f6e731f053e",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__136",
+        "bodySha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "selectedDefinitionSha256": "4753f39a125b8704de95342a8c85692e16fb221d228a13f8b7e68d1605d0ac70",
+        "originalCheckedAt": "2026-10-27T08:55:20.418869+00:00"
+      },
+      "keep-verb-honor-promise-01": {
+        "headword": "keep",
+        "partOfSpeech": "verb",
+        "meaningVi": "giữ lời; thực hiện điều đã hứa hoặc hẹn",
+        "sourceId": "s-f00af2aef28c620c",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1#keep_1__231",
+        "bodySha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "selectedDefinitionSha256": "63b35387186f48bb6aaee9ca063b49cb3783aded13e9a15a01afbdc939d235a0",
+        "originalCheckedAt": "2026-10-27T08:55:20.418869+00:00"
+      },
+      "leave-verb-let-remain-01": {
+        "headword": "leave",
+        "partOfSpeech": "verb",
+        "meaningVi": "để; cứ để ở một trạng thái",
+        "sourceId": "s-4637728e991a38ac",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__117",
+        "bodySha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "selectedDefinitionSha256": "208cdfb553fd66af4bb5bc9572b44a4983d001e35cc5b5055793129d2138552b",
+        "originalCheckedAt": "2026-10-27T08:55:19.266633+00:00"
+      },
+      "leave-verb-leave-behind-01": {
+        "headword": "leave",
+        "partOfSpeech": "verb",
+        "meaningVi": "để lại; bỏ quên",
+        "sourceId": "s-f8b3f9e6fefd297d",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__191",
+        "bodySha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "selectedDefinitionSha256": "484595eb298fa7a99e66db82dbe0dc5f70efe1eeb01990f86f54b541d733810e",
+        "originalCheckedAt": "2026-10-27T08:55:19.266633+00:00"
+      },
+      "leave-verb-entrust-01": {
+        "headword": "leave",
+        "partOfSpeech": "verb",
+        "meaningVi": "giao; để cho ai lo liệu",
+        "sourceId": "s-8380bf8f877c80e7",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/leave_1#leave_1__264",
+        "bodySha256": "f61d9059c4d6d4725fcb9171c66ac45a75425b3f11d998d75f54efea1123bae4",
+        "selectedDefinitionSha256": "be2a4d4ae965ce986a2d818d0aa6278aefd29634a21b92c86d5cd7356537ef70",
+        "originalCheckedAt": "2026-10-27T08:55:19.266633+00:00"
+      },
+      "find-verb-consider-01": {
+        "headword": "find",
+        "partOfSpeech": "verb",
+        "meaningVi": "thấy; cảm thấy; cho là",
+        "sourceId": "s-5559438396b34fbf",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__151",
+        "bodySha256": "6c71296931f750cdbf46a93f24d4e3480c5fe2a8f84dfb07dd29626d79f07220",
+        "selectedDefinitionSha256": "b79f94373027cd5eb2a641b0f562090b6b8bab0985d35317ebd290830000d943",
+        "originalCheckedAt": "2026-10-27T08:55:17.223737+00:00"
+      },
+      "find-verb-discover-fact-01": {
+        "headword": "find",
+        "partOfSpeech": "verb",
+        "meaningVi": "phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm",
+        "sourceId": "s-2a2e1dde5e7bfa28",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/find_1#find_1__119",
+        "bodySha256": "6c71296931f750cdbf46a93f24d4e3480c5fe2a8f84dfb07dd29626d79f07220",
+        "selectedDefinitionSha256": "3ac6a6821d5bd2ea64b82e8139ac333689018a14cc442a08dd115a656d8f305c",
+        "originalCheckedAt": "2026-10-27T08:55:17.223737+00:00"
+      },
+      "give-verb-cause-feeling-01": {
+        "headword": "give",
+        "partOfSpeech": "verb",
+        "meaningVi": "gây cho; đem lại một cảm giác",
+        "sourceId": "s-72ec11d939a81ac6",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/give_1#give_1__308",
+        "bodySha256": "a3429f931d48096d7853b30f8a6c02cdd8dee341c0b8808c23e8272a0054a47a",
+        "selectedDefinitionSha256": "78aefca6cb3e64142d0b8ae2e00b340ee15b2fcfc0f9167393edeb2a41d7311f",
+        "originalCheckedAt": "2026-10-27T08:55:18.046037+00:00"
+      },
+      "bring-verb-cause-01": {
+        "headword": "bring",
+        "partOfSpeech": "verb",
+        "meaningVi": "mang lại; gây ra",
+        "sourceId": "s-48615555ab1a8c80",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bring#bring__81",
+        "bodySha256": "19582295847d0a80d7b586d849523367eb85451d1369173a316fa65c37b06452",
+        "selectedDefinitionSha256": "8e2d634613dad470a7555b96616ae0b5f9c28c6343ce3773ee0c60ae3a1925b0",
+        "originalCheckedAt": "2026-10-27T08:55:18.990480+00:00"
+      },
+      "come-verb-available-form-01": {
+        "headword": "come",
+        "partOfSpeech": "verb",
+        "meaningVi": "có; được cung cấp ở một dạng",
+        "sourceId": "s-77cd7855bc7eff34",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/come_1#come_1__286",
+        "bodySha256": "d88d79714180abe51e05a0112126a28fa689e629a045fb180f3cb564011972bb",
+        "selectedDefinitionSha256": "b70f2cfa888e0e29d717feb3f962d3227cfd6f9fe34363fe0e02024e8ee5cd01",
+        "originalCheckedAt": "2026-10-27T08:55:17.512967+00:00"
+      },
+      "make-verb-cause-state-01": {
+        "headword": "make",
+        "partOfSpeech": "verb",
+        "meaningVi": "làm cho; khiến trở nên",
+        "sourceId": "s-47f78d05a5baae5d",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__173",
+        "bodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "selectedDefinitionSha256": "58e8652de7096205ee0c2dc371a805059db8704543968f57d619e0f0f377013e",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "make-verb-cause-action-01": {
+        "headword": "make",
+        "partOfSpeech": "verb",
+        "meaningVi": "khiến; làm cho thực hiện một hành động",
+        "sourceId": "s-f93d31974526d27c",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__202",
+        "bodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "selectedDefinitionSha256": "b38c032dbb5c40ebfecf6e8b5c10741669482ba9827e7d96b6a242cb2933d814",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "make-verb-force-01": {
+        "headword": "make",
+        "partOfSpeech": "verb",
+        "meaningVi": "bắt; buộc phải",
+        "sourceId": "s-a37fb75122d619ac",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__270",
+        "bodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "selectedDefinitionSha256": "f26191c0131cccc340210a9ff00cdb5a000911df3608c65cf2167226465d8923",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "make-verb-earn-01": {
+        "headword": "make",
+        "partOfSpeech": "verb",
+        "meaningVi": "kiếm được; thu được tiền hoặc lợi nhuận",
+        "sourceId": "s-a35315913a0c69fc",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/make_1#make_1__372",
+        "bodySha256": "ab9040fb1659c9dee4462bd3c5c862aeb6a4649841633d8b0cde822b135e733d",
+        "selectedDefinitionSha256": "8e77d7ed9a4733c26e9de9e449167f2314345111cc2b0e5d19457499527f6f4d",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "mean-verb-intend-01": {
+        "headword": "mean",
+        "partOfSpeech": "verb",
+        "meaningVi": "định; có ý định",
+        "sourceId": "s-b10529ca0e544c29",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__164",
+        "bodySha256": "299d4055772a5deba2d6e6216fcb1c95141fb9fee8a68a1eb1e35ba67d00d8c1",
+        "selectedDefinitionSha256": "9e07fe4e0c0d915200a06de289567eb1837622a1a826f351452bf56d76f40032",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "mean-verb-entail-01": {
+        "headword": "mean",
+        "partOfSpeech": "verb",
+        "meaningVi": "đồng nghĩa với; kéo theo một kết quả",
+        "sourceId": "s-024764c3cb6eb43b",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mean_1#mean_1__261",
+        "bodySha256": "299d4055772a5deba2d6e6216fcb1c95141fb9fee8a68a1eb1e35ba67d00d8c1",
+        "selectedDefinitionSha256": "714dee445621ee3c1f0864aa4c5a5b44bf132ddc03e062c9aaa84d6922b395a2",
+        "originalCheckedAt": "2026-10-22"
+      },
+      "have-verb-experience-01": {
+        "headword": "have",
+        "partOfSpeech": "verb",
+        "meaningVi": "trải qua; có một trải nghiệm",
+        "sourceId": "s-7a99708de4de65af",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__366",
+        "bodySha256": "7ab26ca5bb52bc77eb767db1e5cca27ac0b3c0535eb2b26d3d4f24476143e56a",
+        "selectedDefinitionSha256": "67e1864f42ad193c89bc087bbb03cedc3886fce4a94e937808e5ecef6929db1e",
+        "originalCheckedAt": "2026-10-25T19:00:14.624852+00:00"
+      },
+      "have-verb-consume-01": {
+        "headword": "have",
+        "partOfSpeech": "verb",
+        "meaningVi": "ăn; uống; dùng một món",
+        "sourceId": "s-7525eb4d4db2b3fc",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/have_1#have_1__398",
+        "bodySha256": "7ab26ca5bb52bc77eb767db1e5cca27ac0b3c0535eb2b26d3d4f24476143e56a",
+        "selectedDefinitionSha256": "95cee1445a128741c92965bed4434904ba4fbc7dceddbaf8b6109a64e1475d57",
+        "originalCheckedAt": "2026-10-25T19:00:14.624852+00:00"
+      }
+    },
+    "review": null,
+    "reviewerId": "final_content_review",
+    "reviewedAt": "2026-11-02T03:35:05.714255+00:00"
+  },
+  "dialogues": [
+    {
+      "id": "listen-common-community-cafe",
+      "version": "authored-2026-11-v1:listen-common-community-cafe",
+      "title": "Nhận ca ở quán cà phê cộng đồng",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "run-verb-manage-01",
+          "lemma": "run",
+          "partOfSpeech": "verb",
+          "meaning": "điều hành; quản lý",
+          "context": "điều hành quán khi người quản lý đi vắng"
+        },
+        {
+          "id": "keep-verb-store-01",
+          "lemma": "keep",
+          "partOfSpeech": "verb",
+          "meaning": "cất; để ở một nơi",
+          "context": "cất bột mì đúng ngăn tủ"
+        },
+        {
+          "id": "make-verb-earn-01",
+          "lemma": "make",
+          "partOfSpeech": "verb",
+          "meaning": "kiếm được; thu được tiền hoặc lợi nhuận",
+          "context": "kiếm đủ tiền trang trải tiền thuê"
+        },
+        {
+          "id": "volunteer-01",
+          "lemma": "volunteer",
+          "partOfSpeech": "noun",
+          "meaning": "tình nguyện viên",
+          "context": "người tình nguyện nhận ca làm tại quán"
+        },
+        {
+          "id": "profit-01",
+          "lemma": "profit",
+          "partOfSpeech": "noun",
+          "meaning": "lợi nhuận",
+          "context": "tiền lãi dùng để mua vật dụng học tập"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Grace",
+          "en": "Can you run the cafe on Saturday while I visit my parents?",
+          "vi": "Bạn điều hành quán vào thứ Bảy trong lúc mình về thăm bố mẹ được không?"
+        },
+        {
+          "speaker": "Sam",
+          "en": "Sure. I am a volunteer here every weekend, but I have never opened it alone.",
+          "vi": "Được chứ. Cuối tuần nào mình cũng làm tình nguyện ở đây, nhưng mình chưa từng tự mở quán."
+        },
+        {
+          "speaker": "Grace",
+          "en": "I will arrive at seven to show you the register and leave at eight.",
+          "vi": "Mình sẽ đến lúc bảy giờ để chỉ bạn cách dùng máy tính tiền rồi đi lúc tám giờ."
+        },
+        {
+          "speaker": "Sam",
+          "en": "That helps. Where do you keep the flour for the pancakes?",
+          "vi": "Thế thì tốt. Bạn cất bột mì làm bánh kếp ở đâu?"
+        },
+        {
+          "speaker": "Grace",
+          "en": "We keep it in the tall cabinet, in the container with the blue lid.",
+          "vi": "Bọn mình cất trong tủ cao, ở hộp có nắp màu xanh dương."
+        },
+        {
+          "speaker": "Sam",
+          "en": "And what should I tell customers who ask how the cafe uses its money?",
+          "vi": "Còn nếu khách hỏi quán dùng tiền như thế nào thì mình nên nói gì?"
+        },
+        {
+          "speaker": "Grace",
+          "en": "First, we need to make enough to cover the rent and buy ingredients.",
+          "vi": "Trước hết, bọn mình cần kiếm đủ tiền trả tiền thuê và mua nguyên liệu."
+        },
+        {
+          "speaker": "Sam",
+          "en": "Then any profit pays for school supplies for local children, right?",
+          "vi": "Rồi tiền lãi được dùng để mua đồ dùng học tập cho trẻ em trong khu vực, đúng không?"
+        },
+        {
+          "speaker": "Grace",
+          "en": "Exactly. There is a sign explaining that beside the menu.",
+          "vi": "Đúng rồi. Có một tấm biển giải thích việc đó bên cạnh thực đơn."
+        },
+        {
+          "speaker": "Sam",
+          "en": "Great. I will be here at seven, with a notebook and plenty of questions.",
+          "vi": "Tốt quá. Mình sẽ đến lúc bảy giờ, mang theo sổ và cả một đống câu hỏi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao Grace nhờ Sam điều hành quán vào thứ Bảy?",
+          "targetIds": [
+            "run-verb-manage-01"
+          ],
+          "options": [
+            "Grace đi thăm bố mẹ",
+            "Grace muốn đóng cửa quán vĩnh viễn",
+            "Grace sắp mở một quán mới"
+          ],
+          "accepted": [
+            "Grace đi thăm bố mẹ"
+          ],
+          "explanation": "Grace nói mình sẽ đi thăm bố mẹ vào thứ Bảy và nhờ Sam trông hoạt động của quán."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Bột mì được cất ở đâu?",
+          "targetIds": [
+            "keep-verb-store-01"
+          ],
+          "options": [
+            "Trong ngăn kéo cạnh máy tính tiền",
+            "Trong hộp nắp xanh dương ở tủ cao",
+            "Trong túi dưới bàn"
+          ],
+          "accepted": [
+            "Trong hộp nắp xanh dương ở tủ cao"
+          ],
+          "explanation": "Grace nói rõ tall cabinet và container with the blue lid."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Make enough to cover the rent mang nghĩa gì?",
+          "targetIds": [
+            "make-verb-earn-01"
+          ],
+          "options": [
+            "Tự chế tạo tiền thuê",
+            "Giảm diện tích của quán",
+            "Kiếm đủ tiền trả tiền thuê"
+          ],
+          "accepted": [
+            "Kiếm đủ tiền trả tiền thuê"
+          ],
+          "explanation": "Make ở đây là kiếm được tiền; enough thay cho lượng tiền đủ trang trải tiền thuê."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Can you ____ the cafe on Saturday while I visit my parents?",
+          "targetIds": [
+            "run-verb-manage-01"
+          ],
+          "accepted": [
+            "run"
+          ],
+          "explanation": "Từ đã nghe là run, nghĩa là điều hành quán. Đây là khôi phục lời đã nghe, không phải chấm mọi cách diễn đạt tương đương."
+        }
+      ],
+      "reply": "Bạn là Sam. Hãy nhắc lại giờ có mặt và hỏi thêm một việc cần chuẩn bị trước khi mở quán.",
+      "contentSha256": "a430c735987cc7b5426faec8e9b6ca932f716b52c4d5748f4a1d45edf8bf6581"
+    },
+    {
+      "id": "listen-common-backup-generator",
+      "version": "authored-2026-11-v1:listen-common-backup-generator",
+      "title": "Thử máy phát điện dự phòng",
+      "level": "B2",
+      "targets": [
+        {
+          "id": "run-verb-function-01",
+          "lemma": "run",
+          "partOfSpeech": "verb",
+          "meaning": "hoạt động; vận hành",
+          "context": "máy phát điện hoạt động nhờ khí tự nhiên"
+        },
+        {
+          "id": "get-verb-understand-01",
+          "lemma": "get",
+          "partOfSpeech": "verb",
+          "meaning": "hiểu",
+          "context": "hiểu chỉ dẫn trên bảng điều khiển trong hội thoại thân mật"
+        },
+        {
+          "id": "bring-verb-cause-01",
+          "lemma": "bring",
+          "partOfSpeech": "verb",
+          "meaning": "mang lại; gây ra",
+          "context": "gió lớn gây mất điện"
+        },
+        {
+          "id": "ox-ed9f6f25068608-01",
+          "lemma": "engine",
+          "partOfSpeech": "noun",
+          "meaning": "động cơ",
+          "context": "động cơ cần để nguội trước khi kiểm tra"
+        },
+        {
+          "id": "reliable-01",
+          "lemma": "reliable",
+          "partOfSpeech": "adjective",
+          "meaning": "đáng tin cậy",
+          "context": "nguồn điện dự phòng cần hoạt động đáng tin cậy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Alex",
+          "en": "The forecast says strong winds could bring power outages tonight.",
+          "vi": "Dự báo nói gió mạnh có thể gây mất điện tối nay."
+        },
+        {
+          "speaker": "Jordan",
+          "en": "Then let us check the backup generator before the weather gets worse.",
+          "vi": "Vậy mình kiểm tra máy phát điện dự phòng trước khi thời tiết xấu hơn nhé."
+        },
+        {
+          "speaker": "Alex",
+          "en": "Can this model run on natural gas, or does it need gasoline?",
+          "vi": "Mẫu này chạy bằng khí tự nhiên được không, hay cần xăng?"
+        },
+        {
+          "speaker": "Jordan",
+          "en": "It uses natural gas. We had it installed outside last month.",
+          "vi": "Nó dùng khí tự nhiên. Tháng trước chúng ta đã cho lắp nó ở bên ngoài."
+        },
+        {
+          "speaker": "Alex",
+          "en": "I do not get this part of the display. Does standby mean it has failed?",
+          "vi": "Mình không hiểu phần này trên màn hình. Standby có nghĩa là nó bị hỏng à?"
+        },
+        {
+          "speaker": "Jordan",
+          "en": "No. It means the generator is waiting to start if the power goes out.",
+          "vi": "Không. Nghĩa là máy đang chờ để khởi động nếu điện lưới bị mất."
+        },
+        {
+          "speaker": "Alex",
+          "en": "Good. We need a reliable backup because the freezer is full.",
+          "vi": "Tốt. Mình cần nguồn dự phòng đáng tin vì tủ đông đang đầy đồ."
+        },
+        {
+          "speaker": "Jordan",
+          "en": "The manual says we should let the engine cool before checking it.",
+          "vi": "Sách hướng dẫn nói mình nên để động cơ nguội trước khi kiểm tra."
+        },
+        {
+          "speaker": "Alex",
+          "en": "I will read the instructions first. We should not guess at the safety steps.",
+          "vi": "Mình sẽ đọc chỉ dẫn trước. Các bước an toàn thì mình không nên đoán."
+        },
+        {
+          "speaker": "Jordan",
+          "en": "Agreed. If a warning stays on, we can call the installer.",
+          "vi": "Đồng ý. Nếu đèn cảnh báo vẫn sáng thì mình có thể gọi bên lắp đặt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao hai người kiểm tra máy phát điện?",
+          "targetIds": [
+            "bring-verb-cause-01",
+            "reliable-01"
+          ],
+          "options": [
+            "Họ muốn đổi sang một mẫu dùng xăng",
+            "Dự báo gió mạnh có thể gây mất điện",
+            "Họ định chuyển máy vào phòng ngủ"
+          ],
+          "accepted": [
+            "Dự báo gió mạnh có thể gây mất điện"
+          ],
+          "explanation": "Alex nhắc đến nguy cơ mất điện do gió mạnh; họ muốn kiểm tra nguồn dự phòng."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Máy phát điện trong đoạn dùng nhiên liệu nào?",
+          "targetIds": [
+            "run-verb-function-01"
+          ],
+          "options": [
+            "Xăng",
+            "Than",
+            "Khí tự nhiên"
+          ],
+          "accepted": [
+            "Khí tự nhiên"
+          ],
+          "explanation": "Jordan trả lời rõ It uses natural gas."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Alex nói I do not get this part với ý gì?",
+          "targetIds": [
+            "get-verb-understand-01"
+          ],
+          "options": [
+            "Alex chưa hiểu thông tin đang hiển thị",
+            "Alex không thể đi đến chỗ màn hình",
+            "Alex chưa nhận được một món quà"
+          ],
+          "accepted": [
+            "Alex chưa hiểu thông tin đang hiển thị"
+          ],
+          "explanation": "Get mang nghĩa hiểu trong cách nói thân mật; ở đây Alex hỏi ý nghĩa của standby."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Can this model ____ on natural gas, or does it need gasoline?",
+          "targetIds": [
+            "run-verb-function-01"
+          ],
+          "accepted": [
+            "run"
+          ],
+          "explanation": "Từ đã nghe là run: máy có thể hoạt động bằng loại nhiên liệu nào."
+        }
+      ],
+      "reply": "Bạn là Alex. Hãy giải thích lại standby và đề nghị bước tiếp theo nếu đèn cảnh báo vẫn sáng.",
+      "contentSha256": "25d7b31858125e249b854ac8758666d3a5aa4ff5139c24de011c79936814b42f"
+    },
+    {
+      "id": "listen-common-storm-cleanup",
+      "version": "authored-2026-11-v1:listen-common-storm-cleanup",
+      "title": "Dọn phòng sau một trận mưa lớn",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "run-verb-flow-01",
+          "lemma": "run",
+          "partOfSpeech": "verb",
+          "meaning": "chảy",
+          "context": "nước chảy từ cửa sổ xuống bàn"
+        },
+        {
+          "id": "go-verb-become-01",
+          "lemma": "go",
+          "partOfSpeech": "verb",
+          "meaning": "trở nên; chuyển sang một trạng thái",
+          "context": "thức ăn chuyển sang trạng thái hỏng"
+        },
+        {
+          "id": "leave-verb-let-remain-01",
+          "lemma": "leave",
+          "partOfSpeech": "verb",
+          "meaning": "để; cứ để ở một trạng thái",
+          "context": "để cửa phòng mở khi sàn khô"
+        },
+        {
+          "id": "ox-856e8bd358ece3-01",
+          "lemma": "safety",
+          "partOfSpeech": "noun",
+          "meaning": "sự an toàn",
+          "context": "an toàn được ưu tiên khi dọn nước gần ổ điện"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Maya",
+          "en": "There is water on the desk. Did someone leave the window open?",
+          "vi": "Có nước trên bàn. Có ai để cửa sổ mở không?"
+        },
+        {
+          "speaker": "Ben",
+          "en": "I did. The rain can run down the frame and onto the desk when the wind is strong.",
+          "vi": "Mình để đấy. Khi gió mạnh, nước mưa có thể chảy dọc khung rồi xuống bàn."
+        },
+        {
+          "speaker": "Maya",
+          "en": "Let us move the papers first, but stay away from that wet power strip.",
+          "vi": "Mình chuyển giấy tờ đi trước, nhưng tránh xa ổ cắm nối dài bị ướt kia nhé."
+        },
+        {
+          "speaker": "Ben",
+          "en": "Right. Safety first. I will ask the building manager to check it.",
+          "vi": "Đúng rồi. An toàn là trên hết. Mình sẽ nhờ quản lý tòa nhà kiểm tra."
+        },
+        {
+          "speaker": "Maya",
+          "en": "Can we leave the door open while the floor dries?",
+          "vi": "Mình để cửa phòng mở trong lúc sàn khô được không?"
+        },
+        {
+          "speaker": "Ben",
+          "en": "Yes. The window is shut now, so no more rain should get in.",
+          "vi": "Được. Cửa sổ đã đóng rồi, nên chắc sẽ không còn mưa tạt vào."
+        },
+        {
+          "speaker": "Maya",
+          "en": "What about the groceries in the cooler? The ice has melted.",
+          "vi": "Còn đồ ăn trong thùng giữ lạnh thì sao? Đá tan hết rồi."
+        },
+        {
+          "speaker": "Ben",
+          "en": "Some food can go bad if it stays warm too long. We should check it rather than take chances.",
+          "vi": "Một số thức ăn có thể bị hỏng nếu để ấm quá lâu. Mình nên kiểm tra chứ đừng đánh liều."
+        },
+        {
+          "speaker": "Maya",
+          "en": "I will deal with the groceries after we dry the papers.",
+          "vi": "Mình sẽ xử lý đồ ăn sau khi làm khô giấy tờ."
+        },
+        {
+          "speaker": "Ben",
+          "en": "Thanks. I will get some towels and put a warning sign near the wet floor.",
+          "vi": "Cảm ơn bạn. Mình sẽ lấy khăn và đặt biển cảnh báo gần chỗ sàn ướt."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Nguyên nhân nào khiến nước có thể tràn lên bàn?",
+          "targetIds": [
+            "run-verb-flow-01"
+          ],
+          "options": [
+            "Một bình nước bị đổ",
+            "Đường ống dưới sàn bị vỡ",
+            "Mưa chảy dọc khung cửa sổ đang mở"
+          ],
+          "accepted": [
+            "Mưa chảy dọc khung cửa sổ đang mở"
+          ],
+          "explanation": "Ben giải thích nước mưa có thể chảy theo khung cửa xuống bàn khi gió mạnh."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Ben sẽ nhờ ai kiểm tra ổ cắm bị ướt?",
+          "targetIds": [
+            "ox-856e8bd358ece3-01"
+          ],
+          "options": [
+            "Quản lý tòa nhà",
+            "Người giao hàng",
+            "Một vị khách mới đến"
+          ],
+          "accepted": [
+            "Quản lý tòa nhà"
+          ],
+          "explanation": "Ben nói sẽ ask the building manager to check it."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Go bad trong đoạn nói về điều gì?",
+          "targetIds": [
+            "go-verb-become-01"
+          ],
+          "options": [
+            "Đồ ăn được mang đi chỗ khác",
+            "Đồ ăn bị hỏng",
+            "Đồ ăn được cất đúng ngăn"
+          ],
+          "accepted": [
+            "Đồ ăn bị hỏng"
+          ],
+          "explanation": "Go bad là chuyển sang trạng thái hỏng, không phải di chuyển."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Can we ____ the door open while the floor dries?",
+          "targetIds": [
+            "leave-verb-let-remain-01"
+          ],
+          "accepted": [
+            "leave"
+          ],
+          "explanation": "Từ đã nghe là leave: cứ để cửa ở trạng thái mở trong lúc sàn khô."
+        }
+      ],
+      "reply": "Bạn là Maya. Hãy nhắc một biện pháp an toàn và đề nghị thứ tự xử lý giấy tờ cùng đồ ăn.",
+      "contentSha256": "5f627415170d001539b8f3a4fb89e2e5d00950ac8d7c6b757c5f9904c31cee52"
+    },
+    {
+      "id": "listen-common-school-board-election",
+      "version": "authored-2026-11-v1:listen-common-school-board-election",
+      "title": "Cân nhắc tranh cử hội đồng trường",
+      "level": "B2",
+      "targets": [
+        {
+          "id": "run-verb-election-01",
+          "lemma": "run",
+          "partOfSpeech": "verb",
+          "meaning": "tranh cử",
+          "context": "ứng cử vào hội đồng trường địa phương"
+        },
+        {
+          "id": "mean-verb-intend-01",
+          "lemma": "mean",
+          "partOfSpeech": "verb",
+          "meaning": "định; có ý định",
+          "context": "có ý định lắng nghe gia đình trước khi ra quyết định"
+        },
+        {
+          "id": "keep-verb-honor-promise-01",
+          "lemma": "keep",
+          "partOfSpeech": "verb",
+          "meaning": "giữ lời; thực hiện điều đã hứa hoặc hẹn",
+          "context": "thực hiện lời hứa khi đã trúng cử"
+        },
+        {
+          "id": "election-01",
+          "lemma": "election",
+          "partOfSpeech": "noun",
+          "meaning": "cuộc bầu cử",
+          "context": "cuộc bầu cử vào mùa thu"
+        },
+        {
+          "id": "ox-dda18a0e21ae47-01",
+          "lemma": "candidate",
+          "partOfSpeech": "noun",
+          "meaning": "ứng viên; người được xem xét lựa chọn",
+          "context": "người ứng cử đang cân nhắc chương trình hành động"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Nora",
+          "en": "Are you really going to run for the school board this fall?",
+          "vi": "Bạn thật sự định tranh cử vào hội đồng trường mùa thu này à?"
+        },
+        {
+          "speaker": "Leo",
+          "en": "I am considering it. The election is in November, so I still have time to decide.",
+          "vi": "Mình đang cân nhắc. Cuộc bầu cử diễn ra vào tháng Mười Một, nên mình vẫn còn thời gian quyết định."
+        },
+        {
+          "speaker": "Nora",
+          "en": "What would you want to change if you became a candidate?",
+          "vi": "Nếu trở thành ứng viên thì bạn muốn thay đổi điều gì?"
+        },
+        {
+          "speaker": "Leo",
+          "en": "I mean to listen to families before I propose any major changes.",
+          "vi": "Mình định lắng nghe các gia đình trước khi đề xuất thay đổi lớn nào."
+        },
+        {
+          "speaker": "Nora",
+          "en": "That sounds reasonable. The late bus has been a problem for many parents.",
+          "vi": "Nghe hợp lý đấy. Chuyến xe buýt về muộn đã gây khó khăn cho nhiều phụ huynh."
+        },
+        {
+          "speaker": "Leo",
+          "en": "Then I should find out which routes are affected and what the district can afford.",
+          "vi": "Vậy mình nên tìm hiểu tuyến nào bị ảnh hưởng và học khu có thể chi trả đến đâu."
+        },
+        {
+          "speaker": "Nora",
+          "en": "People will expect you to keep your word if you promise to look into it.",
+          "vi": "Nếu hứa tìm hiểu việc đó, mọi người sẽ mong bạn giữ lời."
+        },
+        {
+          "speaker": "Leo",
+          "en": "I know. I would rather promise a careful review than a solution I cannot deliver.",
+          "vi": "Mình biết. Mình thà hứa xem xét kỹ còn hơn hứa một giải pháp không thể thực hiện."
+        },
+        {
+          "speaker": "Nora",
+          "en": "There is a parents’ meeting at the library on Thursday evening. You could start there.",
+          "vi": "Tối thứ Năm có cuộc họp phụ huynh ở thư viện. Bạn có thể bắt đầu từ đó."
+        },
+        {
+          "speaker": "Leo",
+          "en": "Good idea. I will attend as a listener, not give a campaign speech.",
+          "vi": "Ý hay đấy. Mình sẽ đến để lắng nghe, chứ không phát biểu vận động tranh cử."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Leo muốn làm gì trước khi đề xuất thay đổi lớn?",
+          "targetIds": [
+            "mean-verb-intend-01"
+          ],
+          "options": [
+            "Lắng nghe các gia đình",
+            "Hủy cuộc bầu cử",
+            "Đưa ra một lời hứa không cần kiểm chứng"
+          ],
+          "accepted": [
+            "Lắng nghe các gia đình"
+          ],
+          "explanation": "Leo nói rõ I mean to listen to families before I propose any major changes."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Cuộc bầu cử diễn ra vào tháng nào?",
+          "targetIds": [
+            "election-01"
+          ],
+          "options": [
+            "Tháng Chín",
+            "Tháng Mười Một",
+            "Tháng Một"
+          ],
+          "accepted": [
+            "Tháng Mười Một"
+          ],
+          "explanation": "Leo cho biết The election is in November."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Keep your word trong lời Nora có nghĩa gì?",
+          "targetIds": [
+            "keep-verb-honor-promise-01"
+          ],
+          "options": [
+            "Ghi lại một từ mới",
+            "Giữ im lặng trong cuộc họp",
+            "Thực hiện điều đã hứa"
+          ],
+          "accepted": [
+            "Thực hiện điều đã hứa"
+          ],
+          "explanation": "Keep your word là giữ lời. Nora đang nhắc trách nhiệm thực hiện lời hứa tìm hiểu vấn đề."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Are you really going to ____ for the school board this fall?",
+          "targetIds": [
+            "run-verb-election-01"
+          ],
+          "accepted": [
+            "run"
+          ],
+          "explanation": "Từ đã nghe là run, đi với for để nói về việc ứng cử vào một vị trí được bầu."
+        }
+      ],
+      "reply": "Bạn là Leo. Hãy nói bạn muốn hỏi phụ huynh điều gì và nêu một lời hứa thận trọng, có thể thực hiện.",
+      "contentSha256": "489874300a25f64421e9b37e83ccf033227e9e720d4acfa9aa55f4e4ebc34eb8"
+    },
+    {
+      "id": "listen-common-driving-test-trip",
+      "version": "authored-2026-11-v1:listen-common-driving-test-trip",
+      "title": "Đi đến điểm thi bằng tàu",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "take-verb-transport-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "đi bằng; sử dụng phương tiện hoặc đường đi",
+          "context": "đi tàu đến địa điểm thi"
+        },
+        {
+          "id": "get-verb-arrive-01",
+          "lemma": "get",
+          "partOfSpeech": "verb",
+          "meaning": "đến; tới nơi",
+          "context": "đến trung tâm trước giờ làm thủ tục"
+        },
+        {
+          "id": "take-verb-exam-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "dự thi; làm bài thi",
+          "context": "tham dự bài thi lái xe"
+        },
+        {
+          "id": "ox-5e89e9d8544af1-01",
+          "lemma": "exam",
+          "partOfSpeech": "noun",
+          "meaning": "bài thi",
+          "context": "bài thi diễn ra lúc mười giờ"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Erin",
+          "en": "I need to take my driving test tomorrow, and I do not want to be late.",
+          "vi": "Ngày mai mình phải thi lái xe, và mình không muốn đến muộn."
+        },
+        {
+          "speaker": "Jules",
+          "en": "What time does the exam start?",
+          "vi": "Bài thi bắt đầu lúc mấy giờ?"
+        },
+        {
+          "speaker": "Erin",
+          "en": "At ten, but they want me there half an hour early.",
+          "vi": "Lúc mười giờ, nhưng họ muốn mình có mặt sớm nửa tiếng."
+        },
+        {
+          "speaker": "Jules",
+          "en": "Then you should get to the test center by nine thirty.",
+          "vi": "Vậy bạn nên đến trung tâm thi trước hoặc vào lúc chín giờ rưỡi."
+        },
+        {
+          "speaker": "Erin",
+          "en": "Should I take the train, or would the bus be easier?",
+          "vi": "Mình nên đi tàu hay đi xe buýt sẽ tiện hơn?"
+        },
+        {
+          "speaker": "Jules",
+          "en": "The train station is a five-minute walk from the center. The bus stops farther away.",
+          "vi": "Ga tàu cách trung tâm năm phút đi bộ. Điểm dừng xe buýt thì xa hơn."
+        },
+        {
+          "speaker": "Erin",
+          "en": "The eight forty-five train gets to the station at nine ten.",
+          "vi": "Chuyến tàu tám giờ bốn mươi lăm đến ga lúc chín giờ mười."
+        },
+        {
+          "speaker": "Jules",
+          "en": "That gives you time to walk over and find the reception desk.",
+          "vi": "Như vậy bạn có thời gian đi bộ sang và tìm quầy tiếp tân."
+        },
+        {
+          "speaker": "Erin",
+          "en": "I will put my identification and appointment letter in my bag tonight.",
+          "vi": "Tối nay mình sẽ cho giấy tờ tùy thân và thư hẹn vào túi."
+        },
+        {
+          "speaker": "Jules",
+          "en": "Good plan. Check the train service before you leave in case there are delays.",
+          "vi": "Kế hoạch ổn đấy. Kiểm tra tình hình tàu chạy trước khi đi, phòng khi có chậm trễ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao Erin nghiêng về phương án đi tàu?",
+          "targetIds": [
+            "take-verb-transport-01"
+          ],
+          "options": [
+            "Vì xe buýt không hoạt động cả ngày",
+            "Vì ga tàu chỉ cách trung tâm năm phút đi bộ",
+            "Vì bài thi được tổ chức ngay trên tàu"
+          ],
+          "accepted": [
+            "Vì ga tàu chỉ cách trung tâm năm phút đi bộ"
+          ],
+          "explanation": "Jules nói ga tàu cách trung tâm năm phút đi bộ, trong khi điểm dừng xe buýt ở xa hơn."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Erin được yêu cầu có mặt chậm nhất lúc nào?",
+          "targetIds": [
+            "get-verb-arrive-01",
+            "ox-5e89e9d8544af1-01"
+          ],
+          "options": [
+            "Mười giờ",
+            "Chín giờ mười",
+            "Chín giờ rưỡi"
+          ],
+          "accepted": [
+            "Chín giờ rưỡi"
+          ],
+          "explanation": "Bài thi bắt đầu lúc mười giờ, và Erin phải đến sớm nửa tiếng."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Take my driving test có khẳng định Erin sẽ thi đậu không?",
+          "targetIds": [
+            "take-verb-exam-01"
+          ],
+          "options": [
+            "Không; chỉ nói việc tham dự bài thi",
+            "Có; take luôn đồng nghĩa với đậu",
+            "Không; nó có nghĩa là hủy bài thi"
+          ],
+          "accepted": [
+            "Không; chỉ nói việc tham dự bài thi"
+          ],
+          "explanation": "Take a test là làm hoặc tham dự bài thi; kết quả đậu hay trượt chưa được nói đến."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Should I ____ the train, or would the bus be easier?",
+          "targetIds": [
+            "take-verb-transport-01"
+          ],
+          "accepted": [
+            "take"
+          ],
+          "explanation": "Từ đã nghe là take: đi bằng một phương tiện, ở đây là tàu."
+        }
+      ],
+      "reply": "Bạn là Erin. Hãy nhắc lại chuyến tàu dự định đi, giờ cần có mặt và một việc cần kiểm tra trước khi rời nhà.",
+      "contentSha256": "b27a9f7570b3828ecc917d424188b43061b75f5355fbfc3ff172e365e84ff0e8"
+    },
+    {
+      "id": "listen-common-gallery-visit",
+      "version": "authored-2026-11-v1:listen-common-gallery-visit",
+      "title": "Chuẩn bị đến triển lãm ảnh",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "take-verb-carry-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "mang đi; đem đến",
+          "context": "mang thư mời đến quầy tiếp đón"
+        },
+        {
+          "id": "take-verb-photograph-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "chụp ảnh",
+          "context": "chụp ảnh tác phẩm khi được phép"
+        },
+        {
+          "id": "find-verb-consider-01",
+          "lemma": "find",
+          "partOfSpeech": "verb",
+          "meaning": "thấy; cảm thấy; cho là",
+          "context": "có cảm nhận về bố cục triển lãm"
+        },
+        {
+          "id": "available-01",
+          "lemma": "available",
+          "partOfSpeech": "adjective",
+          "meaning": "có sẵn; có thể dùng hoặc lấy được",
+          "context": "bản hướng dẫn chữ lớn có sẵn tại quầy"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Chris",
+          "en": "Are we ready to leave for the photography exhibition?",
+          "vi": "Chúng ta sẵn sàng đi xem triển lãm ảnh chưa?"
+        },
+        {
+          "speaker": "Morgan",
+          "en": "Almost. Please take the invitation with you; the front desk needs to scan it.",
+          "vi": "Gần xong rồi. Bạn nhớ mang thư mời theo; quầy tiếp đón cần quét mã trên đó."
+        },
+        {
+          "speaker": "Chris",
+          "en": "Got it. Are we allowed to take photos inside?",
+          "vi": "Mình nhớ rồi. Chúng ta có được chụp ảnh bên trong không?"
+        },
+        {
+          "speaker": "Morgan",
+          "en": "Only in the main hall, and without a flash. The special collection has different rules.",
+          "vi": "Chỉ trong sảnh chính và không bật đèn flash. Khu bộ sưu tập đặc biệt có quy định khác."
+        },
+        {
+          "speaker": "Chris",
+          "en": "I sometimes find crowded exhibitions a little overwhelming.",
+          "vi": "Đôi khi mình thấy triển lãm đông người hơi ngợp."
+        },
+        {
+          "speaker": "Morgan",
+          "en": "Then let us go when it opens at eleven. It is usually quieter at that time.",
+          "vi": "Vậy mình đến lúc mở cửa, mười một giờ nhé. Giờ đó thường vắng hơn."
+        },
+        {
+          "speaker": "Chris",
+          "en": "Is a large-print guide available? Small labels are hard for me to read.",
+          "vi": "Có bản hướng dẫn chữ lớn không? Chữ nhỏ trên nhãn làm mình khó đọc."
+        },
+        {
+          "speaker": "Morgan",
+          "en": "Yes. We can ask for one at the front desk.",
+          "vi": "Có. Mình có thể xin một bản tại quầy tiếp đón."
+        },
+        {
+          "speaker": "Chris",
+          "en": "Great. I would like to spend more time with the landscape photos.",
+          "vi": "Tốt quá. Mình muốn dành nhiều thời gian hơn cho ảnh phong cảnh."
+        },
+        {
+          "speaker": "Morgan",
+          "en": "Me too. We can start there and visit the special collection afterward.",
+          "vi": "Mình cũng vậy. Mình có thể bắt đầu từ đó rồi xem bộ sưu tập đặc biệt sau."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao hai người chọn đến lúc triển lãm mở cửa?",
+          "targetIds": [
+            "find-verb-consider-01"
+          ],
+          "options": [
+            "Để mang đồ ăn vào sảnh chính",
+            "Để tránh mọi quy định chụp ảnh",
+            "Vì giờ đó thường vắng và Chris ngại chỗ quá đông"
+          ],
+          "accepted": [
+            "Vì giờ đó thường vắng và Chris ngại chỗ quá đông"
+          ],
+          "explanation": "Chris thấy triển lãm đông người hơi ngợp; Morgan đề nghị đến lúc mở cửa vì thường yên tĩnh hơn."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Quy định chụp ảnh được nhắc đến là gì?",
+          "targetIds": [
+            "take-verb-photograph-01"
+          ],
+          "options": [
+            "Chỉ được chụp ở sảnh chính, không bật flash",
+            "Được bật flash ở mọi phòng",
+            "Không được mang máy ảnh đến tòa nhà"
+          ],
+          "accepted": [
+            "Chỉ được chụp ở sảnh chính, không bật flash"
+          ],
+          "explanation": "Morgan nói Only in the main hall, and without a flash."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Find crowded exhibitions overwhelming ở đây diễn tả điều gì?",
+          "targetIds": [
+            "find-verb-consider-01"
+          ],
+          "options": [
+            "Chris tìm thấy đồ vật thất lạc trong triển lãm",
+            "Cảm nhận của Chris về triển lãm đông người",
+            "Chris là người tổ chức triển lãm"
+          ],
+          "accepted": [
+            "Cảm nhận của Chris về triển lãm đông người"
+          ],
+          "explanation": "Find nêu cảm nhận, đánh giá: Chris thấy triển lãm đông người gây cảm giác ngợp."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Please ____ the invitation with you; the front desk needs to scan it.",
+          "targetIds": [
+            "take-verb-carry-01"
+          ],
+          "accepted": [
+            "take"
+          ],
+          "explanation": "Từ đã nghe là take: mang thư mời theo đến địa điểm khác."
+        }
+      ],
+      "reply": "Bạn là Chris. Hãy nhắc lại nơi được chụp ảnh và đề nghị một thứ tự tham quan phù hợp với mình.",
+      "contentSha256": "a9ebcd9d38113e9af29ee1228c70c683e779e749f1ed1b223df4762d7e76273e"
+    },
+    {
+      "id": "listen-common-clinic-instructions",
+      "version": "authored-2026-11-v1:listen-common-clinic-instructions",
+      "title": "Hỏi lại hướng dẫn ở phòng khám",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "take-verb-consume-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "uống; dùng thuốc, thức ăn hoặc đồ uống",
+          "context": "uống viên thuốc theo hướng dẫn riêng đã được kê"
+        },
+        {
+          "id": "have-verb-experience-01",
+          "lemma": "have",
+          "partOfSpeech": "verb",
+          "meaning": "trải qua; có một trải nghiệm",
+          "context": "gặp khó khăn khi ngủ"
+        },
+        {
+          "id": "take-verb-require-time-01",
+          "lemma": "take",
+          "partOfSpeech": "verb",
+          "meaning": "mất; cần một khoảng thời gian",
+          "context": "việc làm thủ tục mất một khoảng thời gian"
+        },
+        {
+          "id": "ox-fd37f875ad2991-01",
+          "lemma": "appointment",
+          "partOfSpeech": "noun",
+          "meaning": "cuộc hẹn đã được sắp xếp",
+          "context": "cuộc hẹn tái khám"
+        },
+        {
+          "id": "ox-3f267c2ab422e5-01",
+          "lemma": "confirm",
+          "partOfSpeech": "verb",
+          "meaning": "xác nhận; củng cố",
+          "context": "xác nhận lại giờ hẹn trước khi rời đi"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Dana",
+          "en": "Before I go, could you check the instructions on this label with me?",
+          "vi": "Trước khi về, cô xem lại hướng dẫn trên nhãn này cùng tôi được không?"
+        },
+        {
+          "speaker": "Riley",
+          "en": "Of course. These are the instructions your doctor wrote for your prescription.",
+          "vi": "Được chứ. Đây là chỉ dẫn bác sĩ viết cho đơn thuốc của cô."
+        },
+        {
+          "speaker": "Dana",
+          "en": "It says I should take one tablet after dinner. Is that what you see too?",
+          "vi": "Nhãn ghi tôi nên uống một viên sau bữa tối. Cô cũng đọc thấy vậy chứ?"
+        },
+        {
+          "speaker": "Riley",
+          "en": "Yes. Follow the label, and call the clinic if anything is unclear.",
+          "vi": "Đúng vậy. Cô làm theo nhãn và gọi phòng khám nếu có điều gì chưa rõ nhé."
+        },
+        {
+          "speaker": "Dana",
+          "en": "I also have trouble sleeping sometimes. Should I mention that to the doctor?",
+          "vi": "Đôi khi tôi cũng khó ngủ. Tôi có nên báo điều đó với bác sĩ không?"
+        },
+        {
+          "speaker": "Riley",
+          "en": "Yes. I can send the doctor a note, but I cannot change your treatment myself.",
+          "vi": "Có. Tôi có thể chuyển lời cho bác sĩ, nhưng tôi không thể tự thay đổi cách điều trị cho cô."
+        },
+        {
+          "speaker": "Dana",
+          "en": "Thank you. How long will the checkout process take? I have a bus to catch.",
+          "vi": "Cảm ơn cô. Làm thủ tục ra về mất bao lâu? Tôi còn phải kịp chuyến xe buýt."
+        },
+        {
+          "speaker": "Riley",
+          "en": "About ten minutes. We just need to book your follow-up appointment.",
+          "vi": "Khoảng mười phút. Chúng ta chỉ cần đặt lịch tái khám."
+        },
+        {
+          "speaker": "Dana",
+          "en": "Could you confirm the time by text? I would like to have it in writing.",
+          "vi": "Cô xác nhận giờ qua tin nhắn giúp tôi được không? Tôi muốn có thông tin bằng chữ để xem lại."
+        },
+        {
+          "speaker": "Riley",
+          "en": "Certainly. Please check that we have the correct phone number before you leave.",
+          "vi": "Được ạ. Cô kiểm tra giúp xem số điện thoại chúng tôi lưu đã đúng chưa trước khi về nhé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Riley nói sẽ làm gì khi Dana nhắc đến khó ngủ?",
+          "targetIds": [
+            "have-verb-experience-01"
+          ],
+          "options": [
+            "Tự thay đơn thuốc ngay",
+            "Chuyển lời cho bác sĩ",
+            "Khuyên Dana bỏ mọi cuộc hẹn"
+          ],
+          "accepted": [
+            "Chuyển lời cho bác sĩ"
+          ],
+          "explanation": "Riley có thể gửi lời nhắn cho bác sĩ, đồng thời nói rõ mình không thể tự thay đổi cách điều trị."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Việc làm thủ tục ra về dự kiến mất bao lâu?",
+          "targetIds": [
+            "take-verb-require-time-01"
+          ],
+          "options": [
+            "Một giờ",
+            "Hai phút",
+            "Khoảng mười phút"
+          ],
+          "accepted": [
+            "Khoảng mười phút"
+          ],
+          "explanation": "Riley trả lời About ten minutes."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Take one tablet trong đoạn mang nghĩa gì?",
+          "targetIds": [
+            "take-verb-consume-01"
+          ],
+          "options": [
+            "Uống một viên thuốc theo nhãn của đơn thuốc này",
+            "Chụp ảnh một viên thuốc",
+            "Làm một bài thi trên máy tính bảng"
+          ],
+          "accepted": [
+            "Uống một viên thuốc theo nhãn của đơn thuốc này"
+          ],
+          "explanation": "Tablet ở đây là viên thuốc; take chỉ việc uống thuốc. Đây là tình huống ngôn ngữ giả định, không phải chỉ dẫn dùng thuốc cho người học."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: How long will the checkout process ____?",
+          "targetIds": [
+            "take-verb-require-time-01"
+          ],
+          "accepted": [
+            "take"
+          ],
+          "explanation": "Từ đã nghe là take: việc làm thủ tục cần bao nhiêu thời gian."
+        }
+      ],
+      "reply": "Bạn là Dana. Hãy nhắc lại việc cần báo bác sĩ và hỏi cách liên hệ phòng khám nếu thông tin trên nhãn chưa rõ.",
+      "contentSha256": "fefb09387faf1f8d8ced78ef5dbbf7d1a413c1abcb5403d268edc8906eef41a3"
+    },
+    {
+      "id": "listen-common-software-trial",
+      "version": "authored-2026-11-v1:listen-common-software-trial",
+      "title": "Đối chiếu kết quả thử phần mềm",
+      "level": "B2",
+      "targets": [
+        {
+          "id": "come-verb-available-form-01",
+          "lemma": "come",
+          "partOfSpeech": "verb",
+          "meaning": "có; được cung cấp ở một dạng",
+          "context": "phần mềm có phiên bản dành cho máy tính cũ"
+        },
+        {
+          "id": "find-verb-discover-fact-01",
+          "lemma": "find",
+          "partOfSpeech": "verb",
+          "meaning": "phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm",
+          "context": "xác định kết quả sau nhiều lần thử"
+        },
+        {
+          "id": "make-verb-cause-state-01",
+          "lemma": "make",
+          "partOfSpeech": "verb",
+          "meaning": "làm cho; khiến trở nên",
+          "context": "biểu đồ khiến kết quả dễ so sánh hơn"
+        },
+        {
+          "id": "software-01",
+          "lemma": "software",
+          "partOfSpeech": "noun",
+          "meaning": "phần mềm",
+          "context": "chương trình đang được chạy thử"
+        },
+        {
+          "id": "evidence-01",
+          "lemma": "evidence",
+          "partOfSpeech": "noun",
+          "meaning": "bằng chứng",
+          "context": "dữ liệu thực tế để lựa chọn phiên bản"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Priya",
+          "en": "Does the new software come in a version for older laptops?",
+          "vi": "Phần mềm mới có phiên bản dành cho máy tính xách tay cũ không?"
+        },
+        {
+          "speaker": "Evan",
+          "en": "Yes, but it has fewer features. We should test it before we decide.",
+          "vi": "Có, nhưng phiên bản đó có ít tính năng hơn. Mình nên thử trước khi quyết định."
+        },
+        {
+          "speaker": "Priya",
+          "en": "What do we know from the first round of tests?",
+          "vi": "Sau đợt thử đầu tiên, mình biết được điều gì rồi?"
+        },
+        {
+          "speaker": "Evan",
+          "en": "When we test it on the older laptops, we find that it opens large files more slowly.",
+          "vi": "Khi thử trên những máy cũ, mình thấy nó mở tệp lớn chậm hơn."
+        },
+        {
+          "speaker": "Priya",
+          "en": "That is useful evidence, but we only tried three files.",
+          "vi": "Đó là bằng chứng hữu ích, nhưng mình mới thử ba tệp thôi."
+        },
+        {
+          "speaker": "Evan",
+          "en": "Agreed. We should include a wider range of file sizes tomorrow.",
+          "vi": "Đồng ý. Ngày mai mình nên thử thêm nhiều cỡ tệp khác nhau."
+        },
+        {
+          "speaker": "Priya",
+          "en": "A simple chart could make the results easier to compare.",
+          "vi": "Một biểu đồ đơn giản có thể khiến kết quả dễ so sánh hơn."
+        },
+        {
+          "speaker": "Evan",
+          "en": "I will record the file size and opening time for each test.",
+          "vi": "Mình sẽ ghi lại dung lượng tệp và thời gian mở trong mỗi lần thử."
+        },
+        {
+          "speaker": "Priya",
+          "en": "Let us use the same laptops and settings for both versions.",
+          "vi": "Mình dùng cùng máy và cùng cài đặt cho cả hai phiên bản nhé."
+        },
+        {
+          "speaker": "Evan",
+          "en": "Good point. Otherwise, we might blame the software for a hardware difference.",
+          "vi": "Đúng đấy. Nếu không, mình có thể đổ lỗi cho phần mềm vì khác biệt phần cứng."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao Priya muốn thử thêm nhiều cỡ tệp?",
+          "targetIds": [
+            "evidence-01",
+            "find-verb-discover-fact-01"
+          ],
+          "options": [
+            "Để đổi tất cả máy tính ngay lập tức",
+            "Vì cả ba tệp đã bị xóa",
+            "Vì ba tệp chưa đủ phản ánh nhiều trường hợp"
+          ],
+          "accepted": [
+            "Vì ba tệp chưa đủ phản ánh nhiều trường hợp"
+          ],
+          "explanation": "Priya lưu ý mới thử ba tệp; Evan đồng ý mở rộng phạm vi dung lượng trong đợt thử tiếp theo."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Evan sẽ ghi lại hai thông tin nào cho mỗi lần thử?",
+          "targetIds": [
+            "software-01"
+          ],
+          "options": [
+            "Dung lượng tệp và thời gian mở",
+            "Tên người dùng và mật khẩu",
+            "Giá máy tính và ngày mua"
+          ],
+          "accepted": [
+            "Dung lượng tệp và thời gian mở"
+          ],
+          "explanation": "Evan nói sẽ record the file size and opening time."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Come in a version for older laptops nói lên điều gì?",
+          "targetIds": [
+            "come-verb-available-form-01"
+          ],
+          "options": [
+            "Phần mềm đang di chuyển đến văn phòng",
+            "Sản phẩm có phiên bản dành cho máy cũ",
+            "Máy cũ sẽ tự trở thành máy mới"
+          ],
+          "accepted": [
+            "Sản phẩm có phiên bản dành cho máy cũ"
+          ],
+          "explanation": "Come in diễn tả sản phẩm có sẵn ở một dạng hoặc phiên bản cụ thể."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: A simple chart could ____ the results easier to compare.",
+          "targetIds": [
+            "make-verb-cause-state-01"
+          ],
+          "accepted": [
+            "make"
+          ],
+          "explanation": "Từ đã nghe là make: khiến kết quả có đặc điểm dễ so sánh hơn."
+        }
+      ],
+      "reply": "Bạn là Priya. Hãy đề nghị một cách giữ điều kiện thử nhất quán và giải thích vì sao cần thêm dữ liệu.",
+      "contentSha256": "da868ddcbdfac68d23965b4e3c5b06069029862c79efe760f4fbf9b5049a6f49"
+    },
+    {
+      "id": "listen-common-choir-practice",
+      "version": "authored-2026-11-v1:listen-common-choir-practice",
+      "title": "Sắp xếp buổi tập trước lễ hội",
+      "level": "B2",
+      "targets": [
+        {
+          "id": "keep-verb-continue-01",
+          "lemma": "keep",
+          "partOfSpeech": "verb",
+          "meaning": "tiếp tục; làm đi làm lại",
+          "context": "tiếp tục hát đúng đoạn đang tập"
+        },
+        {
+          "id": "make-verb-cause-action-01",
+          "lemma": "make",
+          "partOfSpeech": "verb",
+          "meaning": "khiến; làm cho thực hiện một hành động",
+          "context": "giai điệu gây ra hành động mỉm cười"
+        },
+        {
+          "id": "mean-verb-entail-01",
+          "lemma": "mean",
+          "partOfSpeech": "verb",
+          "meaning": "đồng nghĩa với; kéo theo một kết quả",
+          "context": "nhận thêm phần biểu diễn kéo theo tập thêm"
+        },
+        {
+          "id": "ox-ada750e3f8464e-01",
+          "lemma": "practice",
+          "partOfSpeech": "noun",
+          "meaning": "sự luyện tập",
+          "context": "buổi luyện hát trước sự kiện"
+        },
+        {
+          "id": "ox-8ffaaf97add883-01",
+          "lemma": "festival",
+          "partOfSpeech": "noun",
+          "meaning": "lễ hội",
+          "context": "lễ hội cuối tuần có tiết mục biểu diễn"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Olivia",
+          "en": "The festival organizer asked whether our choir can sing one more song.",
+          "vi": "Ban tổ chức lễ hội hỏi dàn hợp xướng có thể hát thêm một bài không."
+        },
+        {
+          "speaker": "Noah",
+          "en": "We could, but that would mean staying for another hour of practice tonight.",
+          "vi": "Mình có thể hát thêm, nhưng như vậy sẽ phải ở lại tập thêm một giờ tối nay."
+        },
+        {
+          "speaker": "Olivia",
+          "en": "I like the song they suggested. The chorus can make even serious people smile.",
+          "vi": "Mình thích bài họ đề nghị. Phần điệp khúc có thể khiến cả người nghiêm nghị cũng mỉm cười."
+        },
+        {
+          "speaker": "Noah",
+          "en": "It is cheerful, but the harmony in the middle still needs work.",
+          "vi": "Bài đó vui tươi, nhưng phần hòa âm ở giữa vẫn cần tập thêm."
+        },
+        {
+          "speaker": "Olivia",
+          "en": "Let us keep singing from the second verse until that section feels comfortable.",
+          "vi": "Mình tiếp tục hát từ lời hai cho đến khi thấy đoạn đó ổn nhé."
+        },
+        {
+          "speaker": "Noah",
+          "en": "Before we do that, should we check that everyone can stay until nine?",
+          "vi": "Trước đó, mình có nên hỏi xem mọi người ở lại đến chín giờ được không?"
+        },
+        {
+          "speaker": "Olivia",
+          "en": "Absolutely. Two people may need to catch the last bus home.",
+          "vi": "Chắc chắn rồi. Có thể hai người cần kịp chuyến xe buýt cuối về nhà."
+        },
+        {
+          "speaker": "Noah",
+          "en": "If they cannot stay, we should keep the original program rather than rush a new song.",
+          "vi": "Nếu họ không ở lại được thì mình nên giữ chương trình cũ thay vì tập vội bài mới."
+        },
+        {
+          "speaker": "Olivia",
+          "en": "Agreed. I would rather perform three songs well than four without enough rehearsal.",
+          "vi": "Đồng ý. Mình thà biểu diễn tốt ba bài còn hơn hát bốn bài mà chưa tập đủ."
+        },
+        {
+          "speaker": "Noah",
+          "en": "I will ask the group now, before we promise the organizer anything.",
+          "vi": "Mình sẽ hỏi cả nhóm ngay, trước khi hứa điều gì với ban tổ chức."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Điều gì cần được xác nhận trước khi nhận hát thêm?",
+          "targetIds": [
+            "mean-verb-entail-01"
+          ],
+          "options": [
+            "Mọi người có thể ở lại tập đến chín giờ hay không",
+            "Có thể bỏ toàn bộ buổi tập hay không",
+            "Lễ hội có thể chuyển sang năm sau hay không"
+          ],
+          "accepted": [
+            "Mọi người có thể ở lại tập đến chín giờ hay không"
+          ],
+          "explanation": "Noah muốn kiểm tra khả năng ở lại của mọi người trước khi hứa với ban tổ chức."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Nếu không tập được bài mới, họ sẽ chọn phương án nào?",
+          "targetIds": [
+            "ox-ada750e3f8464e-01"
+          ],
+          "options": [
+            "Hát bốn bài dù chưa chuẩn bị",
+            "Giữ chương trình cũ với ba bài đã tập",
+            "Hủy mọi tiết mục tại lễ hội"
+          ],
+          "accepted": [
+            "Giữ chương trình cũ với ba bài đã tập"
+          ],
+          "explanation": "Họ thống nhất ưu tiên biểu diễn tốt ba bài, thay vì nhận thêm khi chưa tập đủ."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "That would mean staying for another hour diễn tả điều gì?",
+          "targetIds": [
+            "mean-verb-entail-01"
+          ],
+          "options": [
+            "Một từ mới có cách viết khác",
+            "Noah chắc chắn muốn bỏ buổi tập",
+            "Hệ quả là phải ở lại thêm một giờ"
+          ],
+          "accepted": [
+            "Hệ quả là phải ở lại thêm một giờ"
+          ],
+          "explanation": "Mean staying nêu hệ quả của việc nhận hát thêm; không phải mean to diễn tả ý định."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: Let us ____ singing from the second verse until that section feels comfortable.",
+          "targetIds": [
+            "keep-verb-continue-01"
+          ],
+          "accepted": [
+            "keep"
+          ],
+          "explanation": "Từ đã nghe là keep, theo sau bởi singing để nói tiếp tục hành động hát."
+        }
+      ],
+      "reply": "Bạn là Olivia. Hãy đề xuất cách quyết định có nhận bài hát mới hay không mà vẫn tôn trọng lịch của cả nhóm.",
+      "contentSha256": "a59629af1a6b11161804094d5cd422fb0015e49ef8b62fd46d41b42697553ee8"
+    },
+    {
+      "id": "listen-common-new-job-paperwork",
+      "version": "authored-2026-11-v1:listen-common-new-job-paperwork",
+      "title": "Quay lại lấy giấy tờ cho ca đầu",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "make-verb-force-01",
+          "lemma": "make",
+          "partOfSpeech": "verb",
+          "meaning": "bắt; buộc phải",
+          "context": "nội quy buộc nhân viên học lại khi chưa đạt"
+        },
+        {
+          "id": "leave-verb-leave-behind-01",
+          "lemma": "leave",
+          "partOfSpeech": "verb",
+          "meaning": "để lại; bỏ quên",
+          "context": "bỏ quên giấy tờ trong căn hộ"
+        },
+        {
+          "id": "get-verb-fetch-01",
+          "lemma": "get",
+          "partOfSpeech": "verb",
+          "meaning": "đi lấy; đi đón",
+          "context": "về lấy hồ sơ rồi quay lại"
+        },
+        {
+          "id": "ox-02540942346fdf-01",
+          "lemma": "interview",
+          "partOfSpeech": "noun",
+          "meaning": "cuộc phỏng vấn",
+          "context": "buổi phỏng vấn trước đó đã giải thích yêu cầu"
+        },
+        {
+          "id": "ox-856e8bd358ece3-01",
+          "lemma": "safety",
+          "partOfSpeech": "noun",
+          "meaning": "sự an toàn",
+          "context": "quy định an toàn ở nơi làm việc"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Tyler",
+          "en": "I somehow managed to leave my identification at home, and this is my first shift.",
+          "vi": "Không hiểu sao mình lại để quên giấy tờ tùy thân ở nhà, mà đây lại là ca làm đầu tiên."
+        },
+        {
+          "speaker": "Avery",
+          "en": "You need it for the paperwork. Do you have time to go back?",
+          "vi": "Bạn cần giấy tờ đó để làm thủ tục. Bạn có kịp quay về không?"
+        },
+        {
+          "speaker": "Tyler",
+          "en": "Yes. I can get it from my apartment and be back before nine.",
+          "vi": "Có. Mình có thể về căn hộ lấy rồi quay lại trước chín giờ."
+        },
+        {
+          "speaker": "Avery",
+          "en": "Good. The manager explained the safety training during your interview, right?",
+          "vi": "Tốt. Quản lý đã giải thích phần đào tạo an toàn lúc phỏng vấn bạn rồi, đúng không?"
+        },
+        {
+          "speaker": "Tyler",
+          "en": "Yes. There is a short test before I can work near the loading area.",
+          "vi": "Rồi. Mình phải làm một bài kiểm tra ngắn trước khi được làm gần khu bốc dỡ hàng."
+        },
+        {
+          "speaker": "Avery",
+          "en": "They will make you repeat the training if you do not pass the test.",
+          "vi": "Nếu không đạt bài kiểm tra, họ sẽ bắt bạn học lại phần đào tạo."
+        },
+        {
+          "speaker": "Tyler",
+          "en": "That seems fair. I would rather review the rules than risk an accident.",
+          "vi": "Thế cũng hợp lý. Mình thà ôn lại quy định còn hơn gây nguy cơ tai nạn."
+        },
+        {
+          "speaker": "Avery",
+          "en": "While you are home, check whether the manager also asked for your direct deposit information.",
+          "vi": "Lúc về nhà, bạn kiểm tra xem quản lý có yêu cầu thông tin để chuyển khoản tiền lương nữa không nhé."
+        },
+        {
+          "speaker": "Tyler",
+          "en": "I will read the email again instead of guessing. Thanks for reminding me.",
+          "vi": "Mình sẽ đọc lại email thay vì đoán. Cảm ơn bạn đã nhắc."
+        },
+        {
+          "speaker": "Avery",
+          "en": "No problem. Call if the trip takes longer, so the office knows you are coming.",
+          "vi": "Không có gì. Nếu đi lâu hơn dự tính thì gọi báo để văn phòng biết bạn vẫn sẽ đến nhé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao Tyler phải quay về căn hộ?",
+          "targetIds": [
+            "leave-verb-leave-behind-01",
+            "get-verb-fetch-01"
+          ],
+          "options": [
+            "Để hủy buổi phỏng vấn",
+            "Để lấy giấy tờ tùy thân đã bỏ quên",
+            "Để thay đổi toàn bộ thông tin tuyển dụng"
+          ],
+          "accepted": [
+            "Để lấy giấy tờ tùy thân đã bỏ quên"
+          ],
+          "explanation": "Tyler để quên identification ở nhà và cần về lấy để làm thủ tục."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Khi nào người học phải học lại phần đào tạo?",
+          "targetIds": [
+            "make-verb-force-01"
+          ],
+          "options": [
+            "Khi họ đến sớm",
+            "Khi họ hỏi một câu",
+            "Khi họ không đạt bài kiểm tra"
+          ],
+          "accepted": [
+            "Khi họ không đạt bài kiểm tra"
+          ],
+          "explanation": "Avery nói They will make you repeat the training if you do not pass the test."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Get it from my apartment trong lời Tyler có nghĩa gì?",
+          "targetIds": [
+            "get-verb-fetch-01"
+          ],
+          "options": [
+            "Đến căn hộ lấy giấy tờ rồi mang lại",
+            "Hiểu ý nghĩa của căn hộ",
+            "Trở nên giống căn hộ"
+          ],
+          "accepted": [
+            "Đến căn hộ lấy giấy tờ rồi mang lại"
+          ],
+          "explanation": "Get ở đây là đi lấy và mang lại; it chỉ giấy tờ tùy thân đã quên."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: They will ____ you repeat the training if you do not pass the test.",
+          "targetIds": [
+            "make-verb-force-01"
+          ],
+          "accepted": [
+            "make"
+          ],
+          "explanation": "Từ đã nghe là make: buộc ai thực hiện một hành động; trong câu chủ động này repeat không có to."
+        }
+      ],
+      "reply": "Bạn là Tyler. Hãy báo lúc dự kiến quay lại và nêu hai thông tin bạn cần kiểm tra trong email.",
+      "contentSha256": "7dad0ae5055c7279a4db3a103ba86fd364bae4cb95d13027649b9b18f67a6f33"
+    },
+    {
+      "id": "listen-common-family-dinner",
+      "version": "authored-2026-11-v1:listen-common-family-dinner",
+      "title": "Chuẩn bị bữa tối khi khách đến muộn",
+      "level": "B1",
+      "targets": [
+        {
+          "id": "have-verb-consume-01",
+          "lemma": "have",
+          "partOfSpeech": "verb",
+          "meaning": "ăn; uống; dùng một món",
+          "context": "ăn tối cùng nhau sau khi khách đến"
+        },
+        {
+          "id": "get-verb-become-01",
+          "lemma": "get",
+          "partOfSpeech": "verb",
+          "meaning": "trở nên; trở thành",
+          "context": "trở nên đói khi chờ lâu"
+        },
+        {
+          "id": "leave-verb-entrust-01",
+          "lemma": "leave",
+          "partOfSpeech": "verb",
+          "meaning": "giao; để cho ai lo liệu",
+          "context": "giao việc làm món salad cho người khác"
+        },
+        {
+          "id": "ox-438b5e575a59cd-01",
+          "lemma": "arrangement",
+          "partOfSpeech": "noun",
+          "meaning": "sự sắp xếp; thỏa thuận",
+          "context": "sự sắp xếp bữa tối cần đổi lại"
+        },
+        {
+          "id": "ox-5f72005e81c4ec-01",
+          "lemma": "schedule",
+          "partOfSpeech": "noun",
+          "meaning": "lịch trình, bảng giờ giấc",
+          "context": "lịch trình đi đường của khách"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Mina",
+          "en": "My parents called. Their travel schedule has changed, so they will arrive at seven instead of six.",
+          "vi": "Bố mẹ mình vừa gọi. Lịch trình đi đường thay đổi nên họ sẽ đến lúc bảy giờ thay vì sáu giờ."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "That changes our dinner arrangements a little. Should we wait for them?",
+          "vi": "Vậy việc sắp xếp bữa tối hơi thay đổi rồi. Mình có đợi họ không?"
+        },
+        {
+          "speaker": "Mina",
+          "en": "Yes. Let us have dinner together when they arrive.",
+          "vi": "Có. Mình ăn tối cùng nhau khi bố mẹ đến nhé."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "The kids may get hungry before then. I can give them a small snack.",
+          "vi": "Có thể bọn trẻ sẽ đói trước lúc đó. Mình có thể cho chúng ăn nhẹ một chút."
+        },
+        {
+          "speaker": "Mina",
+          "en": "Good idea. Could you leave the salad to me? I bought everything this morning.",
+          "vi": "Ý hay đấy. Bạn để mình lo món salad được không? Sáng nay mình đã mua đủ nguyên liệu rồi."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "Of course. I will set the table and check the soup.",
+          "vi": "Được chứ. Mình sẽ dọn bàn và kiểm tra món súp."
+        },
+        {
+          "speaker": "Mina",
+          "en": "Please use the large bowls. My dad usually wants a little soup before the main course.",
+          "vi": "Bạn dùng bát lớn nhé. Bố mình thường muốn ăn một ít súp trước món chính."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "Are we still serving the chicken at seven, or should I wait for your text?",
+          "vi": "Mình vẫn dọn gà lúc bảy giờ hay đợi tin nhắn của bạn?"
+        },
+        {
+          "speaker": "Mina",
+          "en": "Wait for my text. I will call them in half an hour to check where they are.",
+          "vi": "Bạn đợi tin nhắn của mình nhé. Nửa tiếng nữa mình sẽ gọi xem bố mẹ đi đến đâu rồi."
+        },
+        {
+          "speaker": "Daniel",
+          "en": "Sounds good. We can keep everything ready without rushing them.",
+          "vi": "Ổn đấy. Mình có thể chuẩn bị sẵn mọi thứ mà không phải giục bố mẹ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao bữa tối được lùi lại?",
+          "targetIds": [
+            "have-verb-consume-01",
+            "ox-5f72005e81c4ec-01"
+          ],
+          "options": [
+            "Vì Daniel quên mua nguyên liệu",
+            "Vì bọn trẻ không muốn ăn tối",
+            "Vì bố mẹ Mina đến muộn hơn dự kiến"
+          ],
+          "accepted": [
+            "Vì bố mẹ Mina đến muộn hơn dự kiến"
+          ],
+          "explanation": "Bố mẹ Mina đổi lịch trình và sẽ đến lúc bảy giờ thay vì sáu giờ; cả nhà quyết định ăn cùng nhau."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Daniel cần làm gì trước khi dọn món gà?",
+          "targetIds": [
+            "ox-438b5e575a59cd-01"
+          ],
+          "options": [
+            "Đợi tin nhắn của Mina",
+            "Tự gọi tài xế xe buýt",
+            "Đợi đến chín giờ bất kể tình hình"
+          ],
+          "accepted": [
+            "Đợi tin nhắn của Mina"
+          ],
+          "explanation": "Mina yêu cầu Wait for my text vì cô sẽ gọi kiểm tra vị trí của bố mẹ."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Leave the salad to me có nghĩa gì?",
+          "targetIds": [
+            "leave-verb-entrust-01"
+          ],
+          "options": [
+            "Bỏ quên salad ở cửa",
+            "Giao cho Mina lo món salad",
+            "Không ai được làm món salad"
+          ],
+          "accepted": [
+            "Giao cho Mina lo món salad"
+          ],
+          "explanation": "Leave something to someone là để người đó chịu trách nhiệm xử lý việc đó."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: The kids may ____ hungry before then.",
+          "targetIds": [
+            "get-verb-become-01"
+          ],
+          "accepted": [
+            "get"
+          ],
+          "explanation": "Từ đã nghe là get: chuyển sang trạng thái đói trước giờ ăn."
+        }
+      ],
+      "reply": "Bạn là Daniel. Hãy nhắc lại phần việc của mình và hỏi một câu để bảo đảm bữa tối diễn ra thuận tiện.",
+      "contentSha256": "f40f94ea1fa03ba5577a9df1018d12c5536c910fe1c208af78836e0d8295c63e"
+    },
+    {
+      "id": "listen-common-winter-walk",
+      "version": "authored-2026-11-v1:listen-common-winter-walk",
+      "title": "Chuẩn bị đi bộ trong ngày lạnh",
+      "level": "B2",
+      "targets": [
+        {
+          "id": "keep-verb-remain-state-01",
+          "lemma": "keep",
+          "partOfSpeech": "verb",
+          "meaning": "giữ; duy trì một trạng thái",
+          "context": "giữ ấm khi đi bộ trong ngày lạnh"
+        },
+        {
+          "id": "go-verb-belong-place-01",
+          "lemma": "go",
+          "partOfSpeech": "verb",
+          "meaning": "được đặt; thuộc về một vị trí",
+          "context": "găng tay có chỗ cất quen thuộc ở ngăn kéo"
+        },
+        {
+          "id": "give-verb-cause-feeling-01",
+          "lemma": "give",
+          "partOfSpeech": "verb",
+          "meaning": "gây cho; đem lại một cảm giác",
+          "context": "đi bộ khiến có cảm giác thèm ăn"
+        },
+        {
+          "id": "available-01",
+          "lemma": "available",
+          "partOfSpeech": "adjective",
+          "meaning": "có sẵn; có thể dùng hoặc lấy được",
+          "context": "bản đồ đường đi có sẵn trong điện thoại"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Harper",
+          "en": "Are you ready for our walk? It looks colder than yesterday.",
+          "vi": "Bạn sẵn sàng đi bộ chưa? Hôm nay có vẻ lạnh hơn hôm qua."
+        },
+        {
+          "speaker": "Casey",
+          "en": "Almost. I cannot find my gloves. Where do they go after we wash them?",
+          "vi": "Gần xong rồi. Mình không thấy găng tay. Giặt xong thì chúng được cất ở đâu nhỉ?"
+        },
+        {
+          "speaker": "Harper",
+          "en": "The clean gloves go in the drawer beside the front door.",
+          "vi": "Găng tay sạch được cất trong ngăn kéo cạnh cửa trước."
+        },
+        {
+          "speaker": "Casey",
+          "en": "Found them. I will wear the thicker pair to keep warm.",
+          "vi": "Thấy rồi. Mình sẽ đeo đôi dày hơn để giữ ấm."
+        },
+        {
+          "speaker": "Harper",
+          "en": "Good. The map is available on my phone, but I saved a copy in case we lose service.",
+          "vi": "Tốt. Bản đồ có sẵn trong điện thoại mình, nhưng mình đã lưu một bản phòng khi mất sóng."
+        },
+        {
+          "speaker": "Casey",
+          "en": "Which route did you choose? I would rather avoid the muddy path by the river.",
+          "vi": "Bạn chọn đường nào? Mình muốn tránh lối lầy lội bên sông."
+        },
+        {
+          "speaker": "Harper",
+          "en": "The loop through the park. It should take about an hour.",
+          "vi": "Đường vòng qua công viên. Chắc đi mất khoảng một giờ."
+        },
+        {
+          "speaker": "Casey",
+          "en": "That should give me an appetite. Shall we have lunch when we get back?",
+          "vi": "Đi thế chắc mình sẽ thấy đói. Mình ăn trưa khi về nhé?"
+        },
+        {
+          "speaker": "Harper",
+          "en": "Absolutely. There is soup in the fridge, and we can warm up some bread.",
+          "vi": "Được chứ. Trong tủ lạnh có súp, và mình có thể hâm bánh mì."
+        },
+        {
+          "speaker": "Casey",
+          "en": "Perfect. Let us leave now while the weather is still clear.",
+          "vi": "Tuyệt. Mình đi ngay khi trời còn quang nhé."
+        }
+      ],
+      "questions": [
+        {
+          "id": "main",
+          "kind": "comprehension",
+          "prompt": "Vì sao Casey chọn đôi găng tay dày hơn?",
+          "targetIds": [
+            "keep-verb-remain-state-01"
+          ],
+          "options": [
+            "Để giữ ấm trong lúc đi bộ",
+            "Để giặt nhanh hơn",
+            "Để dùng thay cho bản đồ"
+          ],
+          "accepted": [
+            "Để giữ ấm trong lúc đi bộ"
+          ],
+          "explanation": "Casey nói I will wear the thicker pair to keep warm: đeo đôi dày hơn để giữ ấm khi trời lạnh."
+        },
+        {
+          "id": "detail",
+          "kind": "comprehension",
+          "prompt": "Găng tay sạch được cất ở đâu?",
+          "targetIds": [
+            "go-verb-belong-place-01"
+          ],
+          "options": [
+            "Trong tủ lạnh",
+            "Trong ba lô ở phòng ngủ",
+            "Trong ngăn kéo cạnh cửa trước"
+          ],
+          "accepted": [
+            "Trong ngăn kéo cạnh cửa trước"
+          ],
+          "explanation": "Harper nói The clean gloves go in the drawer beside the front door."
+        },
+        {
+          "id": "sense",
+          "kind": "meaning",
+          "prompt": "Give me an appetite trong lời Casey có nghĩa gì?",
+          "targetIds": [
+            "give-verb-cause-feeling-01"
+          ],
+          "options": [
+            "Làm Casey thấy thèm ăn",
+            "Đưa cho Casey một vật tên appetite",
+            "Khiến Casey mất mọi cảm giác đói"
+          ],
+          "accepted": [
+            "Làm Casey thấy thèm ăn"
+          ],
+          "explanation": "Give an appetite nói về tác động tạo cảm giác muốn ăn sau khi đi bộ."
+        },
+        {
+          "id": "gap",
+          "kind": "cloze",
+          "prompt": "Điền đúng từ vừa nghe: I will wear the thicker pair to ____ warm.",
+          "targetIds": [
+            "keep-verb-remain-state-01"
+          ],
+          "accepted": [
+            "keep"
+          ],
+          "explanation": "Từ đã nghe là keep: duy trì trạng thái ấm khi đi bộ ngoài trời."
+        }
+      ],
+      "reply": "Bạn là Casey. Hãy giải thích mình đã chọn đồ dùng gì và đề nghị kế hoạch ăn trưa sau buổi đi bộ.",
+      "contentSha256": "f23f67d8728cfc0101ac5664765277e181664e79fe841fbfa3758917f399bbcf"
+    }
+  ]
+}

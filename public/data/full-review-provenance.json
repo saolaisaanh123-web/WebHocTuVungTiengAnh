@@ -1,7 +1,7 @@
 {
   "reviewId": "2026-10-full-vocabulary-review",
   "date": "2026-10-21",
-  "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+  "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
   "reviewedEntries": 5558,
   "scope": "Explicit selected meanings and original bilingual contexts reviewed against directly read source evidence. Historical word-list facts are preserved separately; this is not publisher certification or a claim to cover every sense.",
   "baseline": {
@@ -72355,16 +72355,16 @@
   ],
   "coverage": {
     "oxfordHeadwords": 4955,
-    "entryCount": 5586,
-    "reviewed": 5586,
+    "entryCount": 5622,
+    "reviewed": 5622,
     "dictionary": 0,
     "reference": 0,
     "phrasalSenses": 101,
     "slangSenses": 129,
-    "withBilingualContext": 5586,
+    "withBilingualContext": 5622,
     "missingContext": 0,
     "referenceWords": [],
-    "learningReady": 5586,
+    "learningReady": 5622,
     "lookupOnly": 0
   },
   "sources": [
@@ -174650,7 +174650,7 @@
   "essentialSenses": {
     "reviewId": "essential-senses-2026-10-25",
     "date": "2026-10-25",
-    "canonicalVocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
     "addedEntries": 28,
     "scope": "Ordered additive essential-sense reviews; each batch retains its own baseline, source evidence and editorial scope.",
     "reviewIds": [
@@ -174705,5 +174705,21 @@
         }
       }
     ]
+  },
+  "commonSenses": {
+    "reviewId": "common-senses-2026-10-31",
+    "date": "2026-10-30",
+    "canonicalVocabularySha256": "9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8",
+    "baseline": {
+      "entryCount": 5586,
+      "idsSha256": "23ae2061f0d6d8d7ee43639e9fe666f8da9214b32a10c5ec41bfeb0b570e3fcb",
+      "vocabularySha256": "bfedc90307e912b5dd19f2620f92a45e0704b67054ef7a1070273fe2464209bb"
+    },
+    "addedEntries": 36,
+    "scope": "Add 36 selected common meanings of 13 existing frequent verb headwords. Existing IDs, spellings and learner history remain stable. Definitions and bilingual contexts are original editorial content. No sense-level CEFR, frequency or IPA is inferred from headword membership. Independent peer review is required before publication.",
+    "manifest": {
+      "path": "data/authoring/common-senses-2026-10-31.json",
+      "sha256": "d3bc43d3bf60f72cdaca6a7f01cef9d8608198ba8507db8430d63babced881eb"
+    }
   }
 }
