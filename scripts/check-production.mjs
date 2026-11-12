@@ -193,15 +193,15 @@ async function checkUsage(page) {
         has: page.locator(`p[data-exposure-id="${row.wordId}"]`),
       })
       .click();
-    const panel = page.getByRole("region", {
-      name: "Cách dùng và ngữ cảnh biên soạn",
-    });
+    const panel = page.locator(".dict-usage");
     await panel.waitFor();
-    assert.ok((await panel.innerText()).includes(row.en));
-    assert.ok((await panel.innerText()).includes(row.vi));
-    assert.ok((await panel.innerText()).includes(row.phraseExplanation));
+    const guide = panel.locator(".usage-context-guide");
+    await guide.locator("summary").click();
+    assert.ok((await guide.innerText()).includes(row.en));
+    assert.ok((await guide.innerText()).includes(row.vi));
+    assert.ok((await guide.innerText()).includes(row.phraseExplanation));
     assert.ok(
-      (await panel.innerText()).includes("Tham chiếu nghĩa và từ loại"),
+      (await guide.innerText()).includes("Nghĩa và từ loại có nguồn đối chiếu"),
     );
     assert.equal(await panel.locator(".usage-mistake").count(), 0);
     await page.getByRole("button", { name: "Đóng", exact: true }).click();
@@ -213,6 +213,8 @@ async function checkUsage(page) {
     .filter({
       has: page.locator(".part-of-speech", { hasText: "Động từ · verb" }),
     });
+  // Search now yields to typing; await the final query's published result.
+  await pastLookup.waitFor({ state: "visible" });
   assert.equal(
     await pastLookup.count(),
     1,

@@ -1,0 +1,2288 @@
+{
+  "reviewId": "cached-additional-function-review-2026-11-10",
+  "reviewerId": "complete_cached_notes/review_cached_notes",
+  "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+  "scope": "Independent second-model editorial review of all83 original pattern explanations and retained bilingual contexts against actual SHA-verified dictionary bodies and selected senses. Header/global grammar notes distinguished from exact sense blocks. IRL/LOL primary abbreviation labels remain explicit, rather than misreported as dictionary adverb/interjection labels. Historical publisher checkedAt dates retained; not fresh network access or publisher certification.",
+  "entries": [
+    {
+      "wordId": "slang-irl-offline-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "0882ba6ed946939f0a1e4f03b412e9c1b36a4d8c56daa36ebe1c1a57b1122551",
+      "sourceIdentity": "dictionary-entry-1 (IRL, abbreviation), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/IRL",
+      "sourceBodySha256": "70e16d5f0d7be3f98f09c32edf55adaee0ab6eb1ca9d64bd4650e3ec30daa402",
+      "sourceAnchorSha256": [
+        "4f1481e36076010da6cb09dadbf4c5e4da64d783c3742aff5d3995f74bc36d0a",
+        "eee8641dc4eb529622fad5508ea83459e2ee19e54811c8ddf9063d1a6bed4009",
+        "97304d8f216c95725a1e17df4bfaeb7b40ef6f9cbbafb8053a1cba315226c49a"
+      ],
+      "retainedContextSha256": "bec8ebd207121441fbaf312728ed29d5153d518eabcbf96fc4245987668c4f8b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-97519f7c288b36-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "a3ab9fabe50d196a360b6743e7d35682eb0901c1e6431f2778e101c81bd85bb9",
+      "sourceIdentity": "anyway__34",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anyway",
+      "sourceBodySha256": "785b7601884c38184f49758cd41bf8f9e2aeae435ea00f6f776caa8e91aaf93a",
+      "sourceAnchorSha256": [
+        "869b3e3b8376ad916e5de713e799ed35f4ae9548b3c49d475413855e970e65ab",
+        "77c031d278bcd749bec1f608b368fbef0b3b6d12fe97b7a622be2e48059eb880"
+      ],
+      "retainedContextSha256": "a9dac6585df43600908b3dcb8cc814a45506669a7f32ff1e683779b5f96dabe4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-7dd530c4d36da4-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "bfd67d03b6cfca10b9c7e97a0e43011ef79d5fa963de8e789920a2888116ddc7",
+      "sourceIdentity": "else__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/else",
+      "sourceBodySha256": "ab91e38eb5e777d5b02de4b30b9375532d22b430e09074b88cf5235e1c4b1bfd",
+      "sourceAnchorSha256": [
+        "4aee8988ee0f849e7e0b195fbcc10c1da4ef57f2b14586af6f5b3a91a27260a0",
+        "eb7a8677ef29b37c3e9af3febf8a59f6c4abec1aa22f7c272c63ba301a382f3c",
+        "6206bbb231e029458324b0df7e8d4ea2290d1762e2c1b1c73900033ad2044cfb"
+      ],
+      "retainedContextSha256": "92395a2aa93e5f58f91aee98a3a779cab94a828bee58c9e0e96113f3e5cdca6d",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-8044aae1f86875-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "920d95c64f8bb4868742a77a1ffaec3add5c98538c50ecd7a20ecd967d9904d2",
+      "sourceIdentity": "how__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/how",
+      "sourceBodySha256": "6319bd6708ad77752faaa610f8d7e54c12aad52ea5fb15d196c4267e1952c7ec",
+      "sourceAnchorSha256": [
+        "a81220cf7632e7fe64d845cc7cdd79c0d66ac9d1ca19b2b4ca2efa55f924f031",
+        "55b79e5dc2a41858bde2ce7e45f88094350cb400423271c357ce8bc158323dbf",
+        "a625142a560bb5634d8b09a1bc6274881f96f788b8b69116a4e8a823c111395c"
+      ],
+      "retainedContextSha256": "abaf8da61f399e29f0a6a5649f781b8a653200cbcd7424883a0647568783bea6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-b7b30d6e4f8c86-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "7de1ad49bd2b480b0e92b3ad92d5239c15c9c5c6315af8c6fc6bf41bb06286cd",
+      "sourceIdentity": "lot_3__34",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/lot_3",
+      "sourceBodySha256": "4453066384188949892834beb04a10aa034c9ae86bb7d3c08994afd75b007b5e",
+      "sourceAnchorSha256": [
+        "60193957500c1940b276a5169696e80b9d7bac27371f84e14f9a58828616710b",
+        "68669d34e3533f20dbb27ecc121c76b2ef6fc053286353b8f0c05980b6cb134e",
+        "84e2e1764e8f918ef4f327dbf3faaed3b3586a92b69bba47dbb96d677997255f"
+      ],
+      "retainedContextSha256": "3cb7634139f0ed83098897b28da72c5024047cc348ade282ffc00300ff4aacbd",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-low-key-quietly-somewhat-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "b64b29042c7e1662284329526aa3b7666dce92b10ffbc50cec6458d1008a2152",
+      "sourceIdentity": "dictionary-entry-2 (low-key, adverb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/low-key",
+      "sourceBodySha256": "2675e5cda5a4539a286c40eab92c26b70aca375268e628ccb22b8466d9b5ad79",
+      "sourceAnchorSha256": [
+        "cf1fd59bdb9518fb8429750764585a8a2c6433d24370fcff2032963b1d21ff37",
+        "d301b9d9bb13e5c1666de85edaf081012857633fdee7448441f2ae234542f705",
+        "d0815c0795ec5a25e6cf353190d5d5f169986f45ff318bfbca3778e69ab1ce09"
+      ],
+      "retainedContextSha256": "52ace39e49704401076db4d9e9b5b055391681fa21736e93afed053aa92d8595",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "opal-33c63235a13abc-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "f34c202ae8ab96b7bac99f9529e26280884cbce5ede959b17f4d03ad2763e7a6",
+      "sourceIdentity": "randomly__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/academic/randomly",
+      "sourceBodySha256": "002417d15f7902255a912d9f817808fbcbe65c59af511367d7e8239a2603eb8c",
+      "sourceAnchorSha256": [
+        "b4304f161e63bd2b067ce04360b30c8170d11f603f050e66e309d19265159924",
+        "86b55c58f9aa2d7f97d9686684acb80c406bc731ad6c50cae032773ad142297e"
+      ],
+      "retainedContextSha256": "a7e5f0a225ca241706bbb8874421897c526f307eaa481723e0125c01114c1605",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-006f92f1bdf8ce-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "49410e43def49f04dd4aaae514edd526ba4d7fd66bf2224d4727146c934a71f5",
+      "sourceIdentity": "whatsoever_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/whatsoever",
+      "sourceBodySha256": "7b4e3c908f90a33b258db06347a6ce28f106ae8d84a434ba4b44ff9890293dde",
+      "sourceAnchorSha256": [
+        "57696c3984de862388c04930bb0589f04033e1aeeb970cffc14dac47c1d1106d",
+        "53df1086126fb8f6eab81a5ba6fccbf7b40b6d6073091a5cf19c13ba2035967b",
+        "a5f0fa396f5d01f09551dc038c41b9655dfae85e1c406d903fa96796859bbeec"
+      ],
+      "retainedContextSha256": "750438405060d11e882d5a2eb0db33e1633508ce5eb7aea34a664f9cfb81fa97",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-15eaa75240aed6-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "cc1a6d9abbadd9828a6d3fe421156743613040a0bab4b29232e2e6fa46a6eab1",
+      "sourceIdentity": "when_1__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/when_1",
+      "sourceBodySha256": "f3e2da3190dbe7f5d9a621c363483bf3ef21f184ab4050389bdaffd0044e6767",
+      "sourceAnchorSha256": [
+        "5d03b8848dd158fb50959e647ef5463f70e88c385e50696df266f80d75375e53",
+        "3163fb19368321eb46b0763e215bbbdd173a1d9b2be92173b7457ac110107b85",
+        "47ec6c53902020a5534dd85d81e5676d141fbaea54180970bed99dceab27e680"
+      ],
+      "retainedContextSha256": "dbc3c305bcdf4dcf87ef2b3a05cf81a71d41dfea8a1ee3eb4a9a6e8687a885f7",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-b48111c10c65fc-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "104e45f5267294154775a2f865605ea88d2a1f61e6080f440fd5049d17ce477e",
+      "sourceIdentity": "where_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/where_1",
+      "sourceBodySha256": "8b3335bb6d778e64eecb0e46d90268a2dad9b0a31fb288f1d85a7d7cef09c03f",
+      "sourceAnchorSha256": [
+        "e1bf1fad4322efe4a1dc4727e6a17772a93c45715cc21b9716008f94a75b05a6",
+        "b0825fc00a6236679a159c9c11ed4bdda9af481e85568968129a0c546a8271b6",
+        "4764718d718089bf17a4b0e59fde95a00b4e8486bc62258bfbfc165beb7b2e60"
+      ],
+      "retainedContextSha256": "e2e10d1733597e02b2eaa0cc34b7da22f54d493f8d455076776a0d09ed76253b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-94a23dc9d73e8e-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9a069cb4b4e0729f737501685d69f3d7025065881d8b0839c355d70f5842eb17",
+      "sourceIdentity": "whereby__16",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whereby",
+      "sourceBodySha256": "ffa10b62ed6ddda16fdf9564b073517f7e856b3c7dd2df3bf33276307ee3d06e",
+      "sourceAnchorSha256": [
+        "94f41900f29973d6f4f930683f54ad1b0235ed2026b2aadda1e52a107a2d9062",
+        "5c3e824ca97ef05da6e63a266ffbb9c54ace9b34965481c907a64ce53ec7e373"
+      ],
+      "retainedContextSha256": "a16347e3a31545be751bc1993a12f1c0b4649343047436694baa2e157025863b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-2be23c585f15e5-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "d44d733ddf3f1a0dc242b39ee89eafe8aae7ba955fdef0066a8fff5f40aa7049",
+      "sourceIdentity": "why_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/why_1",
+      "sourceBodySha256": "95038925fc5395ea16bd023e3e2830e83ce9508d4fde0ab76350212472ad1e63",
+      "sourceAnchorSha256": [
+        "62084602e059d8cb310cedb93c996a85beb0c6e8b3f91798be332660a83309c3",
+        "318d1ea1c1d650cb03a92d05806d8d083ce549fd412f6c626a23faf3fd1ad74a",
+        "633a00854597e432d1fd3884ff4efb8c27d87c3a9757746e399985e6d777f142"
+      ],
+      "retainedContextSha256": "abc79a98761c509569fcd9c790b29eb73d53937b5814dd94533dab82175618e9",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-ff7772053abf7d-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "d1f9c3580a7c88a69921e9e5da82c47fbc02c1963ffed3863f695852799bc3bd",
+      "sourceIdentity": "both__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/both",
+      "sourceBodySha256": "507b64e73ba1e49af74be3a83477063ac7ea7db7446ec6d57cabbd9ebd45f8b9",
+      "sourceAnchorSha256": [
+        "9bc74d0e23eccb1b12146924c85d8b9f01a04c02f3c561d7e72d42ee8e9f3436",
+        "14a784b673982c639056e09d08c66b799c29bba08fc323d5ef3ac6c1fc62a6b5",
+        "6589858eac65f53e7071898b219bd69e5ffbe99bbf2e46be1b519df9e81b3652"
+      ],
+      "retainedContextSha256": "c9e00222acedef8aabf0a1ade4a1e403ce10420d91ac2baeec515406c315b2a6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-a83dd0ccbffe39-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "ee3d967774dc4a40540d5dd4d3a1637f8fb62ebe0f2640e4b6f72357e82f0e9f",
+      "sourceIdentity": "i_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/i_1",
+      "sourceBodySha256": "32ec00f1e4d98f26d9283052fca3f89a591a94686ad08c6b1beebebc66c5f348",
+      "sourceAnchorSha256": [
+        "6b25085e829b9aa86c34ad5e04c7bfefd26db495e7c83637a4abf818de8a1b2d",
+        "bc2f24ee9c2a7932b75d5fade5ffa03f2c7d6f53f1370eb68a8e47aa9f43bff7",
+        "03137da71bc3bce15803ded3996908013af0ceb5b9381c22ad9dbdedc23b41ea"
+      ],
+      "retainedContextSha256": "e6d2c60055f9bd38ecf4eba6aefaf65a81b99e4ef95c9e36ae095267469cd74d",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-372f7e2fd2d01c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "90df015e3c21dd0336a4182d8c1aa20ddfe92ebf9b9ef17952768dd82ffb4412",
+      "sourceIdentity": "he_1__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/he_1",
+      "sourceBodySha256": "bae67ed0a85f240cf2dab0184a7963420b61e340e926487664cca2c1b7c9a388",
+      "sourceAnchorSha256": [
+        "b302784d07bd37e90988da68feb35337543ee6fd1dc6cfe179f02b5710d679f8",
+        "913f73abbf45f328768fd5daa7e0d1629457e00cf3b11188b967e064a90e4339"
+      ],
+      "retainedContextSha256": "9ac163e8bede319efed50f6682ab1d47ab4b6f9b867f5f5afa5fd839d96f41c0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-2cda85e504e155-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "6ed0bdae999fbf13835f2f42ab4e40243f37c4485be11d4b29c8555897500e9c",
+      "sourceIdentity": "she_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/she_1",
+      "sourceBodySha256": "65f1e05f4b552c5d794c59e0dda3b9edb65748c2221036b999a8543d928a2fb4",
+      "sourceAnchorSha256": [
+        "6b25085e829b9aa86c34ad5e04c7bfefd26db495e7c83637a4abf818de8a1b2d",
+        "0495e359edc430a3bff3d2a006b2a8b7b15e4422439d90d1c23464562347789b"
+      ],
+      "retainedContextSha256": "05aaa091e4208d9e8188d892181de5facf21a24b2c40ab1043874e493021a62c",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-151e58a8313069-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "8b527bed250f6aa6bc9e1c72a357a7c34f82bca872353635b8424bfde1d6f0bb",
+      "sourceIdentity": "they__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/they",
+      "sourceBodySha256": "2462d2adf16858849391bffcf13449410271b254d78474bb2bc0f12860f47d85",
+      "sourceAnchorSha256": [
+        "33d8b96ec1a36c5dc18077cbcc951b3f16c46a7e4046e0bd271b15c964723a56",
+        "4dfd8e142106562810dfb7830d2562f7c5dadaff47ffe72ebbb01bdab6e5e522"
+      ],
+      "retainedContextSha256": "2216b22d504cff61afd98a771260f8a8a2f7a3c6b6604578ce3eb4f134aacd35",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-dc7c811b956173-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "a125b78fe7dde6d73fe58ef638bc3035ca7f63a4ec2057b5ecc83e5bbcfc5c8e",
+      "sourceIdentity": "we__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/we",
+      "sourceBodySha256": "a36bb512a92725fadc75e6ea8b21c9fdca6bbd511c0859453d73b04db8ebd5ec",
+      "sourceAnchorSha256": [
+        "6a14bdc55139202f0ca8f08d59d474bcab4faaaf08c05d683ba52b01d6e22840",
+        "00fcaa1a8b5fac985ce88e07f02dbe64181b22e76ede4be10a0f8be20e19341d"
+      ],
+      "retainedContextSha256": "1ba5366231615290dd71e3f05504d87ade782bebc3951cd78642fa3160cb5de6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-bb0347a468d97e-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "4681b13ae34074f98dbf7af4bcbefb8fc566c74ee32c64ee0ae5f9ea5ca47b80",
+      "sourceIdentity": "you__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/you",
+      "sourceBodySha256": "83c8ea17e138388ae5da8d41562cf25750c37e21ec43cc99fdfa7f9d49b9ea76",
+      "sourceAnchorSha256": [
+        "53d4ec5fd052cc62122f1372b8d59b921f6138d56a38f64ad6a93cc22161f59b",
+        "44c140f2f1074846e15f31ac6a02e8bd3524773e17c7aa5a34f0140a936247aa",
+        "78147e953069f12b3787834e4c97764d209349450268e97061f09d6ba670ed4a",
+        "05335bfa83df17fd4cb1008580173f18f6a8c6f601d94d8d52d7873a8127c8f5"
+      ],
+      "retainedContextSha256": "c02409db4b92de466fdae405ede1e74ff9bf74d86e04ca6e6d11c6d70a0d36ae",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-2ad8a7049d7c55-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "bf9175573e38d567b6777d4383ce65770e6f4d99bce4a5608710b508a044d94d",
+      "sourceIdentity": "it_1__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/it_1",
+      "sourceBodySha256": "b3d82130ae69f945a2861216ff8ea7ecd56d385ae3438fb8ebffa212cb60df49",
+      "sourceAnchorSha256": [
+        "d5395cd30b15fc000f5f3663606a4ed36544ca6094ba6913235f1f97d44d4726",
+        "4f002dda25f04c9727e0ae845ec5ac7b16a4482d0bdec8500b1ef3f082386a4c",
+        "7e2779da9d43f1a8a66eb467e6356f3d962775ee702b36c186b9c00b6977fbb6"
+      ],
+      "retainedContextSha256": "8187fc8423e5a9aa8c38ce8d1bfe533b3b4a039e7c350a6b17f750e4cc17da5e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Thu hẹp đối tượng được gọi lại theo đúng nghĩa đã chọn: con vật hoặc sự vật; bỏ chữ người đã bị lẫn từ mẫu chung."
+      ]
+    },
+    {
+      "wordId": "ox-2744ccd10c7533-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9cd8f2193d9972df5bf21ced07250264fc714bc5f324afb5bbdc26b65ba13ca1",
+      "sourceIdentity": "me_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/me_1",
+      "sourceBodySha256": "7be922d54b746eeb15567a617caecb11424fe03c1711f17a5a1c3d6dc27645bb",
+      "sourceAnchorSha256": [
+        "b931e19189c0dfd688707f8627532c2ecdbe031840adc66f552d4d099230a2c7",
+        "18aae876ecab3247b04993c073d55b0eb367bfc22e2d18144ee2d341d52b6857",
+        "9b7f1d77cb82a02ef6a701c0f03ddbbc1bbb06740ac27ba64dfba3707697413a"
+      ],
+      "retainedContextSha256": "101ac9b17e7675d8fb5ba1d3676a3a8eb8dbdbcd0e6578be9abdec6966a602e0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-5a7cf4ac138054-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "7be043fa906bb90021e1784a11b010b8e7f884676b68403229cb59f3cb1e1746",
+      "sourceIdentity": "him__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/him",
+      "sourceBodySha256": "7a2c53f7840b72e0ceade9ada0ffedcb4e8c71c76187fad6ae28dad63092f1f6",
+      "sourceAnchorSha256": [
+        "8b2e6debf8a686ce50ba1860526a0018e5f7bded73f6275580a31c4a3383a34c",
+        "b00cef41e3dea725c746e842d00fae6a7a9a715298e9487e63ab8ad2fbb7ebd9",
+        "eb4b37f266f8b96fb9c31ee8b1b70d09c03c140546b5a9a025c39c663345ddda"
+      ],
+      "retainedContextSha256": "375beeae36face2784336aa7478a6654adfd60a94704214e105e31be559f35b0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-354cbfc814262a-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "de4ed6f0060e98340236080f087a05b0e8df99143e8c5883fcdd4b9ba259ce28",
+      "sourceIdentity": "her_1__16",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/her_1",
+      "sourceBodySha256": "da792fc923c440c734d22c494953d591fb3b34b207e7c9d8708692db51adda78",
+      "sourceAnchorSha256": [
+        "8b2e6debf8a686ce50ba1860526a0018e5f7bded73f6275580a31c4a3383a34c",
+        "81a65ba5745dcff3e464b47e8e03929ecef4d3ced24cd69c682cad66ad5667e8",
+        "ad13c59b654dda7bbbd0d6ae80c1a12514602fc2d9199cd197d2bb1764c41086"
+      ],
+      "retainedContextSha256": "06985d1ef587acf23d0517184577c13e342ba407ecd0f58ef29d41199d3551b9",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-c9a8dc336964db-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "034b48e04bbd13738d0da3f0aca90be4563375afb120f28e4d95aaea38f93a5d",
+      "sourceIdentity": "them__18",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/them",
+      "sourceBodySha256": "3b45b65cf9f78e04bcbf46d9d815d5bcf27d9d151c2c384de574d36e8f6af4fb",
+      "sourceAnchorSha256": [
+        "b931e19189c0dfd688707f8627532c2ecdbe031840adc66f552d4d099230a2c7",
+        "d80d52fd0a1c33ba567e012e3efd306bed55263914752223915fc94e7903ec34",
+        "71d875efa3641075e7b766af08bd485bca40634e25ed79e9b98bdeef0d6d011d"
+      ],
+      "retainedContextSha256": "7c4362385efdf259e65f7a970b6329686bae2503fe0fb688777abfbd9cdbffcc",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-79adb2a2fce5c6-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "6364b4f98233c6085818a4c9e17a79274d3b48ae52f2e69b774f68d6b390ad0f",
+      "sourceIdentity": "us__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/us_1",
+      "sourceBodySha256": "7f8f42b0b8c1d2fe3a6efadef48f4b87de1cdce9c5ebd1a6ee75f3a1949feac0",
+      "sourceAnchorSha256": [
+        "0179bb3233be20e5666ce0e1dbc9dd2cef1b98973eff59bf05cac136b2087edc",
+        "4ed04b8c2c51e6d709373201f80d7df749f5a2c71f8b010956d45e7d62d37bbe",
+        "9d93732a4bc01c8ef35272ec4d26a4ccda422ff71ebe15672dc1c9f295a0b1c3"
+      ],
+      "retainedContextSha256": "92d9deb75badc5496ff96f5047338891d28c443ea89c523655a5f814d23bc969",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-3fd30542fe3f61-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "e29b32cd926a9c6b00b9401924ec6f31d734b15a52f07bd3588fa59591baaebe",
+      "sourceIdentity": "mine_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mine_1",
+      "sourceBodySha256": "66e5be1f74c3fa45b6cef5414718c8f61bd26fc65349a7009b9c2f20f00bc71d",
+      "sourceAnchorSha256": [
+        "b512d7d10e5085cfc5d0e94ad9e8be42138b82e569b3beef7e5a13c48e2ec4ef",
+        "a07136e051586b6db0147509228043d958a3717236c96697207430542cb2b842"
+      ],
+      "retainedContextSha256": "2299288730ae367aea4d54f68d020ee80d4f0c48a077fa9e70c40d65b1e31b1c",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-7282dc5a2015ec-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "6b7df2114b96306fa37bc0068fade838720fd618fa29fe98dfd5e0ebf0342855",
+      "sourceIdentity": "hers__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hers",
+      "sourceBodySha256": "fb45a2dcb37f0b3d0cd402e87164b2b811e2f47ff9f0da3b0da585d109cf5e3e",
+      "sourceAnchorSha256": [
+        "2ce500a3ec6eb2aaf7d433e553453e35aec38ddb2dc246654d91cc4069b09063",
+        "c8d97c0d62d191d99a826df60036bbfb797151339f583f9b4262438c9fb1f386"
+      ],
+      "retainedContextSha256": "c4a2840b200caa7e27b3f325015be89c9aaabb8e4f771990baeed8757f80f46f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-73c9c98668a34c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "015629e0272d7bbef945c437b67642db54ee9096db0cca038c5bf06037f15d0a",
+      "sourceIdentity": "his_2__16",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/his_2",
+      "sourceBodySha256": "bdc7d0f05e1ea1dd91a75c40dfae90d08d2f1b2cf08727fdf348a1bfad05ee2c",
+      "sourceAnchorSha256": [
+        "8fa6f3a7914374122fabeb5dba3202b8d48b01df07c142a45decf86f4ef73446",
+        "80ecd3480f2b6e080c6a0fc722a1d565520009b3429a49e5af4990ea3224a1b0"
+      ],
+      "retainedContextSha256": "7a6acd8d7247f2ae242ee9802cf600631c04bf30a4bebf1849ff709f24840c34",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-ae0bec9e9d33c5-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "058dcb2b9b0b6d6e54a3e333e28873c0140e7c018b3612c33fc57341cec5814c",
+      "sourceIdentity": "ours__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ours",
+      "sourceBodySha256": "2f4d43dc1d6b6d4cd6c4458dd16e86c1175cc0ce45779a545d02400d9bcb64df",
+      "sourceAnchorSha256": [
+        "1e25a4ce8152c37dfc9f845336fe5c11edeb370c7fb4d59b71fc4bbdfcff82bd",
+        "aae9b689b03e80da8cad0731668e86b330c8a63946d49b226c69925658f26600",
+        "e05c5f62876e0d7ed2cfd8d10077fd63e15c19f92a8c772dbca0bb168303253d"
+      ],
+      "retainedContextSha256": "6702201d87929ac8c92dec42075c4acc56c3c47714522726eb046cb845cf82da",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-5eb2da9c26b655-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "83a8782b4a1f2e2ee9597a54eafa13a95b6316b05daf18b8ece2370d78c04752",
+      "sourceIdentity": "yours__16",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yours",
+      "sourceBodySha256": "656064ad911a6b2631d4c47baa82bf767559538df93a28c3953887664f32662e",
+      "sourceAnchorSha256": [
+        "98848512f514b4d4fbdd5c8aaa4ab68ec745b0f671b41eea0238d272aba06e5e",
+        "30b376239b53ac66eb6f113fb9b80c4334f4fb1dd74c6423941c6f939ed00e15",
+        "895917cc61c18906867e9d84aa30898149161aa079fe39f4312d24df48f6fd5a"
+      ],
+      "retainedContextSha256": "d38da8935b8b6c478a7d184b13f8fbd1a2e52a0c50ab99fd7e0657ce48774113",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-4c55a8552a2c72-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "6c2ca2be360c659ede286f3db6f137300df6b0ced3e3b707e466573da7285ad8",
+      "sourceIdentity": "theirs__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/theirs",
+      "sourceBodySha256": "88387c2be879d2d88dbfa19b0c653f095cce2c4fee1083aa5e8046fde7132753",
+      "sourceAnchorSha256": [
+        "6bf1f9eac1b7fa47e226aa08c94142fcd2a69e0cb3ba6648b86fc9b033555382",
+        "d8a1ce20346202714d98959e93baa38879a643821988560af01c677be618cc52",
+        "bfc2df772677a9bf8bb296cf328fd143eb8e90d248989bbcb69e296ab8b3cae2"
+      ],
+      "retainedContextSha256": "befdd4bacf8a03519c68b5109a0fa5bf68891b21b5e00ba28d6f443cb15b920c",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đổi a friend of theirs thành a favorite game of theirs đúng mẫu thực sự có trong nguồn, không gán câu ví dụ không xuất hiện cho nhà xuất bản."
+      ]
+    },
+    {
+      "wordId": "ox-e06e309b66b354-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "932e0942f2df69d8678fce0084767766916cc95100d44920cae5931371cfbdd0",
+      "sourceIdentity": "myself__34",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/myself",
+      "sourceBodySha256": "0efa9d6d37b69790e6007eb7967a1ab4b312b2a083efda7dcd267a7dc02fad9b",
+      "sourceAnchorSha256": [
+        "4ff29a191aaf93588c8c3e5eb0ce4be96917f2d428780a85e2c7ad205ee160d0",
+        "ccfbad09f20e0c8dc5f2d728db1d80e7485494e30f3205aaddd8aef4c5e359b1"
+      ],
+      "retainedContextSha256": "f2a19786911a60d04f47dbefff91b2abfd425e800ae87400d568edb05b430ba0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giải thích nhấn mạnh không gán đại từ số ít cho nhóm hoặc giới hạn mọi ví dụ vào chủ thể thực hiện hành động; nguồn có cả nhấn mạnh chủ ngữ/tân ngữ."
+      ]
+    },
+    {
+      "wordId": "ox-ced636336aacc1-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "7eb8f9d3dba87dd90c8d6527a34a77e8c8464c645f246fe9788ad0e540c69ef5",
+      "sourceIdentity": "herself__28",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/herself",
+      "sourceBodySha256": "f75712801070d65239bb470f54f3ec0fd8bf7cacdf9ff1385a96ca8cc825f1e8",
+      "sourceAnchorSha256": [
+        "508f66b1d442d34ed51e552a9d44b2e6d0bb418eb3356925f1f9878200db047e",
+        "ccfbad09f20e0c8dc5f2d728db1d80e7485494e30f3205aaddd8aef4c5e359b1"
+      ],
+      "retainedContextSha256": "e1e42a698eff92f8325b7e13fca39a6bcfd3496a8f201c5cc4969879d6d0b485",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giải thích nhấn mạnh không gán đại từ số ít cho nhóm hoặc giới hạn mọi ví dụ vào chủ thể thực hiện hành động; nguồn có cả nhấn mạnh chủ ngữ/tân ngữ."
+      ]
+    },
+    {
+      "wordId": "ox-442c621dafad2a-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "dd7a008b9ac0da6405debd8790e8357b2393d686d9afe25fbdd0c0529af064a0",
+      "sourceIdentity": "himself__28",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/himself",
+      "sourceBodySha256": "f97f1fe6863b50b77afadb16756423cad05507b48033f0ef30db41b568877ba4",
+      "sourceAnchorSha256": [
+        "e545e1ecb763c7de6a283e5bd79ec7b90279cd8bbf4ba49efb8fbdb7baf23f51",
+        "ccfbad09f20e0c8dc5f2d728db1d80e7485494e30f3205aaddd8aef4c5e359b1"
+      ],
+      "retainedContextSha256": "add39f6dd6b371382dc25bb31ba0e3a551e0e1c2f5de1a91c88909a547e04d71",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giải thích nhấn mạnh không gán đại từ số ít cho nhóm hoặc giới hạn mọi ví dụ vào chủ thể thực hiện hành động; nguồn có cả nhấn mạnh chủ ngữ/tân ngữ."
+      ]
+    },
+    {
+      "wordId": "ox-591e97a713a2e3-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "c1e5c4dc16af4671cda9bb809e14bf716969726472cfc6fec1740094fc139292",
+      "sourceIdentity": "ourselves__29",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ourselves",
+      "sourceBodySha256": "cf7b93227dd513ac5bacc543bcfcf5a081617b27b171935e9ee997f1ce88ec29",
+      "sourceAnchorSha256": [
+        "14d57b80c3e8d17f6ef334104ff35a8e488d1703ad0d2a8751308bf1e470736b",
+        "ccfbad09f20e0c8dc5f2d728db1d80e7485494e30f3205aaddd8aef4c5e359b1"
+      ],
+      "retainedContextSha256": "1eb1c7345f0e07d8588d1297e94e5b29b6b705ff9a41241894a7d4826eb8da8f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giải thích nhấn mạnh không gán đại từ số ít cho nhóm hoặc giới hạn mọi ví dụ vào chủ thể thực hiện hành động; nguồn có cả nhấn mạnh chủ ngữ/tân ngữ."
+      ]
+    },
+    {
+      "wordId": "ox-42ea40f608ce24-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "bc8a323041ba7761fa2212ee4f57d240effae716eccdadcefe3bc0a519913742",
+      "sourceIdentity": "themselves__30",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/themselves",
+      "sourceBodySha256": "54951bf4beb7dad0277abfeffd684cebf2e363fd31b700a581b0174282f68ae7",
+      "sourceAnchorSha256": [
+        "d5a8eb1d9d5823895d3737240d3b87a4fe7f8816efb31a9457850136e504a938",
+        "ccfbad09f20e0c8dc5f2d728db1d80e7485494e30f3205aaddd8aef4c5e359b1"
+      ],
+      "retainedContextSha256": "1dd880a45cbf87cc0eef3232e82cd9fdf05068fa43ffeda9608e35d261ad36b2",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giải thích nhấn mạnh không gán đại từ số ít cho nhóm hoặc giới hạn mọi ví dụ vào chủ thể thực hiện hành động; nguồn có cả nhấn mạnh chủ ngữ/tân ngữ."
+      ]
+    },
+    {
+      "wordId": "ox-5a41ac42ee7e1b-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "b170146f2d177fff95bfb07628f0446c6f816fd527c489f3d36f980bde4c5f69",
+      "sourceIdentity": "itself__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/itself",
+      "sourceBodySha256": "6b9584ad68274396cced29adda47274e07062b61bc1e64ea674f88b3050d17c0",
+      "sourceAnchorSha256": [
+        "d4c949d040f996ecd86723a225fd4a92b42762134583a1f31e4d7e680cbd7256",
+        "6ca55bd59333f9ce2f72b77cbe5bc31a2470fb2559ea3bfd17da78bc8c57188a"
+      ],
+      "retainedContextSha256": "ef8c6372da4773ef3bce4239ee39ac69824bd3ed846491ebcbd01e4f2ad1b544",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-d00d825bba6ba9-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "66ec80b92d0a6035e13c6c39952f788b69ac122c60ee69ecdbd38a2732597ae8",
+      "sourceIdentity": "yourself__19",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yourself",
+      "sourceBodySha256": "5f7b6d5c9cdfaa61108dc751ef2eb26fbc99516a8190628405a7008cbb3f2442",
+      "sourceAnchorSha256": [
+        "6d62cc05dc9aece4db6b4cfb9d435e0740e1f93075ae466461a5b39c356269e4",
+        "bfba0949b6c8027e1ccfa2cefeaadaa461361f26e920e8cae8062b298d5ea8e1"
+      ],
+      "retainedContextSha256": "f36b9f789ca6d69afb2c7a82c4217da1acf49281afd98d2aeccbdeb7c8c11a12",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-ae448ac86c4e8e-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "c71a375c1e2e145f23581ea0446beb80265a81ad650502db96041a063336e077",
+      "sourceIdentity": "another_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/another",
+      "sourceBodySha256": "ca2945c4cd21f67ad42ddc80851448991a23b15c9bc0cd2940290ce8dc648afc",
+      "sourceAnchorSha256": [
+        "e5b93cd8cf10e9b0e8e4c348da495923e00b9d208e3a844accb871c5b302e0d3",
+        "4c5654180744d24e00d7bbc0a18d5bbcef17d125939d9edfdb55c189b2b20b27",
+        "08518b71617eb0b46c053f3766069649f664e9a3fbaca168d6a861fbec870082"
+      ],
+      "retainedContextSha256": "204f3a69116838470fcf7106279c6794b039446ba18c57536e7a8f96b8326761",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-d6a7cd2a7371b1-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "d657f6853ca7100d80476683c1b118b1a39f1b285c01ed52cec37458da7ec894",
+      "sourceIdentity": "any_2__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/any_2",
+      "sourceBodySha256": "769ad5f0f47f6dfd093695a82a68ef5f25110d4501b4d6c59efa8bb455c7d4f1",
+      "sourceAnchorSha256": [
+        "7fe101400cc551ff65b88e565d6264364c76760f9c9404a33fd5e4629b0ba01b",
+        "a7ecb01acd7392de8abd8c70ee79f61fce48a42873d14890efd93799d203402e",
+        "3247ab17cc6e0bae462b6542093283bee296146ccdb43495929bf621dd4941e6"
+      ],
+      "retainedContextSha256": "ce05bcb4b09b4137eed07373d6d2bb9b5305051e43097f10e7a07b7adb69d1a2",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-bcb9333252569c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "662d796e9a50940627bc0aa216092c137ef1df252e50b3153c7f27d73eb3e9f7",
+      "sourceIdentity": "anybody_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/anybody",
+      "sourceBodySha256": "1fdf3036ff8714660746a779bd9817450c2f96eb5f7a03bf9c1d444c9249eaba",
+      "sourceAnchorSha256": [
+        "3335a66953476fc10cfba076f55d83a54fc21830b56f03e46028c8395e95782a",
+        "6b60a59948b20de0b3daa7a6ed0a6caa1965e9aae9eba035a67a0d2185ee6d90"
+      ],
+      "retainedContextSha256": "ed50034e9238bc720585610c0a31df6b8415869b394881d627cd73737e05a70e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ lẫn người/vật trong mẫu chung; nghĩa đang học của đại từ này chỉ người."
+      ]
+    },
+    {
+      "wordId": "ox-12ed8d14a55fdb-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "8ba4ee5a95bd6c62e4eb1c531dbc9eee2ab47e808dd65151a12393a06fda15f5",
+      "sourceIdentity": "anyone__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anyone",
+      "sourceBodySha256": "8883873d62e2b9defedeae7520fd39611e7b253befe29cfbea73a629721acde7",
+      "sourceAnchorSha256": [
+        "f44a9c36a08bc8a7cee378616bb5e4c1f3d57cf52fb3209b5a8e81aeb92ed329",
+        "6b60a59948b20de0b3daa7a6ed0a6caa1965e9aae9eba035a67a0d2185ee6d90"
+      ],
+      "retainedContextSha256": "a631fdfcce81ffb53fb7a5f98428098c6c137a9096ee15ff09e823462971ed19",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ lẫn người/vật trong mẫu chung; nghĩa đang học của đại từ này chỉ người."
+      ]
+    },
+    {
+      "wordId": "ox-ee0874170b7f6f-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "69b87926c8612b0b29b3762f360cc85c4b69ca8c0a8dfa9904791e4223ef348d",
+      "sourceIdentity": "anything__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anything",
+      "sourceBodySha256": "02fa929cd64ff448d77db0d48041e92fbc7effadae4ce65aee1b3ffebf7e61cb",
+      "sourceAnchorSha256": [
+        "78000ea7d839169231c1126760f3e0174a8906235ca4e2fc093e2e547825382f",
+        "6b60a59948b20de0b3daa7a6ed0a6caa1965e9aae9eba035a67a0d2185ee6d90"
+      ],
+      "retainedContextSha256": "c04ee1ddfb2a5869bf02e3f431d2b272c007c6e7fabc39f7c3e68476621e797b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Thu hẹp đại từ cho thứ/điều, không chỉ người; giải thích cụ thể câu nguồn và câu đang học."
+      ]
+    },
+    {
+      "wordId": "ox-10eb99d2d879b4-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "3583f325661897ce8f5253f691de788485992f62db721be874090526010e08ae",
+      "sourceIdentity": "everybody_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/everybody",
+      "sourceBodySha256": "a45be15bb58ecd999bc7749dd094d94c23097945105b35328a71fe4556cb81a5",
+      "sourceAnchorSha256": [
+        "3a6e75897235d0b38c972cb88c2c0ac36371409a64d39c2e32303dc8d72c1608",
+        "49f5c8236d8185d9bc253280f811526e184e259de33195a92949016cc08d45f5"
+      ],
+      "retainedContextSha256": "7b27a7b7ab615132f7a2e042cdad37bbe3dcfba4ea06ebb6c6ab4a92074f7d62",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Phạm vi đại từ chỉ mọi người, không nhập chung với everything."
+      ]
+    },
+    {
+      "wordId": "ox-5d67991ae96799-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "0a8a97612f8c4911a490621cd2cfb51d4301ca07c1071fa12076769bcd317ad2",
+      "sourceIdentity": "everyone__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/everyone",
+      "sourceBodySha256": "dfe0e2f0d930a9f0636648d66c99e64bcab01736657af2c863401483e62c13e0",
+      "sourceAnchorSha256": [
+        "dd807dbc8ae6696e38fc7665c011694c035c592f18793b4297233eda3c64c6f5",
+        "49f5c8236d8185d9bc253280f811526e184e259de33195a92949016cc08d45f5"
+      ],
+      "retainedContextSha256": "d0791c54fddc00d6e3a1988a00cbb2148c6c9094a901ac50b529d2e6f234fca7",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Phạm vi đại từ chỉ mọi người, không nhập chung với everything."
+      ]
+    },
+    {
+      "wordId": "ox-a0a44ed8cfc32b-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "4daf17bde9049e3e07f549a77a6a407f438f980117076bf761143a2d53b7d82b",
+      "sourceIdentity": "everything__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/everything",
+      "sourceBodySha256": "8c70b2a613393cdd6f1595b908c679bd53353b110ee6636417044cc8e9e0610f",
+      "sourceAnchorSha256": [
+        "21f4e911550870f47151e2e4a525d56a96383e9e89d6b17cb35f6109034f5091",
+        "440538ad8e553aefa418438b411d2a0785f16c49c0aab0ad02c3314fa5ca0176"
+      ],
+      "retainedContextSha256": "b2a8a29e7708b30810902ac36c2ef5af96917340c35a4e6838a8af4da3ffd7e6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Phạm vi đại từ chỉ mọi thứ, không nhập chung với everybody/everyone."
+      ]
+    },
+    {
+      "wordId": "ox-02566ed5f41493-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "460f29742eaf029c025caf5a5675088ef483f2334beded4091d9839f7147f33b",
+      "sourceIdentity": "neither_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/neither_1",
+      "sourceBodySha256": "6b496e0cf4e32d3f54014d05ac71928040df7787340c0fafbb17c7dd16d4a32d",
+      "sourceAnchorSha256": [
+        "cbb133d3ef25e80b83ff6c253ba00a339cbfa4f5fe4e8baa8403bcc746a266f8",
+        "3c63de34435a4d07018785a29e40ee37d63bd0901fa57b4f9105ac5bdc5900c7",
+        "fad5ccea618c6f31646f00d65abeaa45b7dd412d391468f453bbb0480c5103bf"
+      ],
+      "retainedContextSha256": "8ba9f93e64b1f384d445bc7d5571f9cfe05510d693ae4ddbd73ca02bd185d314",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-140bedbf9c3f6d-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9a09ab7e3affe2165ae917d705d6ed8ebc35b66d36a8905a6bfe08f809dd65d7",
+      "sourceIdentity": "none_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+      "sourceBodySha256": "c3544aa3791b3e136c4534d913ba689a9f29b669d88f3705b3c55f84b3cc1ba8",
+      "sourceAnchorSha256": [
+        "5b27f288ec22d7f696219da6462e7185f04462d385193504aff39156f61f56af",
+        "d890c3935964e1369441f9b0ff2883bba02a586562798d353100d414149eab12",
+        "d86c36a92cd47eba74b99137f60cc150885bb9c51e0dafc49f8dd8823123daf6"
+      ],
+      "retainedContextSha256": "ae75dc8c233e02d2ef0044c43d17a996c6fe3975c275c78d683c6d76110cd387",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-04225201515016-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "b4137a6a1385ec0b00002e0a7bac492faacb4e4e0e6de00cd5fe90d8010d5c1b",
+      "sourceIdentity": "no-one__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/no-one",
+      "sourceBodySha256": "2e7d8e113258d40bf0b4a2c6a2f8ac73a92efceb5280a6bd3e8508837fd3e14b",
+      "sourceAnchorSha256": [
+        "6386f4a77b205f12db519df01b7f95bd62baf893cf211355d21b5193f980c8da",
+        "2b6a62067ff17486f19db4b9dc8735fb7bc4ba46a953deae995a6dcddb811c08"
+      ],
+      "retainedContextSha256": "1707167af37cba0954445775c61187a91eab3e18a1365fa938ec31a65a0f7ae4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giữ đúng so sánh văn viết thực sự có ở bài no one, không gán thêm nhận xét về lời nói chỉ có ở bài nobody."
+      ]
+    },
+    {
+      "wordId": "ox-6382b3cc881412-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "6eb20b4f9f3b608231a4d28abf6365d07d31c84ab4058d283c03aee25d3e144e",
+      "sourceIdentity": "nobody_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/nobody_1",
+      "sourceBodySha256": "90d20d73dcae83ce437fe78ee0c5443748348ccdca587b3cdc09c35a18d099b1",
+      "sourceAnchorSha256": [
+        "d6ac71e71f143c1fa43e35d103b61bc0279d298a87118514d9224030c11968b2",
+        "2b6a62067ff17486f19db4b9dc8735fb7bc4ba46a953deae995a6dcddb811c08"
+      ],
+      "retainedContextSha256": "c561a4d7794f328eaa2200c1600dbefb141397e03dcb02e7a3266c74896470c6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Giữ đúng so sánh lời nói thực sự có ở bài nobody, không gán thêm nhận xét về văn viết của bài khác."
+      ]
+    },
+    {
+      "wordId": "ox-1785cfc3bc6ac7-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "f4bf4d9a9928250936adbbb6064848afd55b5ed2e6177011818529225bd767e0",
+      "sourceIdentity": "nothing__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/nothing",
+      "sourceBodySha256": "1fb99485ccbe764788b4b74114bf66cab8b63c8630a2e77114a41730d77db8cf",
+      "sourceAnchorSha256": [
+        "5618ed1dc019c1c0464a97dea50b02940489cc1d74efdeaff27bc17a32a094a9",
+        "d3d3ac73a46fd5bf2ad0a0628fb68d935cfade979828e69828266821c6f9820b",
+        "194a3dc73e938a065993c455ae04b56cbc0b01ea5a7a9d597394b13eda3d5cd1",
+        "3a175bb862d95a5fda7f77f2b0d91a46b41ee63370c20b76621545f600d07f56"
+      ],
+      "retainedContextSha256": "f23d036c370c3b4ccaa478a4242130f740bd2b3d33a09389382d0384fdffb6ea",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-82b5f777009797-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "32e95ec9d77031be454a537addf7f70a05a5458b61fc04e4aac15bbb25d356f3",
+      "sourceIdentity": "plenty_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/plenty_1",
+      "sourceBodySha256": "177d4c479ea57116e12375166b0a7890b19cfb8984f6844590c355f5d7188dd8",
+      "sourceAnchorSha256": [
+        "e72a8eeedff690d12fe22db98977374cd7fb81d1b191e53543a8c66e572ba23c",
+        "e6c1c5f614e81e738c0c120d6478668b29f210d30a14b4739fa70de189821709",
+        "09f0d84d2d53df122e663c68afcfff966eec80d95bc7ed6677b6e6f7cc947536"
+      ],
+      "retainedContextSha256": "7abf34f1a466eb9493c196030105f778f08b12504876e710f81696fa754579e1",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-729d7d638cef1b-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9634f7cb7e8ba319eb3a0d53c2f968229efe8a29dc6b78987739d472d08ac6ea",
+      "sourceIdentity": "somebody_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/somebody",
+      "sourceBodySha256": "0831d7d884dd0b7ebfd436d386e0a3c940d581e5e3d702f6f0410b1a99e78f48",
+      "sourceAnchorSha256": [
+        "d546d924cfbdb5c6ba2499fab8ac0454180848e95574263d80b4fd9e962c6989",
+        "7cb15d51a6824da76911aa3fd76c79240ea2da02ae9510ca32bab9a18e6c9131"
+      ],
+      "retainedContextSha256": "474213e8de3ba56f0914ff293a319a63cace3307b790a0f305555f9db2ad948b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ mẫu chung nói người hoặc vật; giữ nghĩa chỉ người và phân biệt từ không xác định trong đúng phạm vi."
+      ]
+    },
+    {
+      "wordId": "ox-2a59d59e3809f8-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "ddf4ea573b59b182bfaa240a58a79b74965b70abb4915ffac9ed35c474ea97b6",
+      "sourceIdentity": "someone__15",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/someone",
+      "sourceBodySha256": "13aec97cf9d03d4bfb1f7714827c7798bbee3786870aa9b051c94b02c9785ec8",
+      "sourceAnchorSha256": [
+        "304cabdab1e7516437047a1d72c862483220d739592634617fdfe0c706caa8a3",
+        "7cb15d51a6824da76911aa3fd76c79240ea2da02ae9510ca32bab9a18e6c9131"
+      ],
+      "retainedContextSha256": "dc52390f03c5c2b2cdfb5cd3fd3fc012b30585681ddb064013b809e8ee5b070a",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ mẫu chung nói người hoặc vật; giữ nghĩa chỉ người và phân biệt từ không xác định trong đúng phạm vi."
+      ]
+    },
+    {
+      "wordId": "ox-3fc9b689459d73-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "458411c10a89d22cfedf75c0b512307ba57c8a0aba996c981c96c254bde2320f",
+      "sourceIdentity": "something_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/something_1",
+      "sourceBodySha256": "d0a5a7615a5b3059a3b7db5de7c5f8e5dfeb831dfe6b7937d2882cf60c86cfd4",
+      "sourceAnchorSha256": [
+        "1e93a9fde4f41eb31e71f4c885f03730807317a20e5f0a319dc71e6defa6e152",
+        "7cb15d51a6824da76911aa3fd76c79240ea2da02ae9510ca32bab9a18e6c9131"
+      ],
+      "retainedContextSha256": "1d58ee766ba8a4426ffc089dad4c6c23451799f957e216652e4c573168a08191",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ mẫu chung nói người hoặc vật; giải thích đúng nghĩa chỉ thứ/điều và câu đang học."
+      ]
+    },
+    {
+      "wordId": "ox-8e7fc0236af43d-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "45eb7df4bf03e4a6e112d2a33c005ca4e8d547f4649fc7f164c93592ae84e84f",
+      "sourceIdentity": "that_2__21",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/that_2",
+      "sourceBodySha256": "8b8fb2c6f96326aae4d8984feec5f2e9d8412b195381b88db7dccd411c3160a8",
+      "sourceAnchorSha256": [
+        "a2edd67b920925bbad41236485d1a4871f44d691f28bfe66ab9e400a7b5cce3a",
+        "dc501a0d0d52ef7868f4faffd6cfeedd71b4bf32753f969a7b346b906f91885d",
+        "aa572b28f43faac6dff6418f602a0045ca054bfc82295712c625ba572247125b"
+      ],
+      "retainedContextSha256": "e2565dd4c3314389066d508af3c1ed92a5539291aef1a0c8b9c38f81bfc3d929",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-1eb79602411ef0-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "2b54f1df967fa25acd490e802aceb9e9a7ebb2f45928436768a05bfda744b703",
+      "sourceIdentity": "this_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/this_1",
+      "sourceBodySha256": "236a1aa5b8c9b3e4a2e825928080a8441f806cdcf46883b722c95b562393ca4b",
+      "sourceAnchorSha256": [
+        "132e60df2c7a384c482955f19b2ea83aa7760bc9cd2da3128a3715dfc744c2c3",
+        "db92e47d1d9d2e9e8d8ca4201295b17f47188b73f5a4a0f6a255be3aa3e7db78"
+      ],
+      "retainedContextSha256": "061e70f3f7a266aa817350762d2f3d97a0b20149762407d0967bfef2b58998e0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-749ab2c0d06c42-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "5368740db631c939bff5691d85f232034c6c6c339d6aaf2b1271b73cb52539cc",
+      "sourceIdentity": "what__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/what",
+      "sourceBodySha256": "937f77a555141751f016cb77b7139ca33133bceafe1df0036f66b693475251a4",
+      "sourceAnchorSha256": [
+        "2728f70924435c0dfa238ecf973050b333551a1ca0566dd0ff04c374c3b330b3",
+        "e50344d2ddf6b7acdc2d044dada1ee6017ae7d5b9c072a810f90aecc28ce283a",
+        "8cd33b0ac54cf0cd21f9d424fa6f36f32283ddac36a7733ab0b1867534c93fa1"
+      ],
+      "retainedContextSha256": "31533b557c7b5ff649a1cd336f6571931b923d69d1f19487575959ad250f45c8",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-77bc06c55d29ee-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "53086cf60abecba77783d1608b7b4f720de758fc9acc63525f2ad1be75157cd5",
+      "sourceIdentity": "which__13",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/which",
+      "sourceBodySha256": "0665bd7606d02c262997e69cd3a1ab6afdcabed2d13f57ac18bd1fc8c545f097",
+      "sourceAnchorSha256": [
+        "9293d0ecb0bf5ff7146a898e3117c169711c3e7afc88b30a8c767da9162d1752",
+        "31ab1e264a07b3270d0f18971b77859e07b86702c1fac48a12bea44828596ff9",
+        "b7df4eee43ec663830c8844495981ac2d329cc3e29377b8c72cd9a7970514079"
+      ],
+      "retainedContextSha256": "4157c98e21bda4e3d427fb4dd9646cbe4a0f2c2f215ca170bc017554af14ef82",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-6ed0337140bd32-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "298237116c1726407bfc6bcf1e10f244a12cb01c3ac2930e0b632c244160e07c",
+      "sourceIdentity": "who_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/who_1",
+      "sourceBodySha256": "4e77d3d69ae8205593fddfe75534849706f0cb125298bc6275ff0f6a7e42c304",
+      "sourceAnchorSha256": [
+        "aff9539b2a59bebac40e04d97f0502b2c3ee84d3189f9d63a3592cb3913a1123",
+        "99a0214b350d2692f84580f44024b29ddcb67fd45429fa07eaa14b6427103b3d",
+        "c3be5c2b2bd23ab149d31e465c62a35b698aad63027e2007d1d7d1912b8127fc",
+        "2eeaab229ef044b95149ff3246c564f30d8e05078c1340bd2a40d4d585f06ee5"
+      ],
+      "retainedContextSha256": "d106cdfd00fc018d6b7f1efdca71fb46191534a6d2b1887c4aeca4d31d4c3f04",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-bb5d54010a1c2c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9430e7a6c8a43b4d4515b01912a39eb38aa9fd07fab997fabb1b0d3764ab3f37",
+      "sourceIdentity": "whoever__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whoever",
+      "sourceBodySha256": "9c0eedc9e2354feddb492ed773f15057f4691c9da32730cd1a74ba2cde59e208",
+      "sourceAnchorSha256": [
+        "6a9f915cecfa6633822b747d8708c50c2c908380c3ea6357761c0bf65c3ebd3c",
+        "55728fe4a8138b93722a8c71f4762d6689a0a3d1f9a7a2684467e466ae23380c",
+        "8dc95551413fa209cff3b9f5ef5288cc9683399a6a50e0e4773f4418472435b2"
+      ],
+      "retainedContextSha256": "c8e8629dd1213702e7bde66fb6a0985f5a4b4edbcce07dbe3320a2e7aff404c7",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-8e5efdde68f006-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "c52b25fa1b72037d644cb740fe2e86fcc1602cd6b9f90caa312ba7a53ccf0d49",
+      "sourceIdentity": "whom__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whom",
+      "sourceBodySha256": "ea6c4b35ad789f73f962ec773bf782f2053c37c91004975be02993de032e5d57",
+      "sourceAnchorSha256": [
+        "b931e19189c0dfd688707f8627532c2ecdbe031840adc66f552d4d099230a2c7",
+        "3fdae7c26c5169c1d2c1df6febe3326a16d68c1b4dac90dc9cb56f53a764e58a",
+        "8faff6d89aadd6f81bb0e52acfe5d2c9c8cd81b243cb7f680da257b157d76981"
+      ],
+      "retainedContextSha256": "ef9675752bac2e5e3da5bec5f9fd23855ea7dde50e76c870f6c7060a9f3eaed4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-55efa0938f9f52-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "d7f7becac13a49daa00e5b20d331a6b51530665f555289127d40c6c31efa812a",
+      "sourceIdentity": "whose_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/whose",
+      "sourceBodySha256": "420e966e861cf657a02d653e3e84e3e1ffcc01dc30e0d783c6f0dcc451fc416e",
+      "sourceAnchorSha256": [
+        "fc22d065ae311a1949ee78e3a109339d280fc8d136c2640e5d29f2d7bfb73d06",
+        "592ac4a7545515b7585484e4f5163ceb0554c9b72a5574dd7a46b20bdaba928b",
+        "89821cdf8f1d918a21e90fa95097c965995c18efaf6b9b2f45d669860f4bfbb5"
+      ],
+      "retainedContextSha256": "de547fde73804a656ed78419848c27b7f0a8591d26c6531714c524d384e350dc",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-lol-typed-laughter-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "445f3e7f875ee0e31b8bda8f2c1a33b942e8d1b8706d879c99e200f950608c8e",
+      "sourceIdentity": "dictionary-entry-1 (LOL, abbreviation), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/LOL",
+      "sourceBodySha256": "a5950b8efc931413ee7b4dd453f07b55781976874b9f5f1adc608f54afc220ab",
+      "sourceAnchorSha256": [
+        "4f1481e36076010da6cb09dadbf4c5e4da64d783c3742aff5d3995f74bc36d0a",
+        "166cd7fea2f830d1a44949cca0f3c3b26cfdcbf19aa8662c346d729ea355b459"
+      ],
+      "retainedContextSha256": "c40e8f86cc3e3911967d187dc89182832dc27bf0b4dc2d8830535e84a043054b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-565339bc4d33d7-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "ac8989a2f5ed277f949084850260d377e343a827c506174c946455cd5f5ac4ed",
+      "sourceIdentity": "ok_1__18",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ok_1",
+      "sourceBodySha256": "9d5d4fb1fc6a6d3c84d6edab95d424a126aa87a5d480692f377fce7317844455",
+      "sourceAnchorSha256": [
+        "07f987494aa0fc9bfaf8b50a1eabdae7ff3169cab5c3b35885892b3039a253e1",
+        "e085dbaa9066f2abda51704ccaa484637890ccd09b0fb499133ab966f42179d1"
+      ],
+      "retainedContextSha256": "dcae943be4a2d25e62670386a5313259f39812c4ba9390565a884251779be3f4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-70a0d5198ebb88-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "bac0e6fdd58f9d0f2a407eed67d4ce0581c5d5458528580dec858b3b1577486c",
+      "sourceIdentity": "ah__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ah_1",
+      "sourceBodySha256": "6d6c90c3cd69dfd2f6ac8faf9b8020b22f3e85ea59067561a5b5c0161813c1c3",
+      "sourceAnchorSha256": [
+        "5be3da242cbdf6082ddc587036974ef890c5f04c781c74d85e2d5b364bb32885",
+        "23bec6234d423b8119d9bbc7d9e0a3c62e30975a9257b6eec246d96634517004"
+      ],
+      "retainedContextSha256": "3618377f9e2786a1989c0ba9021fa491bd9324c0be4b71e34608c4651934ac6a",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-b49f425a7e1f9c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "d400ad8528ecd9e6e902162eed270b78bed1d05263b16cb31fafd8339107d545",
+      "sourceIdentity": "bye_1__19",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bye_1",
+      "sourceBodySha256": "49fc1b50f81f9287a579420afa0cf97df75cf0a888fee78481154e95e017b93e",
+      "sourceAnchorSha256": [
+        "5e62a8150fa043ab23336ae93bb7371dc313de07c559671a7d4cb887d6e009b2",
+        "5c6b9e7f65b1def329a64828b413dfb5d4c86acc871c604c8cfd74ea594d76ed"
+      ],
+      "retainedContextSha256": "beebade5cd4715e673cce199a5a5e37e5a97bde111c1e1045382562218e32319",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-duh-obvious-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "2550144706241e88f6c03399be6fe3de6ab198952ec31dfde3d47b37af017ff5",
+      "sourceIdentity": "dictionary-entry-1 (duh, interjection), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/duh",
+      "sourceBodySha256": "8e9439fd270d499a27a069f7a4815a8286d1568548666656da2a6a944d87b63c",
+      "sourceAnchorSha256": [
+        "bc0b2586337b176c59669dca5ad2dc8041a1fac5dc30443f624a2779d0a5e3e7",
+        "37aec6eb18a1008cb968566b9afcd3dfc57bafb79dcc143055529b1a2bdc37a8",
+        "07c053cd3526d60ff65a96b1b18ee939f31c4db0b9bc080ea33db525f4818b8d"
+      ],
+      "retainedContextSha256": "338c9b08135f1f0cb7c0a2b9632a96867847a9267ae95e2a021fe4a3b0d10776",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-82e35a63ceba37-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "723ffcbaad291b9f4ba7a4d094be890681561a8cdf6761f07d0ea1eebaf04153",
+      "sourceIdentity": "goodbye__15",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/goodbye",
+      "sourceBodySha256": "8e6ef12b80acb23d126cfd039863e49f2f626da3235f5827dd88cb865015ae30",
+      "sourceAnchorSha256": [
+        "0cc4568d2c07687558f550cc2a3f4f7b92d5f15d6a49c8c09187c4ad20dd8c51",
+        "1b986b52f328d9b7cd7099f5e9066330f3bb113bf3595105b428dc786454f61c"
+      ],
+      "retainedContextSha256": "e474decb239cb80396fd0ba102fa8203af4b3fc4f768115e6e29e68a706e5e06",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-2cf24dba5fb0a3-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "9cd9916e3cb1c9fab2b62a694e808b52601d5a3218351907afdc4d828893a10d",
+      "sourceIdentity": "hello__22",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hello",
+      "sourceBodySha256": "c50729f537d5bda952a7ae64550ba941d7b0a9642552762d5adff8a7bc3d629b",
+      "sourceAnchorSha256": [
+        "c68e9109aa41d414d796d8948e406f0dfcf8c2dbf55baf55523032fbab67afaa",
+        "7b794f84188c32de75a53202b43979e51edc1ddf52058a98ad015f5d2a900d61",
+        "48794a8c60bd0bc858eeadfeb724831cf4bdd922f9e9c7a958bc14c6b308106b"
+      ],
+      "retainedContextSha256": "f43e3ee974719a356fefece029f6e7a3019e12ac1e50245030fa72190ff36250",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-fa690b82061edf-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "2806b4624368dba33f94ba6897451e8db3e2d5bee3bc2465da700eda50eba8d6",
+      "sourceIdentity": "hey__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hey",
+      "sourceBodySha256": "7bbc0d97e9e9b21458cdb435afdf2d1ab11118052656728d5630324a6074671c",
+      "sourceAnchorSha256": [
+        "a67cfc01b7a53c884bfda104ff8a145def7d1f03f70ccdc546fcd7cd259945ec",
+        "b8301769f5814313d10fab56539c05b35bad1c146422ab35df9d8e05e1c317ea"
+      ],
+      "retainedContextSha256": "7bedc1f8917bebafead4f1ac1239a5704d52ccaa148abd9c263e4c7649e46589",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-8f434346648f6b-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "5f056db9582122a0b83de99ff75d364c4ab5dbfd477bca54c7a27a183812a96c",
+      "sourceIdentity": "hi_1__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hi",
+      "sourceBodySha256": "d3cac3ea42ddf26441e6a11805fbc5418b9f7164797b2001353cc62d6e07a408",
+      "sourceAnchorSha256": [
+        "7988d9959c50863d962715e1a1e24842d1a2dbf84d5e36c5cf3110387cf7f969",
+        "5fcb8d6cc1c3c560e718496c2169e22fc84c5640d38e073baadef0a0f13d5e03"
+      ],
+      "retainedContextSha256": "8de3bdc986bb95a9c17a461f71a7e414c0b7ac382a35fc9d357745049ddc0714",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-meh-indifference-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "35cc84f5ee6bfbb953faad5476caf527a7d83494a94c184adb6cbfd92863684f",
+      "sourceIdentity": "dictionary-entry-1 (meh, interjection), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/meh",
+      "sourceBodySha256": "4f8ce9398e084d7c8692a212a3bb8a017730f64db1cb8d1b5ecc465c7197de5f",
+      "sourceAnchorSha256": [
+        "6a3862170f091e41e6e8bdc8444047eac43d150ef9ddf310c0c1034c446a8c52"
+      ],
+      "retainedContextSha256": "0a7c4fdea5564939fbf4a686387b11a138279caa9006dd2e0f92ab94154e2cd9",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-9390298f3fb0c5-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "63fc1108ee5040230d56110a49081f714126bc3296b88a30e95c9e937f097e79",
+      "sourceIdentity": "no_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/no_1",
+      "sourceBodySha256": "2dfa155f32dd84f59ea64b1e756069475828002bf99750452b120505093a3a5c",
+      "sourceAnchorSha256": [
+        "4624dcf0fa73f5e4b1d27d71344e8702ba0d2532a58e7f034b0de5fb26595a49",
+        "05b639ff0e0547a72bb48c0542b4fdb9e63bbfca7cdcc8dce31cec8cb4d9f128"
+      ],
+      "retainedContextSha256": "c6f6908394df59e029c5daf31302e8676f4bf3b286f229391572a692902c1431",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-nope-no-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "f12604a249779bb9c8be9d11b3d2d117f0a8ed077bfa643e7e0f4bde08e7d0e0",
+      "sourceIdentity": "nope_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/nope",
+      "sourceBodySha256": "c8b47fbe5f721d3d1c5a7b37f3bc05ea37be4baa93ec110d9a1a9a7ff1ec7486",
+      "sourceAnchorSha256": [
+        "2bb03c6f3e05548ff5ba88b54bd5da32644c83cf539adeffd6b4d12b4033350d",
+        "525964cdadd324ff18d002eb847e1d8232439644089d5e5bb99d3aaf5d50c9d5"
+      ],
+      "retainedContextSha256": "5bb6b2f741e34193b0363c2f2e7f70b4e1a8cf55f369bb71d54cabe5861acc0a",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Sửa câu Việt dễ hiểu ngược cách nói không thân mật thành lời đáp “không” mang sắc thái thân mật."
+      ]
+    },
+    {
+      "wordId": "ox-cf04119a706e2c-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "76dce3b0828e1bd8a9facf23bf6533d649b0d47697de8531f9e418ddac29e7c4",
+      "sourceIdentity": "oh_1__17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/oh_1",
+      "sourceBodySha256": "ca4b5c8cc94beee7b3cc8766a4d20053f70ae004a3a2291b702af901e5723dfb",
+      "sourceAnchorSha256": [
+        "713cac665a8d3d9d40e1a13daf4b63f7acf56f415a9905d8ad9647ee05dad0ed",
+        "c9578cdd22355ef0217cd0ddb8e7da0c9c8548152814e5d8285a240026144743"
+      ],
+      "retainedContextSha256": "fd9bb7d9dcc33367f3c6a5ca55672de983af5cc31152e1c18971d80c3f9944f4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-56ccc4dcfc9653-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "431fb17097547d95bbea6002064a72cf4bcc5de42a8b5b3fc967224f47d582b6",
+      "sourceIdentity": "please_1__10",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/please_1",
+      "sourceBodySha256": "f10410fd2777717673f4bcd8e27eef6986d8fe7beed0413bc15069bf4c753310",
+      "sourceAnchorSha256": [
+        "b3965ce4e8a69688227b957ea3661ab3bca0f6b0b91ae4b4a0f939fe6caf151f",
+        "9ec1c0230d20af24fe6bbfb243d14d242d89ef5af5d215b64d7b6b2144a57157",
+        "82803a4bea20fb263d7c199485c8a81e279a9f2931e2c919849f836e4b50cb1a"
+      ],
+      "retainedContextSha256": "47c2e784a31090c99a02c501e58a5dc230f7635dd2403a9247819cc587fd0d66",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-280d44ab1e9f79-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "e9b7400722c588029ae4f87de3d149c215e13f22ab3bfffb06bcde68cacdafb5",
+      "sourceIdentity": "welcome_sng_12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/welcome_1",
+      "sourceBodySha256": "5566830e2d502d0d4decdbdb81a22c1ee136e3753f400978a01c62ecdcc59e8d",
+      "sourceAnchorSha256": [
+        "c68e9109aa41d414d796d8948e406f0dfcf8c2dbf55baf55523032fbab67afaa",
+        "33efc2e837abdc7b5ec52bf4416012539101097935f45254adfdc4c80a32413d",
+        "9cc9ecfe3ad6a832003a2f9aa37432ae27aec9b6400844b86c72348e3fd844c7"
+      ],
+      "retainedContextSha256": "23e4bd26047842c885576ec8d26ee3681b4682da6ce616047182a602ebe3c50d",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-b6dc933311bc23-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "ca971a2361be70a7f890f9ff215dd9939291c9d9386ff9aa59c6a6de75dd8403",
+      "sourceIdentity": "wow_1__21",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/wow_1",
+      "sourceBodySha256": "3bc8790d7a154e376a20f4247d5630bea40fe7eca43970b3a03ab06e9a08366b",
+      "sourceAnchorSha256": [
+        "62498ef195467b3cd35a587f296396fbbf03da55ada3ded2d6c9d919d6e343e2",
+        "a4fcc618b0f76f9df1797b70cd46cfe9553353653ab7c97d28c0c309b4b1a45e"
+      ],
+      "retainedContextSha256": "e0ae714f9a19bc8346ccef68c7217c5df639de82f2d6856d6841681f19af0b1f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "ox-a495a4b86c1eac-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "55f735df41353edc8863c5fdc5625b9bd7a92558da3328c5890300c27132d5a6",
+      "sourceIdentity": "yeah__14",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yeah",
+      "sourceBodySha256": "62c33a7825ca520bd0efb81d274d999a83d1efccf48be481fedb1062a935902d",
+      "sourceAnchorSha256": [
+        "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d"
+      ],
+      "retainedContextSha256": "aadd453358c6905a79ddf98e48b5ca24d84e60e7593de66d5d9cb38cb4766622",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-yep-yes-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "2afb56b832f9182a2f15aac551bd8e1e37c9b006a3194616da756f5d90d8f7ca",
+      "sourceIdentity": "yep_sng_1",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/yep",
+      "sourceBodySha256": "ecfff5f47eb39e06a9f853c7576fcc0adc910f74d6eaa484afa51f09e7fd578d",
+      "sourceAnchorSha256": [
+        "2bb03c6f3e05548ff5ba88b54bd5da32644c83cf539adeffd6b4d12b4033350d",
+        "8eb5d854b83432cba855fd03b3bef162ab2a56c4f35e2fb983d2c0d0c1624228"
+      ],
+      "retainedContextSha256": "8d07901bf13bf7dd2210db6a8004a3ccb30361224d843c04aac7f27eec945118",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Bỏ nhận xét không cần thiết về việc chia động từ yes; gắn giải thích với lời đáp và câu minh họa."
+      ]
+    },
+    {
+      "wordId": "ox-8a798890fe9381-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "8962d50f5aa30ae2aa16ee4390f9f47f4b4ef6ef65c897e88af8c8ea33aff37b",
+      "sourceIdentity": "yes_1__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yes_1",
+      "sourceBodySha256": "b0a5f00ef65c67e5075945e0daa743d23191a1313b80710505455735412c9063",
+      "sourceAnchorSha256": [
+        "b9e1640f4ad877987035cc0a6945650c03ae1de710eac1b1606cfc7dcb378dd6",
+        "9b9349eb45852ce5d46a1d1d58a9261617f3fdb889c8499a1ee483d7d31d61f9"
+      ],
+      "retainedContextSha256": "81fd9eb5cbbc12741ef0cdcc7e67781570adc52b127ef32f7aa82c061cbdc81e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Đã đọc mẫu dùng, ghi chú và câu Anh–Việt theo đoạn nghĩa nguồn. Không gán các dạng hợp lệ khác là sai; nhãn vai trò ngữ cảnh được phân biệt với nhãn bài nguồn khi cần."
+      ]
+    },
+    {
+      "wordId": "slang-yikes-dismay-01",
+      "verdict": "approved",
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00",
+      "contentSha256": "8b3a42a41ae08dab4ad9a0ba13c2cdd671bf0d7295fba1a968c3b45c77d6ba88",
+      "sourceIdentity": "dictionary-entry-1 (yikes, interjection), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/yikes",
+      "sourceBodySha256": "228400cfcfc2ebbf9c11f5a8fbc7309dd6e80d59136af635323dab8c4859acfc",
+      "sourceAnchorSha256": [
+        "2740618ec2bde242da04c71258aa3243a879d7d9a30f7c0bf2940f9343cd8319",
+        "a0712c306f90c567da2ce7ac6569ffff383ccaf06f3621dbc9a3888f2c25da4b"
+      ],
+      "retainedContextSha256": "2d60607d01c5bc843c1fc017339ea7f4111728db2bee92729c079fcc380a3250",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Phân biệt câu ví dụ mặt đường nóng của nhà xuất bản với câu gửi nhầm tin nhắn đang thực sự hiển thị."
+      ]
+    }
+  ]
+}

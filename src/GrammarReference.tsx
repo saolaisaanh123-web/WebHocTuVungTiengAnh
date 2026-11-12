@@ -1,3 +1,4 @@
+import { ImeInput } from "./ImeInput";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -336,14 +337,14 @@ export default function GrammarReference({
               <span className="grammar-visually-hidden">
                 Tìm chủ điểm ngữ pháp
               </span>
-              <input
+              <ImeInput
                 id="grammar-search-input"
                 ref={searchInput}
                 type="search"
                 autoComplete="off"
                 aria-label="Tìm chủ điểm ngữ pháp"
                 value={query}
-                onChange={(event) => setQuery(event.target.value)}
+                onValueChange={setQuery}
                 placeholder="Ví dụ: bị động, bi dong, passive"
                 aria-describedby="grammar-search-help"
                 aria-controls="grammar-results"

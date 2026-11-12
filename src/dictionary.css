@@ -667,3 +667,22 @@
   font-size: 12px;
   line-height: 1.75;
 }
+.dict-related-senses {
+  margin-block: 1.25rem;
+}
+.dict-related-senses ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.dict-related-senses button {
+  text-align: left;
+  width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.dict-write-action {
+  margin: 1rem 0;
+}

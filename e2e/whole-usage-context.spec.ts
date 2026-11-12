@@ -70,27 +70,30 @@ for (const width of [320, 390, 1366]) {
         .locator(".word-card")
         .filter({ has: page.locator(`p[data-exposure-id="${row.wordId}"]`) })
         .click();
-      const panel = page.getByRole("region", {
-        name: "Cách dùng và ngữ cảnh biên soạn",
-        exact: true,
-      });
+      const panel = page.locator(".dict-usage");
+      const guide = panel.locator(".usage-context-guide");
+      await guide.locator("summary").click();
       await expect(panel.locator(".usage-second-example")).toContainText(
         row.en,
       );
       await expect(panel.locator(".usage-second-example")).toContainText(
         row.vi,
       );
-      await expect(panel.locator(".usage-patterns")).toContainText(row.phrase);
-      await expect(panel).toContainText(row.phraseExplanation);
-      await expect(panel).toContainText("Tham chiếu nghĩa và từ loại");
-      await expect(panel).toContainText("không phải quy tắc dùng từ đầy đủ");
+      await expect(guide.locator(".usage-guide-focus")).toContainText(
+        row.phrase,
+      );
+      await expect(guide).toContainText(row.phraseExplanation);
+      await expect(guide).toContainText("Nghĩa và từ loại có nguồn đối chiếu");
+      await expect(guide).toContainText("không suy thành mọi quy tắc");
       await expect(panel.locator(".usage-mistake")).toHaveCount(0);
       const source = evidence.receipts[evidence.senses[row.sourceId].receiptId];
-      await expect(panel.locator(".usage-sources a").first()).toHaveAttribute(
-        "href",
-        source.url,
-      );
-      await panel.locator(".usage-sources a").first().scrollIntoViewIfNeeded();
+      await expect(
+        guide.locator(".usage-context-guide-sources a").first(),
+      ).toHaveAttribute("href", source.url);
+      await guide
+        .locator(".usage-context-guide-sources a")
+        .first()
+        .scrollIntoViewIfNeeded();
       expect(
         await page.evaluate(() => document.documentElement.scrollWidth),
       ).toBe(width);

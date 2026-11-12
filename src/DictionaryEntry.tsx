@@ -18,6 +18,7 @@ import { selectLearningEvidence } from "./evidence";
 import { pronunciationPrompt } from "./pronunciation";
 import { getVerifiedAmericanPronunciation } from "./verified-pronunciation";
 import { getAmericanExample } from "./american-examples";
+import { sameGuideHeadword } from "./usage-context-guide";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
 
 type DictionaryEntryProps = {
@@ -27,6 +28,8 @@ type DictionaryEntryProps = {
   edit: () => void;
   change: (entry: State["entries"][string]) => void;
   onExposeWrittenForms?: (wordId: string, forms: string[]) => void;
+  onOpenRelated?: (wordId: string) => void;
+  onWrite?: (wordId: string) => void;
 };
 
 function referenceLinks(source: string) {
@@ -77,8 +80,20 @@ export default function DictionaryEntry({
   edit,
   change,
   onExposeWrittenForms,
+  onOpenRelated,
+  onWrite,
 }: DictionaryEntryProps) {
   const w = entry.word;
+  const relatedSenses = useMemo(
+    () =>
+      Object.values(state.entries).filter(
+        (other) =>
+          !other.archived &&
+          other.word.id !== w.id &&
+          sameGuideHeadword(w, other.word),
+      ),
+    [state.entries, w],
+  );
   const verifiedPronunciation = getVerifiedAmericanPronunciation(w);
   const americanExample =
     state.voice === "en-US" ? getAmericanExample(w) : undefined;
@@ -439,9 +454,46 @@ export default function DictionaryEntry({
 
       <UsageNotes
         word={w}
+        originalReviewed={entry.origin === "default"}
         speak={speak}
         onExposeWrittenForms={onExposeWrittenForms}
       />
+
+      {onOpenRelated && relatedSenses.length > 0 && (
+        <section
+          className="dict-related-senses"
+          aria-label="Phân biệt các nghĩa trong kho"
+        >
+          <h3>Các nghĩa và từ loại khác trong kho</h3>
+          <p>
+            Chọn nghĩa phù hợp với điều bạn muốn nói; cùng một đầu từ có thể có
+            cách dùng khác nhau.
+          </p>
+          <ul>
+            {relatedSenses.map((other) => (
+              <li key={other.word.id}>
+                <button onClick={() => onOpenRelated(other.word.id)}>
+                  <span lang="en">
+                    {preferredHeadword(other.word, state.voice)}
+                  </span>
+                  {" · "}
+                  {formatPartOfSpeech(other.word.part_of_speech)}
+                  {" · "}
+                  {other.word.meaning_vi}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {onWrite && readyForLearning && (
+        <div className="dict-write-action">
+          <button onClick={() => onWrite(w.id)}>Viết câu với từ này</button>
+          <p className="dict-muted">
+            Mở phần viết và lưu phản hồi; giữ nguyên lịch ôn và phiên đang dở.
+          </p>
+        </div>
+      )}
 
       {hasNewsContext && (
         <section className="dict-news" aria-label="Ngữ cảnh có nguồn">

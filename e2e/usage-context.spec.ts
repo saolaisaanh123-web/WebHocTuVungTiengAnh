@@ -103,12 +103,13 @@ for (const width of [320, 390]) {
     const usage = getUsage(target)!;
     const panel = page.locator(".dict-usage");
     await expect(panel).toBeVisible();
+    await panel.locator(".usage-context-guide > summary").click();
     await expect(panel).toContainText(usage.patterns[0].form);
     await expect(panel).toContainText(usage.mistake.explanation);
     await expect(page.locator(".dict-entry")).toContainText(usage.example.en);
     await expect(page.locator(".dict-entry")).toContainText(usage.example.vi);
     await expect(
-      panel.locator(`a[href="${usage.sources[0].url}"]`),
+      panel.locator(`.usage-sources a[href="${usage.sources[0].url}"]`),
     ).toHaveAttribute("rel", "noopener noreferrer");
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),

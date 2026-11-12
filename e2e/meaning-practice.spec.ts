@@ -190,6 +190,7 @@ test("American IPA overlay is source linked without mutating the original vocabu
   await page
     .getByRole("textbox", { name: "Tìm từ và nghĩa", exact: true })
     .fill("broadband");
+  await expect(page.locator(".word-card")).toHaveCount(1);
   await page.locator(".word-card").click();
   await expect(page.locator(".dict-ipa")).toHaveText("/ˈbrɔdbænd/");
   await expect(page.locator(".dict-pronunciation + p + p")).toContainText(
@@ -202,6 +203,7 @@ test("American IPA overlay is source linked without mutating the original vocabu
   await page
     .getByRole("textbox", { name: "Tìm từ và nghĩa", exact: true })
     .fill("improve");
+  await expect(page.locator(".word-card")).toHaveCount(1);
   await page.locator(".word-card").click();
   await expect(
     page

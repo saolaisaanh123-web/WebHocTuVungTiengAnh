@@ -186,7 +186,13 @@ test("authored lookup entries keep original examples distinct from publisher tex
     await page
       .getByRole("textbox", { name: "Tìm từ và nghĩa" })
       .fill(entry.word);
-    await page.locator(".word-card").click();
+    await expect(page.locator(".word-card")).toHaveCount(1);
+    await page
+      .locator(".word-card")
+      .filter({
+        has: page.getByRole("heading", { name: entry.word, exact: true }),
+      })
+      .click();
     await expect(
       page.getByText("Giải nghĩa biên soạn", { exact: true }),
     ).toBeVisible();

@@ -1,6 +1,18 @@
 # Jeongyeon — ghi nhớ cho phiên sửa tiếp theo
 
-Mốc hiện hành **02/11/2026** — hoàn tất đợt sửa theo yêu cầu tiếp tục của người dùng. Xem [báo cáo đầy đủ](learning-depth-and-reliability-2026-11-02.md).
+Mốc hiện hành **12/11/2026** — hoàn tất nhập liệu IME, độ phản hồi và hướng dẫn cách dùng toàn kho. Xem [báo cáo đầy đủ](ime-performance-and-vocabulary-2026-11-12.md).
+
+- Người dùng chọn **hướng dẫn ngữ cảnh, ghi rõ phạm vi nguồn** khi nhà xuất bản bị chặn. Cả 5.622 mục có hướng dẫn vận dụng qua hai câu Anh–Việt đã rà; 256 ghi chú nguồn mới đưa tổng mục cách dùng riêng từ 311 lên 567. 5.055 mục còn lại là hướng dẫn theo ngữ cảnh, không tự nhận có đủ quy tắc từ Oxford/Cambridge. Không hỏi lại lựa chọn này.
+- `ImeInput/ImeTextarea` dùng vùng nhập native, giữ dấu/con trỏ, nhận thay thế/xóa/dán, không dùng Enter/Escape của IME làm phím điều khiển; giữ nháp khi ghép chữ và chờ lưu thật khi tạm dừng. Đã mô phỏng trình tự IME trong Chromium, chưa chạy UniKey Windows thật hoặc Safari/iPhone thật.
+- Chỉ mục toàn kho chia lát, query trì hoãn và cache dữ liệu học/báo cáo; khóa kết quả cũ khi đang tìm. Đo Pixel 5 giả lập/CPU 4×/2.500 lịch sử: gõ tìm 2.973→1.108 ms, tác vụ dài nhất khi tìm đầu 1.804→86 ms; tổng tìm đầu vẫn 2.381 ms. Nút tạm dừng phản hồi ngay trạng thái đang lưu, hoàn tất còn 1.554 ms trong mẫu; không gọi mọi thao tác tức thì.
+- Thêm so sánh hai ngữ cảnh, mở nghĩa/từ loại liên quan và viết câu với từ đang xem; giữ phiên/SRS. TXT 5.622 mục, 8.963.711 byte, SHA `9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8` và nhóm a–q không đổi; không thêm API trả phí/dependency.
+- Kiểm tại máy: 688 unit/50 tệp, 60 data + audit nguồn/độ phủ, TypeScript/build và production gốc/con/offline/UTM đạt. Chromium toàn lượt 183/188 trước khi sửa năm bộ chọn; cả bốn tệp liên quan chạy lại 25/25. CI/triển khai xác nhận trong thông báo bàn giao.
+- Supabase vẫn chờ dự án người dùng tự tạo theo lựa chọn đã có; không tuyên bố đã thử đăng nhập/RLS/hai thiết bị thật. Chấm viết vẫn 35 mẫu giới hạn, chưa chấm ngữ pháp tổng quát.
+- Người dùng đã cho phép commit/push sau kiểm thử. Đợt này đóng phạm vi sau triển khai; không tự mở vòng audit hoặc mở rộng nội dung mới.
+
+Các mốc sau là lịch sử:
+
+Mốc **02/11/2026** — hoàn tất đợt sửa theo yêu cầu tiếp tục của người dùng. Xem [báo cáo đầy đủ](learning-depth-and-reliability-2026-11-02.md).
 
 - 5.622 ID/nghĩa/POS; 36 nghĩa mới của 13 động từ, 2 ngữ cảnh mỗi mục, 311 bài cách dùng sâu. Prefix 5.586 mục/8.916.954 byte cũ SHA bfedc903… giữ nguyên. TXT mới SHA 9794ed3133b22f9fd44adcf4982dba6d59f46885804d43886c6cdfd713911dd8.
 - 36 câu trắc nghiệm nghĩa có nguồn/rà độc lập, snapshot `meaningCheck` + `presentedAt`; không SRS/tự dùng chủ động. Quiet gap đo trước khi trình bày và bị hủy tín nhiệm nếu có tiếp xúc khác đến muộn; không hồi tố sửa lịch sử gốc. Nháp tab cũ không xóa câu mới ở tab khác.

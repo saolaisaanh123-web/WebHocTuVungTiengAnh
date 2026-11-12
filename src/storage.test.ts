@@ -78,6 +78,88 @@ const conversation = (
 });
 
 describe("concurrent state rebasing", () => {
+  it("saves a draft without enumerating an unchanged corpus and preserves another tab's newer learning", () => {
+    const base = fixture();
+    base.session = {
+      id: "draft-session",
+      index: 0,
+      queue: [{ id: "apple", skill: 1, review: "draft-review" }],
+      started: 0,
+      scheduled: true,
+      count: 1,
+    };
+    const latest = structuredClone(base);
+    latest.entries.apple.notes = "Ghi chú mới từ tab khác";
+    latest.history = [answer("other-tab")];
+    latest.schedules["apple:1"] = { last: 1000, due: 20000, step: 1 };
+    // Unchanged entries cannot contribute edits. The hot path should not walk
+    // thousands of words merely to persist the current question's draft.
+    base.entries = new Proxy(base.entries, {
+      ownKeys() {
+        throw Error("Unchanged vocabulary should not be enumerated");
+      },
+    });
+    const next: State = {
+      ...base,
+      session: {
+        ...base.session,
+        draft: {
+          key: "draft-session:0",
+          answer: "quả táo",
+          hint: false,
+          revealed: false,
+        },
+      },
+    };
+    const saved = rebaseState(base, next, latest);
+    expect(saved.entries).toBe(latest.entries);
+    expect(saved.entries.apple.notes).toBe("Ghi chú mới từ tab khác");
+    expect(saved.history).toEqual(latest.history);
+    expect(saved.schedules).toEqual(latest.schedules);
+    expect(saved.session?.draft?.answer).toBe("quả táo");
+    expect(latest.session?.draft).toBeUndefined();
+  });
+
+  it("still rejects a legacy old-meaning schedule during a draft-only save", () => {
+    const base = fixture();
+    base.session = {
+      id: "session",
+      index: 0,
+      queue: [{ id: "apple", skill: 1, review: "a" }],
+      started: 0,
+      scheduled: true,
+      count: 1,
+    };
+    const latest = structuredClone(base);
+    latest.history = [
+      {
+        ...answer(),
+        scheduled: true,
+        contentVersion: JSON.stringify(["apple", "", "nghĩa cũ", "", ""]),
+      },
+    ];
+    latest.schedules["apple:1"] = { last: 1000, due: 30000, step: 2 };
+    const saved = rebaseState(
+      base,
+      {
+        ...base,
+        session: {
+          ...base.session,
+          draft: {
+            key: "session:0",
+            answer: "a",
+            hint: false,
+            revealed: false,
+          },
+        },
+      },
+      latest,
+    );
+    expect(saved.schedules).toEqual({});
+    expect(saved.history).toEqual(latest.history);
+    expect(latest.schedules["apple:1"]).toBeDefined();
+  });
+
   it("a stale voice edit preserves a completed review, schedule and active session", () => {
     const base = fixture();
     base.voice = "en-GB";

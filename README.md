@@ -4,6 +4,8 @@ Website: [Jeongyeon](https://saolaisaanh123-web.github.io/WebHocTuVungTiengAnh/)
 
 Ứng dụng React + TypeScript + Vite, giao diện tiếng Việt. Các phần học, hội thoại và phản hồi cấu trúc viết chạy tại máy, không cần tài khoản hoặc API trả phí. Đồng bộ tùy chọn dùng Supabase Free sau khi tự cấu hình.
 
+Đợt mới: nhập liệu tương thích IME/UniKey, tìm kiếm chia lát và tối ưu lưu nháp; xem [thay đổi, độ phủ nguồn và kiểm thử](docs/ime-performance-and-vocabulary-2026-11-12.md).
+
 Nâng cấp hiện tại: bốn chế độ chọn từ, phân tích bằng chứng ghi nhớ, 56 bài hội thoại/nghe, ngữ cảnh thứ hai cho toàn bộ kho, kiểm tra cấu trúc viết ngoại tuyến, tải lại offline và đồng bộ có xử lý xung đột. Xem [bản nâng cấp mới](docs/learning-depth-and-reliability-2026-11-02.md), [báo cáo ngữ cảnh và lịch ôn](docs/whole-vocabulary-contexts-2026-10-30.md), [bài nghe](docs/listening-upgrade-2026-10-28.md) và [thiết lập Supabase Free](docs/services-setup.md). Không có AI chấm câu tổng quát hoặc cơ chế phát sinh phí.
 
 **Tra cứu ngữ pháp** có 52 bài thuộc 8 nhóm: cấu trúc câu/từ loại; danh từ/đại từ; mạo từ/lượng từ; thì/thể; động từ; mệnh đề; so sánh; giới từ/liên từ. Tìm bằng tiếng Việt có/không dấu, tiếng Anh hoặc tên gọi tương đương. Mỗi bài có tóm tắt, cách dùng, cấu trúc, ví dụ Anh–Việt tự viết, phần chi tiết mở rộng và link nguồn đã đọc. Đây là mục đọc lại kiến thức, không thêm bài kiểm tra hay điểm số.
@@ -24,7 +26,7 @@ Trong Kho từ, chọn **Bộ từ** để lọc American Oxford 3000/5000, OPAL
 
 Chi tiết nguồn, phạm vi kiểm tra và giới hạn: [báo cáo rà toàn kho](docs/full-vocabulary-review-2026-10-21.md), [ghi nguồn kho từ](public/data/SOURCES.md). Không có API trả phí hoặc yêu cầu tài khoản mới.
 
-**Cách dùng và ngữ cảnh:** toàn bộ **5.622 mục theo nghĩa/từ loại** có hai ngữ cảnh Anh–Việt. Có 311 bài cách dùng sâu (203 cũ + 108 mới), gồm thêm 41 ghi chú tính đếm được và 11 bảng dạng động từ (một số chỉ có những cột nguồn xác nhận). Phiên mới luân phiên các câu đã rà, giữ cả câu thứ hai khi thêm câu thứ ba; phiên đang dở không bị đổi đề. Câu biên soạn không được gọi là câu Oxford. Có 36 câu phân biệt nghĩa trong tình huống khác, chỉ ghi nhận khả năng chọn nghĩa. Xem [bản nâng cấp độ tin cậy](docs/learning-depth-and-reliability-2026-11-02.md).
+**Cách dùng và ngữ cảnh:** toàn bộ **5.622 mục theo nghĩa/từ loại** có hướng dẫn vận dụng hai ngữ cảnh Anh–Việt, tô sáng từ và giữ giải thích cụm theo nghĩa. Mục từ có nút phân biệt nghĩa khác và mở viết câu, giữ phiên đang dở. Có 567 mục cách dùng riêng theo nguồn (311 giữ nguyên + 256 bổ sung), Giữ các ghi chú tính đếm được và bảng dạng động từ đã đối chiếu; không tự điền cột chưa có chứng cứ. Phiên mới luân phiên các câu đã rà, giữ cả câu thứ hai khi thêm câu thứ ba; phiên đang dở không bị đổi đề. Câu biên soạn không được gọi là câu Oxford. Có 36 câu phân biệt nghĩa trong tình huống khác, chỉ ghi nhận khả năng chọn nghĩa. Xem [bản nâng cấp độ tin cậy](docs/learning-depth-and-reliability-2026-11-02.md).
 
 **Từ loại:** nhãn Việt–Anh như “Danh từ · noun”, “Động từ · verb” hiện ở Kho từ, cả sáu kỹ năng, đáp án, từ điển, viết câu và phần giải nghĩa hội thoại. Thêm 21 mục động từ còn thiếu theo Oxford American; giữ nguyên từng byte của 5.560 mục trước đó và tiến độ dưới ID cũ. Cambridge US hiện chặn HTTP 403; người dùng đã chọn Oxford American làm nguồn thay thế. Xem [báo cáo từ loại](docs/part-of-speech-2026-10-24.md) và [các lỗi học tập cần sửa tiếp](docs/audit-learning-2026-10-24.md).
 

@@ -1,3 +1,4 @@
+import { ImeInput } from "./ImeInput";
 import { useEffect, useRef, useState } from "react";
 import type { State } from "./core";
 import {
@@ -369,19 +370,19 @@ export default function SyncSettings({ state, onMerge }: Props) {
         </p>
         <label>
           URL project
-          <input
+          <ImeInput
             inputMode="url"
             autoComplete="url"
             value={url}
-            onChange={(event) => setUrl(event.target.value)}
+            onValueChange={setUrl}
             placeholder="https://project.supabase.co"
           />
         </label>
         <label>
           Publishable key / anon key
-          <input
+          <ImeInput
             value={key}
-            onChange={(event) => setKey(event.target.value)}
+            onValueChange={setKey}
             autoComplete="off"
             placeholder="sb_publishable_…"
           />
@@ -407,10 +408,10 @@ export default function SyncSettings({ state, onMerge }: Props) {
         <div className="sync-login">
           <label>
             Email
-            <input
+            <ImeInput
               type="email"
               value={email}
-              onChange={(event) => setEmail(event.target.value)}
+              onValueChange={setEmail}
               autoComplete="email"
             />
           </label>
@@ -433,11 +434,11 @@ export default function SyncSettings({ state, onMerge }: Props) {
             <>
               <label>
                 Mã trong email
-                <input
+                <ImeInput
                   inputMode="numeric"
                   autoComplete="one-time-code"
                   value={code}
-                  onChange={(event) => setCode(event.target.value)}
+                  onValueChange={setCode}
                 />
               </label>
               <button

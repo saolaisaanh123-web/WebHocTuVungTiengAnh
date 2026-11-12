@@ -3,11 +3,13 @@ import type { Word } from "./core";
 import { getUsage, getUsageReference, inspectUsageEntry } from "./usage";
 import { useVisibleExposure } from "./useVisibleExposure";
 import "./usage.css";
+import UsageContextGuide from "./UsageContextGuide";
 
 type Props = {
   word: Word;
   speak: (text: string) => void;
   compact?: boolean;
+  originalReviewed?: boolean;
   onExposeWrittenForms?: (wordId: string, forms: string[]) => void;
 };
 
@@ -16,6 +18,7 @@ export default function UsageNotes({
   word,
   speak,
   compact = false,
+  originalReviewed = false,
   onExposeWrittenForms,
 }: Props) {
   const usage = getUsage(word);
@@ -69,6 +72,7 @@ export default function UsageNotes({
           ))}
         </ul>
       )}
+      <UsageContextGuide word={word} originalReviewed={originalReviewed} />
       {usage.countability && (
         <p className="usage-countability">{usage.countability}</p>
       )}

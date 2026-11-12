@@ -1,3 +1,4 @@
+import { ImeInput, ImeTextarea } from "./ImeInput";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Headphones, Pause, Play, Square, Volume2 } from "lucide-react";
 import { contentKey, type State } from "./core";
@@ -231,29 +232,43 @@ export function ConversationPractice({
   const [rate, setRate] = useState(state.rate);
   const [spokenLine, setSpokenLine] = useState<number>();
   const requestedIds = showAll ? undefined : targetIds;
-  const recommendations = useMemo(
+  // Changing only the query must not rescore learning evidence for every
+  // dialogue. Keep recommendations stable, then filter their prepared labels.
+  const rankedRecommendations = useMemo(
     () =>
       recommendDialogues(state, {
         level,
         length,
         weakOnly,
         targetIds: requestedIds,
-      }).filter(({ dialogue }) => {
-        const fold = (text: string) =>
-          text
-            .normalize("NFD")
-            .replace(/[\u0300-\u036f]/g, "")
-            .replace(/[đĐ]/g, "d")
-            .toLowerCase();
-        return fold(
-          [
-            dialogue.title,
-            ...dialogue.targets.map((target) => target.lemma),
-          ].join(" "),
-        ).includes(fold(query.trim()));
       }),
-    [state, level, length, weakOnly, requestedIds, query],
+    [state, level, length, weakOnly, requestedIds],
   );
+  const foldSearch = (text: string) =>
+    text
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[đĐ]/g, "d")
+      .toLowerCase();
+  const searchableRecommendations = useMemo(
+    () =>
+      rankedRecommendations.map((item) => ({
+        item,
+        text: foldSearch(
+          [
+            item.dialogue.title,
+            ...item.dialogue.targets.map((target) => target.lemma),
+          ].join(" "),
+        ),
+      })),
+    [rankedRecommendations],
+  );
+  const recommendations = useMemo(() => {
+    const search = foldSearch(query.trim());
+    return searchableRecommendations
+      .filter((row) => row.text.includes(search))
+      .map((row) => row.item);
+  }, [searchableRecommendations, query]);
   const [selected, setSelected] = useState(() =>
     targetIds.length
       ? recommendations[0]?.dialogue.id || ""
@@ -695,11 +710,11 @@ export function ConversationPractice({
       </div>
       <label className="conversation-search">
         Tìm bài nghe hoặc từ muốn luyện
-        <input
+        <ImeInput
           type="search"
           aria-label="Tìm bài nghe"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onValueChange={setQuery}
           placeholder="Ví dụ: cong viec, research…"
         />
       </label>
@@ -1132,18 +1147,29 @@ export function ConversationPractice({
                             </label>
                           ))
                         ) : (
-                          <input
+                          <ImeInput
                             aria-label={`Câu ${i + 1}: điền từ`}
                             value={draft.values[q.id] || ""}
                             maxLength={200}
                             autoComplete="off"
                             spellCheck={false}
-                            onChange={(e) =>
+                            onCompositionDraft={(value) => {
+                              const next = {
+                                ...draftRef.current,
+                                values: {
+                                  ...draftRef.current.values,
+                                  [q.id]: value,
+                                },
+                              };
+                              draftRef.current = next;
+                              persist(next);
+                            }}
+                            onValueChange={(value) =>
                               updateDraft({
                                 ...draft,
                                 values: {
                                   ...draft.values,
-                                  [q.id]: e.target.value,
+                                  [q.id]: value,
                                 },
                               })
                             }
@@ -1173,15 +1199,23 @@ export function ConversationPractice({
                 {!needsListening && (
                   <label className="conversation-reply">
                     {d.questions.length + 1}. {d.reply}
-                    <textarea
+                    <ImeTextarea
                       value={draft.values.reply || ""}
                       maxLength={6000}
                       rows={3}
                       disabled={saving || !!report}
-                      onChange={(e) =>
+                      onCompositionDraft={(value) => {
+                        const next = {
+                          ...draftRef.current,
+                          values: { ...draftRef.current.values, reply: value },
+                        };
+                        draftRef.current = next;
+                        persist(next);
+                      }}
+                      onValueChange={(value) =>
                         updateDraft({
                           ...draft,
-                          values: { ...draft.values, reply: e.target.value },
+                          values: { ...draft.values, reply: value },
                         })
                       }
                       placeholder="Viết câu trả lời bằng tiếng Anh (không bắt buộc)…"

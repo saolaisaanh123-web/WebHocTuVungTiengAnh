@@ -2,6 +2,10 @@
 
 Kho mặc định hiện chứa **toàn bộ phạm vi Oxford 3000 và phần bổ sung Oxford 5000 theo hai PDF đã đối chiếu**, cộng bộ cụm động từ và Slang/thành ngữ/khẩu ngữ ban đầu, gồm 27 thành ngữ có ngữ cảnh báo chí. Kho từ chính nằm trong file UTF-8 `vocabulary.txt`; ngữ pháp và các ngữ cảnh bổ sung nằm trong các tệp dữ liệu riêng, không viết cứng trong mã giao diện.
 
+## Hướng dẫn ngữ cảnh và bổ sung cách dùng
+
+Theo lựa chọn của người dùng khi nguồn web chưa mở được, 5.622/5.622 mục có hướng dẫn theo hai ngữ cảnh đã rà, ghi rõ phạm vi nguồn. Có 567 mục cách dùng riêng, gồm 311 mục cũ và 256 mục mới ở group-r..u với 344 mẫu/232 URL; giữ nguyên câu Anh–Việt hiện có. Nội dung mới được đọc/rà độc lập từ HTML lưu có SHA khớp, giữ ngày truy cập gốc. Không suy mọi quy tắc giới từ, tính đếm được hoặc biến tố cho 5.055 mục chỉ có hướng dẫn ngữ cảnh. Câu cá nhân không được tự chứng nhận. Xem [báo cáo](../../docs/ime-performance-and-vocabulary-2026-11-12.md).
+
 ## Bổ sung ngày 02/11/2026
 
 Kho hiện có **5.622 ID/nghĩa/từ loại**. Thêm 36 nghĩa thông dụng của 13 động từ theo đúng đoạn nghĩa Oxford American đã lưu; giữ nguyên 8.916.954 byte/5.586 mục cũ. 36 mục mới có hai ngữ cảnh tự biên soạn và một câu hỏi nhận biết nghĩa ở tình huống khác, có lượt rà độc lập bằng mô hình; không giả là nhà xuất bản duyệt. Chưa gán CEFR/tần suất/IPA cho 36 nghĩa mới khi nguồn chưa xác nhận riêng.

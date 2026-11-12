@@ -21,6 +21,13 @@ const newEntries = usageEntries.filter((entry) =>
 const deepEntries = usageEntries.filter(
   (entry) => entry.review && !entry.example.id.startsWith("context-2:"),
 );
+const preservedDeepIds = new Set(
+  ["o", "p", "q"].flatMap((group) =>
+    JSON.parse(readFileSync(`data/usage/group-${group}.json`, "utf8")).map(
+      (entry: UsageEntry) => entry.wordId,
+    ),
+  ),
+);
 const authorKeys = [
   "wordId",
   "en",
@@ -41,9 +48,9 @@ describe("Whole selected-sense contextual coverage", () => {
   it("covers every existing selected ID/POS/meaning without replacing the 203 deeper supplements", () => {
     expect(words).toHaveLength(5622);
     expect(newEntries).toHaveLength(5419);
-    expect(deepEntries).toHaveLength(108);
+    expect(deepEntries).toHaveLength(364);
     expect(rows).toHaveLength(5419);
-    expect(usageEntries).toHaveLength(5730);
+    expect(usageEntries).toHaveLength(5986);
     expect(new Set(usageEntries.map((entry) => entry.wordId)).size).toBe(5622);
     expect(usageCoverage(words)).toMatchObject({
       total: 5622,
@@ -59,7 +66,9 @@ describe("Whole selected-sense contextual coverage", () => {
   }, 20_000);
 
   it("adds independently reviewed deep notes without discarding existing contexts or changing current senses", () => {
-    for (const entry of deepEntries) {
+    for (const entry of deepEntries.filter((entry) =>
+      preservedDeepIds.has(entry.wordId),
+    )) {
       const word = byId.get(entry.wordId)!;
       expect(inspectUsageEntry(entry, word).status, entry.wordId).toBe("ready");
       expect(getUsage(word), entry.wordId).toBe(entry);

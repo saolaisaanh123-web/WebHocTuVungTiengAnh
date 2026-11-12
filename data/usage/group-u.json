@@ -1,0 +1,3090 @@
+[
+  {
+    "wordId": "pv-break-down-machine-fail-01",
+    "headword": "break down",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "bị hỏng và ngừng hoạt động",
+    "patterns": [
+      {
+        "form": "máy/thiết bị + break down",
+        "explanation": "Máy hoặc thiết bị ngừng hoạt động vì hỏng trong nghĩa đang học."
+      }
+    ],
+    "note": "Nguồn tách nghĩa máy ngừng hoạt động ở cách dùng không có tân ngữ khỏi cách dùng có tân ngữ chỉ chia nhỏ hoặc tháo rời. Trong câu nói về thang máy hỏng, không hiểu break down là người nào đó đang tháo thiết bị.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-break-down-machine-fail-01",
+      "en": "The elevator could break down if it is not maintained.",
+      "vi": "Thang máy có thể hỏng nếu không được bảo trì.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-break-down-machine-fail-01",
+        "url": "https://www.merriam-webster.com/dictionary/break%20down",
+        "title": "BREAK DOWN Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "9cb1ed933f42909d01ccd8f0659c73c9a521b8ae12c4a7eff4e069b964f553e7",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "break down",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (break down, verb), definition 6"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "cf7e81218f36bf9568649bb3f9b5b9badd7c00abc76783e6b3031859bf2e9a1d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-down-machine-fail-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-down-machine-fail-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-down-machine-fail-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-break-up-end-relationship-01",
+    "headword": "break up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "chấm dứt quan hệ yêu đương",
+    "patterns": [
+      {
+        "form": "hai người/mối quan hệ + break up",
+        "explanation": "Một mối quan hệ tình cảm kết thúc trong nghĩa nguồn đã chọn."
+      }
+    ],
+    "note": "Nguồn ghi nghĩa end a romance ở cách dùng không có tân ngữ. Break up a fight lại là nghĩa chấm dứt một cuộc đánh nhau; phải đọc đối tượng và ngữ cảnh trước khi chọn bản dịch.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-break-up-end-relationship-01",
+      "en": "She chose to break up with him before moving away.",
+      "vi": "Cô ấy chọn chia tay anh ấy trước khi chuyển đi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-break-up-end-relationship-01",
+        "url": "https://www.merriam-webster.com/dictionary/break%20up",
+        "title": "BREAK UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "31649f6d980cc4021f7b5df9992e232f9ec3a534ffde8dfbda1ac0c0ef8fa4b5",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "break up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (break up, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "06f24bb3dc93e2332f56ce48e3a03acc7043a2e3515e11a9dc794642d754d0ce",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-up-end-relationship-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-up-end-relationship-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-break-up-end-relationship-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-bring-up-raise-child-01",
+    "headword": "bring up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "nuôi dạy một đứa trẻ",
+    "patterns": [
+      {
+        "form": "bring up + người",
+        "explanation": "Nuôi dưỡng và giáo dục một người đến lúc trưởng thành trong nghĩa đang học."
+      }
+    ],
+    "note": "Nguồn ghi cách dùng có tân ngữ cho nghĩa nuôi dạy. Trong bài cũng có bring up một vấn đề để đưa ra bàn luận; đó là nghĩa khác, không phải mọi bring up đều liên quan trẻ em.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-bring-up-raise-child-01",
+      "en": "They want to bring up their children near their grandparents.",
+      "vi": "Họ muốn nuôi dạy con ở gần ông bà.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-bring-up-raise-child-01",
+        "url": "https://www.merriam-webster.com/dictionary/bring%20up",
+        "title": "BRING UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "492d916fc5071a8b014ffb978f26de3898b38e07f2c3531fd00ac7eb95713093",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "bring up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (bring up, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "c48ffccb4faf3a33097fd160d0fe22120c8d7d9939cfc5dc070d08590af20a5e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-bring-up-raise-child-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-bring-up-raise-child-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-bring-up-raise-child-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-call-off-cancel-01",
+    "headword": "call off",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "hủy một sự kiện hoặc hoạt động đã lên kế hoạch",
+    "patterns": [
+      {
+        "form": "call off + sự kiện/hoạt động",
+        "explanation": "Hủy hoạt động hoặc sự kiện trong nghĩa nguồn giải thích là cancel."
+      }
+    ],
+    "note": "Nguồn ghi call off là động từ có tân ngữ và tách nghĩa cancel. Mẫu đang học không chỉ hoãn đến ngày khác; put off ở một bài riêng diễn tả trì hoãn.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-call-off-cancel-01",
+      "en": "We may call off the picnic because of heavy rain.",
+      "vi": "Chúng tôi có thể hủy buổi dã ngoại vì mưa lớn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-call-off-cancel-01",
+        "url": "https://www.merriam-webster.com/dictionary/call%20off",
+        "title": "CALL OFF Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "501db446598ab6bcd7df493e57a96c5cdee645406e39463491dc274f2cdc0877",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "call off",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (call off, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "1a1844032f714a8c6896de32b4bd8b84191594afac58d9a2a5d6cd4a0bf215c4",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-call-off-cancel-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-call-off-cancel-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-call-off-cancel-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-carry-on-continue-activity-01",
+    "headword": "carry on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "tiếp tục một việc đang làm",
+    "patterns": [
+      {
+        "form": "carry on with + việc",
+        "explanation": "Tiếp tục công việc hoặc hoạt động đã có."
+      },
+      {
+        "form": "carry on + V-ing",
+        "explanation": "Tiếp tục thực hiện một hành động trong mẫu được nguồn ghi."
+      }
+    ],
+    "note": "Nguồn minh họa carry on with your work và carried on peeling. Với cùng nghĩa tiếp tục, hai mẫu trình bày phần việc theo hai cách: một cụm danh từ sau with hoặc một hoạt động dạng -ing.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-carry-on-continue-activity-01",
+      "en": "Please carry on with your explanation.",
+      "vi": "Hãy tiếp tục phần giải thích của bạn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-carry-on-continue-activity-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/carry-on_1",
+        "title": "carry on phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a6b67c72c95c66b881bad52815466304d10dba6345820095a99204ad2e364633",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "carry on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "carry_sng_54"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "cc2a1c5d0cf30d7e0341c0ed8a1dc6ea4301d1fd564eef13f46db24de19276f6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-on-continue-activity-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-on-continue-activity-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-on-continue-activity-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-carry-out-perform-task-01",
+    "headword": "carry out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "thực hiện một nhiệm vụ hoặc kế hoạch",
+    "patterns": [
+      {
+        "form": "carry out + kế hoạch/nhiệm vụ",
+        "explanation": "Đưa một kế hoạch vào thực hiện hoặc hoàn thành nhiệm vụ."
+      }
+    ],
+    "note": "Nguồn ghi carry out a plan và carried out the assignment. Trong các mẫu này, điều được thực hiện là tân ngữ; không dịch theo từng từ thành mang ra ngoài.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-carry-out-perform-task-01",
+      "en": "The laboratory will carry out further tests.",
+      "vi": "Phòng thí nghiệm sẽ thực hiện các kiểm tra bổ sung.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-carry-out-perform-task-01",
+        "url": "https://www.merriam-webster.com/dictionary/carry%20out",
+        "title": "CARRY OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "43b541d6bbe35170b7bf5aa427075334fbff5119edeaaa658a1d2929ec2daae5",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "carry out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (carry out, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "e8eb275ebef4242c37a88e77962812d31468059d45eca9605294a3b44b25baae",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-out-perform-task-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-out-perform-task-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-carry-out-perform-task-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-catch-up-on-finish-backlog-01",
+    "headword": "catch up on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "làm bù phần việc đã chậm hoặc bỏ lỡ",
+    "patterns": [
+      {
+        "form": "catch up on + phần việc/thông tin đã bỏ lỡ",
+        "explanation": "Dành thêm thời gian để bù lại những gì chưa làm hoặc chưa theo dõi."
+      }
+    ],
+    "note": "Nguồn giải thích dành thêm thời gian vì trước đó chưa thực hiện và có work to catch up on. Trong nghĩa này, on nối với phần bị chậm hoặc bỏ lỡ, khác catch up with một người để đuổi kịp.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-catch-up-on-finish-backlog-01",
+      "en": "I used the flight to catch up on my reading.",
+      "vi": "Tôi tận dụng chuyến bay để đọc bù những phần còn thiếu.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-catch-up-on-finish-backlog-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/catch-up-on",
+        "title": "catch up on phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f75ed442528e9dbce5e39df976ec6bb8985d4d76056b16d88f44457051d8a71e",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "catch up on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "catch_sng_60"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "b0270e0c435b3cd58aa77a62a47214a531a6032f89b3d509926e09b171d193f0",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-catch-up-on-finish-backlog-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-catch-up-on-finish-backlog-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-catch-up-on-finish-backlog-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-cheer-up-become-happier-01",
+    "headword": "cheer up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "vui lên sau khi buồn",
+    "patterns": [
+      {
+        "form": "người + cheer up",
+        "explanation": "Trở nên vui hơn sau khi buồn."
+      },
+      {
+        "form": "cheer + người + up",
+        "explanation": "Nguồn cũng minh họa làm người khác vui hơn."
+      }
+    ],
+    "note": "Nguồn tách to become happier khỏi to make someone happier. So sánh They cheered up với cheer the children up: câu đầu nói trạng thái đổi của chủ ngữ; câu sau nêu người nhận tác động.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-cheer-up-become-happier-01",
+      "en": "Your message helped me cheer up.",
+      "vi": "Tin nhắn của bạn giúp tôi vui lên.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-cheer-up-become-happier-01",
+        "url": "https://www.merriam-webster.com/dictionary/cheer%20up",
+        "title": "CHEER UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "cf8eadf160f6f87c4e05e20729aa73ab3dfc4563fdff4e77d45047d1ad45adf4",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "cheer up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (cheer up, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "a996f84beaca3ba7dec227622329f19382ea0c79de92ac60633f70b52439518d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cheer-up-become-happier-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cheer-up-become-happier-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cheer-up-become-happier-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-come-back-return-here-01",
+    "headword": "come back",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "quay lại nơi người nói đang ở hoặc đang nói đến",
+    "patterns": [
+      {
+        "form": "come back to/from + nơi",
+        "explanation": "Quay trở lại, với địa điểm hoặc điểm xuất phát được nêu."
+      },
+      {
+        "form": "come back home",
+        "explanation": "Nguồn ghi mẫu quay về nhà không cần thêm to trước home."
+      }
+    ],
+    "note": "Bảng so sánh của nguồn cho biết come back thường nhìn từ phía người hoặc nơi được trở lại, còn go back thường nhìn từ phía người đi. Đây là xu hướng theo góc nhìn trong ngữ cảnh, không phải hai hướng địa lý cố định.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-come-back-return-here-01",
+      "en": "Please come back when the office is open.",
+      "vi": "Hãy quay lại khi văn phòng mở cửa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-come-back-return-here-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/come-back",
+        "title": "come back phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f4b53c3ecc9a00fc5e78784abfc32c0678e51d81ae70cd42034a1e5079a8990b",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "come back",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "come-back__11"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "879f72f0b946f0945be1d2c50402dbdcce28cf1b71f0efb4e8e7b42a22118b2c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-back-return-here-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-back-return-here-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-back-return-here-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-come-up-with-produce-idea-01",
+    "headword": "come up with",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "nghĩ ra ý tưởng hoặc giải pháp",
+    "patterns": [
+      {
+        "form": "come up with + ý tưởng/giải pháp",
+        "explanation": "Nghĩ ra hoặc tìm được ý tưởng hay giải pháp cần đưa ra trong tình huống."
+      }
+    ],
+    "note": "Nguồn có came up with a new idea và ghi không dùng bị động trong cách dùng này. Bài còn minh họa come up with the money: với tiền, cần hiểu là tìm cách thu xếp được số tiền, không phải nghĩ ra tiền.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-come-up-with-produce-idea-01",
+      "en": "Can you come up with a better title?",
+      "vi": "Bạn có thể nghĩ ra một tiêu đề hay hơn không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-come-up-with-produce-idea-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/come-up-with",
+        "title": "come up with phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c65eccbb77b8c29f3353d6c2b198282c9cec076e80c9a71bf97aa7760d39e32d",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "come up with",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "come_sng_303"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "9fec0581dc811c47c45c6d71b0c792f515f935161f14f8d320fdb23314a2bdcb",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-up-with-produce-idea-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-up-with-produce-idea-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-come-up-with-produce-idea-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-cut-down-on-reduce-consumption-01",
+    "headword": "cut down on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "giảm lượng sử dụng hoặc tiêu thụ",
+    "patterns": [
+      {
+        "form": "cut down on + lượng tiêu thụ/thói quen",
+        "explanation": "Giảm mức sử dụng hoặc lượng của điều được nêu."
+      }
+    ],
+    "note": "Nguồn có cut down on his drinking và cut down on fatty foods. Các mẫu này nói giảm bớt; không tự khẳng định đã ngừng hoàn toàn như give up.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-cut-down-on-reduce-consumption-01",
+      "en": "The doctor suggested that I cut down on salt.",
+      "vi": "Bác sĩ gợi ý tôi giảm lượng muối ăn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-cut-down-on-reduce-consumption-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/cut-down_1",
+        "title": "cut down phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a20f1ac0b1d4ca00de64a865b91e98da97f81ac77467b9ae37a9762883896af9",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "cut down on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "cut_sng_83"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "3be8aad006c35db91fd51c04c81825f247446ec316d7c9411ab5b3205bf44a0b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cut-down-on-reduce-consumption-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cut-down-on-reduce-consumption-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-cut-down-on-reduce-consumption-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-deal-with-handle-problem-01",
+    "headword": "deal with",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "xử lý một vấn đề hoặc tình huống",
+    "patterns": [
+      {
+        "form": "deal with + người/vấn đề/tình huống",
+        "explanation": "Làm điều cần thiết để xử lý một vấn đề hoặc tình huống khó."
+      }
+    ],
+    "note": "Nguồn minh họa deal with such a large crowd và deal with you later. Nghĩa đang học là xử lý; một bộ phim deals with một chủ đề thuộc nghĩa nói về, được nguồn tách riêng.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-deal-with-handle-problem-01",
+      "en": "We need someone to deal with customer complaints.",
+      "vi": "Chúng tôi cần người xử lý các khiếu nại của khách hàng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-deal-with-handle-problem-01",
+        "url": "https://www.merriam-webster.com/dictionary/deal%20with",
+        "title": "DEAL WITH Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "090fee78b7f58768cb4187114777f0b24641626c313ace2d361000f7f86189b1",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "deal with",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (deal with, verb), definition 3"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "42a67e3528f06c17560d151a9e5d29a7e94cc0a2443b9fc1ada214553367a156",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-deal-with-handle-problem-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-deal-with-handle-problem-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-deal-with-handle-problem-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-fall-out-quarrel-01",
+    "headword": "fall out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "cãi nhau đến mức mất hòa khí",
+    "patterns": [
+      {
+        "form": "người/bạn bè + fall out",
+        "explanation": "Cãi nhau và có thể cắt đứt quan hệ do cuộc cãi vã."
+      }
+    ],
+    "note": "Nguồn ghi nghĩa quarrel ở cách dùng không có tân ngữ rồi nêu former friends who have fallen out. Cụm này không phải nghĩa rơi ra của một vật trong ngữ cảnh đang học.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-fall-out-quarrel-01",
+      "en": "I do not want us to fall out over money.",
+      "vi": "Tôi không muốn chúng ta cãi nhau mất hòa khí vì tiền.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-fall-out-quarrel-01",
+        "url": "https://www.merriam-webster.com/dictionary/fall%20out",
+        "title": "FALL OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "fba673348d7275b7aacf6096eaa85917922f890247d1757404c961b437dcda73",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "fall out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (fall out, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "9bbf7a0118fb2883d9e336340ba3f09d907776d7b00917f55656ca4e5dee4d2b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-fall-out-quarrel-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-fall-out-quarrel-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-fall-out-quarrel-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-get-over-recover-01",
+    "headword": "get over",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "hồi phục sau bệnh tật hoặc một trải nghiệm khó khăn",
+    "patterns": [
+      {
+        "form": "get over + bệnh/trải nghiệm khó khăn",
+        "explanation": "Hồi phục hoặc vượt qua tác động của điều đã trải qua."
+      }
+    ],
+    "note": "Nguồn có get over a bad cold và get over it sau một thất vọng. Cần xem ngữ cảnh để biết điều được hồi phục là bệnh hay trải nghiệm cảm xúc; không tự hiểu mọi get over là di chuyển qua vật cản.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-get-over-recover-01",
+      "en": "He needed a month to get over the flu.",
+      "vi": "Anh ấy cần một tháng để hồi phục sau cúm.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-get-over-recover-01",
+        "url": "https://www.merriam-webster.com/dictionary/get%20over",
+        "title": "GET OVER Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "06a4e57a09916360f86233afcb695a678378362556094c2692c94319ca6727f8",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "get over",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (get over, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "7a4b5e8d58d077961fd80baeadba4987e41600b99f924968713d6d36f9bcfc79",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-get-over-recover-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-get-over-recover-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-get-over-recover-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-give-back-return-item-01",
+    "headword": "give back",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "trả lại một vật cho người sở hữu",
+    "patterns": [
+      {
+        "form": "give + người + vật + back",
+        "explanation": "Trả lại vật cho người nhận."
+      },
+      {
+        "form": "give + vật + back to + người",
+        "explanation": "Một mẫu khác nêu người nhận sau to."
+      }
+    ],
+    "note": "Nguồn cho cả give me back my pen, give me my pen back và gave it back to him. Đặc biệt chú ý mẫu đại từ it mà nguồn minh họa, thay vì chỉ nhớ một thứ tự có danh từ.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-give-back-return-item-01",
+      "en": "Please give back the scissors when you are done.",
+      "vi": "Hãy trả lại kéo khi bạn dùng xong.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-give-back-return-item-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/give-back",
+        "title": "give back phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "9ada5e6600b95ac1e4abdc6ee7273027d911dbf571c82087c424df32a52a02b6",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "give back",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "give-back__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "735bd7fdfd13ce7370f289e99e0d9987b282b14b91f962e5c3eb8ffc5e6b83ae",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-give-back-return-item-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-give-back-return-item-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-give-back-return-item-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-go-back-return-there-01",
+    "headword": "go back",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "trở lại nơi trước đó",
+    "patterns": [
+      {
+        "form": "go back to + nơi",
+        "explanation": "Trở lại một địa điểm hoặc nơi gắn với mình trong ngữ cảnh."
+      }
+    ],
+    "note": "Bảng so sánh của nguồn ghi go back thường nhìn từ phía người trở lại nơi từng đến; come back thường từ phía người hoặc nơi đón trở lại. Chọn theo góc nhìn cuộc nói chuyện, không chỉ theo khoảng cách.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-go-back-return-there-01",
+      "en": "I forgot my wallet, so I must go back home.",
+      "vi": "Tôi quên ví nên phải trở về nhà.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-go-back-return-there-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go-back",
+        "title": "go back phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2cf6de30272e22dfee6ba92ff033fc057f0aa4b5dfb07b9353efc55f17c0416a",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "go back",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "go-back__24"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "ba4b83f672af726d086a3da09386efe3f71af7cae5d7fe7e82d9a96ad3365353",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-go-back-return-there-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-go-back-return-there-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-go-back-return-there-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-grow-up-become-adult-01",
+    "headword": "grow up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "lớn lên từ thời thơ ấu đến trưởng thành",
+    "patterns": [
+      {
+        "form": "người + grow up",
+        "explanation": "Lớn lên hoặc phát triển từ trẻ em đến trưởng thành."
+      },
+      {
+        "form": "grow up in + nơi",
+        "explanation": "Nguồn minh họa địa điểm trải qua tuổi thơ."
+      }
+    ],
+    "note": "Nguồn có grew up in the city và when she grows up. Cách dùng lớn lên ở đây không nhận trực tiếp tên một người con làm tân ngữ; nuôi dạy con dùng một cấu trúc khác như bring up.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-grow-up-become-adult-01",
+      "en": "I want my children to grow up in a safe neighborhood.",
+      "vi": "Tôi muốn các con lớn lên ở một khu phố an toàn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-grow-up-become-adult-01",
+        "url": "https://www.merriam-webster.com/dictionary/grow%20up",
+        "title": "GROW UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "dd5002f1b648cd90f5c17f1a071eaf69f2413d992e9b0fce92bf3736f256aa57",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "grow up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (grow up, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "e63a78450ef32564ee8c9eee856c7c185e8c08346ef4b4d9d3acc9e4efcf9e8e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-grow-up-become-adult-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-grow-up-become-adult-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-grow-up-become-adult-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-hand-in-submit-01",
+    "headword": "hand in",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "nộp bài hoặc tài liệu cho người có trách nhiệm",
+    "patterns": [
+      {
+        "form": "hand in + bài/tài liệu",
+        "explanation": "Nộp thứ đó cho người có thẩm quyền."
+      },
+      {
+        "form": "hand + vật + in to + người/cơ quan",
+        "explanation": "Nguồn minh họa nộp một vật được tìm thấy cho cơ quan tiếp nhận."
+      }
+    ],
+    "note": "Nguồn có hand in your projects và handed the watch in to the police. Mục này nói giao nộp cho người có trách nhiệm, không phải mọi hành động đưa đồ bằng tay.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-hand-in-submit-01",
+      "en": "You can hand in your essay at the front desk.",
+      "vi": "Bạn có thể nộp bài luận ở bàn tiếp nhận.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-hand-in-submit-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hand-in",
+        "title": "hand in phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3875e0e737c64f1750255b8b42f93cb52ea3406eb3a3f210a7534af74c5481b5",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "hand in",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "hand-in__11"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "3d9f953e070c56904df0c99821e8a1e28d4fecddfc7b1675d1e756b0c954573c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hand-in-submit-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hand-in-submit-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hand-in-submit-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-hang-up-end-call-01",
+    "headword": "hang up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "kết thúc cuộc gọi điện thoại",
+    "patterns": [
+      {
+        "form": "người + hang up",
+        "explanation": "Kết thúc kết nối điện thoại trong nghĩa đang học."
+      }
+    ],
+    "note": "Nguồn tách nghĩa không có tân ngữ to break a telephone connection khỏi hang up your coat là treo áo. Ngữ cảnh cuộc gọi cho biết cách dịch đúng ở bài này.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-hang-up-end-call-01",
+      "en": "I need to hang up now and join my meeting.",
+      "vi": "Tôi cần kết thúc cuộc gọi bây giờ để vào họp.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-hang-up-end-call-01",
+        "url": "https://www.merriam-webster.com/dictionary/hang%20up",
+        "title": "HANG UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "cd0d996d1e4808ba24afd08c767af4b5d873b55a6f79128b0dbd6889861121e8",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "hang up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (hang up, verb), definition 5"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "c438c5f3669687665e8165b9de73d8ea78c622c5dba91f833891b81a14c88e69",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hang-up-end-call-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hang-up-end-call-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hang-up-end-call-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-hold-on-wait-01",
+    "headword": "hold on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "đợi một lát",
+    "patterns": [
+      {
+        "form": "Hold on!",
+        "explanation": "Yêu cầu hoặc nói đợi một lát, chẳng hạn khi chờ kết nối điện thoại."
+      }
+    ],
+    "note": "Nguồn ghi nghĩa await something, bao gồm một telephone connection. Nghĩa đang học là đợi; không tự thêm tân ngữ trực tiếp để biến thành cầm một vật.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-hold-on-wait-01",
+      "en": "Hold on a moment; I will get a pen.",
+      "vi": "Đợi một lát; tôi sẽ lấy bút.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-hold-on-wait-01",
+        "url": "https://www.merriam-webster.com/dictionary/hold%20on",
+        "title": "HOLD ON Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "d2d3da874bac6b26942f0c340d600ccef9bfd18dc40f5135bff23ebc291ca719",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "hold on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (hold on, verb), definition 4"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "5ce892f8b9707a7012c6bd69dde6a70d09873dd3bc5ca1c53c6685843f190187",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hold-on-wait-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hold-on-wait-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hold-on-wait-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-hurry-up-act-faster-01",
+    "headword": "hurry up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "nhanh lên; làm nhanh hơn",
+    "patterns": [
+      {
+        "form": "Hurry up!",
+        "explanation": "Nhắc làm nhanh hơn vì không còn nhiều thời gian."
+      },
+      {
+        "form": "hurry up with + việc/vật đang xử lý",
+        "explanation": "Nguồn minh họa thúc người khác làm nhanh với thứ mình đang cần."
+      }
+    ],
+    "note": "Nguồn có Hurry up! We’re going to be late và Hurry up with the scissors. Cụm này thúc tốc độ của hành động, không tự mô tả hướng di chuyển.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-hurry-up-act-faster-01",
+      "en": "Please hurry up; the taxi is waiting.",
+      "vi": "Làm ơn nhanh lên; taxi đang đợi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-hurry-up-act-faster-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hurry-up",
+        "title": "hurry up phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8898afe4458ac7b435f930aa40beba2a23830dd1eb3660f9f272ac7376fa6840",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "hurry up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "hurry_sng_17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "d1e06c7aae2a78ddb86839f062813701b0992c143dadb15b29206e9fe9ed024f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hurry-up-act-faster-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hurry-up-act-faster-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-hurry-up-act-faster-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-keep-on-repeat-persist-01",
+    "headword": "keep on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "cứ tiếp tục hoặc lặp đi lặp lại một hành động",
+    "patterns": [
+      {
+        "form": "keep on + V-ing",
+        "explanation": "Tiếp tục thực hiện hoặc lặp lại một hành động."
+      }
+    ],
+    "note": "Nguồn keep ở đúng nghĩa tiếp tục ghi keep on doing something và Don’t keep on interrupting me. Chọn một hoạt động dạng -ing trong mẫu này; đây không phải keep + một vật ở nghĩa cất giữ.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-keep-on-repeat-persist-01",
+      "en": "The dog will keep on barking until someone opens the gate.",
+      "vi": "Con chó sẽ cứ sủa cho đến khi có người mở cổng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-keep-on-repeat-persist-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+        "title": "keep verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-27T08:55:20.418869+00:00",
+        "sha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; secondary article explicitly names keep on",
+        "identity": {
+          "headword": "keep on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "keep_1__78"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "10c72391383255cebb24f3c5bbe5955eda9a1232fccee49071dbd5a115e48f67",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-on-repeat-persist-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-on-repeat-persist-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-on-repeat-persist-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-keep-up-with-maintain-level-01",
+    "headword": "keep up with",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "theo kịp tốc độ hoặc mức độ của ai hay việc gì",
+    "patterns": [
+      {
+        "form": "keep up with + người/thay đổi/mức tăng",
+        "explanation": "Di chuyển, tiến bộ hoặc tăng cùng tốc độ với đối tượng được nêu."
+      }
+    ],
+    "note": "Nguồn có keep up with all the changes và salaries…keeping up with inflation. Nghĩa này nói duy trì cùng tốc độ hoặc mức độ, không chỉ đọc tin tức cho biết.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-keep-up-with-maintain-level-01",
+      "en": "It is hard to keep up with rapidly changing prices.",
+      "vi": "Khó theo kịp giá cả thay đổi nhanh chóng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-keep-up-with-maintain-level-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep-up",
+        "title": "keep up phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8057e3cf9e7810778dbe3d5b7573e515cca21ec2c9277f1036cf35f4d5933d8f",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "keep up with",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "keep-up__24"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "dc0689a92e38f2a106f9865d74ef32ee12519bc6861a3434fa1552c1e4c95bbf",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-up-with-maintain-level-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-up-with-maintain-level-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-keep-up-with-maintain-level-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-after-care-for-01",
+    "headword": "look after",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "chăm sóc người, vật nuôi hoặc thứ được giao",
+    "patterns": [
+      {
+        "form": "look after + người/vật được chăm sóc",
+        "explanation": "Chăm sóc hoặc trông nom đối tượng theo nghĩa được nguồn ghi."
+      }
+    ],
+    "note": "Nguồn giải thích take care of và minh họa looked after her sick mother. Look trong cả cụm này không chỉ là hướng mắt nhìn; cần giữ after để giữ nghĩa chăm sóc.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-after-care-for-01",
+      "en": "Our neighbor can look after the plants while we travel.",
+      "vi": "Hàng xóm có thể chăm cây giúp khi chúng tôi đi xa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-after-care-for-01",
+        "url": "https://www.merriam-webster.com/dictionary/look%20after",
+        "title": "LOOK AFTER Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "b13e2b55120efcda18ef0ea0cebe69d36cbd3f4c92f07867a8d127020576b659",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "look after",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (look after, phrase), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "51f660e5c5963f20f65cd53625dfc9f692671972f0cabe4e9ecac981170b9ea7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-after-care-for-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-after-care-for-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-after-care-for-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-back-on-recall-past-01",
+    "headword": "look back on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "nhìn lại hoặc nhớ về một giai đoạn đã qua",
+    "patterns": [
+      {
+        "form": "look back on + thời kỳ/trải nghiệm",
+        "explanation": "Nghĩ lại một giai đoạn hoặc việc đã qua."
+      }
+    ],
+    "note": "Nguồn minh họa look back on your childhood và look back at the 1970s. Các giới từ trong hai mẫu được ghi nhận này đi với đối tượng hồi tưởng; không cần hiểu là quay đầu nhìn theo nghĩa đen.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-back-on-recall-past-01",
+      "en": "I look back on that summer with gratitude.",
+      "vi": "Tôi nhớ lại mùa hè ấy với lòng biết ơn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-back-on-recall-past-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/look-back",
+        "title": "look back phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "4bf21063743ffceb885f08989299b8c7065c0b59d665446c632668af82d48704",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "look back on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "look_sng_77"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "efce99e709292c218564893b266e32cbe457616941ed373438155f77e91d31fb",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-back-on-recall-past-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-back-on-recall-past-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-back-on-recall-past-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-down-on-consider-inferior-01",
+    "headword": "look down on",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "coi thường vì cho rằng ai đó kém hơn mình",
+    "patterns": [
+      {
+        "form": "look down on + người/vật",
+        "explanation": "Coi người hoặc thứ đó không quan trọng hay không đáng tôn trọng."
+      }
+    ],
+    "note": "Nguồn minh họa bọn trẻ looked down on một bạn vì cha mẹ bạn ấy nghèo. Đây là thái độ coi thường, không cần có vị trí nhìn từ trên cao xuống.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-down-on-consider-inferior-01",
+      "en": "Some people look down on manual work.",
+      "vi": "Một số người coi thường công việc lao động chân tay.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-down-on-consider-inferior-01",
+        "url": "https://www.merriam-webster.com/dictionary/look%20down%20on",
+        "title": "LOOK DOWN ON Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "0debe2cac1d790720e1f8f9bcef65c88bbeb4f663928570eedbad691e02c909f",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "look down on",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (look down on, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "dc73ee5eebe6907b04aa0a90bed1664220dbf5137cb5c281c79bed02b319b90b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-down-on-consider-inferior-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-down-on-consider-inferior-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-down-on-consider-inferior-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-for-search-01",
+    "headword": "look for",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "tìm kiếm người hoặc vật",
+    "patterns": [
+      {
+        "form": "look for + người/vật",
+        "explanation": "Tìm kiếm đối tượng được nêu trong nghĩa đang học."
+      }
+    ],
+    "note": "Nguồn minh họa looking for a new car dưới nghĩa search for. Một nghĩa khác của cùng mục là await with hope; không đưa nghĩa mong đợi vào mọi câu có look for.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-for-search-01",
+      "en": "Let's look for a quieter place to talk.",
+      "vi": "Hãy tìm một nơi yên tĩnh hơn để nói chuyện.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-for-search-01",
+        "url": "https://www.merriam-webster.com/dictionary/look%20for",
+        "title": "LOOK FOR Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "91715163ea5555676095847a25ef3833f9dcce325fa4e15b1f48adb73fc08239",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "look for",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (look for, phrase), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "ca4e89676e5bd450ce157740292454dc22e560334270510051eaf4dae46d24b7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-for-search-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-for-search-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-for-search-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-forward-to-anticipate-pleasure-01",
+    "headword": "look forward to",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "mong chờ một điều với tâm trạng háo hức",
+    "patterns": [
+      {
+        "form": "look forward to + điều được mong đợi",
+        "explanation": "Nói háo hức chờ một việc hoặc cuộc gặp tốt đẹp."
+      }
+    ],
+    "note": "Nguồn minh họa looking forward to your visit. Trong mẫu này, to thuộc cụm look forward to và được theo bởi cụm danh từ; bài này không tự suy thêm mọi quy tắc về dạng động từ từ một ví dụ danh từ.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-forward-to-anticipate-pleasure-01",
+      "en": "I look forward to seeing your new apartment.",
+      "vi": "Tôi háo hức mong được xem căn hộ mới của bạn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-forward-to-anticipate-pleasure-01",
+        "url": "https://www.merriam-webster.com/dictionary/look%20forward%20to",
+        "title": "LOOK FORWARD TO Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "02267e3ca82954201980cb96898468aa5296d2a656241800ec8f70035f228a78",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "look forward to",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (look forward, phrase), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "c43100a753b484a07bdb5a0953ceadcb60fb0ee19a46929c6ef3f7cbfb998438",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-forward-to-anticipate-pleasure-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-forward-to-anticipate-pleasure-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-forward-to-anticipate-pleasure-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-look-up-to-admire-01",
+    "headword": "look up to",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "ngưỡng mộ và kính trọng ai",
+    "patterns": [
+      {
+        "form": "look up to + người",
+        "explanation": "Kính trọng và ngưỡng mộ người đó."
+      }
+    ],
+    "note": "Nguồn có looked up to my older brother và look up to their coach. Cụm nói thái độ kính trọng; không phải đơn giản ngẩng đầu nhìn một vật ở trên.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-look-up-to-admire-01",
+      "en": "Children often look up to an older sibling.",
+      "vi": "Trẻ em thường ngưỡng mộ một anh hoặc chị lớn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-look-up-to-admire-01",
+        "url": "https://www.merriam-webster.com/dictionary/look%20up%20to",
+        "title": "LOOK UP TO Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "dcfa1d0d3e42e1a80bc90de11b7d3fbc99e4080132e6c917b555b7324b22ddb7",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "look up to",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (look up to, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "3532bb9e8bb1f64db8d541127408db6d179afa74950e68aaa8d5ddea850ece34",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-up-to-admire-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-up-to-admire-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-look-up-to-admire-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-make-up-for-compensate-01",
+    "headword": "make up for",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "bù đắp cho điều thiếu hụt hoặc bất lợi",
+    "patterns": [
+      {
+        "form": "make up for + điều thiếu/thiệt thòi",
+        "explanation": "Làm điều gì để bù lại hoặc cải thiện điều bất lợi."
+      },
+      {
+        "form": "make up for + V-ing",
+        "explanation": "Nguồn ghi nhận phần nói việc đã thiếu sót ở dạng -ing."
+      }
+    ],
+    "note": "Nguồn có make up for lost time và make up for neglecting his children. Cần giữ for để mang nghĩa bù đắp; make up một câu chuyện hoặc làm hòa là những cách dùng khác.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-make-up-for-compensate-01",
+      "en": "A refund cannot make up for the ruined evening.",
+      "vi": "Khoản hoàn tiền không thể bù đắp cho buổi tối bị phá hỏng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-make-up-for-compensate-01",
+        "url": "https://www.merriam-webster.com/dictionary/make%20up%20for",
+        "title": "MAKE UP FOR Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "2b180a3471b89571a49fddc5ec85e9397d4826af321c0a286a0b740befb6604b",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "make up for",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (make up for (something), phrase), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "2925f369e1a05c23f28b4e06ed2841bef2c7b6b084121e179d3fb2272eb7fb9e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-for-compensate-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-for-compensate-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-for-compensate-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-make-up-reconcile-01",
+    "headword": "make up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "làm hòa sau khi cãi nhau",
+    "patterns": [
+      {
+        "form": "hai bên + make up",
+        "explanation": "Làm hòa sau một cuộc cãi vã."
+      }
+    ],
+    "note": "Nguồn ghi quarreled but later made up ở cách dùng không có tân ngữ. Trong nghĩa làm hòa, không hiểu made up là đã bịa ra một câu chuyện hoặc trang điểm.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-make-up-reconcile-01",
+      "en": "They agreed to make up and stop arguing about the loan.",
+      "vi": "Họ đồng ý làm hòa và ngừng cãi nhau về khoản vay.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-make-up-reconcile-01",
+        "url": "https://www.merriam-webster.com/dictionary/make%20up",
+        "title": "MAKE UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "ca54ebbcccd5f15e06d29d96c46fa486235eb2205ab98ecb7c0b60e028bd235d",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "make up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (make up, verb), definition 13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "6e01be23a488b0e91c8fe8f9bf00f313c1bca58e69940df3c3b7d9cf1af82b6c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-reconcile-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-reconcile-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-make-up-reconcile-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-move-in-start-living-01",
+    "headword": "move in",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "chuyển vào sống ở một nơi mới",
+    "patterns": [
+      {
+        "form": "người + move in",
+        "explanation": "Bắt đầu ở hoặc làm việc trong một địa điểm."
+      }
+    ],
+    "note": "Nguồn ghi cách dùng không có tân ngữ chỉ occupy a dwelling or place of work. Câu đang học nói chuyển vào ở, khác di chuyển một đồ vật vào trong.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-move-in-start-living-01",
+      "en": "The keys are ready, so you can move in this weekend.",
+      "vi": "Chìa khóa đã sẵn sàng nên bạn có thể chuyển vào ở cuối tuần này.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-move-in-start-living-01",
+        "url": "https://www.merriam-webster.com/dictionary/move%20in",
+        "title": "MOVE IN Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "3b36a8031b7563e6b5b776377b588a4dc998a7a7428373f4b73f645bec391acc",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "move in",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (move in, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "13a767a986b9abb30d8c779151d1e6b743302f8bb4cb3dbd8d6f13c29c010300",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-in-start-living-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-in-start-living-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-in-start-living-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-move-out-leave-home-01",
+    "headword": "move out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "chuyển đi, ngừng sống tại nơi ở hiện tại",
+    "patterns": [
+      {
+        "form": "người + move out",
+        "explanation": "Rời chỗ ở hiện tại để sống nơi khác."
+      },
+      {
+        "form": "move out of + nơi ở",
+        "explanation": "Nguồn ghi nơi chuyển đi sau of."
+      }
+    ],
+    "note": "Nguồn có moved out of his parents’ house and into an apartment. Of nêu nơi rời đi còn into nêu nơi chuyển tới trong mẫu này; không phải mọi move out đều nói một đồ vật được mang ra.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-move-out-leave-home-01",
+      "en": "The tenants plan to move out at the end of the month.",
+      "vi": "Những người thuê định chuyển đi vào cuối tháng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-move-out-leave-home-01",
+        "url": "https://www.merriam-webster.com/dictionary/move%20out",
+        "title": "MOVE OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "9c426e2300ce465050adb6ce0def427eb1b9da9d0c984d61869f20e5e3daad6c",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "move out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (move out, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "f884a2ba1bde214fdd1456235d2c8e5000b47495c97f95a9252747019a59d4a5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-out-leave-home-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-out-leave-home-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-move-out-leave-home-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-pass-out-faint-01",
+    "headword": "pass out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "ngất, mất ý thức trong thời gian ngắn",
+    "patterns": [
+      {
+        "form": "người + pass out",
+        "explanation": "Mất ý thức hoặc ngất trong nghĩa nguồn đã chọn."
+      }
+    ],
+    "note": "Nguồn tách to lose consciousness khỏi các nghĩa khác trong cùng bài. Ngữ cảnh cơn nóng hoặc tình trạng sức khỏe giúp hiểu đây là ngất, không phải phát đồ cho mọi người.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-pass-out-faint-01",
+      "en": "The heat made her feel as though she might pass out.",
+      "vi": "Cái nóng khiến cô ấy cảm thấy như sắp ngất.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-pass-out-faint-01",
+        "url": "https://www.merriam-webster.com/dictionary/pass%20out",
+        "title": "PASS OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "765f5d03cb3e2121ac3ae91f5e2080ed5ce77a6fa9996026fe8c7c9992e6dd4a",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "pass out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (pass out, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "c3572ca45e8e57ebd95bb8803ef98bdbcc1058c6ecd44865bf44c6a1819ace8e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-pass-out-faint-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-pass-out-faint-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-pass-out-faint-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-put-away-store-01",
+    "headword": "put away",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "cất vật vào đúng chỗ",
+    "patterns": [
+      {
+        "form": "put + vật + away",
+        "explanation": "Cất vật về nơi giữ nó sau khi dùng xong."
+      }
+    ],
+    "note": "Nguồn minh họa put the car away để cất xe vào ga-ra. Trong nghĩa đang học, away là một phần của cụm chỉ cất đi, không tự thay cho mọi giới từ chỉ vị trí.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-put-away-store-01",
+      "en": "The children must put away their toys before bed.",
+      "vi": "Bọn trẻ phải cất đồ chơi trước khi đi ngủ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-put-away-store-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/put-away",
+        "title": "put away phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "4cdce183d7b1fd054f3f0e86e05c0e60925ad6a87f5d8bc11934db35081db44a",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "put away",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "put-away__24"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "fd46bdb468aa22ee3774edd1fe5c5e2df8c05bb167b7cef569f9b50adeb06941",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-away-store-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-away-store-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-away-store-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-put-off-postpone-01",
+    "headword": "put off",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "hoãn sang một thời điểm muộn hơn",
+    "patterns": [
+      {
+        "form": "put off + công việc/sự kiện",
+        "explanation": "Hoãn công việc hoặc sự kiện sang thời điểm muộn hơn trong nghĩa đang học."
+      }
+    ],
+    "note": "Trong nghĩa đang học, put off nói về việc dời sang thời điểm muộn hơn. Nguồn còn ghi cách dùng làm cho một người phải chờ; cần xem đối tượng đi sau khi dịch.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-put-off-postpone-01",
+      "en": "They had to put off the trip until September.",
+      "vi": "Họ phải hoãn chuyến đi đến tháng Chín.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-put-off-postpone-01",
+        "url": "https://www.merriam-webster.com/dictionary/put%20off",
+        "title": "PUT OFF Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "6f36e3083b92191fd2a0dcc602d317091238c68cc86d0ec2f94431f6d74ca1c3",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "put off",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (put off, verb), definition 3"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "f8c0e7e685637f19dad741bfa44fdffbcfd32406cd07ace9a62de5da83b504d9",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-off-postpone-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-off-postpone-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-off-postpone-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-put-up-with-tolerate-01",
+    "headword": "put up with",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "chịu đựng điều gây khó chịu",
+    "patterns": [
+      {
+        "form": "put up with + điều khó chịu",
+        "explanation": "Chịu đựng hoặc dung thứ điều đó."
+      }
+    ],
+    "note": "Nguồn giải nghĩa endure or tolerate. Cần học cả cụm put up with để giữ nghĩa chịu đựng; không dịch ba phần theo nghĩa đặt, lên và cùng với.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-put-up-with-tolerate-01",
+      "en": "I will not put up with rude treatment.",
+      "vi": "Tôi sẽ không chịu đựng cách đối xử thô lỗ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-put-up-with-tolerate-01",
+        "url": "https://www.merriam-webster.com/dictionary/put%20up%20with",
+        "title": "PUT UP WITH Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "bd8d3cd8a6ad4e16cd9086cd8e74dcebfdcab8951ff8f810e4ba3e96677d47d8",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "put up with",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (put up with, phrase), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "a3a67f638fde8a52c1bfa35fd8de8d9b0b33b690a55a160b9cb562828a05ff23",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-up-with-tolerate-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-up-with-tolerate-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-put-up-with-tolerate-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-read-through-read-completely-01",
+    "headword": "read through",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "đọc hết một văn bản để kiểm tra hoặc nắm nội dung",
+    "patterns": [
+      {
+        "form": "read through + văn bản",
+        "explanation": "Đọc cẩn thận từ đầu đến cuối để kiểm tra chi tiết hoặc lỗi."
+      }
+    ],
+    "note": "Nguồn có read through the first paragraph và read through what you’ve written. Trong nghĩa này, through nhấn đọc trọn phần được nêu; không phải chỉ nhìn lướt vài dòng.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-read-through-read-completely-01",
+      "en": "Take a moment to read through the instructions.",
+      "vi": "Hãy dành một chút thời gian đọc hết hướng dẫn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-read-through-read-completely-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/read-through",
+        "title": "read through phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "631d86ad256a91899d4d71649c26666e8902d310f4f2d5481360363688ed0133",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "read through",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "readthrough_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "6134d2706716e993dedeba8eac8036b30c6b46534a7db45363fdb8f8d07c2014",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-read-through-read-completely-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-read-through-read-completely-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-read-through-read-completely-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-run-out-of-exhaust-supply-01",
+    "headword": "run out of",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "dùng hết và không còn thứ cần dùng",
+    "patterns": [
+      {
+        "form": "run out of + nguồn cung/thời gian",
+        "explanation": "Dùng hết thứ có sẵn để tiếp tục làm việc."
+      }
+    ],
+    "note": "Nguồn minh họa ran out of time. Ở nghĩa đang học, cụm nói không còn thứ cần dùng; không phải chạy ra ngoài một địa điểm.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-run-out-of-exhaust-supply-01",
+      "en": "We might run out of gas before the next town.",
+      "vi": "Chúng ta có thể hết xăng trước khi đến thị trấn tiếp theo.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-run-out-of-exhaust-supply-01",
+        "url": "https://www.merriam-webster.com/dictionary/run%20out%20of",
+        "title": "RUN OUT OF Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "42c71f3d1f52eb163df7d303b141877652511c0a9aa981e7d03a0b9ee1863012",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained; source may classify the entry as phrase, Jeongyeon records the contextual phrasal-verb function",
+        "identity": {
+          "headword": "run out of",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (run out of, phrase), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "a00212a2f48db83fc3464b0c31e1ebcd0869bb3ee29228faf8333faafa924aff",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-run-out-of-exhaust-supply-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-run-out-of-exhaust-supply-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-run-out-of-exhaust-supply-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-set-up-establish-01",
+    "headword": "set up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "thành lập hoặc thiết lập để hoạt động",
+    "patterns": [
+      {
+        "form": "set up + tổ chức/cơ sở/tài khoản",
+        "explanation": "Thành lập hoặc chuẩn bị để thứ đó hoạt động trong các nghĩa nguồn ghi."
+      }
+    ],
+    "note": "Nguồn có set up a school ở nghĩa found, inaugurate và set up accounts online ở nghĩa tạo để sử dụng. Chọn đối tượng theo tình huống, không đồng nhất mọi set up với dựng một vật đứng thẳng.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-set-up-establish-01",
+      "en": "We need to set up an account for the club.",
+      "vi": "Chúng ta cần thiết lập một tài khoản cho câu lạc bộ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-set-up-establish-01",
+        "url": "https://www.merriam-webster.com/dictionary/set%20up",
+        "title": "SET UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "a546f0aa718b6281c8594850cecd63610e44b8ebbff35feb972376f3d267eebf",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "set up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-2 (set up, verb), definition 15"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "db76bba4723dd2eefeddf1ca1bfab88b9175e24ae836f5b1891accb9ef978383",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-set-up-establish-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-set-up-establish-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-set-up-establish-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-settle-down-become-quiet-01",
+    "headword": "settle down",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "ổn định và trở nên yên lặng sau khi xao động",
+    "patterns": [
+      {
+        "form": "người/tình hình + settle down",
+        "explanation": "Trở nên yên lặng, bình tĩnh hoặc có trật tự."
+      },
+      {
+        "form": "settle down to + việc",
+        "explanation": "Nguồn cũng ghi bắt đầu tập trung vào công việc sau khi yên lại."
+      }
+    ],
+    "note": "Nguồn có Settle down, children và settled down to their work. Mục này không chỉ nói lập gia đình hay sống ổn định lâu dài; đó là cách dùng khác của cùng cụm.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-settle-down-become-quiet-01",
+      "en": "The children began to settle down once the story started.",
+      "vi": "Bọn trẻ bắt đầu ngồi yên khi câu chuyện bắt đầu.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-settle-down-become-quiet-01",
+        "url": "https://www.merriam-webster.com/dictionary/settle%20down",
+        "title": "SETTLE DOWN Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "0e7f219c5b90bc6583e16d2fdee0902f9383d7a138b9989b20987b16ec6f9f78",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "settle down",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (settle down, verb), definition 4"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "044c36dcda2f537575ea802d35bb62b55dcf8724cac678c2a9beea18964193c8",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-settle-down-become-quiet-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-settle-down-become-quiet-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-settle-down-become-quiet-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-show-up-arrive-01",
+    "headword": "show up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "xuất hiện hoặc đến nơi, nhất là nơi đã hẹn",
+    "patterns": [
+      {
+        "form": "người + show up",
+        "explanation": "Đến hoặc xuất hiện, nhất là nơi đã hẹn trong câu minh họa."
+      }
+    ],
+    "note": "Nguồn ghi arrive, appear ở cách dùng không có tân ngữ và ví dụ showed up late for his own wedding. Show somebody up có tân ngữ là nghĩa làm người đó mất mặt, không phải nghĩa đang học.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-show-up-arrive-01",
+      "en": "Only six people managed to show up for practice.",
+      "vi": "Chỉ sáu người đến được buổi tập.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-show-up-arrive-01",
+        "url": "https://www.merriam-webster.com/dictionary/show%20up",
+        "title": "SHOW UP Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "8082704cfe37af7569b73975f20577a826e0d0a8577f20b5af853849418fc2ba",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "show up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (show up, verb), definition 4"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "a93e2bfaec93e67a59f65c212b2440678efdc765947a6c3e0098b7317f33837e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-show-up-arrive-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-show-up-arrive-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-show-up-arrive-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-sort-out-resolve-problem-01",
+    "headword": "sort out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "giải quyết để vấn đề trở nên ổn thỏa",
+    "patterns": [
+      {
+        "form": "sort out + vấn đề",
+        "explanation": "Tìm đáp án hoặc giải pháp cho vấn đề."
+      },
+      {
+        "form": "get + vấn đề + sorted out",
+        "explanation": "Nguồn minh họa mẫu nói làm cho vấn đề được giải quyết."
+      }
+    ],
+    "note": "Nguồn có sort out his problems và get these problems sorted out. Sort somebody out có thể thuộc nghĩa khác và có sắc thái mạnh trong tiếng Anh–Anh; không tự dùng thay mẫu giải quyết một vấn đề.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-sort-out-resolve-problem-01",
+      "en": "Can you help me sort out the booking error?",
+      "vi": "Bạn giúp tôi giải quyết lỗi đặt chỗ được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-sort-out-resolve-problem-01",
+        "url": "https://www.merriam-webster.com/dictionary/sort%20out",
+        "title": "SORT OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "ca99e5b0dc0bd15c74153d2a7eac68c76368b5679b3c508b85f4ddf4e5736525",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "sort out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (sort out, verb), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "e7ca06cdd9767047f2f1c4cc884a6e465a5ab15afb01a9c95813a8c97d180abe",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-sort-out-resolve-problem-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-sort-out-resolve-problem-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-sort-out-resolve-problem-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-take-after-resemble-family-01",
+    "headword": "take after",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "giống một người thân về ngoại hình hoặc tính cách",
+    "patterns": [
+      {
+        "form": "take after + người thân",
+        "explanation": "Giống người đó về nét ngoài, vóc dáng, tính cách hoặc khuynh hướng."
+      }
+    ],
+    "note": "Nguồn có a daughter who takes after her mother. Cụm nói sự giống nhau giữa người, không nói đi theo phía sau ai về vị trí.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-take-after-resemble-family-01",
+      "en": "Both boys take after their father.",
+      "vi": "Cả hai cậu bé đều giống bố.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-take-after-resemble-family-01",
+        "url": "https://www.merriam-webster.com/dictionary/take%20after",
+        "title": "TAKE AFTER Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "c7e71aa75d820b6c13f64569b5ff2aee2cd001e0d344aad20131a0b6f3f20797",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "take after",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (take after, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "368db13ecec858a4becffac9b7018b4e0fe2498ba3c07e98cbff7e88ba5f8109",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-take-after-resemble-family-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-take-after-resemble-family-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-take-after-resemble-family-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-turn-up-increase-volume-01",
+    "headword": "turn up",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "tăng âm lượng hoặc mức hoạt động của thiết bị",
+    "patterns": [
+      {
+        "form": "turn + thiết bị + up",
+        "explanation": "Tăng âm thanh, nhiệt hoặc mức hoạt động của thiết bị."
+      },
+      {
+        "form": "be turned up loud",
+        "explanation": "Nguồn minh họa mức âm thanh cao bằng câu bị động có turned up loud."
+      }
+    ],
+    "note": "Nguồn có turn the TV up và The music was turned up loud. Trong bối cảnh thiết bị, đây là tăng mức hoạt động, không phải nghĩa xuất hiện của turn up trong bài khác.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-turn-up-increase-volume-01",
+      "en": "I asked him to turn up the radio.",
+      "vi": "Tôi nhờ anh ấy tăng âm lượng đài.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-turn-up-increase-volume-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/turn-up",
+        "title": "turn up phrasal verb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "86326080a04ae2f36949622e189032122c09e6e1df123fd6be7b52df2556a6bf",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "turn up",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "turn-up__48"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "ca137fc335099db038e66026d6d8a8078e982d99dd6c92f8f31b7a2c8dbba53f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-turn-up-increase-volume-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-turn-up-increase-volume-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-turn-up-increase-volume-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  },
+  {
+    "wordId": "pv-watch-out-take-care-01",
+    "headword": "watch out",
+    "partOfSpeech": "phrasal verb",
+    "meaningVi": "cẩn thận để tránh nguy hiểm",
+    "patterns": [
+      {
+        "form": "Watch out!",
+        "explanation": "Nhắc phải tỉnh táo, cẩn thận trước nguy hiểm."
+      },
+      {
+        "form": "watch out for + mối nguy",
+        "explanation": "Nguồn minh họa chỉ rõ điều cần tránh hoặc chú ý."
+      }
+    ],
+    "note": "Nguồn có you’d better watch out và watch out for the tree. Mẫu này nhắc chú ý nguy hiểm, không chỉ nhìn một chương trình để giải trí.",
+    "example": {
+      "id": "deep-cache-2026-11:pv-watch-out-take-care-01",
+      "en": "Watch out when you step onto the icy sidewalk.",
+      "vi": "Hãy cẩn thận khi bước lên vỉa hè đóng băng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-phrasal:pv-watch-out-take-care-01",
+        "url": "https://www.merriam-webster.com/dictionary/watch%20out",
+        "title": "WATCH OUT Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "f5a13975616f8035f386da83ccf90739148d20da1752342ade9229f07e2af876",
+        "status": 200,
+        "scope": "usage; explicitly named selected phrasal construction; actual publisher article title retained",
+        "identity": {
+          "headword": "watch out",
+          "partOfSpeech": "phrasal verb",
+          "senseId": "dictionary-entry-1 (watch out, verb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "complete_cached_notes_phrasals",
+      "contentSha256": "56280c6c588942251880495c611e0e099eaae8d6b5e685452c1e4098bb002593",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-watch-out-take-care-01"
+          ]
+        },
+        "note": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-watch-out-take-care-01"
+          ]
+        },
+        "example": {
+          "status": "reviewed",
+          "scope": "usage",
+          "sourceIds": [
+            "cached-phrasal:pv-watch-out-take-care-01"
+          ]
+        }
+      },
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00"
+    }
+  }
+]

@@ -210,6 +210,7 @@ test("text import preview, safe rendering, source archive and mobile layout", as
   await page
     .getByRole("textbox", { name: "Tìm từ và nghĩa" })
     .fill("thử tiếng Việt");
+  await expect(page.locator(".word-card")).toHaveCount(1);
   await expect(page.locator(".word-card h3")).toHaveText(
     "<script>alert(1)</script>",
   );

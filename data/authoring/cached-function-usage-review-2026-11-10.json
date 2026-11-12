@@ -1,0 +1,3281 @@
+{
+  "schemaVersion": 1,
+  "reviewerId": "review_function_notes",
+  "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+  "scope": "Independent second-model editorial review of all91 function/modal/preposition/conjunction notes against actual SHA-verified publisher HTML and selected-sense context. Original receipt dates remain unchanged; not publisher certification or fresh online verification. Existing authored bilingual second contexts were rechecked unchanged.",
+  "entries": [
+    {
+      "wordId": "ox-8c5f566e6d9d1a-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "3730cad660ffbb2b9f9db961da9e2383a9dd25a5566350c639d35d494c83e784",
+      "bodySha256": "c122946b503d520ad547552aba6cf43e0bc82085e0eead2e80f12a5233504b67",
+      "sourceIds": [
+        "cached-function:ox-8c5f566e6d9d1a-01"
+      ],
+      "sourceIdentity": "a_1__20",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 3,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense a_1__20"
+    },
+    {
+      "wordId": "ox-b9776d7ddf459c-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "897aa0a26a51f0ef491bc3c3c04bc4bc33cd3339386ef2672a016c4fa792bd9b",
+      "bodySha256": "391aa5222d2b1f2325aa8d3c391cdff1a18e0170491bd160d348da5dece4c80c",
+      "sourceIds": [
+        "cached-function:ox-b9776d7ddf459c-01"
+      ],
+      "sourceIdentity": "the__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense the__14"
+    },
+    {
+      "wordId": "ox-bec1687971e36b-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "a9ea549cae940c0d4a91a8e3e8061838fbf339e917a9d0d7205a64f35f28c4b2",
+      "bodySha256": "885892ef85b69d0a1a87fec756590fcb369095590fb8c157779e4662171ccebd",
+      "sourceIds": [
+        "cached-function:ox-bec1687971e36b-01"
+      ],
+      "sourceIdentity": "each__13",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense each__13"
+    },
+    {
+      "wordId": "ox-66a424a9a958b1-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "696b4a845cf3df1967da13cd7a80d5cb30fffa02f2dbc3d341a7fdf7dcf9a6a2",
+      "bodySha256": "2361e07fd92996423f33a8123605648d3a4e91f14ff73d05c54eac3a9c4d6330",
+      "sourceIds": [
+        "cached-function:ox-66a424a9a958b1-01"
+      ],
+      "sourceIdentity": "every__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense every__12"
+    },
+    {
+      "wordId": "ox-038468518ad812-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "4bdba49a48fd5d711f252770edd1e2ea7adfa4039ebcc88600ee24a80b134e15",
+      "bodySha256": "d5c8025bba51d33616b2eed6bd5bbc43b34dad9b828ff0115d84e38ee40a701d",
+      "sourceIds": [
+        "cached-function:ox-038468518ad812-01"
+      ],
+      "sourceIdentity": "my__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Chỉnh giải thích Việt để bỏ cụm từ thừa “đến của”.",
+        "Thay ghi chú chuyển sang đại từ sở hữu chưa có chứng cứ riêng bằng cách dùng và ví dụ trực tiếp trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense my__14"
+    },
+    {
+      "wordId": "ox-4d040d3f646601-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "93c6fe9596642cd92fc2b0fecd8ee5e57b1929df0333639b061f4478850b978c",
+      "bodySha256": "dd4dd4a5014735568e0e08af87ea2850d011221596fe74eb5df774342be5e8c7",
+      "sourceIds": [
+        "cached-function:ox-4d040d3f646601-01"
+      ],
+      "sourceIdentity": "your__18",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Chỉnh giải thích Việt để bỏ cụm từ thừa “đến của”.",
+        "Thay ghi chú chuyển sang đại từ sở hữu chưa có chứng cứ riêng bằng cách dùng và ví dụ trực tiếp trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense your__18"
+    },
+    {
+      "wordId": "ox-a6556e4852e263-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c8737dfb4f9b723663eea1dd8cc7e31522478c9058a47b326c15497b5d6dcf49",
+      "bodySha256": "a9b9aef750fbd54b58413832690335dff97f50d44542bef4c9f06c19d48b054e",
+      "sourceIds": [
+        "cached-function:ox-a6556e4852e263-01"
+      ],
+      "sourceIdentity": "our__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Chỉnh giải thích Việt để bỏ cụm từ thừa “đến của”.",
+        "Thay ghi chú chuyển sang đại từ sở hữu chưa có chứng cứ riêng bằng cách dùng và ví dụ trực tiếp trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense our__14"
+    },
+    {
+      "wordId": "ox-fd963e4fd45949-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "0649bbc778df49527b83c0895771a4dadbc71cb1d4b144f90d6270da564026af",
+      "bodySha256": "97add1b968d6a34dc5ad40b895bd14a172f7e45f4af7038620ebc4bd0ab86130",
+      "sourceIds": [
+        "cached-function:ox-fd963e4fd45949-01"
+      ],
+      "sourceIdentity": "their__16",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Chỉnh giải thích Việt để bỏ cụm từ thừa “đến của”.",
+        "Thay ghi chú chuyển sang đại từ sở hữu chưa có chứng cứ riêng bằng cách dùng và ví dụ trực tiếp trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense their__16"
+    },
+    {
+      "wordId": "ox-ea103d6cb5c3fb-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "8c6126305b6b721b78da2d665ab59a9ac4fea1b371dad91b9cfbb1b441781357",
+      "bodySha256": "f772d6a4859538328fd13d0cc9b5cf3fa8be8dbc324ce1b1321ad2a47db422a0",
+      "sourceIds": [
+        "cached-function:ox-ea103d6cb5c3fb-01"
+      ],
+      "sourceIdentity": "its__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Chỉnh giải thích Việt để bỏ cụm từ thừa “đến của”."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense its__12"
+    },
+    {
+      "wordId": "ox-3547cb112ac448-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "2d90823da19ae359322bb7dfa7541ba3c552447e9c3c52c71ff808df9f855479",
+      "bodySha256": "5b69f3238857cf127d2965ea1bcce3283511400550ea05430c5a36186b4e6701",
+      "sourceIds": [
+        "cached-function:ox-3547cb112ac448-01"
+      ],
+      "sourceIdentity": "last1_1__10",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense last1_1__10"
+    },
+    {
+      "wordId": "ox-1137b15c7797aa-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "9de7306507ad7c81a00ffe79d8ea66e2d9bebe63002c91060dce9c50a2143bcf",
+      "bodySha256": "1672de17fe8f617501e5d00f9c6ae36b4630643dbaa8da3735af0911ac7f6305",
+      "sourceIds": [
+        "cached-function:ox-1137b15c7797aa-01"
+      ],
+      "sourceIdentity": "many__13",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 3,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense many__13"
+    },
+    {
+      "wordId": "ox-2740e59ffb8c5e-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "b7ab7c20c3ad84e6d47ab00d805d18fa866cb918fef5866646f999d29a74cfe1",
+      "bodySha256": "4cf44671961b038935ea5bd57d459738017fe06b1daaf17972727b92d15130b5",
+      "sourceIds": [
+        "cached-function:ox-2740e59ffb8c5e-01"
+      ],
+      "sourceIdentity": "several_1__13",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense several_1__13"
+    },
+    {
+      "wordId": "ox-a6b46dd0d1ae5e-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "eee97866ba8f85a553a8832f7e1906a305af937856c641c76e01bd2c9dde9e91",
+      "bodySha256": "8f5a9d8fe6f8efca2713133d7efad626f6a8cfcc5062a6e9325335f694fb0eb6",
+      "sourceIds": [
+        "cached-function:ox-a6b46dd0d1ae5e-01"
+      ],
+      "sourceIdentity": "some_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 3,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense some_1__14"
+    },
+    {
+      "wordId": "ox-a5c935d142e9fa-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "38adac39ade78a01adc43978bc801673928d7176d6dba20749644a97dc3c4dd9",
+      "bodySha256": "3f0bdffd26661f93cc12df3e41c53116637ea0dfdc0b78c61144a4ac5d6d7a3a",
+      "sourceIds": [
+        "cached-function:ox-a5c935d142e9fa-01"
+      ],
+      "sourceIdentity": "such__13",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense such__13"
+    },
+    {
+      "wordId": "ox-85738f8f9a7f1b-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "d10b2eea33f192a6603b77952961a1ed4688752788f46f31e10f88d205705d75",
+      "bodySha256": "fa48ec81970bcc6e55cf3c2e1f067a8266656b3a07215f3f32e511f11f39e2a3",
+      "sourceIds": [
+        "cached-function:ox-85738f8f9a7f1b-01"
+      ],
+      "sourceIdentity": "whatever_1__15",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense whatever_1__15"
+    },
+    {
+      "wordId": "ox-9f584196e7fe6d-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:17:32.181798+00:00",
+      "contentSha256": "6ad7a856b1c29b82ab4130bfc82fe6066d1fab87ffc43edf979aba05c5c10504",
+      "bodySha256": "aecdc4748d1fb3b4958a265d8dc1b25edc1b2217b841dffcaefe4a62852fba26",
+      "sourceIds": [
+        "cached-function:ox-9f584196e7fe6d-01"
+      ],
+      "sourceIdentity": "can1__34",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Ghi rõ chứng cứ ở ghi chú ngữ pháp/nhãn vùng cấp đầu mục, không giả tất cả điểm neo nằm trong đoạn định nghĩa riêng."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "article-level-modal-grammar-note"
+        }
+      ],
+      "sourceScope": "usage; selected sense can1__34 plus explicit article-level modal grammar note; these header/grammar facts are not claimed to occur inside the selected definition block"
+    },
+    {
+      "wordId": "ox-9a43b6dac46608-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c0810d63ca1e10e93399e2833508ff2dd0f9b8cfcea3dbe7fb5ce40086885194",
+      "bodySha256": "1616a9717d17fc257002819ac6c55582f8df833a2252b29c5512bc57f009aa0c",
+      "sourceIds": [
+        "cached-function:ox-9a43b6dac46608-01"
+      ],
+      "sourceIdentity": "cannot_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense cannot_sng_1"
+    },
+    {
+      "wordId": "ox-0e031e954a4320-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "48155335fc94099d28d56f8768a38c6006b8c81299245a8578c36abd061de13d",
+      "bodySha256": "5463833381fcb3ef0c4180d3c03c7f060eca3f9fff8a84016f8a215b5bff8537",
+      "sourceIds": [
+        "cached-function:ox-0e031e954a4320-01"
+      ],
+      "sourceIdentity": "could__108",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense could__108"
+    },
+    {
+      "wordId": "ox-ee4d988c65de86-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "4aa4b3862754cd1b50b79439a0ce92a68c3b13687034d16e3c2a89607e484da0",
+      "bodySha256": "db5907e4b85928e5a87909c6d7441720de776450bd29094e15464754b6206928",
+      "sourceIds": [
+        "cached-function:ox-ee4d988c65de86-01"
+      ],
+      "sourceIdentity": "may_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense may_1__12"
+    },
+    {
+      "wordId": "ox-f23be8eed45492-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "cc21c05a620c46ae99b1682415884e10f9c42027249f3f215b4ae020c335c112",
+      "bodySha256": "5c85684fb4fdc7e71b890fa9ab03711488edc1b1890dc234fe417690eb381289",
+      "sourceIds": [
+        "cached-function:ox-f23be8eed45492-01"
+      ],
+      "sourceIdentity": "might_1__23",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense might_1__23"
+    },
+    {
+      "wordId": "ox-4137b01e139589-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "0c4d83618d814e8326288e8c66380d018f612b4c206e82e88339c92db881016a",
+      "bodySha256": "a0782fe2a086565ec321dae7d6b3665bfa92af0811855798640369414c56f3ce",
+      "sourceIds": [
+        "cached-function:ox-4137b01e139589-01"
+      ],
+      "sourceIdentity": "must_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense must_1__14"
+    },
+    {
+      "wordId": "ox-2c9f6f9e513d32-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "72d7d0126b70891da3bfd6937209ba74d9d59043e0ac149e7a207977037a5dc5",
+      "bodySha256": "49ed06eecf20da31227d7cd54fb6f5fd2000c8e5f1aa38a6f065dd83f84cc2fe",
+      "sourceIds": [
+        "cached-function:ox-2c9f6f9e513d32-01"
+      ],
+      "sourceIdentity": "have-to__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense have-to__12"
+    },
+    {
+      "wordId": "ox-15bd52797d7d18-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "590625487e40c1f7f75d605987d1cd76ceb5b10defe76a698f0887c9a7a255f8",
+      "bodySha256": "e0cdfc9edda15b14a5a93bd176725245c373edf8b642679dff0b801bec236ee4",
+      "sourceIds": [
+        "cached-function:ox-15bd52797d7d18-01"
+      ],
+      "sourceIdentity": "ought-to__91",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense ought-to__91"
+    },
+    {
+      "wordId": "ox-f86b1f62a85542-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c0a74326c3e2898dce5181eb839cba77cef0b090877d0d6cb8c39da01eba9980",
+      "bodySha256": "13d033e3a15e764178f95d435ba45a03284ef3d7458cb88262897fb52a84d235",
+      "sourceIds": [
+        "cached-function:ox-f86b1f62a85542-01"
+      ],
+      "sourceIdentity": "should__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense should__14"
+    },
+    {
+      "wordId": "ox-56ee5b508706bf-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "34fa4fc69675542ca941d2c7c9fceb0116954371d915eae4884624a3c3ac81c2",
+      "bodySha256": "d8aa25ffaf8913450e01ec37da51342bebe08d028526c6a44e6aa5f417658a0b",
+      "sourceIds": [
+        "cached-function:ox-56ee5b508706bf-01"
+      ],
+      "sourceIdentity": "shall__32",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense shall__32"
+    },
+    {
+      "wordId": "ox-1c009af3ff5717-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "f7215b1d221874d3c09a0aeb14da1ec0e1ae332aea2d5995f0a2ec421ecd368f",
+      "bodySha256": "64439d4eb06bed51aab8fd8bb7796c3fab14cbaf31d354873e9f7a2556ae00a1",
+      "sourceIds": [
+        "cached-function:ox-1c009af3ff5717-01"
+      ],
+      "sourceIdentity": "usedto_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense usedto_sng_1"
+    },
+    {
+      "wordId": "ox-bc16f5825a9daf-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "ad92c2c6cc62ac32d4f83e91e25726f07975d40a2c1eecffd45095926fc79fd7",
+      "bodySha256": "385adc87ccdae9c82f612ed77dddd23bb349cb46342607a3dee4cf1dd54b4c87",
+      "sourceIds": [
+        "cached-function:ox-bc16f5825a9daf-01"
+      ],
+      "sourceIdentity": "will_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense will_sng_1"
+    },
+    {
+      "wordId": "ox-c6323a2117013e-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "1d1689612a94f7b5f5ecf7ca495130450b0fef602f0fc342f867e88e821e28c0",
+      "bodySha256": "e39bc6635288e6dc146b8ad847921f04ee2f9d8e5973f9a4a5215874b17b1b7d",
+      "sourceIds": [
+        "cached-function:ox-c6323a2117013e-01"
+      ],
+      "sourceIdentity": "would__99",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense would__99"
+    },
+    {
+      "wordId": "ox-a4262e1c9bcbc1-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "5f0c9b0fa976366a34c09fa76b9aa3a028d2c1a6f1c75f69eeec166d5da30429",
+      "bodySha256": "40c6abfe7fd5ec8bfb28e7d005bd38df0646b43fc873d5c8d2f957752104292f",
+      "sourceIds": [
+        "cached-function:ox-a4262e1c9bcbc1-01"
+      ],
+      "sourceIdentity": "about_sng_9",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense about_sng_9"
+    },
+    {
+      "wordId": "ox-88c7f08d0be540-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "be77eff2210d142dfc89d279cbc870a4e0c75e56c5d5944b79393ce55ba956c9",
+      "bodySha256": "32e5df40eb835220bb0f086652833fbe6f600bc43e10a991441e036a3f2051e4",
+      "sourceIds": [
+        "cached-function:ox-88c7f08d0be540-01"
+      ],
+      "sourceIdentity": "above_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense above_1__12"
+    },
+    {
+      "wordId": "ox-2961a6d1c8dcd6-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "a982fc219507d05c8a5b3521f58e619a199c66e22f3175a028d6013cedd096b2",
+      "bodySha256": "95c2632144f444a3b860900aabf3d5900c106d8d93f482a4e52b18c8672c6de1",
+      "sourceIds": [
+        "cached-function:ox-2961a6d1c8dcd6-01"
+      ],
+      "sourceIdentity": "according-to__10",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense according-to__10"
+    },
+    {
+      "wordId": "ox-deb538b50cb631-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:17:32.181798+00:00",
+      "contentSha256": "c71695e912abc8824abd123285192b8af1de26a71dbce048e47675009e000952",
+      "bodySha256": "4f20c83f6e68e98786688e69ea37254fadd8e668086fa78c41555b61eeb9fff7",
+      "sourceIds": [
+        "cached-function:ox-deb538b50cb631-01"
+      ],
+      "sourceIdentity": "across_sng_5",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Bỏ đối chiếu dễ gây hiểu nhầm rằng across không dùng được trong phòng kín; chỉ giải thích hai mẫu thực trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense across_sng_5"
+    },
+    {
+      "wordId": "ox-f39592393ef085-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "45148c88ff1b988d68d297e3d0ef3540fe24afd838dfb39c03eff93ba12963ed",
+      "bodySha256": "ecbfd26f72fc61974d5162a5a90ef8a17690f537a5899f45bfa93eebec920551",
+      "sourceIds": [
+        "cached-function:ox-f39592393ef085-01"
+      ],
+      "sourceIdentity": "after_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense after_1__12"
+    },
+    {
+      "wordId": "ox-a718e3e9aefa30-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "f49fb625ecec305f7464c3ed2aa78af5bcd36e4623162b428a7292f8a6afa1a4",
+      "bodySha256": "ed6e148a306e71f5395e35ee733b9985c99ec72e56b1dc4d8e8df13ed3678573",
+      "sourceIds": [
+        "cached-function:ox-a718e3e9aefa30-01"
+      ],
+      "sourceIdentity": "against__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense against__12"
+    },
+    {
+      "wordId": "ox-768c49c9383c77-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "48389a4905a48fd02676788e87f8d6c70e8cae1e496fc498ac4f5a3973445670",
+      "bodySha256": "d84629f6f239b1d141653b4749f0d2474a88171c0ce696130d7cb34cd06d88b9",
+      "sourceIds": [
+        "cached-function:ox-768c49c9383c77-01"
+      ],
+      "sourceIdentity": "along_1__24",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense along_1__24"
+    },
+    {
+      "wordId": "ox-0cfcdc2f0991b0-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "42bb30255ffe984cbe7e52c78f759c5c0b445470774555bc2b2446dd41065a98",
+      "bodySha256": "81911d16814140c194c7a03b11be9448f415583212e4f816f9f1f73cc1a327d7",
+      "sourceIds": [
+        "cached-function:ox-0cfcdc2f0991b0-01"
+      ],
+      "sourceIdentity": "alongside_sng_2",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense alongside_sng_2"
+    },
+    {
+      "wordId": "ox-69dabc67d286f8-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "db2003da1c97882ac261657078a9c9f746e199f49a10e6db3599db2fe659d7dd",
+      "bodySha256": "8576d8a4f29a2b24b64d88b1491043a1dfc35fc312868368a1ad36855446ed52",
+      "sourceIds": [
+        "cached-function:ox-69dabc67d286f8-01"
+      ],
+      "sourceIdentity": "amid__22",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense amid__22"
+    },
+    {
+      "wordId": "ox-766c1d13a3e06c-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "5545098f4523af52915e06fb2eff4ff78a291f19c89f535d9384b1f40247d250",
+      "bodySha256": "cfa13d8ed77808734bddbd3f1edcd43acc9d25856a1635523647e1a9b18587d0",
+      "sourceIds": [
+        "cached-function:ox-766c1d13a3e06c-01"
+      ],
+      "sourceIdentity": "among__18",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense among__18"
+    },
+    {
+      "wordId": "ox-a4a00c840fc355-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "f4eb38cce9292170ce443bb7c5aa1ff87409c0dfa819ab17e6eee37f56616823",
+      "bodySha256": "cccad72fc28fba9bad019938737aae5f746d56d57d67779939412c0152e19176",
+      "sourceIds": [
+        "cached-function:ox-a4a00c840fc355-01"
+      ],
+      "sourceIdentity": "around_sng_11",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense around_sng_11"
+    },
+    {
+      "wordId": "ox-b1d6b91b67c2af-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "e01f3214e01cdaf4b5c9ca4a954389dd6ffc47e494d664e2942eecc3141b9fdc",
+      "bodySha256": "213aa114f4f3313696de4fa4964d4039806e4348ff06dd05135dc30ab575ea7c",
+      "sourceIds": [
+        "cached-function:ox-b1d6b91b67c2af-01"
+      ],
+      "sourceIdentity": "at__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense at__14"
+    },
+    {
+      "wordId": "ox-6db7d803e74f1f-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "180a1c98e8cca2c7921a0f731984838951a11f45ce449aedc5c1dc47ace2ae6b",
+      "bodySha256": "e09b5135270c5c68e7bd3d3fa33d9bbba009411cc0d56047bfe756402e5a85b9",
+      "sourceIds": [
+        "cached-function:ox-6db7d803e74f1f-01"
+      ],
+      "sourceIdentity": "before_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense before_1__12"
+    },
+    {
+      "wordId": "ox-b1b886ce5f5750-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:17:32.181798+00:00",
+      "contentSha256": "ea153da4236ac210ae749d0699db26d676df5f99e4d17cea21032c8980a5cc83",
+      "bodySha256": "6ef90eddf0962f94f4501e4e9f59d8e3ca4d362df4a48e2d8e2c6bd8f98fd0bd",
+      "sourceIds": [
+        "cached-function:ox-b1b886ce5f5750-01"
+      ],
+      "sourceIdentity": "behind_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Thu hẹp so sánh at the back of/behind theo ví dụ khách sạn; không dạy rằng at the back of luôn có nghĩa bên trong."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense behind_1__12"
+    },
+    {
+      "wordId": "ox-5bcaffed4d27f7-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "7251e45d37a36605f62c423ff26c80b6842677fbba798ac85644cd13bc7dd810",
+      "bodySha256": "352c282565d34396eb88fa95282ceda2fe56700ba3e1af70287a424453bda357",
+      "sourceIds": [
+        "cached-function:ox-5bcaffed4d27f7-01"
+      ],
+      "sourceIdentity": "beside__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense beside__12"
+    },
+    {
+      "wordId": "ox-745c9326c6e9f0-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "408a207718126a16ebdf688bbade047d748a1d65b882ab188690af5d7ef7f260",
+      "bodySha256": "99d9da0235dafa128864da2e62d38e06dcefeb3d97abd9375f41aa9ee2495ccd",
+      "sourceIds": [
+        "cached-function:ox-745c9326c6e9f0-01"
+      ],
+      "sourceIdentity": "besides_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense besides_1__12"
+    },
+    {
+      "wordId": "ox-fbb27fbdc4f4dd-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "da05c03b0556f5d4ba0beb8310893fc57b4f29b18381f2696510210faa4b30aa",
+      "bodySha256": "3bfb20d858f9a573e15be63553cc4b24c0a1a5fa211078068bda5f715f72864a",
+      "sourceIds": [
+        "cached-function:ox-fbb27fbdc4f4dd-01"
+      ],
+      "sourceIdentity": "between_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense between_1__12"
+    },
+    {
+      "wordId": "ox-5e8818d1dd1914-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "1eb5c2017c5990e41b0074222a75fbc23e81e78e7847cadcedfd2eab5825fc0b",
+      "bodySha256": "14317ce6b399f8f08572b93265910543aa17bcdd7a650906323b19b879f6e16e",
+      "sourceIds": [
+        "cached-function:ox-5e8818d1dd1914-01"
+      ],
+      "sourceIdentity": "beyond_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense beyond_1__12"
+    },
+    {
+      "wordId": "ox-a7e2d26e8d1581-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "ced2b57b46b50c1c644c29c83af358e32d004b4a11cd82afc8955d41eb98025c",
+      "bodySha256": "2ba65e00de983f157e3e1f444153efc7a3a4abec5cf7b2d88f0ac4c58c9a37a8",
+      "sourceIds": [
+        "cached-function:ox-a7e2d26e8d1581-01"
+      ],
+      "sourceIdentity": "by_1__42",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense by_1__42"
+    },
+    {
+      "wordId": "ox-6dbefb4fe02322-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "bde57662cfedd0cca56ee7a76a1a27b75fe796bd68d4695072deb6f5c369e114",
+      "bodySha256": "ff72ebbf815c854a795da5b3244659eb2627f33aff43913dbb30ecd602dba929",
+      "sourceIds": [
+        "cached-function:ox-6dbefb4fe02322-01"
+      ],
+      "sourceIdentity": "despite__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense despite__12"
+    },
+    {
+      "wordId": "ox-76678e40cf8bdb-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "09c4aa9808d85a03b9bf18ab6346c99d8d719b6cc84ef4caf66b3b64ff595157",
+      "bodySha256": "9fdf6fcd16b766f99e15f24eb6d4abc99b353594f3c6a3c704d2186500a7971f",
+      "sourceIds": [
+        "cached-function:ox-76678e40cf8bdb-01"
+      ],
+      "sourceIdentity": "during__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense during__12"
+    },
+    {
+      "wordId": "ox-b11279547bc495-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "cf4ed1295016d6e36f1bf9594f2587b2b619e4bbb29c56dc02d9cea0cd12804b",
+      "bodySha256": "169b6cc22afb9ef023ee30bc8c0eae4fdbf12508d0c920abd9fd98d5a7606526",
+      "sourceIds": [
+        "cached-function:ox-b11279547bc495-01"
+      ],
+      "sourceIdentity": "except_1__15",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense except_1__15"
+    },
+    {
+      "wordId": "ox-10c22bcf4c768b-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c52439ecd6a59db6f140da20fc6b31db9b6f5afb12a81569683d5c65732d7c20",
+      "bodySha256": "66292415352f4b6258bbe1aa9192411c3f0627aaf132cb28288b48aac849b4c2",
+      "sourceIds": [
+        "cached-function:ox-10c22bcf4c768b-01"
+      ],
+      "sourceIdentity": "for_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Thay ví dụ tự nêu “a present” bằng “a letter for you” thực có trong nguồn."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense for_1__14"
+    },
+    {
+      "wordId": "ox-75857a45899985-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "f84de4ab5cc241553cdb50f28e066d3097f1d985a32992d84f18438c93efd7ac",
+      "bodySha256": "0e12268d8bdf2eb0d1cf6181a76a0881d489b32d3df9649757e577ab4219b2d0",
+      "sourceIds": [
+        "cached-function:ox-75857a45899985-01"
+      ],
+      "sourceIdentity": "from__16",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense from__16"
+    },
+    {
+      "wordId": "ox-582967534d0f90-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "f97b5280415f0af952980107248a05b2614db12495df8597968e0004083977d4",
+      "bodySha256": "df0b62f5ec8e0c5c7e7761902f8ca06e4e540e13c6fb8c7787ea742223f89ebf",
+      "sourceIds": [
+        "cached-function:ox-582967534d0f90-01"
+      ],
+      "sourceIdentity": "in_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense in_sng_1"
+    },
+    {
+      "wordId": "ox-031af55b1821e7-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "3ccfd5a1b9e6f5ebab4d7ebd311abe88b5d6e61ce803de0bd81b46880247a4de",
+      "bodySha256": "25f6eea45bd992327860aaef0b07d4975baa045936eb4bd16635d9855075f44c",
+      "sourceIds": [
+        "cached-function:ox-031af55b1821e7-01"
+      ],
+      "sourceIdentity": "including__15",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense including__15"
+    },
+    {
+      "wordId": "ox-6b847a0ed0b2c4-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "568d9061f0ab672e9b7ca57a96ebbb5d50876ad501cf8cc282270def08433886",
+      "bodySha256": "455c896385606285dfef4fc64abe8b5f2b87db566e2e564c2f006aa46e2021b9",
+      "sourceIds": [
+        "cached-function:ox-6b847a0ed0b2c4-01"
+      ],
+      "sourceIdentity": "into__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense into__14"
+    },
+    {
+      "wordId": "ox-cab2644828bcc1-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "7e9e449004adc0b95cba39f034172ba3bc28980fdfe3745b4393fdf91760e63d",
+      "bodySha256": "933d8b6a97d808d653b3263892a56e48d795d1d08dd36005380aff3f3bee3408",
+      "sourceIds": [
+        "cached-function:ox-cab2644828bcc1-01"
+      ],
+      "sourceIdentity": "like_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense like_1__12"
+    },
+    {
+      "wordId": "ox-46ba34770bccfd-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "e8398a7d2127494697ce117940803476b9ed490389a3f8a0b5f6b0841d3251bf",
+      "bodySha256": "d1ba926a69676aa78315537a8379e9df0c8b717d87d26cb637f8cc33b18d2282",
+      "sourceIds": [
+        "cached-function:ox-46ba34770bccfd-01"
+      ],
+      "sourceIdentity": "near_sng_19",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense near_sng_19"
+    },
+    {
+      "wordId": "ox-b032a8abd93a9c-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "1d405d86d1b45c228ec363d9063c93cb1993cef8085ae837c5933d043261754c",
+      "bodySha256": "cc8adb989118877c51195686a587ca5e394a1f4369f0439bd251418a419dd36b",
+      "sourceIds": [
+        "cached-function:ox-b032a8abd93a9c-01"
+      ],
+      "sourceIdentity": "next-to__9",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense next-to__9"
+    },
+    {
+      "wordId": "ox-28391d3bc64ec1-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "a599a345406d0da66818450b37f1691a7c06b98a18b6e37c1be22cbcf8ce0861",
+      "bodySha256": "008fa9741c2ce755723a3c5686dfd723af04696fb96c51817bfe2bd1b30f62da",
+      "sourceIds": [
+        "cached-function:ox-28391d3bc64ec1-01"
+      ],
+      "sourceIdentity": "of__40",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense of__40"
+    },
+    {
+      "wordId": "ox-b8d31e852725af-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "9037640f1aeab043756ba8c9cb02489239c9f57bc307318a16c3f0ec9f5d5dc8",
+      "bodySha256": "ba16010c009c4f81f05c3f0d6c13066ca9bc23aeb38421368fc916b8bb8b13cf",
+      "sourceIds": [
+        "cached-function:ox-b8d31e852725af-01"
+      ],
+      "sourceIdentity": "on_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense on_1__14"
+    },
+    {
+      "wordId": "ox-a44853642e540d-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "6791fed3a354ee7fbcfeeb0b223f2f210ea34878210be441d720915b3d953646",
+      "bodySha256": "05c518944e29dc9070257c214cee0faf28eaf4ab2dd93a7e42930b280e0b247a",
+      "sourceIds": [
+        "cached-function:ox-a44853642e540d-01"
+      ],
+      "sourceIdentity": "onto__21",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense onto__21"
+    },
+    {
+      "wordId": "ox-b427c3dec90459-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "724a5512ec86a39f5214a8bbecc4f8a6e13f26ebd6e9807ea73f9bf283b6b5b4",
+      "bodySha256": "6cbcc795b57ade922fd61fd7560a90d6b74f53969e3a7d828be6d6bd8c5fc456",
+      "sourceIds": [
+        "cached-function:ox-b427c3dec90459-01"
+      ],
+      "sourceIdentity": "per__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense per__12"
+    },
+    {
+      "wordId": "ox-383ef36928344f-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "b09488390bc5842ecc57ffdf8d44072488c3d646ae0be8fc8cb596feaafca34a",
+      "bodySha256": "cddaabcb0e12832436003e2b2559b20ce67d94a7407524d32f81a7ba0c38eead",
+      "sourceIds": [
+        "cached-function:ox-383ef36928344f-01"
+      ],
+      "sourceIdentity": "plus1_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense plus1_1__12"
+    },
+    {
+      "wordId": "ox-6b5a3ded016ab7-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "8082709db68b6e6afc0d3cf016d361c266018f33f5fcc48f64e1d997f1ee5269",
+      "bodySha256": "043904ed09c4ca771860a12576abb0b60fdc74782af73b4668ca29bf1d7d543e",
+      "sourceIds": [
+        "cached-function:ox-6b5a3ded016ab7-01"
+      ],
+      "sourceIdentity": "since_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense since_1__12"
+    },
+    {
+      "wordId": "ox-9c6725dc269a48-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c1cb31cf4de7592bf3613e78709082052ae0347c2a79f3c8197f03587bdd536e",
+      "bodySha256": "146b4c9a4c1a349df40fadb275968d67709387102431d6ec3a6007965456f253",
+      "sourceIds": [
+        "cached-function:ox-9c6725dc269a48-01"
+      ],
+      "sourceIdentity": "through_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense through_1__12"
+    },
+    {
+      "wordId": "ox-d41d9e05fcfb00-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "2f6431353b4d9f5067c1051b29626077985e2071b0f840e8f3f73cb30abdcf9e",
+      "bodySha256": "66541069d77c40de6847e3c30908b337a69158dfc64bab19e360b6f36fd744db",
+      "sourceIds": [
+        "cached-function:ox-d41d9e05fcfb00-01"
+      ],
+      "sourceIdentity": "throughout__23",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense throughout__23"
+    },
+    {
+      "wordId": "ox-663ea1bfffe503-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "e950dfedbb9566fc3e1a3008d907e18076fa85cde47bee417afedc908b6678b9",
+      "bodySha256": "ed24d3609672dc14884a456056c5c41553f611e1465e2e355ce34da0fd16711e",
+      "sourceIds": [
+        "cached-function:ox-663ea1bfffe503-01"
+      ],
+      "sourceIdentity": "to_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense to_1__14"
+    },
+    {
+      "wordId": "ox-941c41ffbda6fe-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:17:32.181798+00:00",
+      "contentSha256": "fc48754f1a1a3a22084a4ca14a9653861297db3155ad6a315810c90ce1fb6f2b",
+      "bodySha256": "00501b182a3303c34356cc4ee0e274ff1bef3b63009de925bad66b3ee3145a5a",
+      "sourceIds": [
+        "cached-function:ox-941c41ffbda6fe-01"
+      ],
+      "sourceIdentity": "towards_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Ghi rõ chứng cứ ở ghi chú ngữ pháp/nhãn vùng cấp đầu mục, không giả tất cả điểm neo nằm trong đoạn định nghĩa riêng."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "article-headword-regional-label"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected sense towards_sng_1 plus explicit article-headword regional/spelling label; these header/grammar facts are not claimed to occur inside the selected definition block"
+    },
+    {
+      "wordId": "ox-d767748a603799-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "13cbc30626b0d432fbd2a8592de3ee41156d9a145ff4f529cf5ee0dfc7ea00f8",
+      "bodySha256": "8a7b1b523c15d6721416cd2e3bf7337a761ab7443d1c26f43a4f1c28d8303324",
+      "sourceIds": [
+        "cached-function:ox-d767748a603799-01"
+      ],
+      "sourceIdentity": "under_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense under_1__12"
+    },
+    {
+      "wordId": "ox-daf76895e66d92-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "4ab063d81b4f1e14550ae05a38cfedf15ca19eb69458b5d74e2a40fc0e0730f8",
+      "bodySha256": "3fd2e8794cb1f68cefe2278927f1c6260b15efdaa0d6db804c6b87f58ae31d83",
+      "sourceIds": [
+        "cached-function:ox-daf76895e66d92-01"
+      ],
+      "sourceIdentity": "unlike_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense unlike_1__12"
+    },
+    {
+      "wordId": "ox-261b09ff8d1173-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "3a87f860b93e8d9fe7f0ed520f771e743771e097f15a1ffa1d5be894857248fb",
+      "bodySha256": "ccba839757bae67f85fb09f3f1e89400b44b5c45162a87e64c48a5a4ee9cc0ff",
+      "sourceIds": [
+        "cached-function:ox-261b09ff8d1173-01"
+      ],
+      "sourceIdentity": "upon__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Định danh lịch sử là mô tả văn bản; đã xác định sense block thật upon__14, không giả nó vốn là HTML anchor."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; exact first sense block upon__14 and its formal-equivalent-of-on usage note; historical receipt sense description retained separately"
+    },
+    {
+      "wordId": "ox-a5bfb753e5e8ac-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "58588978d4c9c30f65b646b65c241e82e9363a84e435ac334995a4017d77b3ca",
+      "bodySha256": "c2cabea528713fc05db76f614652f47fd32b6323d8474ab1e2d98a8bb7d30257",
+      "sourceIds": [
+        "cached-function:ox-a5bfb753e5e8ac-01"
+      ],
+      "sourceIdentity": "versus__19",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense versus__19"
+    },
+    {
+      "wordId": "ox-4d327af41f96c2-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "63b80906e6875f87a908da3603edea66da6be4da463379e9a9972fe47d5774b9",
+      "bodySha256": "2210a2138d835addc2e7c3d4f2147eda82ce558b4dca7097129f23a733386018",
+      "sourceIds": [
+        "cached-function:ox-4d327af41f96c2-01"
+      ],
+      "sourceIdentity": "via__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense via__14"
+    },
+    {
+      "wordId": "ox-0695b563acde46-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "dd867e598e899a09604765779bd3673fa695d46f984f4d7652f1076d6a0fcccb",
+      "bodySha256": "65716ef18f16ce850e0713096865a9793f4bb272a9c83444aa8c4a10ccb4d706",
+      "sourceIds": [
+        "cached-function:ox-0695b563acde46-01"
+      ],
+      "sourceIdentity": "with__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense with__14"
+    },
+    {
+      "wordId": "ox-1216b2a88975f9-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "ebf0e6d2211ff184577f3f368ccfbda88e80a173406dc0b8697837f137a35d2c",
+      "bodySha256": "1be0c35d88bce4040e7b88afc8f8a66088e49c0cfcead2a4fadbff352dd7b826",
+      "sourceIds": [
+        "cached-function:ox-1216b2a88975f9-01"
+      ],
+      "sourceIdentity": "without_1__17",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense without_1__17"
+    },
+    {
+      "wordId": "ox-add339ab9bc935-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "91c72d6e5905adeb37630b888a991537ca34f082c2639b77265092ca7927ae2a",
+      "bodySha256": "fb1d30ff824a0d13cdfe5c989fc80e4c0d9bd817155685b600858b8c420f4e32",
+      "sourceIds": [
+        "cached-function:ox-add339ab9bc935-01"
+      ],
+      "sourceIdentity": "albeit__16",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Tách rõ ví dụ trạng từ của nguồn với cụm tính từ trong câu biên soạn đã rà; không gán cả hai cho ví dụ nguyên văn của nhà xuất bản."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense albeit__16"
+    },
+    {
+      "wordId": "ox-2e1d76579d44d7-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "d819438ac1de55b854bb4b96d2ef48302ec80bb2a9fdbbb8dd5beb6ba612416e",
+      "bodySha256": "6fb0e770fd567359901eb6012dc7d2b04e2fe9a3099601130a3f2d1e02b5ca2f",
+      "sourceIds": [
+        "cached-function:ox-2e1d76579d44d7-01"
+      ],
+      "sourceIdentity": "although__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense although__12"
+    },
+    {
+      "wordId": "ox-6201111b83a0cb-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "eabf054ca4f46ba4350a9e97772e2cf210baa7150b6c0eccb054fcaa39454ab5",
+      "bodySha256": "d1545cb939bd5d763dffbd6ea50cfec3c4bea96461678dfb4bbe2b4006b4874d",
+      "sourceIds": [
+        "cached-function:ox-6201111b83a0cb-01"
+      ],
+      "sourceIdentity": "and__23",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense and__23"
+    },
+    {
+      "wordId": "ox-a511aeeeb8a119-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "10b5faa861c2f97b190289465a9a66bb82049d5ffb3ac053f1d9efb84c7a6c3a",
+      "bodySha256": "f92696dffa346e29b1d5f8f65054b60245f3b6bb8b9a038cb7fbec1e2354893b",
+      "sourceIds": [
+        "cached-function:ox-a511aeeeb8a119-01"
+      ],
+      "sourceIdentity": "because__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense because__14"
+    },
+    {
+      "wordId": "ox-cdc29937887188-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "d5010a9a4a9d965a5a0d0ea2898c3c053322900b6d62239eb3d5288c1e984275",
+      "bodySha256": "038b9bf9a9143e4c8e9cacf06a11bd972dbb5095fe5831f2f36fa9dc01122e76",
+      "sourceIds": [
+        "cached-function:ox-cdc29937887188-01"
+      ],
+      "sourceIdentity": "but_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense but_1__14"
+    },
+    {
+      "wordId": "ox-935f68319d4f22-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "d34c729d0779ebd435253c314f4f3a7fe37867642d5ba35172b972c8944ffa1e",
+      "bodySha256": "382a26a16ac41a57e83ebc8ba181783d0fbecf1658ea957e71c50f7965b5de78",
+      "sourceIds": [
+        "cached-function:ox-935f68319d4f22-01"
+      ],
+      "sourceIdentity": "if_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense if_1__12"
+    },
+    {
+      "wordId": "ox-fb14067bfdd035-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "a7839f6321626a210c2c2d562df1090f58895811cfc1d6b558c712adb57df3bf",
+      "bodySha256": "c2a79110f50ccb357f9a70436e0b74de9462cefcb3e40a91961cf9f7bdd01e48",
+      "sourceIds": [
+        "cached-function:ox-fb14067bfdd035-01"
+      ],
+      "sourceIdentity": "nor__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense nor__12"
+    },
+    {
+      "wordId": "ox-7175517a370b5c-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "84ed8ba3cf47078f627fecc43c97d47246209a75968647f641b147460b286014",
+      "bodySha256": "6979b459ecf221ce2b55f57a255e3bdee99ccb76b778fd1febb98db2e8aae51c",
+      "sourceIds": [
+        "cached-function:ox-7175517a370b5c-01"
+      ],
+      "sourceIdentity": "or_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense or_1__14"
+    },
+    {
+      "wordId": "ox-7383711c1b05e7-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "c488e821ecdd513547dde5143792481e8eba5535a992097fc04baeb5bb456a59",
+      "bodySha256": "6f9beaae09013be6146861e668a901348ba9f8236222dde4e1b327bb0af0c693",
+      "sourceIds": [
+        "cached-function:ox-7383711c1b05e7-01"
+      ],
+      "sourceIdentity": "than_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense than_sng_1"
+    },
+    {
+      "wordId": "ox-a9bbc0222075be-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "5527c5b1892fb7d7a1437d85494a68155e881a2f339fac0c0d0d5da2b506e846",
+      "bodySha256": "76e095edfbe205286aba1f85775396da5add09e85e9ada98ff49eb76b22876b9",
+      "sourceIds": [
+        "cached-function:ox-a9bbc0222075be-01"
+      ],
+      "sourceIdentity": "though_1__12",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense though_1__12"
+    },
+    {
+      "wordId": "ox-a64e98ff18a830-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "49fcaec5ade134e50eaa2540002bb5ed492046e60076c66ed3904d2ba1c360fa",
+      "bodySha256": "9680563d8f4402a3d559a484ceffd599d3eb02218114e61904083cca6133be99",
+      "sourceIds": [
+        "cached-function:ox-a64e98ff18a830-01"
+      ],
+      "sourceIdentity": "till_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense till_sng_1"
+    },
+    {
+      "wordId": "ox-2e3200de84b9ca-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "eb8387b6816da8e22785a6f6cda11946a695e7df57e287445c0c3ee4955e7ef9",
+      "bodySha256": "26741da86b379eae94c31496d8f700d6955f5c4e620f611b5619458afd04082e",
+      "sourceIds": [
+        "cached-function:ox-2e3200de84b9ca-01"
+      ],
+      "sourceIdentity": "until__24",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense until__24"
+    },
+    {
+      "wordId": "ox-d2e44a77c2ea0c-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "d7061c3a2c85ae7e9c8f6e4760563cb6ee4b875570debe4c1c794761097d5fc4",
+      "bodySha256": "66ad2fd3f57638d7592e7bb831be5cd9bde73aa9408b9310dab35e1c55eac764",
+      "sourceIds": [
+        "cached-function:ox-d2e44a77c2ea0c-01"
+      ],
+      "sourceIdentity": "whenever_1__24",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense whenever_1__24"
+    },
+    {
+      "wordId": "ox-b3922e60250ba1-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "4949041596b4aeaf1b8df4f2bbd03152a846192272230b2f31cdeaa3ec3d2788",
+      "bodySha256": "56864bc7f7af3cc6f3c36df2b94ccdd5220ad4ecd4cdb2bee127eb0e072cef33",
+      "sourceIds": [
+        "cached-function:ox-b3922e60250ba1-01"
+      ],
+      "sourceIdentity": "wherever_1__14",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense wherever_1__14"
+    },
+    {
+      "wordId": "ox-07a8750738828f-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:14:35.576660+00:00",
+      "contentSha256": "5ecb7fe6240949caf329936fd58350bcd932bd03654eb2102d4e81738dae8017",
+      "bodySha256": "0fd05568e2d12ffbc0116ce7582e129037fb7f8d4aa9acd042c5502638225004",
+      "sourceIds": [
+        "cached-function:ox-07a8750738828f-01"
+      ],
+      "sourceIdentity": "while_1__20",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "selected-sense"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected source sense while_1__20"
+    },
+    {
+      "wordId": "ox-b5293f2894ae49-01",
+      "verdict": "approved",
+      "authorId": "cached_function_usage",
+      "reviewerId": "review_function_notes",
+      "reviewedAt": "2026-11-10T02:17:32.181798+00:00",
+      "contentSha256": "35008c0be01e53ecd8067fdfe8e16a857690790cfdec6e1bfc5b43df65bfd41c",
+      "bodySha256": "e51cc7055a791eab65e71a2ecf5601ff7dc0e9c1dab88e1e06a1d71b8f85e5d2",
+      "sourceIds": [
+        "cached-function:ox-b5293f2894ae49-01"
+      ],
+      "sourceIdentity": "whilst_sng_1",
+      "checks": {
+        "sourceBodySha256": true,
+        "selectedMeaningAndPOS": true,
+        "patternsAndVietnameseNote": true,
+        "unchangedReviewedBilingualContext": true,
+        "scopeAndExceptions": true
+      },
+      "corrections": [
+        "Ghi rõ chứng cứ ở ghi chú ngữ pháp/nhãn vùng cấp đầu mục, không giả tất cả điểm neo nằm trong đoạn định nghĩa riêng."
+      ],
+      "comment": "Đã đọc các mẫu dùng, ghi chú Việt, câu và bản dịch cùng đoạn nghĩa và ngữ cảnh tiếng Anh thực trong bản nguồn lưu; không phải lượt truy cập publisher mới.",
+      "anchorScopes": [
+        {
+          "anchorIndex": 0,
+          "scope": "article-headword-regional-label"
+        },
+        {
+          "anchorIndex": 1,
+          "scope": "article-headword-regional-label"
+        },
+        {
+          "anchorIndex": 2,
+          "scope": "selected-sense"
+        }
+      ],
+      "sourceScope": "usage; selected sense whilst_sng_1 plus explicit article-headword regional/spelling label; these header/grammar facts are not claimed to occur inside the selected definition block"
+    }
+  ]
+}

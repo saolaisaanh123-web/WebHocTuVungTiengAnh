@@ -1,4 +1,10 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, {
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { createRoot } from "react-dom/client";
 import {
   ArrowRight,
@@ -66,7 +72,6 @@ import {
   getUsage,
   normalizeVocabularyLookup,
   prioritizeExactVocabularyMatches,
-  vocabularyLookupText,
 } from "./usage";
 import { selectLearningEvidence } from "./evidence";
 import { mergeBackupSchedules } from "./schedule-state";
@@ -86,6 +91,9 @@ import {
   hasChosenStudySkill,
 } from "./learning-preferences";
 import CollectionBrowser from "./CollectionBrowser";
+import { stabilizeLearningView } from "./learning-view";
+import { useVocabularyLookup } from "./useVocabularyLookup";
+import { useVisibleMemo } from "./visible-memo";
 import {
   rankNewWords,
   recommendWords,
@@ -96,6 +104,7 @@ import { LearningInsights } from "./LearningInsights";
 import ConversationPractice from "./ConversationPractice";
 import { dialogues, listeningDialogues } from "./conversations";
 import WritingFeedback from "./WritingFeedback";
+import { ImeInput, ImeTextarea, isImeKeyboardEvent } from "./ImeInput";
 import MeaningPractice from "./MeaningPractice";
 import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
@@ -120,6 +129,9 @@ import {
   type WritingAttempt,
   type LearningMode,
 } from "./practice-data";
+const emptyLearningState = empty();
+const emptyLearningReport = analyzeLearning(emptyLearningState);
+const emptyLearningEvidence = selectLearningEvidence(emptyLearningState);
 const uid = () => crypto.randomUUID();
 const collectionLabels: Record<string, string> = {
   "common-senses": "Nghĩa thông dụng bổ sung",
@@ -212,7 +224,15 @@ function App() {
     [feedback, setFeedback] = useState<string>(),
     [pendingAssessment, setPendingAssessment] = useState<PendingAssessment>(),
     [busy, setBusy] = useState(false),
+    [pausePending, setPausePending] = useState(false),
     [summary, setSummary] = useState<string>();
+  const learningViewRef = useRef<State>(state);
+  const learningState = useMemo(() => {
+    const next = stabilizeLearningView(learningViewRef.current, state);
+    learningViewRef.current = next;
+    return next;
+  }, [state]);
+  const deferredSearch = useDeferredValue(search);
   const hasModal =
     !!detail || editor !== undefined || !!pending || !!backup || settings;
   const displayWord = (word?: Word) =>
@@ -249,6 +269,7 @@ function App() {
         ?.focus(),
     );
     const handle = (e: KeyboardEvent) => {
+      if (isImeKeyboardEvent(e)) return;
       const dialogs = Array.from(
         document.querySelectorAll<HTMLElement>(".modal"),
       ).filter((d) => d.getClientRects().length > 0);
@@ -350,8 +371,13 @@ function App() {
       });
     return draftWrites.current;
   };
-  const updateDraft = (value: string, shown = revealed, helped = hint) => {
-    setAnswer(value);
+  const updateDraft = (
+    value: string,
+    shown = revealed,
+    helped = hint,
+    render = true,
+  ) => {
+    if (render) setAnswer(value);
     const draft = {
       key: taskKey,
       answer: value,
@@ -367,13 +393,19 @@ function App() {
     );
   };
   const pause = async () => {
-    clearTimeout(draftTimer.current);
-    await persistDraft();
-    stopAudio();
-    setPage("today");
-    setNotice(
-      "Đã lưu phiên và câu trả lời đang viết. Bạn có thể tiếp tục sau.",
-    );
+    if (pausePending || busy) return;
+    setPausePending(true);
+    try {
+      clearTimeout(draftTimer.current);
+      await persistDraft();
+      stopAudio();
+      setPage("today");
+      setNotice(
+        "Đã lưu phiên và câu trả lời đang viết. Bạn có thể tiếp tục sau.",
+      );
+    } finally {
+      setPausePending(false);
+    }
   };
   const resetFilters = () => {
     setSearch("");
@@ -659,13 +691,17 @@ function App() {
   const active = useMemo(
       () =>
         sortForLearning(
-          Object.values(state.entries).filter((e) => !e.archived),
+          Object.values(learningState.entries).filter((e) => !e.archived),
         ),
-      [state.entries],
+      [learningState.entries],
     ),
     now = Date.now();
-  const due = scheduledReviews(state).filter(
-    ([, schedule]) => schedule.due <= now,
+  const due = useMemo(
+    () =>
+      scheduledReviews(learningState).filter(
+        ([, schedule]) => schedule.due <= now,
+      ),
+    [learningState.entries, learningState.schedules, Math.floor(now / 60_000)],
   );
   const dueWords = new Set(due.map(([k]) => k.slice(0, k.lastIndexOf(":"))))
     .size;
@@ -674,54 +710,71 @@ function App() {
       .filter(([, s]) => day(s.due) < day(now))
       .map(([k]) => k.slice(0, k.lastIndexOf(":"))),
   ).size;
-  const studiedIds = new Set(state.history.map((h) => h.wordId));
-  const learningMode = state.learningMode || "smart";
+  const studiedIds = useMemo(
+    () => new Set(learningState.history.map((h) => h.wordId)),
+    [learningState.history],
+  );
+  const learningMode = learningState.learningMode || "smart";
   const freshRecommendations = useMemo(
     () =>
       rankNewWords(
-        state,
-        freshForPreference(active, state.learningFloor).filter(
+        learningState,
+        freshForPreference(active, learningState.learningFloor).filter(
           (e) =>
-            (!level || e.word.level === level) && hasChosenStudySkill(state, e),
+            (!level || e.word.level === level) &&
+            hasChosenStudySkill(learningState, e),
         ),
         learningMode,
         now,
       ),
     [
-      state.entries,
-      state.history,
-      state.schedules,
-      state.exposures,
-      state.exposureEvents,
-      state.learningFloor,
-      state.studySkills,
+      learningState.entries,
+      learningState.history,
+      learningState.schedules,
+      learningState.exposures,
+      learningState.exposureEvents,
+      learningState.learningFloor,
+      learningState.studySkills,
       learningMode,
       level,
       day(now),
     ],
   );
-  const fresh = freshRecommendations.map((r) => r.entry);
-  const studiedToday = new Set(
-    state.history.filter((h) => day(h.time) === day(now)).map((h) => h.wordId),
+  const fresh = useMemo(
+    () => freshRecommendations.map((r) => r.entry),
+    [freshRecommendations],
   );
-  const newToday = active.filter(
-    (e) => e.enrolled && e.enrolledAt && day(e.enrolledAt) === day(now),
-  ).length;
+  const studiedToday = useMemo(
+    () =>
+      new Set(
+        learningState.history
+          .filter((h) => day(h.time) === day(now))
+          .map((h) => h.wordId),
+      ),
+    [learningState.history, day(now)],
+  );
+  const newToday = useMemo(
+    () =>
+      active.filter(
+        (e) => e.enrolled && e.enrolledAt && day(e.enrolledAt) === day(now),
+      ).length,
+    [active, day(now)],
+  );
   const todayPlan = useMemo(
-    () => planScheduledStudy(state, active, fresh, now),
+    () => planScheduledStudy(learningState, active, fresh, now),
     [
-      state.entries,
-      state.history,
-      state.schedules,
-      state.daily,
-      state.studySkills,
+      learningState.entries,
+      learningState.history,
+      learningState.schedules,
+      learningState.daily,
+      learningState.studySkills,
       active,
       freshRecommendations,
       Math.floor(now / 60_000),
     ],
   );
   const planned = todayPlan.freshWords;
-  const resumable = state.session || state.pausedScheduled;
+  const resumable = learningState.session || learningState.pausedScheduled;
   const estimatedTasks = resumable
     ? resumable.queue.slice(resumable.index)
     : [
@@ -730,63 +783,79 @@ function App() {
         ...todayPlan.introductions,
       ];
   const estimatedMinutes = estimateStudyMinutes(estimatedTasks);
-  const forecast = reviewForecast(state, now);
-  const lookupQuery = normalizeVocabularyLookup(search);
-  const needsLookupIndex = !!lookupQuery;
-  const lookupIndex = useMemo(
-    // An empty query matches every entry without reading its usage/cloze.
-    // Build the full reference index only after the learner starts a search.
+  const forecast = useMemo(
+    () => reviewForecast(learningState, now),
+    [learningState.entries, learningState.schedules, day(now)],
+  );
+  const lookupQuery = normalizeVocabularyLookup(deferredSearch);
+  const { index: lookupIndex, ready: lookupReady } = useVocabularyLookup(
+    active,
+    page === "library" || !!lookupQuery,
+  );
+  const lookupPending = !!lookupQuery && !lookupReady;
+  const searchPending = search !== deferredSearch || lookupPending;
+  const filtered = useMemo(
     () =>
-      needsLookupIndex
-        ? new Map(
-            active.map((entry) => [
-              entry.word.id,
-              vocabularyLookupText(entry.word),
-            ]),
-          )
-        : new Map<string, string>(),
-    [active, needsLookupIndex],
+      lookupPending
+        ? []
+        : prioritizeExactVocabularyMatches(
+            active.filter(
+              (e) =>
+                (!lookupQuery ||
+                  (lookupIndex?.get(e.word.id) || "").includes(lookupQuery)) &&
+                (!topic || (e.word.topics || "").split(",").includes(topic)) &&
+                (!collection ||
+                  (e.word.collections || "").split(",").includes(collection)) &&
+                (!level || e.word.level === level) &&
+                (!status ||
+                  (status === "usage"
+                    ? !!getUsage(e.word)
+                    : status === "known"
+                      ? e.known
+                      : status === "new"
+                        ? !studiedIds.has(e.word.id)
+                        : studiedIds.has(e.word.id))),
+            ),
+            lookupQuery,
+          ),
+    [
+      active,
+      lookupIndex,
+      lookupPending,
+      lookupQuery,
+      topic,
+      collection,
+      level,
+      status,
+      studiedIds,
+    ],
   );
-  const filtered = prioritizeExactVocabularyMatches(
-    active.filter(
-      (e) =>
-        (!lookupQuery ||
-          (lookupIndex.get(e.word.id) || "").includes(lookupQuery)) &&
-        (!topic || (e.word.topics || "").split(",").includes(topic)) &&
-        (!collection ||
-          (e.word.collections || "").split(",").includes(collection)) &&
-        (!level || e.word.level === level) &&
-        (!status ||
-          (status === "usage"
-            ? !!getUsage(e.word)
-            : status === "known"
-              ? e.known
-              : status === "new"
-                ? !studiedIds.has(e.word.id)
-                : studiedIds.has(e.word.id))),
-    ),
-    lookupQuery,
-  );
-  const practiceEligible = filtered.filter((e) =>
-    canPractice(e.word, practice),
+  const practiceEligible = useMemo(
+    () => filtered.filter((e) => canPractice(e.word, practice)),
+    [filtered, practice],
   );
   const practiceRecommendations = useMemo(
     () =>
-      recommendWords(state, practiceEligible, {
-        mode: learningMode,
-        intent: "practice",
-        skill: practice,
-        limit: 20,
-        now,
-      }),
+      page === "practice" && !searchPending
+        ? recommendWords(learningState, practiceEligible, {
+            mode: learningMode,
+            intent: "practice",
+            skill: practice,
+            limit: 20,
+            now,
+          })
+        : [],
     [
-      state.entries,
-      state.history,
-      state.exposures,
-      state.exposureEvents,
+      page,
+      searchPending,
+      filtered,
+      learningState.entries,
+      learningState.history,
+      learningState.exposures,
+      learningState.exposureEvents,
       learningMode,
       practice,
-      search,
+      deferredSearch,
       topic,
       collection,
       level,
@@ -794,27 +863,37 @@ function App() {
       day(now),
     ],
   );
-  const learningReport = useMemo(
-    () => analyzeLearning(state, now),
+  const learningReport = useVisibleMemo(
+    page === "today" || page === "progress",
+    () => analyzeLearning(learningState, now),
     [
-      state.entries,
-      state.history,
-      state.schedules,
-      state.exposures,
-      state.exposureEvents,
-      state.writing,
-      state.conversations,
+      learningState.entries,
+      learningState.history,
+      learningState.schedules,
+      learningState.exposures,
+      learningState.exposureEvents,
+      learningState.writing,
+      learningState.conversations,
       Math.floor(now / 60_000),
     ],
+    emptyLearningReport,
   );
-  const learningEvidence = useMemo(
-    () => selectLearningEvidence(state, now),
-    [state, day(now)],
+  const learningEvidence = useVisibleMemo(
+    page === "progress",
+    () => selectLearningEvidence(learningState, now),
+    [
+      learningState.entries,
+      learningState.history,
+      learningState.exposures,
+      learningState.exposureEvents,
+      Math.floor(now / 60_000),
+    ],
+    emptyLearningEvidence,
   );
   const reviewWordId =
     writingReview?.wordId ||
-    state.writing?.at(-1)?.wordId ||
-    state.history
+    learningState.writing?.at(-1)?.wordId ||
+    learningState.history
       .slice()
       .reverse()
       .find((r) => r.skill === 5)?.wordId ||
@@ -841,7 +920,10 @@ function App() {
     ]
       .filter(Boolean)
       .join(" · ") || "Toàn bộ Kho từ";
-  const readyCount = active.filter((e) => canPractice(e.word, 0)).length;
+  const readyCount = useMemo(
+    () => active.filter((e) => canPractice(e.word, 0)).length,
+    [active],
+  );
   const pageCount = Math.max(1, Math.ceil(filtered.length / 60));
   const currentLibraryPage = Math.min(libraryPage, pageCount);
   const visibleWords = filtered.slice(
@@ -864,11 +946,23 @@ function App() {
     () => setLibraryPage(1),
     [search, topic, collection, level, status],
   );
-  const selectOptions = (key: string) => [
-    ...new Set(
-      active.flatMap((e) => (e.word[key] || "").split(",")).filter(Boolean),
-    ),
-  ];
+  const libraryOptions = useMemo(
+    () =>
+      Object.fromEntries(
+        ["topics", "collections", "level"].map((key) => [
+          key,
+          [
+            ...new Set(
+              active
+                .flatMap((e) => (e.word[key] || "").split(","))
+                .filter(Boolean),
+            ),
+          ],
+        ]),
+      ),
+    [active],
+  );
+  const selectOptions = (key: string) => libraryOptions[key] || [];
   const notifyError = (e: unknown) => {
     if (e instanceof StorageConflictError)
       read()
@@ -1398,8 +1492,12 @@ function App() {
         session: { ...s, index: s.index + 1, draft: undefined },
       });
   }
-  const history = state.history.filter(
-    (h) => range === 0 || h.time >= now - range * 86400000,
+  const history = useMemo(
+    () =>
+      learningState.history.filter(
+        (h) => range === 0 || h.time >= now - range * 86400000,
+      ),
+    [learningState.history, range, Math.floor(now / 60_000)],
   );
   const inPeriod = (h: State["history"][number]) =>
     range === 0 || h.time >= now - range * 86400000;
@@ -1418,12 +1516,15 @@ function App() {
     ["forgotten", "Thường quên lại (ít nhất 2 lượt)"],
     ["insufficient", "Chưa đủ dữ liệu để kết luận"],
   ];
-  const periodHistory = new Map<string, typeof history>();
-  for (const r of evidenceHistory) {
-    const list = periodHistory.get(r.wordId) || [];
-    list.push(r);
-    periodHistory.set(r.wordId, list);
-  }
+  const periodHistory = useMemo(() => {
+    const groups = new Map<string, typeof history>();
+    for (const r of evidenceHistory) {
+      const list = groups.get(r.wordId) || [];
+      list.push(r);
+      groups.set(r.wordId, list);
+    }
+    return groups;
+  }, [learningEvidence, range, Math.floor(now / 60_000)]);
   useEffect(() => setEvidenceLimit(100), [focus, range]);
   const evidenceList =
     page === "progress"
@@ -2182,12 +2283,12 @@ function App() {
               <div className="toolbar">
                 <label className="search">
                   <Search size={18} />
-                  <input
+                  <ImeInput
                     aria-label="Tìm từ và nghĩa"
                     aria-describedby="vocabulary-search-help"
                     placeholder="Tìm từ, dạng động từ hoặc cách dùng…"
                     value={search}
-                    onChange={(e) => setSearch(e.target.value)}
+                    onValueChange={setSearch}
                   />
                 </label>
                 <select
@@ -2273,12 +2374,14 @@ function App() {
                 className="word-grid"
                 ref={libraryExposureRef}
                 data-total-items={filtered.length}
+                aria-busy={searchPending}
                 tabIndex={-1}
                 aria-label="Kết quả Kho từ"
               >
                 {visibleWords.map((e) => (
                   <button
                     className="word-card"
+                    disabled={searchPending}
                     key={e.word.id}
                     onClick={() => openDetail(e.word.id)}
                   >
@@ -2345,7 +2448,12 @@ function App() {
                   </button>
                 </div>
               )}
-              {!filtered.length && (
+              {searchPending && (
+                <p role="status">
+                  Đang tìm trong kho từ… Bạn có thể tiếp tục nhập.
+                </p>
+              )}
+              {!searchPending && !filtered.length && (
                 <div className="empty-state">
                   Không có từ phù hợp. Thử bỏ bộ lọc hoặc thêm từ của bạn.
                 </div>
@@ -2504,7 +2612,7 @@ function App() {
               </p>
               <button
                 className="primary"
-                disabled={!practiceRecommendations.length}
+                disabled={searchPending || !practiceRecommendations.length}
                 onClick={() => start(false)}
               >
                 Bắt đầu luyện · {practiceRecommendations.length} mục{" "}
@@ -2550,8 +2658,11 @@ function App() {
                 >
                   Bỏ qua và tiếp tục
                 </button>
-                <button onClick={() => pause().catch(notifyError)}>
-                  Lưu & tạm dừng
+                <button
+                  disabled={pausePending || busy}
+                  onClick={() => pause().catch(notifyError)}
+                >
+                  {pausePending ? "Đang lưu phiên…" : "Lưu & tạm dừng"}
                 </button>
               </section>
             )}
@@ -2564,8 +2675,11 @@ function App() {
             canPractice(w, task.skill) && (
               <>
                 <div className="study-top">
-                  <button onClick={() => pause().catch(notifyError)}>
-                    ← Lưu & tạm dừng
+                  <button
+                    disabled={pausePending || busy}
+                    onClick={() => pause().catch(notifyError)}
+                  >
+                    {pausePending ? "Đang lưu phiên…" : "← Lưu & tạm dừng"}
                   </button>
                   <span>
                     {state.session.scheduled ? "Ôn theo lịch" : "Luyện tự do"} ·{" "}
@@ -2741,19 +2855,26 @@ function App() {
                       wordId={w.id}
                       initialText={answer}
                       onTextChange={(value) => updateDraft(value)}
+                      onCompositionDraft={(value) =>
+                        updateDraft(value, revealed, hint, false)
+                      }
                       disabled={!!feedback}
                       onSave={saveWriting}
                     />
                   )}
                   {![0, 2, 5].includes(task.skill) && (
-                    <textarea
+                    <ImeTextarea
+                      key={taskKey}
                       aria-label="Câu trả lời"
                       placeholder={
                         task.skill === 5 ? "Câu của bạn…" : "Gõ câu trả lời…"
                       }
                       value={answer}
                       disabled={!!feedback || !!pendingAssessment}
-                      onChange={(e) => updateDraft(e.target.value)}
+                      onValueChange={(value) => updateDraft(value)}
+                      onCompositionDraft={(value) =>
+                        updateDraft(value, revealed, hint, false)
+                      }
                     />
                   )}{" "}
                   {!feedback && !revealed && (
@@ -2841,6 +2962,7 @@ function App() {
                       <small lang="vi">{exercise.example_vi}</small>
                       <UsageNotes
                         word={w}
+                        originalReviewed={entry?.origin === "default"}
                         speak={speak}
                         onExposeWrittenForms={exposeForms}
                         compact
@@ -3307,6 +3429,12 @@ function App() {
             state={state}
             speak={speak}
             onExposeWrittenForms={exposeForms}
+            onOpenRelated={openDetail}
+            onWrite={(wordId) => {
+              setWritingReview({ wordId });
+              setDetail(undefined);
+              openWritingReview();
+            }}
             edit={() => {
               setEditor(serialize([state.entries[detail].word]));
               setDetail(undefined);
@@ -3328,11 +3456,11 @@ function App() {
               Giữ nguyên ID để giữ lịch sử. Đổi nghĩa hoặc đáp án sẽ đặt lại
               lịch ôn liên quan; nếu tạo nghĩa riêng, dùng ID mới.
             </p>
-            <textarea
+            <ImeTextarea
               className="editor"
               aria-label="Nội dung mục từ"
               value={editor}
-              onChange={(e) => setEditor(e.target.value)}
+              onValueChange={setEditor}
             />
             <button
               className="primary"

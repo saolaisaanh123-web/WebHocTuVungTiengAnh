@@ -1,3 +1,4 @@
+import { ImeInput } from "./ImeInput";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowDownAZ,
@@ -37,7 +38,7 @@ const searchable = (value: string) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[đĐ]/g, "d")
-    .toLocaleLowerCase("vi-VN");
+    .toLowerCase();
 
 function matchesCollection(entry: Entry, kind: CollectionBrowserProps["kind"]) {
   if (entry.archived) return false;
@@ -216,12 +217,12 @@ export default function CollectionBrowser({
           <label className="coll-sr-only" htmlFor={`coll-${kind}-search`}>
             Tìm trong {title}: từ, nghĩa hoặc ghi chú
           </label>
-          <input
+          <ImeInput
             id={`coll-${kind}-search`}
             type="search"
             value={query}
             placeholder="Tìm từ, nghĩa hoặc ghi chú…"
-            onChange={(event) => setQuery(event.target.value)}
+            onValueChange={setQuery}
             aria-controls={resultsId}
           />
           {query && (

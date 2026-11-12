@@ -1,0 +1,5560 @@
+[
+  {
+    "wordId": "slang-irl-offline-01",
+    "headword": "IRL",
+    "partOfSpeech": "adverb",
+    "meaningVi": "ngoài đời thực; khi gặp trực tiếp",
+    "patterns": [
+      {
+        "form": "IRL trong giao tiếp trực tuyến",
+        "explanation": "Nói đến việc diễn ra ngoài đời thực, thay vì chỉ trên mạng."
+      }
+    ],
+    "note": "Nguồn ghi IRL là chữ viết tắt của in real life. Trong mục đang học, cụm rút gọn bổ sung bối cảnh ngoài đời thực; nhãn từ loại trong bài nguồn là abbreviation, không phải một mục trạng từ riêng.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-irl-offline-01",
+      "en": "She is just as funny IRL as she is online.",
+      "vi": "Ngoài đời cô ấy cũng hài hước như trên mạng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-irl-offline-01",
+        "url": "https://www.merriam-webster.com/dictionary/IRL",
+        "title": "IRL Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "70e16d5f0d7be3f98f09c32edf55adaee0ab6eb1ca9d64bd4650e3ec30daa402",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-1 (IRL, abbreviation), definition 2; source article labels this item an abbreviation; contextual function is recorded separately, not relabelled as the article POS",
+        "identity": {
+          "headword": "IRL",
+          "partOfSpeech": "adverb",
+          "senseId": "dictionary-entry-1 (IRL, abbreviation), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "0882ba6ed946939f0a1e4f03b412e9c1b36a4d8c56daa36ebe1c1a57b1122551",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-irl-offline-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-irl-offline-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-irl-offline-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-97519f7c288b36-01",
+    "headword": "anyway",
+    "partOfSpeech": "adverb",
+    "meaningVi": "dù vậy; bất chấp điều vừa được nhắc đến",
+    "patterns": [
+      {
+        "form": "mệnh đề + anyway",
+        "explanation": "Nêu việc vẫn xảy ra mặc dù có điều vừa nói có thể cản trở."
+      }
+    ],
+    "note": "Nguồn minh họa nước lạnh nhưng người nói vẫn tắm: anyway nêu ý dù vậy. Đây không phải nghĩa chuyển chủ đề của anyway trong một số tình huống khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-97519f7c288b36-01",
+      "en": "The tickets were expensive, but we bought them anyway.",
+      "vi": "Vé đắt nhưng dù vậy chúng tôi vẫn mua.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-97519f7c288b36-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anyway",
+        "title": "anyway adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "785b7601884c38184f49758cd41bf8f9e2aeae435ea00f6f776caa8e91aaf93a",
+        "status": 200,
+        "scope": "usage; selected source sense anyway__34",
+        "identity": {
+          "headword": "anyway",
+          "partOfSpeech": "adverb",
+          "senseId": "anyway__34"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "a3ab9fabe50d196a360b6743e7d35682eb0901c1e6431f2778e101c81bd85bb9",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-97519f7c288b36-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-97519f7c288b36-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-97519f7c288b36-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-7dd530c4d36da4-01",
+    "headword": "else",
+    "partOfSpeech": "adverb",
+    "meaningVi": "khác; nữa",
+    "patterns": [
+      {
+        "form": "what/anything/something + else",
+        "explanation": "Nói thêm thứ khác ngoài điều đã nhắc đến."
+      }
+    ],
+    "note": "Nguồn đặt else sau what và anything trong What else…? và anything else. Trong mẫu đang học, không đảo thành else anything.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-7dd530c4d36da4-01",
+      "en": "Who else can help us carry these boxes?",
+      "vi": "Còn ai có thể giúp chúng tôi mang những hộp này?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-7dd530c4d36da4-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/else",
+        "title": "else adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ab91e38eb5e777d5b02de4b30b9375532d22b430e09074b88cf5235e1c4b1bfd",
+        "status": 200,
+        "scope": "usage; selected source sense else__17",
+        "identity": {
+          "headword": "else",
+          "partOfSpeech": "adverb",
+          "senseId": "else__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "bfd67d03b6cfca10b9c7e97a0e43011ef79d5fa963de8e789920a2888116ddc7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7dd530c4d36da4-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7dd530c4d36da4-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7dd530c4d36da4-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-8044aae1f86875-01",
+    "headword": "how",
+    "partOfSpeech": "adverb",
+    "meaningVi": "như thế nào; bằng cách nào",
+    "patterns": [
+      {
+        "form": "How + câu hỏi?",
+        "explanation": "Hỏi một việc được làm theo cách nào."
+      },
+      {
+        "form": "how to + động từ",
+        "explanation": "Nêu cách thực hiện một hành động trong mẫu được nguồn ghi nhận."
+      }
+    ],
+    "note": "Nguồn phân biệt câu hỏi How does it work? với phần chỉ cách làm trong show you how to load the software. How ở nghĩa này hỏi cách thức, không phải luôn hỏi số lượng.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-8044aae1f86875-01",
+      "en": "How do I change the language settings?",
+      "vi": "Tôi đổi cài đặt ngôn ngữ bằng cách nào?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-8044aae1f86875-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/how",
+        "title": "how adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6319bd6708ad77752faaa610f8d7e54c12aad52ea5fb15d196c4267e1952c7ec",
+        "status": 200,
+        "scope": "usage; selected source sense how__12",
+        "identity": {
+          "headword": "how",
+          "partOfSpeech": "adverb",
+          "senseId": "how__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "920d95c64f8bb4868742a77a1ffaec3add5c98538c50ecd7a20ecd967d9904d2",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8044aae1f86875-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8044aae1f86875-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8044aae1f86875-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-b7b30d6e4f8c86-01",
+    "headword": "lot",
+    "partOfSpeech": "adverb",
+    "meaningVi": "nhiều; rất nhiều",
+    "patterns": [
+      {
+        "form": "động từ + a lot",
+        "explanation": "Nói làm một việc rất nhiều hoặc thường xuyên trong những mẫu nguồn ghi nhận."
+      }
+    ],
+    "note": "Đầu từ được lưu là lot, nhưng mẫu trạng từ đang học dùng a lot: care a lot hoặc play tennis quite a lot. Không nhầm với a lot of + danh từ, là một cấu trúc lượng từ khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-b7b30d6e4f8c86-01",
+      "en": "Her pronunciation has improved a lot.",
+      "vi": "Phát âm của cô ấy đã cải thiện rất nhiều.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-b7b30d6e4f8c86-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/lot_3",
+        "title": "lot adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "4453066384188949892834beb04a10aa034c9ae86bb7d3c08994afd75b007b5e",
+        "status": 200,
+        "scope": "usage; selected source sense lot_3__34",
+        "identity": {
+          "headword": "lot",
+          "partOfSpeech": "adverb",
+          "senseId": "lot_3__34"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "7de1ad49bd2b480b0e92b3ad92d5239c15c9c5c6315af8c6fc6bf41bb06286cd",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b7b30d6e4f8c86-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b7b30d6e4f8c86-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b7b30d6e4f8c86-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-low-key-quietly-somewhat-01",
+    "headword": "low-key",
+    "partOfSpeech": "adverb",
+    "meaningVi": "hơi; một cách kín đáo, không muốn thể hiện nhiều",
+    "patterns": [
+      {
+        "form": "low-key + phần diễn đạt cảm nhận/hành động",
+        "explanation": "Giảm mức độ thể hiện, nói hơi hoặc một cách kín đáo trong ngữ cảnh thân mật."
+      }
+    ],
+    "note": "Nguồn ghi hai sắc thái có liên quan: mức độ vừa phải và không muốn thu hút nhiều chú ý. Trong mục trạng từ đang học, low-key không chỉ là tính từ đứng trước một danh từ.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-low-key-quietly-somewhat-01",
+      "en": "I am low-key nervous about meeting her parents.",
+      "vi": "Tôi hơi lo khi sắp gặp bố mẹ cô ấy, dù không muốn thể hiện nhiều.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-low-key-quietly-somewhat-01",
+        "url": "https://www.merriam-webster.com/dictionary/low-key",
+        "title": "LOW-KEY Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "2675e5cda5a4539a286c40eab92c26b70aca375268e628ccb22b8466d9b5ad79",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-2 (low-key, adverb), definition 1",
+        "identity": {
+          "headword": "low-key",
+          "partOfSpeech": "adverb",
+          "senseId": "dictionary-entry-2 (low-key, adverb), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "b64b29042c7e1662284329526aa3b7666dce92b10ffbc50cec6458d1008a2152",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-low-key-quietly-somewhat-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-low-key-quietly-somewhat-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-low-key-quietly-somewhat-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "opal-33c63235a13abc-01",
+    "headword": "randomly",
+    "partOfSpeech": "adverb",
+    "meaningVi": "một cách ngẫu nhiên",
+    "patterns": [
+      {
+        "form": "be randomly selected",
+        "explanation": "Nêu việc được chọn ngẫu nhiên, với các khả năng được xét bình đẳng trong nghĩa nguồn đã chọn."
+      }
+    ],
+    "note": "Nguồn học thuật dùng randomly selected cho quá trình chọn có tính ngẫu nhiên. Câu này không tự chứng minh mọi tình huống có randomly đều không có kế hoạch hoặc thiếu cẩn thận.",
+    "example": {
+      "id": "deep-cache-2026-11:opal-33c63235a13abc-01",
+      "en": "Seats were assigned randomly to avoid favoritism.",
+      "vi": "Chỗ ngồi được phân ngẫu nhiên để tránh thiên vị.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:opal-33c63235a13abc-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/academic/randomly",
+        "title": "randomly adverb - Definition, pictures, pronunciation and usage notes | Oxford Learner's Dictionary of Academic English at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "002417d15f7902255a912d9f817808fbcbe65c59af511367d7e8239a2603eb8c",
+        "status": 200,
+        "scope": "usage; selected source sense randomly__12",
+        "identity": {
+          "headword": "randomly",
+          "partOfSpeech": "adverb",
+          "senseId": "randomly__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "f34c202ae8ab96b7bac99f9529e26280884cbce5ede959b17f4d03ad2763e7a6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:opal-33c63235a13abc-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:opal-33c63235a13abc-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:opal-33c63235a13abc-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-006f92f1bdf8ce-01",
+    "headword": "whatsoever",
+    "partOfSpeech": "adverb",
+    "meaningVi": "chút nào cả (nhấn mạnh trong câu phủ định)",
+    "patterns": [
+      {
+        "form": "no/nothing/none + whatsoever",
+        "explanation": "Nhấn mạnh hoàn toàn không có điều vừa nói."
+      }
+    ],
+    "note": "Nguồn minh họa no help whatsoever và None whatsoever. Đây là mẫu nhấn mạnh phủ định đang học; không dùng whatsoever thay cho whatever trong mọi câu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-006f92f1bdf8ce-01",
+      "en": "The repair caused no inconvenience whatsoever.",
+      "vi": "Việc sửa chữa không gây bất tiện chút nào cả.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-006f92f1bdf8ce-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/whatsoever",
+        "title": "whatsoever adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7b4e3c908f90a33b258db06347a6ce28f106ae8d84a434ba4b44ff9890293dde",
+        "status": 200,
+        "scope": "usage; selected source sense whatsoever_sng_1",
+        "identity": {
+          "headword": "whatsoever",
+          "partOfSpeech": "adverb",
+          "senseId": "whatsoever_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "49410e43def49f04dd4aaae514edd526ba4d7fd66bf2224d4727146c934a71f5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-006f92f1bdf8ce-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-006f92f1bdf8ce-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-006f92f1bdf8ce-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-15eaa75240aed6-01",
+    "headword": "when",
+    "partOfSpeech": "adverb",
+    "meaningVi": "khi nào, vào thời điểm nào",
+    "patterns": [
+      {
+        "form": "When + câu hỏi?",
+        "explanation": "Hỏi thời điểm hoặc dịp nào một việc xảy ra."
+      }
+    ],
+    "note": "Nguồn có When did you last see him? và When can I see you? Trong mục này, when là từ hỏi; when nối hai mệnh đề thời gian thuộc cách dùng khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-15eaa75240aed6-01",
+      "en": "When will the results be announced?",
+      "vi": "Khi nào kết quả sẽ được công bố?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-15eaa75240aed6-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/when_1",
+        "title": "when adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f3e2da3190dbe7f5d9a621c363483bf3ef21f184ab4050389bdaffd0044e6767",
+        "status": 200,
+        "scope": "usage; selected source sense when_1__14",
+        "identity": {
+          "headword": "when",
+          "partOfSpeech": "adverb",
+          "senseId": "when_1__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "cc1a6d9abbadd9828a6d3fe421156743613040a0bab4b29232e2e6fa46a6eab1",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-15eaa75240aed6-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-15eaa75240aed6-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-15eaa75240aed6-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-b48111c10c65fc-01",
+    "headword": "where",
+    "partOfSpeech": "adverb",
+    "meaningVi": "ở đâu hoặc đến đâu",
+    "patterns": [
+      {
+        "form": "Where + câu hỏi?",
+        "explanation": "Hỏi một việc ở nơi nào hoặc hướng đến nơi nào."
+      }
+    ],
+    "note": "Nguồn dùng Where do you live? để hỏi nơi ở và where they will take us để nói nơi sẽ được đưa đến. Không cần tự thêm to vào mọi câu hỏi có where.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-b48111c10c65fc-01",
+      "en": "Where can we buy train tickets?",
+      "vi": "Chúng ta có thể mua vé tàu ở đâu?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-b48111c10c65fc-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/where_1",
+        "title": "where adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8b3335bb6d778e64eecb0e46d90268a2dad9b0a31fb288f1d85a7d7cef09c03f",
+        "status": 200,
+        "scope": "usage; selected source sense where_1__12",
+        "identity": {
+          "headword": "where",
+          "partOfSpeech": "adverb",
+          "senseId": "where_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "104e45f5267294154775a2f865605ea88d2a1f61e6080f440fd5049d17ce477e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b48111c10c65fc-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b48111c10c65fc-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b48111c10c65fc-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-94a23dc9d73e8e-01",
+    "headword": "whereby",
+    "partOfSpeech": "adverb",
+    "meaningVi": "qua đó hoặc bằng cách đó",
+    "patterns": [
+      {
+        "form": "danh từ chỉ cơ chế/hệ thống + whereby + mệnh đề",
+        "explanation": "Giải thích cách thức mà cơ chế hoặc hệ thống đó hoạt động."
+      }
+    ],
+    "note": "Nguồn minh họa a new system whereby… để nêu cơ chế yêu cầu nhân viên được đào tạo. Whereby ở đây là qua đó hoặc bằng cách đó, không chỉ hỏi địa điểm như where.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-94a23dc9d73e8e-01",
+      "en": "They introduced a process whereby customers can request refunds online.",
+      "vi": "Họ đưa ra một quy trình qua đó khách hàng có thể yêu cầu hoàn tiền trực tuyến.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-94a23dc9d73e8e-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whereby",
+        "title": "whereby adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ffa10b62ed6ddda16fdf9564b073517f7e856b3c7dd2df3bf33276307ee3d06e",
+        "status": 200,
+        "scope": "usage; selected source sense whereby__16",
+        "identity": {
+          "headword": "whereby",
+          "partOfSpeech": "adverb",
+          "senseId": "whereby__16"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9a069cb4b4e0729f737501685d69f3d7025065881d8b0839c355d70f5842eb17",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-94a23dc9d73e8e-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-94a23dc9d73e8e-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-94a23dc9d73e8e-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2be23c585f15e5-01",
+    "headword": "why",
+    "partOfSpeech": "adverb",
+    "meaningVi": "tại sao hoặc vì lý do gì",
+    "patterns": [
+      {
+        "form": "Why + câu hỏi?",
+        "explanation": "Hỏi lý do hoặc mục đích của một việc."
+      },
+      {
+        "form": "tell me why + mệnh đề",
+        "explanation": "Nêu lý do trong một phần câu được nhúng vào câu chính."
+      }
+    ],
+    "note": "Nguồn có Why were you late? và Tell me why you did it. Trong phần được nhúng, giữ trật tự why you did, không đảo như một câu hỏi trực tiếp.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2be23c585f15e5-01",
+      "en": "Why are the lights still on?",
+      "vi": "Tại sao đèn vẫn sáng?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2be23c585f15e5-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/why_1",
+        "title": "why adverb - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "95038925fc5395ea16bd023e3e2830e83ce9508d4fde0ab76350212472ad1e63",
+        "status": 200,
+        "scope": "usage; selected source sense why_1__12",
+        "identity": {
+          "headword": "why",
+          "partOfSpeech": "adverb",
+          "senseId": "why_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "d44d733ddf3f1a0dc242b39ee89eafe8aae7ba955fdef0066a8fff5f40aa7049",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2be23c585f15e5-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2be23c585f15e5-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2be23c585f15e5-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ff7772053abf7d-01",
+    "headword": "both",
+    "partOfSpeech": "determiner",
+    "meaningVi": "cả hai",
+    "patterns": [
+      {
+        "form": "both + danh từ số nhiều",
+        "explanation": "Chỉ cả hai người hoặc vật trong một cặp."
+      },
+      {
+        "form": "both of + nhóm xác định",
+        "explanation": "Chỉ cả hai thành viên của nhóm đã biết."
+      }
+    ],
+    "note": "Nguồn ghi cả Both women, Both the women và Both of the women. Trong We were both tired, both nhấn cả hai người; không có nghĩa nhiều hơn hai.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-ff7772053abf7d-01",
+      "en": "Both windows face the garden.",
+      "vi": "Cả hai cửa sổ đều hướng ra vườn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-ff7772053abf7d-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/both",
+        "title": "both determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "507b64e73ba1e49af74be3a83477063ac7ea7db7446ec6d57cabbd9ebd45f8b9",
+        "status": 200,
+        "scope": "usage; selected source sense both__13",
+        "identity": {
+          "headword": "both",
+          "partOfSpeech": "determiner",
+          "senseId": "both__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "d1f9c3580a7c88a69921e9e5da82c47fbc02c1963ffed3863f695852799bc3bd",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ff7772053abf7d-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ff7772053abf7d-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ff7772053abf7d-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-a83dd0ccbffe39-01",
+    "headword": "I",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "tôi; đại từ chủ ngữ ngôi thứ nhất số ít",
+    "patterns": [
+      {
+        "form": "I + động từ",
+        "explanation": "Người nói tự làm chủ ngữ của câu."
+      },
+      {
+        "form": "người khác and I + động từ",
+        "explanation": "Nêu người nói cùng người khác làm chủ ngữ."
+      }
+    ],
+    "note": "Nguồn đối chiếu Jen and I went… với between you and me. Chọn I hay me theo vai trò chủ ngữ hoặc tân ngữ, không phải cứ đứng sau and thì dùng I.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-a83dd0ccbffe39-01",
+      "en": "I forgot to bring my lunch today.",
+      "vi": "Hôm nay tôi quên mang bữa trưa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-a83dd0ccbffe39-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/i_1",
+        "title": "I pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "32ec00f1e4d98f26d9283052fca3f89a591a94686ad08c6b1beebebc66c5f348",
+        "status": 200,
+        "scope": "usage; selected source sense i_sng_2",
+        "identity": {
+          "headword": "I",
+          "partOfSpeech": "pronoun",
+          "senseId": "i_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "ee3d967774dc4a40540d5dd4d3a1637f8fb62ebe0f2640e4b6f72357e82f0e9f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a83dd0ccbffe39-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a83dd0ccbffe39-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a83dd0ccbffe39-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-372f7e2fd2d01c-01",
+    "headword": "he",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "anh ấy; ông ấy; đại từ chủ ngữ chỉ người nam",
+    "patterns": [
+      {
+        "form": "he + động từ",
+        "explanation": "Dùng làm chủ ngữ để nói về người nam đã nhắc đến hoặc có thể xác định từ ngữ cảnh."
+      }
+    ],
+    "note": "Nguồn minh họa người cha đã được nói đến rồi gọi lại bằng he. Trong nghĩa đang học, he giúp tránh lặp tên; him là dạng được dùng ở vị trí tân ngữ trong bài riêng.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-372f7e2fd2d01c-01",
+      "en": "My uncle is a nurse, and he works nights.",
+      "vi": "Chú tôi là y tá và chú ấy làm ca đêm.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-372f7e2fd2d01c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/he_1",
+        "title": "he pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "bae67ed0a85f240cf2dab0184a7963420b61e340e926487664cca2c1b7c9a388",
+        "status": 200,
+        "scope": "usage; selected source sense he_1__17",
+        "identity": {
+          "headword": "he",
+          "partOfSpeech": "pronoun",
+          "senseId": "he_1__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "90df015e3c21dd0336a4182d8c1aa20ddfe92ebf9b9ef17952768dd82ffb4412",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-372f7e2fd2d01c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-372f7e2fd2d01c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-372f7e2fd2d01c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2cda85e504e155-01",
+    "headword": "she",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "cô ấy, bà ấy, đại từ làm chủ ngữ",
+    "patterns": [
+      {
+        "form": "she + động từ",
+        "explanation": "Dùng làm chủ ngữ để nói về người nữ đã nhắc đến hoặc đã được xác định."
+      }
+    ],
+    "note": "Nguồn minh họa hỏi về người chị/em gái rồi dùng She’s a dentist. Trong mẫu này, she đứng ở vị trí chủ ngữ; her có chức năng khác trong các mục riêng.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2cda85e504e155-01",
+      "en": "Lina called to say she had arrived safely.",
+      "vi": "Lina gọi điện nói rằng cô ấy đã đến nơi an toàn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2cda85e504e155-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/she_1",
+        "title": "she pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "65f1e05f4b552c5d794c59e0dda3b9edb65748c2221036b999a8543d928a2fb4",
+        "status": 200,
+        "scope": "usage; selected source sense she_1__12",
+        "identity": {
+          "headword": "she",
+          "partOfSpeech": "pronoun",
+          "senseId": "she_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "6ed0bdae999fbf13835f2f42ab4e40243f37c4485be11d4b29c8555897500e9c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cda85e504e155-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cda85e504e155-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cda85e504e155-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-151e58a8313069-01",
+    "headword": "they",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "họ hoặc chúng làm chủ ngữ",
+    "patterns": [
+      {
+        "form": "they + động từ",
+        "explanation": "Gọi lại những người, con vật hoặc đồ vật đã được nhắc đến."
+      }
+    ],
+    "note": "Nguồn có John and Liz rồi dùng They went for a walk. Nghĩa đang học là họ hoặc chúng trong ngữ cảnh số nhiều; bài này không đại diện cho mọi cách dùng they.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-151e58a8313069-01",
+      "en": "The books arrived today, and they are on my desk.",
+      "vi": "Sách đến hôm nay và chúng đang ở trên bàn tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-151e58a8313069-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/they",
+        "title": "they pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2462d2adf16858849391bffcf13449410271b254d78474bb2bc0f12860f47d85",
+        "status": 200,
+        "scope": "usage; selected source sense they__13",
+        "identity": {
+          "headword": "they",
+          "partOfSpeech": "pronoun",
+          "senseId": "they__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "8b527bed250f6aa6bc9e1c72a357a7c34f82bca872353635b8424bfde1d6f0bb",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-151e58a8313069-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-151e58a8313069-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-151e58a8313069-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-dc7c811b956173-01",
+    "headword": "we",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chúng tôi hoặc chúng ta làm chủ ngữ",
+    "patterns": [
+      {
+        "form": "we + động từ",
+        "explanation": "Người nói cùng ít nhất một người khác làm chủ ngữ."
+      },
+      {
+        "form": "Why don’t we + động từ?",
+        "explanation": "Nguồn ghi một mẫu gợi ý cùng làm việc gì."
+      }
+    ],
+    "note": "We có thể bao gồm hoặc không bao gồm người nghe tùy ngữ cảnh. Nguồn ghi cả I and another person và I and you; không tự dịch mọi we thành chỉ chúng tôi.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-dc7c811b956173-01",
+      "en": "We have enough food for everyone.",
+      "vi": "Chúng ta có đủ thức ăn cho mọi người.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-dc7c811b956173-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/we",
+        "title": "we pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a36bb512a92725fadc75e6ea8b21c9fdca6bbd511c0859453d73b04db8ebd5ec",
+        "status": 200,
+        "scope": "usage; selected source sense we__13",
+        "identity": {
+          "headword": "we",
+          "partOfSpeech": "pronoun",
+          "senseId": "we__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "a125b78fe7dde6d73fe58ef638bc3035ca7f63a4ec2057b5ecc83e5bbcfc5c8e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-dc7c811b956173-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-dc7c811b956173-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-dc7c811b956173-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-bb0347a468d97e-01",
+    "headword": "you",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bạn hoặc các bạn, người đang được nói với",
+    "patterns": [
+      {
+        "form": "you làm chủ ngữ hoặc tân ngữ",
+        "explanation": "Nói đến người hoặc những người đang được nói/viết với."
+      }
+    ],
+    "note": "Nguồn có You said…, she told you và next to you. You dùng được cho một hoặc nhiều người nghe; chỉ hình thức you không đủ để biết số người.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-bb0347a468d97e-01",
+      "en": "You should keep a copy of the receipt.",
+      "vi": "Bạn nên giữ một bản sao hóa đơn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-bb0347a468d97e-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/you",
+        "title": "you pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "83c8ea17e138388ae5da8d41562cf25750c37e21ec43cc99fdfa7f9d49b9ea76",
+        "status": 200,
+        "scope": "usage; selected source sense you__14",
+        "identity": {
+          "headword": "you",
+          "partOfSpeech": "pronoun",
+          "senseId": "you__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "4681b13ae34074f98dbf7af4bcbefb8fc566c74ee32c64ee0ae5f9ea5ca47b80",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb0347a468d97e-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb0347a468d97e-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb0347a468d97e-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2ad8a7049d7c55-01",
+    "headword": "it",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "nó; đại từ thay cho một vật, sự việc hoặc con vật đã được nhắc đến",
+    "patterns": [
+      {
+        "form": "it gọi lại con vật/đồ vật/sự việc đã nhắc đến",
+        "explanation": "Trong nghĩa đang học, it thay cho một con vật, đồ vật hoặc việc đã được nói tới."
+      }
+    ],
+    "note": "Nguồn có câu hỏi về chiếc xe rồi đáp It’s in the garage và một số tiền rồi hỏi Will it be enough? Không tự gán một tên vật cố định cho it khi chưa đọc câu trước.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2ad8a7049d7c55-01",
+      "en": "I found the book, but it was missing its cover.",
+      "vi": "Tôi tìm thấy cuốn sách nhưng nó bị mất bìa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2ad8a7049d7c55-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/it_1",
+        "title": "it pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b3d82130ae69f945a2861216ff8ea7ecd56d385ae3438fb8ebffa212cb60df49",
+        "status": 200,
+        "scope": "usage; selected source sense it_1__13",
+        "identity": {
+          "headword": "it",
+          "partOfSpeech": "pronoun",
+          "senseId": "it_1__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "bf9175573e38d567b6777d4383ce65770e6f4d99bce4a5608710b508a044d94d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2ad8a7049d7c55-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2ad8a7049d7c55-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2ad8a7049d7c55-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2744ccd10c7533-01",
+    "headword": "me",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "tôi; tân ngữ của I",
+    "patterns": [
+      {
+        "form": "động từ/giới từ + me",
+        "explanation": "Người nói nhận tác động hoặc đứng sau giới từ."
+      },
+      {
+        "form": "It’s me",
+        "explanation": "Nguồn xác nhận mẫu này đúng trong tiếng Anh chuẩn hiện đại."
+      }
+    ],
+    "note": "Không sửa máy móc It’s me thành It is I trong hội thoại thông thường. Nguồn ghi các mẫu Give it to me, taller than me và Hello, it’s me; lựa chọn theo chức năng và mức trang trọng.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2744ccd10c7533-01",
+      "en": "Please send me the address before noon.",
+      "vi": "Làm ơn gửi địa chỉ cho tôi trước buổi trưa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2744ccd10c7533-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/me_1",
+        "title": "me pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "7be922d54b746eeb15567a617caecb11424fe03c1711f17a5a1c3d6dc27645bb",
+        "status": 200,
+        "scope": "usage; selected source sense me_1__12",
+        "identity": {
+          "headword": "me",
+          "partOfSpeech": "pronoun",
+          "senseId": "me_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9cd8f2193d9972df5bf21ced07250264fc714bc5f324afb5bbdc26b65ba13ca1",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2744ccd10c7533-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2744ccd10c7533-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2744ccd10c7533-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-5a7cf4ac138054-01",
+    "headword": "him",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "anh ấy; ông ấy (dạng tân ngữ)",
+    "patterns": [
+      {
+        "form": "động từ/giới từ + him",
+        "explanation": "Dùng làm tân ngữ để gọi lại người nam."
+      }
+    ],
+    "note": "Nguồn minh họa him ở vị trí nhận tác động hoặc sau giới từ. Trong những mẫu này, không thay bằng đại từ chủ ngữ chỉ vì muốn làm câu có vẻ trang trọng hơn.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-5a7cf4ac138054-01",
+      "en": "Daniel missed the bus, so I drove him home.",
+      "vi": "Daniel lỡ xe buýt nên tôi chở anh ấy về nhà.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-5a7cf4ac138054-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/him",
+        "title": "him pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7a2c53f7840b72e0ceade9ada0ffedcb4e8c71c76187fad6ae28dad63092f1f6",
+        "status": 200,
+        "scope": "usage; selected source sense him__14",
+        "identity": {
+          "headword": "him",
+          "partOfSpeech": "pronoun",
+          "senseId": "him__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "7be043fa906bb90021e1784a11b010b8e7f884676b68403229cb59f3cb1e1746",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a7cf4ac138054-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a7cf4ac138054-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a7cf4ac138054-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-354cbfc814262a-01",
+    "headword": "her",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "cô ấy; bà ấy (dạng tân ngữ)",
+    "patterns": [
+      {
+        "form": "động từ/giới từ + her",
+        "explanation": "Dùng làm tân ngữ để gọi lại người nữ."
+      }
+    ],
+    "note": "Nguồn minh họa her ở vị trí nhận tác động hoặc sau giới từ. Trong những mẫu này, không thay bằng đại từ chủ ngữ chỉ vì muốn làm câu có vẻ trang trọng hơn.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-354cbfc814262a-01",
+      "en": "I met Nina yesterday and gave her your message.",
+      "vi": "Hôm qua tôi gặp Nina và chuyển lời nhắn của bạn cho cô ấy.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-354cbfc814262a-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/her_1",
+        "title": "her pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "da792fc923c440c734d22c494953d591fb3b34b207e7c9d8708692db51adda78",
+        "status": 200,
+        "scope": "usage; selected source sense her_1__16",
+        "identity": {
+          "headword": "her",
+          "partOfSpeech": "pronoun",
+          "senseId": "her_1__16"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "de4ed6f0060e98340236080f087a05b0e8df99143e8c5883fcdd4b9ba259ce28",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-354cbfc814262a-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-354cbfc814262a-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-354cbfc814262a-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-c9a8dc336964db-01",
+    "headword": "them",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "họ hoặc chúng ở vị trí tân ngữ",
+    "patterns": [
+      {
+        "form": "động từ/giới từ + them",
+        "explanation": "Dùng làm tân ngữ để gọi lại những người hoặc vật đã nhắc đến."
+      }
+    ],
+    "note": "Nguồn minh họa them ở vị trí nhận tác động hoặc sau giới từ. Trong những mẫu này, không thay bằng đại từ chủ ngữ chỉ vì muốn làm câu có vẻ trang trọng hơn.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-c9a8dc336964db-01",
+      "en": "The children waved, and I waved back at them.",
+      "vi": "Các em vẫy tay, và tôi vẫy lại với các em.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-c9a8dc336964db-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/them",
+        "title": "them pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3b45b65cf9f78e04bcbf46d9d815d5bcf27d9d151c2c384de574d36e8f6af4fb",
+        "status": 200,
+        "scope": "usage; selected source sense them__18",
+        "identity": {
+          "headword": "them",
+          "partOfSpeech": "pronoun",
+          "senseId": "them__18"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "034b48e04bbd13738d0da3f0aca90be4563375afb120f28e4d95aaea38f93a5d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-c9a8dc336964db-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-c9a8dc336964db-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-c9a8dc336964db-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-79adb2a2fce5c6-01",
+    "headword": "us",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chúng tôi hoặc chúng ta ở vị trí tân ngữ",
+    "patterns": [
+      {
+        "form": "động từ/giới từ + us",
+        "explanation": "Dùng làm tân ngữ để gọi lại người nói cùng người khác."
+      }
+    ],
+    "note": "Nguồn minh họa us ở vị trí nhận tác động hoặc sau giới từ. Trong những mẫu này, không thay bằng đại từ chủ ngữ chỉ vì muốn làm câu có vẻ trang trọng hơn.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-79adb2a2fce5c6-01",
+      "en": "The driver waited for us outside.",
+      "vi": "Tài xế đợi chúng tôi ở bên ngoài.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-79adb2a2fce5c6-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/us_1",
+        "title": "us pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7f8f42b0b8c1d2fe3a6efadef48f4b87de1cdce9c5ebd1a6ee75f3a1949feac0",
+        "status": 200,
+        "scope": "usage; selected source sense us__14",
+        "identity": {
+          "headword": "us",
+          "partOfSpeech": "pronoun",
+          "senseId": "us__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "6364b4f98233c6085818a4c9e17a79274d3b48ae52f2e69b774f68d6b390ad0f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-79adb2a2fce5c6-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-79adb2a2fce5c6-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-79adb2a2fce5c6-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-3fd30542fe3f61-01",
+    "headword": "mine",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của tôi (đại từ sở hữu)",
+    "patterns": [
+      {
+        "form": "mine đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về người nói mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a friend of mine",
+        "explanation": "Nguồn ghi nhận mẫu nêu một người bạn thuộc nhóm bạn của người sở hữu."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu mine. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-3fd30542fe3f61-01",
+      "en": "Your suitcase is blue, but mine is black.",
+      "vi": "Va li của bạn màu xanh, còn của tôi màu đen.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-3fd30542fe3f61-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/mine_1",
+        "title": "mine pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "66e5be1f74c3fa45b6cef5414718c8f61bd26fc65349a7009b9c2f20f00bc71d",
+        "status": 200,
+        "scope": "usage; selected source sense mine_1__12",
+        "identity": {
+          "headword": "mine",
+          "partOfSpeech": "pronoun",
+          "senseId": "mine_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "e29b32cd926a9c6b00b9401924ec6f31d734b15a52f07bd3588fa59591baaebe",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fd30542fe3f61-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fd30542fe3f61-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fd30542fe3f61-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-7282dc5a2015ec-01",
+    "headword": "hers",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của cô ấy; đại từ sở hữu",
+    "patterns": [
+      {
+        "form": "hers đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về người nữ đã nhắc đến mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a friend of hers",
+        "explanation": "Nguồn ghi nhận mẫu nêu một người bạn thuộc nhóm bạn của người sở hữu."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu hers. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-7282dc5a2015ec-01",
+      "en": "My desk is by the door; hers is by the window.",
+      "vi": "Bàn tôi cạnh cửa; bàn của cô ấy cạnh cửa sổ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-7282dc5a2015ec-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hers",
+        "title": "hers pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "fb45a2dcb37f0b3d0cd402e87164b2b811e2f47ff9f0da3b0da585d109cf5e3e",
+        "status": 200,
+        "scope": "usage; selected source sense hers__12",
+        "identity": {
+          "headword": "hers",
+          "partOfSpeech": "pronoun",
+          "senseId": "hers__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "6b7df2114b96306fa37bc0068fade838720fd618fa29fe98dfd5e0ebf0342855",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7282dc5a2015ec-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7282dc5a2015ec-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-7282dc5a2015ec-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-73c9c98668a34c-01",
+    "headword": "his",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của anh ấy; đại từ sở hữu",
+    "patterns": [
+      {
+        "form": "his đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về người nam đã nhắc đến mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a friend of his",
+        "explanation": "Nguồn ghi nhận mẫu nêu một người bạn thuộc nhóm bạn của người sở hữu."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu his. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-73c9c98668a34c-01",
+      "en": "My ticket is electronic, but his is printed.",
+      "vi": "Vé của tôi là vé điện tử, còn vé của anh ấy được in ra.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-73c9c98668a34c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/his_2",
+        "title": "his pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "bdc7d0f05e1ea1dd91a75c40dfae90d08d2f1b2cf08727fdf348a1bfad05ee2c",
+        "status": 200,
+        "scope": "usage; selected source sense his_2__16",
+        "identity": {
+          "headword": "his",
+          "partOfSpeech": "pronoun",
+          "senseId": "his_2__16"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "015629e0272d7bbef945c437b67642db54ee9096db0cca038c5bf06037f15d0a",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-73c9c98668a34c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-73c9c98668a34c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-73c9c98668a34c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ae0bec9e9d33c5-01",
+    "headword": "ours",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của chúng tôi; của chúng ta",
+    "patterns": [
+      {
+        "form": "ours đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về người nói cùng người khác mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a friend of ours",
+        "explanation": "Nguồn ghi nhận mẫu nêu một người bạn thuộc nhóm bạn của người sở hữu."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu ours. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-ae0bec9e9d33c5-01",
+      "en": "Their garden is smaller than ours.",
+      "vi": "Vườn của họ nhỏ hơn vườn của chúng tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-ae0bec9e9d33c5-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ours",
+        "title": "ours pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "2f4d43dc1d6b6d4cd6c4458dd16e86c1175cc0ce45779a545d02400d9bcb64df",
+        "status": 200,
+        "scope": "usage; selected source sense ours__14",
+        "identity": {
+          "headword": "ours",
+          "partOfSpeech": "pronoun",
+          "senseId": "ours__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "058dcb2b9b0b6d6e54a3e333e28873c0140e7c018b3612c33fc57341cec5814c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae0bec9e9d33c5-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae0bec9e9d33c5-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae0bec9e9d33c5-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-5eb2da9c26b655-01",
+    "headword": "yours",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của bạn, dạng sở hữu đứng độc lập",
+    "patterns": [
+      {
+        "form": "yours đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về người nghe mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a friend of yours",
+        "explanation": "Nguồn ghi nhận mẫu nêu một người bạn thuộc nhóm bạn của người sở hữu."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu yours. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-5eb2da9c26b655-01",
+      "en": "The blue suitcase is yours, isn't it?",
+      "vi": "Chiếc va li xanh là của bạn phải không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-5eb2da9c26b655-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yours",
+        "title": "yours pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "656064ad911a6b2631d4c47baa82bf767559538df93a28c3953887664f32662e",
+        "status": 200,
+        "scope": "usage; selected source sense yours__16",
+        "identity": {
+          "headword": "yours",
+          "partOfSpeech": "pronoun",
+          "senseId": "yours__16"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "83a8782b4a1f2e2ee9597a54eafa13a95b6316b05daf18b8ece2370d78c04752",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5eb2da9c26b655-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5eb2da9c26b655-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5eb2da9c26b655-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-4c55a8552a2c72-01",
+    "headword": "theirs",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của họ, dạng sở hữu đứng độc lập",
+    "patterns": [
+      {
+        "form": "theirs đứng độc lập thay cụm sở hữu",
+        "explanation": "Nói thứ thuộc về những người đã nhắc đến mà không lặp lại tên thứ đó."
+      },
+      {
+        "form": "a favorite game of theirs",
+        "explanation": "Mẫu trong nguồn nói một trò chơi yêu thích của những người đã được nhắc đến."
+      }
+    ],
+    "note": "Đây là mục đại từ sở hữu theirs. Theo dõi danh từ được thay ở câu trước để hiểu đang nói về thứ gì; đừng đồng nhất đại từ sở hữu với mọi cách dùng cùng mặt chữ ở từ loại khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-4c55a8552a2c72-01",
+      "en": "These keys are ours; the keys on the table are theirs.",
+      "vi": "Những chìa khóa này là của chúng tôi; chìa trên bàn là của họ.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-4c55a8552a2c72-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/theirs",
+        "title": "theirs pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "88387c2be879d2d88dbfa19b0c653f095cce2c4fee1083aa5e8046fde7132753",
+        "status": 200,
+        "scope": "usage; selected source sense theirs__12",
+        "identity": {
+          "headword": "theirs",
+          "partOfSpeech": "pronoun",
+          "senseId": "theirs__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "6c2ca2be360c659ede286f3db6f137300df6b0ced3e3b707e466573da7285ad8",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-4c55a8552a2c72-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-4c55a8552a2c72-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-4c55a8552a2c72-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-e06e309b66b354-01",
+    "headword": "myself",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính tôi; bản thân tôi",
+    "patterns": [
+      {
+        "form": "I … myself",
+        "explanation": "Nhấn mạnh chính đối tượng được nhắc đến, không chỉ người khác có liên quan."
+      }
+    ],
+    "note": "Nghĩa nguồn được chọn ở đây là nhấn mạnh, không tự động là tân ngữ phản thân của mọi hành động. Vị trí myself trong câu minh họa làm rõ chính ai làm việc đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-e06e309b66b354-01",
+      "en": "I painted the entire room myself.",
+      "vi": "Tôi tự sơn toàn bộ căn phòng.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-e06e309b66b354-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/myself",
+        "title": "myself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "0efa9d6d37b69790e6007eb7967a1ab4b312b2a083efda7dcd267a7dc02fad9b",
+        "status": 200,
+        "scope": "usage; selected source sense myself__34",
+        "identity": {
+          "headword": "myself",
+          "partOfSpeech": "pronoun",
+          "senseId": "myself__34"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "932e0942f2df69d8678fce0084767766916cc95100d44920cae5931371cfbdd0",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-e06e309b66b354-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-e06e309b66b354-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-e06e309b66b354-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ced636336aacc1-01",
+    "headword": "herself",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính cô ấy; bản thân cô ấy",
+    "patterns": [
+      {
+        "form": "she … herself",
+        "explanation": "Nhấn mạnh chính đối tượng được nhắc đến, không chỉ người khác có liên quan."
+      }
+    ],
+    "note": "Nghĩa nguồn được chọn ở đây là nhấn mạnh, không tự động là tân ngữ phản thân của mọi hành động. Vị trí herself trong câu minh họa làm rõ chính ai làm việc đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-ced636336aacc1-01",
+      "en": "The mayor herself opened the exhibition.",
+      "vi": "Chính nữ thị trưởng đã khai mạc triển lãm.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-ced636336aacc1-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/herself",
+        "title": "herself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f75712801070d65239bb470f54f3ec0fd8bf7cacdf9ff1385a96ca8cc825f1e8",
+        "status": 200,
+        "scope": "usage; selected source sense herself__28",
+        "identity": {
+          "headword": "herself",
+          "partOfSpeech": "pronoun",
+          "senseId": "herself__28"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "7eb8f9d3dba87dd90c8d6527a34a77e8c8464c645f246fe9788ad0e540c69ef5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ced636336aacc1-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ced636336aacc1-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ced636336aacc1-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-442c621dafad2a-01",
+    "headword": "himself",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính anh ấy; bản thân anh ấy",
+    "patterns": [
+      {
+        "form": "he … himself",
+        "explanation": "Nhấn mạnh chính đối tượng được nhắc đến, không chỉ người khác có liên quan."
+      }
+    ],
+    "note": "Nghĩa nguồn được chọn ở đây là nhấn mạnh, không tự động là tân ngữ phản thân của mọi hành động. Vị trí himself trong câu minh họa làm rõ chính ai làm việc đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-442c621dafad2a-01",
+      "en": "The owner himself welcomed us at the door.",
+      "vi": "Chính ông chủ đã đón chúng tôi ở cửa.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-442c621dafad2a-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/himself",
+        "title": "himself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "f97f1fe6863b50b77afadb16756423cad05507b48033f0ef30db41b568877ba4",
+        "status": 200,
+        "scope": "usage; selected source sense himself__28",
+        "identity": {
+          "headword": "himself",
+          "partOfSpeech": "pronoun",
+          "senseId": "himself__28"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "dd7a008b9ac0da6405debd8790e8357b2393d686d9afe25fbdd0c0529af064a0",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-442c621dafad2a-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-442c621dafad2a-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-442c621dafad2a-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-591e97a713a2e3-01",
+    "headword": "ourselves",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính chúng tôi; chính chúng ta",
+    "patterns": [
+      {
+        "form": "we … ourselves",
+        "explanation": "Nhấn mạnh chính đối tượng được nhắc đến, không chỉ người khác có liên quan."
+      }
+    ],
+    "note": "Nghĩa nguồn được chọn ở đây là nhấn mạnh, không tự động là tân ngữ phản thân của mọi hành động. Vị trí ourselves trong câu minh họa làm rõ chính ai làm việc đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-591e97a713a2e3-01",
+      "en": "We built the bookshelves ourselves over the weekend.",
+      "vi": "Chúng tôi tự đóng các kệ sách vào cuối tuần.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-591e97a713a2e3-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ourselves",
+        "title": "ourselves pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "cf7b93227dd513ac5bacc543bcfcf5a081617b27b171935e9ee997f1ce88ec29",
+        "status": 200,
+        "scope": "usage; selected source sense ourselves__29",
+        "identity": {
+          "headword": "ourselves",
+          "partOfSpeech": "pronoun",
+          "senseId": "ourselves__29"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "c1e5c4dc16af4671cda9bb809e14bf716969726472cfc6fec1740094fc139292",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-591e97a713a2e3-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-591e97a713a2e3-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-591e97a713a2e3-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-42ea40f608ce24-01",
+    "headword": "themselves",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính họ; tự họ",
+    "patterns": [
+      {
+        "form": "they … themselves",
+        "explanation": "Nhấn mạnh chính đối tượng được nhắc đến, không chỉ người khác có liên quan."
+      }
+    ],
+    "note": "Nghĩa nguồn được chọn ở đây là nhấn mạnh, không tự động là tân ngữ phản thân của mọi hành động. Vị trí themselves trong câu minh họa làm rõ chính ai làm việc đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-42ea40f608ce24-01",
+      "en": "The children themselves prepared dinner for the guests.",
+      "vi": "Chính các em đã chuẩn bị bữa tối cho khách.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-42ea40f608ce24-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/themselves",
+        "title": "themselves pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "54951bf4beb7dad0277abfeffd684cebf2e363fd31b700a581b0174282f68ae7",
+        "status": 200,
+        "scope": "usage; selected source sense themselves__30",
+        "identity": {
+          "headword": "themselves",
+          "partOfSpeech": "pronoun",
+          "senseId": "themselves__30"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "bc8a323041ba7761fa2212ee4f57d240effae716eccdadcefe3bc0a519913742",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-42ea40f608ce24-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-42ea40f608ce24-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-42ea40f608ce24-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-5a41ac42ee7e1b-01",
+    "headword": "itself",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính nó; bản thân nó",
+    "patterns": [
+      {
+        "form": "it + hành động + itself",
+        "explanation": "Chủ thể vừa thực hiện vừa nhận tác động của hành động trong mẫu phản thân."
+      }
+    ],
+    "note": "Nguồn chọn nghĩa phản thân: người hoặc vật gây ra hành động cũng chịu tác động. Không thay itself bằng một đại từ chỉ người/vật khác nếu muốn giữ ý tự tác động lên mình.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-5a41ac42ee7e1b-01",
+      "en": "The cat cleaned itself after eating.",
+      "vi": "Con mèo tự làm sạch cơ thể sau khi ăn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-5a41ac42ee7e1b-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/itself",
+        "title": "itself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "6b9584ad68274396cced29adda47274e07062b61bc1e64ea674f88b3050d17c0",
+        "status": 200,
+        "scope": "usage; selected source sense itself__12",
+        "identity": {
+          "headword": "itself",
+          "partOfSpeech": "pronoun",
+          "senseId": "itself__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "b170146f2d177fff95bfb07628f0446c6f816fd527c489f3d36f980bde4c5f69",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a41ac42ee7e1b-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a41ac42ee7e1b-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5a41ac42ee7e1b-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-d00d825bba6ba9-01",
+    "headword": "yourself",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "chính bạn, tân ngữ chỉ lại chủ ngữ you",
+    "patterns": [
+      {
+        "form": "you + hành động + yourself",
+        "explanation": "Chủ thể vừa thực hiện vừa nhận tác động của hành động trong mẫu phản thân."
+      }
+    ],
+    "note": "Nguồn chọn nghĩa phản thân: người hoặc vật gây ra hành động cũng chịu tác động. Không thay yourself bằng một đại từ chỉ người/vật khác nếu muốn giữ ý tự tác động lên mình.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-d00d825bba6ba9-01",
+      "en": "You can prepare yourself by reading the instructions.",
+      "vi": "Bạn có thể tự chuẩn bị bằng cách đọc hướng dẫn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-d00d825bba6ba9-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yourself",
+        "title": "yourself pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5f7b6d5c9cdfaa61108dc751ef2eb26fbc99516a8190628405a7008cbb3f2442",
+        "status": 200,
+        "scope": "usage; selected source sense yourself__19",
+        "identity": {
+          "headword": "yourself",
+          "partOfSpeech": "pronoun",
+          "senseId": "yourself__19"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "66ec80b92d0a6035e13c6c39952f788b69ac122c60ee69ecdbd38a2732597ae8",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d00d825bba6ba9-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d00d825bba6ba9-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d00d825bba6ba9-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ae448ac86c4e8e-01",
+    "headword": "another",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "một người hoặc vật khác; thêm một cái",
+    "patterns": [
+      {
+        "form": "another; another one",
+        "explanation": "Chọn một người hoặc vật khác hoặc thêm một cái trong ngữ cảnh."
+      }
+    ],
+    "note": "Nguồn có ask for another sau khi nói về một căn phòng không thích. Another ở nghĩa này giúp tránh lặp tên vật; không phải lúc nào cũng là số lượng hai.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-ae448ac86c4e8e-01",
+      "en": "I've finished this puzzle; may I borrow another?",
+      "vi": "Tôi giải xong bộ xếp hình này rồi; tôi mượn bộ khác được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-ae448ac86c4e8e-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/another",
+        "title": "another determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "ca2945c4cd21f67ad42ddc80851448991a23b15c9bc0cd2940290ce8dc648afc",
+        "status": 200,
+        "scope": "usage; selected source sense another_sng_2",
+        "identity": {
+          "headword": "another",
+          "partOfSpeech": "pronoun",
+          "senseId": "another_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "c71a375c1e2e145f23581ea0446beb80265a81ad650502db96041a063336e077",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae448ac86c4e8e-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae448ac86c4e8e-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ae448ac86c4e8e-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-d6a7cd2a7371b1-01",
+    "headword": "any",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bất kỳ cái nào; một chút nào",
+    "patterns": [
+      {
+        "form": "any đứng độc lập",
+        "explanation": "Thay cho một lượng hoặc số người/vật đã biết từ câu trước."
+      }
+    ],
+    "note": "Nguồn có nói đến paint rồi dùng there isn’t any left. Bài cũng ghi some thường gặp hơn trong câu khẳng định thông thường; không suy thành quy tắc cấm mọi any trong câu khẳng định.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-d6a7cd2a7371b1-01",
+      "en": "We needed more chairs, but the store didn't have any.",
+      "vi": "Chúng tôi cần thêm ghế nhưng cửa hàng không còn chiếc nào.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-d6a7cd2a7371b1-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/any_2",
+        "title": "any pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "769ad5f0f47f6dfd093695a82a68ef5f25110d4501b4d6c59efa8bb455c7d4f1",
+        "status": 200,
+        "scope": "usage; selected source sense any_2__12",
+        "identity": {
+          "headword": "any",
+          "partOfSpeech": "pronoun",
+          "senseId": "any_2__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "d657f6853ca7100d80476683c1b118b1a39f1b285c01ed52cec37458da7ec894",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d6a7cd2a7371b1-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d6a7cd2a7371b1-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-d6a7cd2a7371b1-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-bcb9333252569c-01",
+    "headword": "anybody",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bất kỳ ai; có ai",
+    "patterns": [
+      {
+        "form": "anybody trong câu hỏi/phủ định/điều kiện",
+        "explanation": "Nêu một người không được xác định cụ thể trong những ngữ cảnh nguồn ghi nhận."
+      }
+    ],
+    "note": "Nguồn minh họa Is there anybody who can help me? Không hiểu anybody là đã chỉ rõ một người cụ thể; ngữ cảnh giúp quyết định đó là câu hỏi về sự tồn tại hay phạm vi bất kỳ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-bcb9333252569c-01",
+      "en": "I didn't see anybody outside the building.",
+      "vi": "Tôi không thấy ai bên ngoài tòa nhà.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-bcb9333252569c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/anybody",
+        "title": "anybody pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "1fdf3036ff8714660746a779bd9817450c2f96eb5f7a03bf9c1d444c9249eaba",
+        "status": 200,
+        "scope": "usage; selected source sense anybody_sng_2",
+        "identity": {
+          "headword": "anybody",
+          "partOfSpeech": "pronoun",
+          "senseId": "anybody_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "662d796e9a50940627bc0aa216092c137ef1df252e50b3153c7f27d73eb3e9f7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bcb9333252569c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bcb9333252569c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bcb9333252569c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-12ed8d14a55fdb-01",
+    "headword": "anyone",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bất kỳ ai; có ai",
+    "patterns": [
+      {
+        "form": "anyone trong câu hỏi/phủ định/điều kiện",
+        "explanation": "Nêu một người không được xác định cụ thể trong những ngữ cảnh nguồn ghi nhận."
+      }
+    ],
+    "note": "Nguồn minh họa Is anyone there? Không hiểu anyone là đã chỉ rõ một người cụ thể; ngữ cảnh giúp quyết định đó là câu hỏi về sự tồn tại hay phạm vi bất kỳ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-12ed8d14a55fdb-01",
+      "en": "Has anyone seen the missing notebook?",
+      "vi": "Có ai nhìn thấy quyển sổ bị thất lạc không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-12ed8d14a55fdb-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anyone",
+        "title": "anyone pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "8883873d62e2b9defedeae7520fd39611e7b253befe29cfbea73a629721acde7",
+        "status": 200,
+        "scope": "usage; selected source sense anyone__17",
+        "identity": {
+          "headword": "anyone",
+          "partOfSpeech": "pronoun",
+          "senseId": "anyone__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "8ba4ee5a95bd6c62e4eb1c531dbc9eee2ab47e808dd65151a12393a06fda15f5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-12ed8d14a55fdb-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-12ed8d14a55fdb-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-12ed8d14a55fdb-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-ee0874170b7f6f-01",
+    "headword": "anything",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bất kỳ điều gì; thứ gì",
+    "patterns": [
+      {
+        "form": "anything trong câu hỏi/phủ định/điều kiện",
+        "explanation": "Nêu một thứ hoặc điều không được xác định cụ thể trong những ngữ cảnh nguồn ghi nhận."
+      }
+    ],
+    "note": "Nguồn minh họa Would you like anything else? để hỏi còn muốn thứ gì khác. Trong nghĩa đang học, anything nói về thứ hoặc điều chưa xác định; trong câu nấu ăn, cook anything là nấu một món gì đó chứ không nói về một người.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-ee0874170b7f6f-01",
+      "en": "She was too tired to cook anything.",
+      "vi": "Cô mệt đến mức không nấu nổi món gì.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-ee0874170b7f6f-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/anything",
+        "title": "anything pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "02fa929cd64ff448d77db0d48041e92fbc7effadae4ce65aee1b3ffebf7e61cb",
+        "status": 200,
+        "scope": "usage; selected source sense anything__12",
+        "identity": {
+          "headword": "anything",
+          "partOfSpeech": "pronoun",
+          "senseId": "anything__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "69b87926c8612b0b29b3762f360cc85c4b69ca8c0a8dfa9904791e4223ef348d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ee0874170b7f6f-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ee0874170b7f6f-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-ee0874170b7f6f-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-10eb99d2d879b4-01",
+    "headword": "everybody",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "mọi người",
+    "patterns": [
+      {
+        "form": "everybody + động từ",
+        "explanation": "Bao quát mọi người trong phạm vi đang nói."
+      }
+    ],
+    "note": "Trong mẫu nguồn được ghi, everybody làm chủ ngữ với dạng động từ số ít. Phạm vi mọi người do ngữ cảnh xác định, không nhất thiết là toàn bộ thế giới.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-10eb99d2d879b4-01",
+      "en": "Everybody agreed to meet outside the station.",
+      "vi": "Mọi người đều đồng ý gặp nhau bên ngoài ga.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-10eb99d2d879b4-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/everybody",
+        "title": "everybody pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "a45be15bb58ecd999bc7749dd094d94c23097945105b35328a71fe4556cb81a5",
+        "status": 200,
+        "scope": "usage; selected source sense everybody_sng_2",
+        "identity": {
+          "headword": "everybody",
+          "partOfSpeech": "pronoun",
+          "senseId": "everybody_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "3583f325661897ce8f5253f691de788485992f62db721be874090526010e08ae",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-10eb99d2d879b4-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-10eb99d2d879b4-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-10eb99d2d879b4-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-5d67991ae96799-01",
+    "headword": "everyone",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "mọi người",
+    "patterns": [
+      {
+        "form": "everyone + động từ",
+        "explanation": "Bao quát mọi người trong phạm vi đang nói."
+      }
+    ],
+    "note": "Trong mẫu nguồn được ghi, everyone làm chủ ngữ với dạng động từ số ít. Phạm vi mọi người do ngữ cảnh xác định, không nhất thiết là toàn bộ thế giới.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-5d67991ae96799-01",
+      "en": "Everyone in the office signed the farewell card.",
+      "vi": "Mọi người trong văn phòng đều ký thiệp chia tay.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-5d67991ae96799-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/everyone",
+        "title": "everyone pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "dfe0e2f0d930a9f0636648d66c99e64bcab01736657af2c863401483e62c13e0",
+        "status": 200,
+        "scope": "usage; selected source sense everyone__17",
+        "identity": {
+          "headword": "everyone",
+          "partOfSpeech": "pronoun",
+          "senseId": "everyone__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "0a8a97612f8c4911a490621cd2cfb51d4301ca07c1071fa12076769bcd317ad2",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5d67991ae96799-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5d67991ae96799-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-5d67991ae96799-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-a0a44ed8cfc32b-01",
+    "headword": "everything",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "mọi thứ",
+    "patterns": [
+      {
+        "form": "everything + động từ",
+        "explanation": "Bao quát mọi thứ trong phạm vi đang nói."
+      }
+    ],
+    "note": "Trong mẫu nguồn được ghi, everything làm chủ ngữ với dạng động từ số ít. Phạm vi mọi thứ do ngữ cảnh xác định, không nhất thiết là toàn bộ thế giới.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-a0a44ed8cfc32b-01",
+      "en": "I put everything I needed for the trip into one bag.",
+      "vi": "Tôi bỏ mọi thứ cần cho chuyến đi vào một túi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-a0a44ed8cfc32b-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/everything",
+        "title": "everything pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "8c70b2a613393cdd6f1595b908c679bd53353b110ee6636417044cc8e9e0610f",
+        "status": 200,
+        "scope": "usage; selected source sense everything__13",
+        "identity": {
+          "headword": "everything",
+          "partOfSpeech": "pronoun",
+          "senseId": "everything__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "4daf17bde9049e3e07f549a77a6a407f438f980117076bf761143a2d53b7d82b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a0a44ed8cfc32b-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a0a44ed8cfc32b-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a0a44ed8cfc32b-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-02566ed5f41493-01",
+    "headword": "neither",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "không cái nào trong hai",
+    "patterns": [
+      {
+        "form": "neither đứng độc lập",
+        "explanation": "Phủ định cả hai lựa chọn đã được nêu."
+      },
+      {
+        "form": "neither of + nhóm hai người/vật",
+        "explanation": "Nói không thành viên nào trong hai người/vật."
+      }
+    ],
+    "note": "Nguồn ghi Neither of them has/have a car và cho biết số nhiều mang tính thân mật hơn. Không kết luận mọi have sau neither of là sai; cần phân biệt với neither + danh từ số ít.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-02566ed5f41493-01",
+      "en": "Both restaurants were full, so neither could seat us.",
+      "vi": "Cả hai nhà hàng đều kín chỗ nên không nơi nào có thể xếp chỗ cho chúng tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-02566ed5f41493-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/neither_1",
+        "title": "neither determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "6b496e0cf4e32d3f54014d05ac71928040df7787340c0fafbb17c7dd16d4a32d",
+        "status": 200,
+        "scope": "usage; selected source sense neither_sng_1",
+        "identity": {
+          "headword": "neither",
+          "partOfSpeech": "pronoun",
+          "senseId": "neither_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "460f29742eaf029c025caf5a5675088ef483f2334beded4091d9839f7147f33b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-02566ed5f41493-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-02566ed5f41493-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-02566ed5f41493-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-140bedbf9c3f6d-01",
+    "headword": "none",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "không một người hoặc vật nào trong số đã nhắc đến",
+    "patterns": [
+      {
+        "form": "none of + nhóm đã biết",
+        "explanation": "Nói không người hoặc vật nào trong nhóm được nhắc tới."
+      },
+      {
+        "form": "none đứng độc lập",
+        "explanation": "Lược tên thứ đã được nói ở câu trước."
+      }
+    ],
+    "note": "Nguồn dùng None of these pens work nhưng none of it was very exciting. Chọn cấu trúc theo nhóm hoặc lượng đang nói; không gán một quy tắc duy nhất rằng none luôn phải đi với động từ số ít.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-140bedbf9c3f6d-01",
+      "en": "Of all the proposed dates, none suits everyone.",
+      "vi": "Trong tất cả những ngày được đề xuất, không ngày nào phù hợp với mọi người.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-140bedbf9c3f6d-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/none_1",
+        "title": "none pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c3544aa3791b3e136c4534d913ba689a9f29b669d88f3705b3c55f84b3cc1ba8",
+        "status": 200,
+        "scope": "usage; selected source sense none_1__12",
+        "identity": {
+          "headword": "none",
+          "partOfSpeech": "pronoun",
+          "senseId": "none_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9a09ab7e3affe2165ae917d705d6ed8ebc35b66d36a8905a6bfe08f809dd65d7",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-140bedbf9c3f6d-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-140bedbf9c3f6d-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-140bedbf9c3f6d-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-04225201515016-01",
+    "headword": "no one",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "không một ai",
+    "patterns": [
+      {
+        "form": "no one + động từ",
+        "explanation": "Nói không có người nào thực hiện hoặc ở trạng thái được nêu."
+      }
+    ],
+    "note": "Nguồn ghi no one thường gặp hơn nobody trong văn viết. Đây là xu hướng sử dụng được bài này nêu, không phải quy tắc cấm dùng một dạng trong lời nói hoặc văn viết.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-04225201515016-01",
+      "en": "There was no one at the reception desk.",
+      "vi": "Không có ai ở quầy lễ tân.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-04225201515016-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/no-one",
+        "title": "no one pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2e7d8e113258d40bf0b4a2c6a2f8ac73a92efceb5280a6bd3e8508837fd3e14b",
+        "status": 200,
+        "scope": "usage; selected source sense no-one__14",
+        "identity": {
+          "headword": "no one",
+          "partOfSpeech": "pronoun",
+          "senseId": "no-one__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "b4137a6a1385ec0b00002e0a7bac492faacb4e4e0e6de00cd5fe90d8010d5c1b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-04225201515016-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-04225201515016-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-04225201515016-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-6382b3cc881412-01",
+    "headword": "nobody",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "không ai",
+    "patterns": [
+      {
+        "form": "nobody + động từ",
+        "explanation": "Nói không có người nào thực hiện hoặc ở trạng thái được nêu."
+      }
+    ],
+    "note": "Nguồn ghi nobody thường gặp hơn no one trong lời nói. Đây là xu hướng sử dụng được bài này nêu, không phải quy tắc cấm dùng một dạng trong văn viết.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-6382b3cc881412-01",
+      "en": "I knocked several times, but nobody answered.",
+      "vi": "Tôi gõ cửa vài lần nhưng không ai trả lời.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-6382b3cc881412-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/nobody_1",
+        "title": "nobody pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "90d20d73dcae83ce437fe78ee0c5443748348ccdca587b3cdc09c35a18d099b1",
+        "status": 200,
+        "scope": "usage; selected source sense nobody_sng_1",
+        "identity": {
+          "headword": "nobody",
+          "partOfSpeech": "pronoun",
+          "senseId": "nobody_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "6eb20b4f9f3b608231a4d28abf6365d07d31c84ab4058d283c03aee25d3e144e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6382b3cc881412-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6382b3cc881412-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6382b3cc881412-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-1785cfc3bc6ac7-01",
+    "headword": "nothing",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "không có gì",
+    "patterns": [
+      {
+        "form": "nothing + phần diễn tả tình trạng/khả năng",
+        "explanation": "Nói không có một thứ hoặc điều nào trong phạm vi đang nói."
+      },
+      {
+        "form": "nothing else",
+        "explanation": "Nhấn không có gì khác ngoài điều vừa nhắc đến."
+      }
+    ],
+    "note": "Nguồn dùng nothing in her bag và nothing you can do. Nothing tự mang nghĩa phủ định; ví dụ ở đây không cần thêm not chỉ để có nghĩa không có gì.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-1785cfc3bc6ac7-01",
+      "en": "I searched the drawer but found nothing.",
+      "vi": "Tôi tìm trong ngăn kéo nhưng không thấy gì.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-1785cfc3bc6ac7-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/nothing",
+        "title": "nothing pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "1fb99485ccbe764788b4b74114bf66cab8b63c8630a2e77114a41730d77db8cf",
+        "status": 200,
+        "scope": "usage; selected source sense nothing__12",
+        "identity": {
+          "headword": "nothing",
+          "partOfSpeech": "pronoun",
+          "senseId": "nothing__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "f4bf4d9a9928250936adbbb6064848afd55b5ed2e6177011818529225bd767e0",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1785cfc3bc6ac7-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1785cfc3bc6ac7-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1785cfc3bc6ac7-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-82b5f777009797-01",
+    "headword": "plenty",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "rất nhiều; nhiều hơn mức cần thiết",
+    "patterns": [
+      {
+        "form": "plenty of + danh từ",
+        "explanation": "Nêu lượng hoặc số lượng đủ nhiều cho nhu cầu."
+      },
+      {
+        "form": "there’s plenty; plenty to + động từ",
+        "explanation": "Có thể lược danh từ đã rõ hoặc nêu việc còn nhiều để làm."
+      }
+    ],
+    "note": "Nguồn có plenty of eggs/money/time và plenty to talk about. Plenty ở đây gợi ý đủ hoặc dư cho nhu cầu, không chỉ một con số chính xác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-82b5f777009797-01",
+      "en": "Take another sandwich; there are plenty left.",
+      "vi": "Lấy thêm bánh mì kẹp đi; vẫn còn rất nhiều.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-82b5f777009797-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/plenty_1",
+        "title": "plenty pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "177d4c479ea57116e12375166b0a7890b19cfb8984f6844590c355f5d7188dd8",
+        "status": 200,
+        "scope": "usage; selected source sense plenty_1__12",
+        "identity": {
+          "headword": "plenty",
+          "partOfSpeech": "pronoun",
+          "senseId": "plenty_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "32e95ec9d77031be454a537addf7f70a05a5458b61fc04e4aac15bbb25d356f3",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82b5f777009797-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82b5f777009797-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82b5f777009797-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-729d7d638cef1b-01",
+    "headword": "somebody",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "ai đó, một người không nêu rõ",
+    "patterns": [
+      {
+        "form": "somebody trong ngữ cảnh chưa nêu tên",
+        "explanation": "Nói đến một người mà tên hoặc danh tính chưa được nói rõ."
+      }
+    ],
+    "note": "Nguồn giải nghĩa somebody là một người không được biết hoặc không được nhắc tên. Trong nghĩa đang học, từ này nói về người; đối chiếu với anybody/anyone khi ý nghĩa và tình huống thay đổi, không tự thay chúng cho nhau trong mọi câu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-729d7d638cef1b-01",
+      "en": "Somebody rang the bell while I was cooking.",
+      "vi": "Ai đó bấm chuông khi tôi đang nấu ăn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-729d7d638cef1b-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/somebody",
+        "title": "somebody pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "0831d7d884dd0b7ebfd436d386e0a3c940d581e5e3d702f6f0410b1a99e78f48",
+        "status": 200,
+        "scope": "usage; selected source sense somebody_sng_2",
+        "identity": {
+          "headword": "somebody",
+          "partOfSpeech": "pronoun",
+          "senseId": "somebody_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9634f7cb7e8ba319eb3a0d53c2f968229efe8a29dc6b78987739d472d08ac6ea",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-729d7d638cef1b-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-729d7d638cef1b-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-729d7d638cef1b-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2a59d59e3809f8-01",
+    "headword": "someone",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "ai đó, một người không nêu rõ",
+    "patterns": [
+      {
+        "form": "someone trong ngữ cảnh chưa nêu tên",
+        "explanation": "Nói đến một người mà tên hoặc danh tính chưa được nói rõ."
+      }
+    ],
+    "note": "Nguồn giải nghĩa someone là một người không được biết hoặc không được nhắc tên. Trong nghĩa đang học, từ này nói về người; đối chiếu với anybody/anyone khi ý nghĩa và tình huống thay đổi, không tự thay chúng cho nhau trong mọi câu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2a59d59e3809f8-01",
+      "en": "Could someone help me lift this box?",
+      "vi": "Có ai giúp tôi nâng thùng này được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2a59d59e3809f8-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/someone",
+        "title": "someone pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "13aec97cf9d03d4bfb1f7714827c7798bbee3786870aa9b051c94b02c9785ec8",
+        "status": 200,
+        "scope": "usage; selected source sense someone__15",
+        "identity": {
+          "headword": "someone",
+          "partOfSpeech": "pronoun",
+          "senseId": "someone__15"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "ddf4ea573b59b182bfaa240a58a79b74965b70abb4915ffac9ed35c474ea97b6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2a59d59e3809f8-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2a59d59e3809f8-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2a59d59e3809f8-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-3fc9b689459d73-01",
+    "headword": "something",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "cái gì đó, điều không nêu rõ",
+    "patterns": [
+      {
+        "form": "something trong ngữ cảnh chưa nêu tên",
+        "explanation": "Nói đến một thứ mà tên hoặc danh tính chưa được nói rõ."
+      }
+    ],
+    "note": "Nguồn giải nghĩa something là một thứ hoặc điều không được biết hoặc không được nhắc tên. Trong câu minh họa, người nói biết có gì đó trong mắt nhưng chưa xác định đó là thứ gì; không phải một người.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-3fc9b689459d73-01",
+      "en": "There is something in my eye.",
+      "vi": "Có vật gì đó trong mắt tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-3fc9b689459d73-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/something_1",
+        "title": "something pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "d0a5a7615a5b3059a3b7db5de7c5f8e5dfeb831dfe6b7937d2882cf60c86cfd4",
+        "status": 200,
+        "scope": "usage; selected source sense something_1__12",
+        "identity": {
+          "headword": "something",
+          "partOfSpeech": "pronoun",
+          "senseId": "something_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "458411c10a89d22cfedf75c0b512307ba57c8a0aba996c981c96c254bde2320f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fc9b689459d73-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fc9b689459d73-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-3fc9b689459d73-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-8e7fc0236af43d-01",
+    "headword": "that",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "đó, cái hoặc người được chỉ ở xa hơn",
+    "patterns": [
+      {
+        "form": "that gọi lại người/vật ở xa hơn",
+        "explanation": "Chỉ người hoặc vật không gần người nói bằng một đối tượng khác."
+      }
+    ],
+    "note": "Nguồn có Who’s that? và That’s Peter over there. Nghĩa đang học là chỉ định; that nối mệnh đề trong I think that… là một chức năng khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-8e7fc0236af43d-01",
+      "en": "That is not the bag I brought.",
+      "vi": "Đó không phải chiếc túi tôi mang đến.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-8e7fc0236af43d-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/that_2",
+        "title": "that pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8b8fb2c6f96326aae4d8984feec5f2e9d8412b195381b88db7dccd411c3160a8",
+        "status": 200,
+        "scope": "usage; selected source sense that_2__21",
+        "identity": {
+          "headword": "that",
+          "partOfSpeech": "pronoun",
+          "senseId": "that_2__21"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "45eb7df4bf03e4a6e112d2a33c005ca4e8d547f4649fc7f164c93592ae84e84f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e7fc0236af43d-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e7fc0236af43d-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e7fc0236af43d-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-1eb79602411ef0-01",
+    "headword": "this",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "đây, cái hoặc người ở gần người nói",
+    "patterns": [
+      {
+        "form": "this/this one",
+        "explanation": "Chỉ một người, vật hoặc sự việc gần người nói trong ngữ cảnh."
+      }
+    ],
+    "note": "Nguồn đối chiếu This one or that one? để phân biệt hai đối tượng. This ở nghĩa chỉ định cần được hiểu cùng tình huống giao tiếp, không tự xác định một vật cụ thể nếu đứng ngoài ngữ cảnh.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-1eb79602411ef0-01",
+      "en": "This belongs to me, not to my brother.",
+      "vi": "Cái này thuộc về tôi, không phải anh tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-1eb79602411ef0-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/this_1",
+        "title": "this determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "236a1aa5b8c9b3e4a2e825928080a8441f806cdcf46883b722c95b562393ca4b",
+        "status": 200,
+        "scope": "usage; selected source sense this_sng_1",
+        "identity": {
+          "headword": "this",
+          "partOfSpeech": "pronoun",
+          "senseId": "this_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "2b54f1df967fa25acd490e802aceb9e9a7ebb2f45928436768a05bfda744b703",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1eb79602411ef0-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1eb79602411ef0-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-1eb79602411ef0-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-749ab2c0d06c42-01",
+    "headword": "what",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "gì hoặc cái gì, dùng hỏi thông tin",
+    "patterns": [
+      {
+        "form": "What + câu hỏi?",
+        "explanation": "Hỏi thông tin về người, vật, loại hoặc hoạt động cần biết."
+      }
+    ],
+    "note": "Nguồn dùng What is your name? và What kind of music do you like? Cách dùng này hỏi thông tin; không bắt buộc chỉ chọn trong một danh sách đã được giới hạn trước.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-749ab2c0d06c42-01",
+      "en": "What happened to the old bridge?",
+      "vi": "Chuyện gì đã xảy ra với cây cầu cũ?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-749ab2c0d06c42-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/what",
+        "title": "what pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "937f77a555141751f016cb77b7139ca33133bceafe1df0036f66b693475251a4",
+        "status": 200,
+        "scope": "usage; selected source sense what__17",
+        "identity": {
+          "headword": "what",
+          "partOfSpeech": "pronoun",
+          "senseId": "what__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "5368740db631c939bff5691d85f232034c6c6c339d6aaf2b1271b73cb52539cc",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-749ab2c0d06c42-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-749ab2c0d06c42-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-749ab2c0d06c42-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-77bc06c55d29ee-01",
+    "headword": "which",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "cái nào hoặc người nào trong nhóm xác định",
+    "patterns": [
+      {
+        "form": "Which + câu hỏi?",
+        "explanation": "Yêu cầu chọn hoặc xác định trong một số khả năng có giới hạn."
+      },
+      {
+        "form": "which of + nhóm xác định",
+        "explanation": "Nêu rõ nhóm người/vật đang được chọn."
+      }
+    ],
+    "note": "Nguồn nêu bơi hay tennis rồi hỏi Which is better exercise? Which ở nghĩa này làm rõ lựa chọn trong phạm vi đã biết, khác một câu hỏi thông tin rộng bằng what.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-77bc06c55d29ee-01",
+      "en": "Which of these routes is the shortest?",
+      "vi": "Trong những tuyến đường này, tuyến nào ngắn nhất?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-77bc06c55d29ee-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/which",
+        "title": "which pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "0665bd7606d02c262997e69cd3a1ab6afdcabed2d13f57ac18bd1fc8c545f097",
+        "status": 200,
+        "scope": "usage; selected source sense which__13",
+        "identity": {
+          "headword": "which",
+          "partOfSpeech": "pronoun",
+          "senseId": "which__13"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "53086cf60abecba77783d1608b7b4f720de758fc9acc63525f2ad1be75157cd5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-77bc06c55d29ee-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-77bc06c55d29ee-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-77bc06c55d29ee-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-6ed0337140bd32-01",
+    "headword": "who",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "ai, dùng hỏi danh tính người",
+    "patterns": [
+      {
+        "form": "Who + câu hỏi?",
+        "explanation": "Hỏi danh tính, tên hoặc vai trò của một người."
+      },
+      {
+        "form": "who trong phần câu hỏi được nhúng",
+        "explanation": "Nguồn có I wonder who that letter was from."
+      }
+    ],
+    "note": "Nguồn có cả Who is that woman? và Who are you phoning? Who có thể hỏi chủ thể hoặc người nhận tác động; không tự thêm do/does vào mọi câu hỏi bắt đầu bằng who.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-6ed0337140bd32-01",
+      "en": "Who is responsible for locking the door?",
+      "vi": "Ai chịu trách nhiệm khóa cửa?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-6ed0337140bd32-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/who_1",
+        "title": "who pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "4e77d3d69ae8205593fddfe75534849706f0cb125298bc6275ff0f6a7e42c304",
+        "status": 200,
+        "scope": "usage; selected source sense who_sng_2",
+        "identity": {
+          "headword": "who",
+          "partOfSpeech": "pronoun",
+          "senseId": "who_sng_2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "298237116c1726407bfc6bcf1e10f244a12cb01c3ac2930e0b632c244160e07c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6ed0337140bd32-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6ed0337140bd32-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-6ed0337140bd32-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-bb5d54010a1c2c-01",
+    "headword": "whoever",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "bất cứ ai hoặc người nào mà",
+    "patterns": [
+      {
+        "form": "whoever + mệnh đề",
+        "explanation": "Nói bất cứ người nào đáp ứng điều kiện trong mệnh đề."
+      },
+      {
+        "form": "to whoever…",
+        "explanation": "Nguồn ghi người nhận được xác định bằng cả mệnh đề theo sau whoever."
+      }
+    ],
+    "note": "Nguồn dùng Send it to whoever is in charge of sales. Ở đây không có một tên riêng cố định: người nhận là ai đang phụ trách bộ phận đó.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-bb5d54010a1c2c-01",
+      "en": "Give the spare ticket to whoever wants it.",
+      "vi": "Hãy đưa vé dư cho bất cứ ai muốn nhận.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-bb5d54010a1c2c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whoever",
+        "title": "whoever pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "9c0eedc9e2354feddb492ed773f15057f4691c9da32730cd1a74ba2cde59e208",
+        "status": 200,
+        "scope": "usage; selected source sense whoever__12",
+        "identity": {
+          "headword": "whoever",
+          "partOfSpeech": "pronoun",
+          "senseId": "whoever__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9430e7a6c8a43b4d4515b01912a39eb38aa9fd07fab997fabb1b0d3764ab3f37",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb5d54010a1c2c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb5d54010a1c2c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-bb5d54010a1c2c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-8e5efdde68f006-01",
+    "headword": "whom",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "ai ở vị trí tân ngữ, thường trang trọng",
+    "patterns": [
+      {
+        "form": "whom làm tân ngữ",
+        "explanation": "Thay cho who ở vị trí tân ngữ của động từ hoặc giới từ."
+      },
+      {
+        "form": "to/in + whom",
+        "explanation": "Nguồn ghi các mẫu có giới từ đứng trước whom."
+      }
+    ],
+    "note": "Nguồn minh họa Whom did they invite? và To whom should I write? Không dùng whom làm chủ ngữ chỉ vì muốn câu trang trọng hơn; mẫu đang học là dạng tân ngữ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-8e5efdde68f006-01",
+      "en": "With whom did you discuss the proposal?",
+      "vi": "Bạn đã thảo luận đề xuất với ai?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-8e5efdde68f006-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/whom",
+        "title": "whom pronoun - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ea6c4b35ad789f73f962ec773bf782f2053c37c91004975be02993de032e5d57",
+        "status": 200,
+        "scope": "usage; selected source sense whom__14",
+        "identity": {
+          "headword": "whom",
+          "partOfSpeech": "pronoun",
+          "senseId": "whom__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "c52b25fa1b72037d644cb740fe2e86fcc1602cd6b9f90caa312ba7a53ccf0d49",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e5efdde68f006-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e5efdde68f006-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8e5efdde68f006-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-55efa0938f9f52-01",
+    "headword": "whose",
+    "partOfSpeech": "pronoun",
+    "meaningVi": "của ai, hỏi người sở hữu",
+    "patterns": [
+      {
+        "form": "Whose + danh từ?; Whose…?",
+        "explanation": "Hỏi một thứ thuộc về ai."
+      }
+    ],
+    "note": "Nguồn phân biệt whose chỉ sở hữu với who’s rút gọn của who is hoặc who has khi has là trợ động từ. Không thêm dấu nháy vào whose để diễn tả sở hữu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-55efa0938f9f52-01",
+      "en": "Whose are the shoes by the door?",
+      "vi": "Những đôi giày bên cửa là của ai?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-55efa0938f9f52-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/whose",
+        "title": "whose determiner - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "420e966e861cf657a02d653e3e84e3e1ffcc01dc30e0d783c6f0dcc451fc416e",
+        "status": 200,
+        "scope": "usage; selected source sense whose_sng_1",
+        "identity": {
+          "headword": "whose",
+          "partOfSpeech": "pronoun",
+          "senseId": "whose_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "d7f7becac13a49daa00e5b20d331a6b51530665f555289127d40c6c31efa812a",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-55efa0938f9f52-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-55efa0938f9f52-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-55efa0938f9f52-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-lol-typed-laughter-01",
+    "headword": "LOL",
+    "partOfSpeech": "interjection",
+    "meaningVi": "haha; buồn cười quá",
+    "patterns": [
+      {
+        "form": "LOL/lol trong tin nhắn",
+        "explanation": "Biểu lộ cười hoặc thấy điều gì buồn cười."
+      }
+    ],
+    "note": "Nguồn ghi đây là abbreviation của laugh out loud/laughing out loud; chức năng trong câu đang học là một phản hồi tiếng cười, không gọi đó là nhãn từ loại gốc của bài nguồn.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-lol-typed-laughter-01",
+      "en": "LOL, the cat fell asleep on my keyboard again.",
+      "vi": "Haha, con mèo lại ngủ trên bàn phím của tôi rồi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-lol-typed-laughter-01",
+        "url": "https://www.merriam-webster.com/dictionary/LOL",
+        "title": "LOL Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "a5950b8efc931413ee7b4dd453f07b55781976874b9f5f1adc608f54afc220ab",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-1 (LOL, abbreviation), definition 1; source article labels this item an abbreviation; contextual function is recorded separately, not relabelled as the article POS",
+        "identity": {
+          "headword": "LOL",
+          "partOfSpeech": "interjection",
+          "senseId": "dictionary-entry-1 (LOL, abbreviation), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "445f3e7f875ee0e31b8bda8f2c1a33b942e8d1b8706d879c99e200f950608c8e",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-lol-typed-laughter-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-lol-typed-laughter-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-lol-typed-laughter-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-565339bc4d33d7-01",
+    "headword": "OK",
+    "partOfSpeech": "interjection",
+    "meaningVi": "được; đồng ý",
+    "patterns": [
+      {
+        "form": "OK như một lời đáp",
+        "explanation": "Đồng ý hoặc cho phép điều vừa được đề nghị."
+      }
+    ],
+    "note": "Nguồn minh họa đáp OK sau lời rủ đi dạo. Đây là lời đồng ý trong hội thoại; OK xuất hiện trên nút máy tính là bối cảnh dùng khác.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-565339bc4d33d7-01",
+      "en": "OK, you can borrow my bike until tomorrow.",
+      "vi": "Được, bạn có thể mượn xe đạp của tôi đến ngày mai.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-565339bc4d33d7-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ok_1",
+        "title": "OK exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "9d5d4fb1fc6a6d3c84d6edab95d424a126aa87a5d480692f377fce7317844455",
+        "status": 200,
+        "scope": "usage; selected source sense ok_1__18",
+        "identity": {
+          "headword": "OK",
+          "partOfSpeech": "interjection",
+          "senseId": "ok_1__18"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "ac8989a2f5ed277f949084850260d377e343a827c506174c946455cd5f5ac4ed",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-565339bc4d33d7-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-565339bc4d33d7-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-565339bc4d33d7-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-70a0d5198ebb88-01",
+    "headword": "ah",
+    "partOfSpeech": "interjection",
+    "meaningVi": "a; chà; thán từ thể hiện ngạc nhiên hoặc vui mừng",
+    "patterns": [
+      {
+        "form": "Ah, + lời bộc lộ cảm xúc",
+        "explanation": "Biểu lộ nhận ra điều gì, ngạc nhiên, vui hoặc cảm xúc tùy ngữ cảnh."
+      }
+    ],
+    "note": "Nguồn có Ah, there you are và Ah, this coffee is good. Không tự dịch ah thành một cảm xúc duy nhất trong mọi câu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-70a0d5198ebb88-01",
+      "en": "Ah, now I see where the path leads!",
+      "vi": "A, giờ tôi thấy con đường dẫn đến đâu rồi!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-70a0d5198ebb88-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/ah_1",
+        "title": "ah exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "6d6c90c3cd69dfd2f6ac8faf9b8020b22f3e85ea59067561a5b5c0161813c1c3",
+        "status": 200,
+        "scope": "usage; selected source sense ah__12",
+        "identity": {
+          "headword": "ah",
+          "partOfSpeech": "interjection",
+          "senseId": "ah__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "bac0e6fdd58f9d0f2a407eed67d4ce0581c5d5458528580dec858b3b1577486c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-70a0d5198ebb88-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-70a0d5198ebb88-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-70a0d5198ebb88-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-b49f425a7e1f9c-01",
+    "headword": "bye",
+    "partOfSpeech": "interjection",
+    "meaningVi": "tạm biệt (thân mật)",
+    "patterns": [
+      {
+        "form": "Bye!; Bye for now!",
+        "explanation": "Chào tạm biệt trong tình huống thân mật."
+      }
+    ],
+    "note": "Nguồn dùng Bye! See you next week và Bye for now. Trong mẫu này, bye kết thúc cuộc gặp hoặc cuộc trò chuyện, không mở đầu như hi.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-b49f425a7e1f9c-01",
+      "en": "Bye, have a safe trip!",
+      "vi": "Tạm biệt, chúc bạn đi đường an toàn!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-b49f425a7e1f9c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/bye_1",
+        "title": "bye exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "49fc1b50f81f9287a579420afa0cf97df75cf0a888fee78481154e95e017b93e",
+        "status": 200,
+        "scope": "usage; selected source sense bye_1__19",
+        "identity": {
+          "headword": "bye",
+          "partOfSpeech": "interjection",
+          "senseId": "bye_1__19"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "d400ad8528ecd9e6e902162eed270b78bed1d05263b16cb31fafd8339107d545",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b49f425a7e1f9c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b49f425a7e1f9c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b49f425a7e1f9c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-duh-obvious-01",
+    "headword": "duh",
+    "partOfSpeech": "interjection",
+    "meaningVi": "biết rồi; rõ quá còn gì",
+    "patterns": [
+      {
+        "form": "Duh! như phản hồi",
+        "explanation": "Tỏ ý điều vừa được nói là quá hiển nhiên, thường có sắc thái chế giễu."
+      }
+    ],
+    "note": "Nguồn tách nghĩa giả vờ không biết khỏi nghĩa giễu việc quá rõ. Mục đang học chọn nghĩa sau; cân nhắc sắc thái trước khi dùng với người chưa thân.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-duh-obvious-01",
+      "en": "Duh, the door will not open without a key.",
+      "vi": "Rõ quá còn gì, không có chìa thì cửa không mở được.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-duh-obvious-01",
+        "url": "https://www.merriam-webster.com/dictionary/duh",
+        "title": "DUH Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "8e9439fd270d499a27a069f7a4815a8286d1568548666656da2a6a944d87b63c",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-1 (duh, interjection), definition 2",
+        "identity": {
+          "headword": "duh",
+          "partOfSpeech": "interjection",
+          "senseId": "dictionary-entry-1 (duh, interjection), definition 2"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "2550144706241e88f6c03399be6fe3de6ab198952ec31dfde3d47b37af017ff5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-duh-obvious-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-duh-obvious-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-duh-obvious-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-82e35a63ceba37-01",
+    "headword": "goodbye",
+    "partOfSpeech": "interjection",
+    "meaningVi": "tạm biệt",
+    "patterns": [
+      {
+        "form": "say goodbye to + người",
+        "explanation": "Nói lời tạm biệt một người."
+      }
+    ],
+    "note": "Nguồn ghi dùng khi bạn rời người khác hoặc khi người khác rời đi. Say goodbye to Mary là chào tạm biệt Mary; không tự hiểu thành lời chào mở đầu.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-82e35a63ceba37-01",
+      "en": "Goodbye, everyone; I'll see you next week.",
+      "vi": "Tạm biệt mọi người; tuần sau gặp lại.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-82e35a63ceba37-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/goodbye",
+        "title": "goodbye exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "8e6ef12b80acb23d126cfd039863e49f2f626da3235f5827dd88cb865015ae30",
+        "status": 200,
+        "scope": "usage; selected source sense goodbye__15",
+        "identity": {
+          "headword": "goodbye",
+          "partOfSpeech": "interjection",
+          "senseId": "goodbye__15"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "723ffcbaad291b9f4ba7a4d094be890681561a8cdf6761f07d0ea1eebaf04153",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82e35a63ceba37-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82e35a63ceba37-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-82e35a63ceba37-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-2cf24dba5fb0a3-01",
+    "headword": "hello",
+    "partOfSpeech": "interjection",
+    "meaningVi": "xin chào",
+    "patterns": [
+      {
+        "form": "Hello!; say hello to + người",
+        "explanation": "Chào khi gặp, trả lời điện thoại hoặc gọi sự chú ý."
+      }
+    ],
+    "note": "Nguồn nêu gặp mặt, trả lời điện thoại và gọi sự chú ý. Chọn nghĩa Việt theo tình huống; không coi hello chỉ dùng ở đầu một cuộc gặp trực tiếp.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-2cf24dba5fb0a3-01",
+      "en": "Hello, is this the front desk?",
+      "vi": "Xin chào, đây có phải quầy lễ tân không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-2cf24dba5fb0a3-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hello",
+        "title": "hello exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c50729f537d5bda952a7ae64550ba941d7b0a9642552762d5adff8a7bc3d629b",
+        "status": 200,
+        "scope": "usage; selected source sense hello__22",
+        "identity": {
+          "headword": "hello",
+          "partOfSpeech": "interjection",
+          "senseId": "hello__22"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "9cd9916e3cb1c9fab2b62a694e808b52601d5a3218351907afdc4d828893a10d",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cf24dba5fb0a3-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cf24dba5fb0a3-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-2cf24dba5fb0a3-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-fa690b82061edf-01",
+    "headword": "hey",
+    "partOfSpeech": "interjection",
+    "meaningVi": "này; dùng để gọi sự chú ý",
+    "patterns": [
+      {
+        "form": "Hey, + lời gọi",
+        "explanation": "Gọi sự chú ý; giọng điệu có thể làm sắc thái thay đổi."
+      }
+    ],
+    "note": "Nguồn có lời hỏi nhẹ nhàng và cả Hey, leave my things alone! Giọng điệu và câu theo sau quyết định lời gọi thân thiện hay bực bội.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-fa690b82061edf-01",
+      "en": "Hey, could you hold the door for me?",
+      "vi": "Này, bạn giữ cửa giúp tôi được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-fa690b82061edf-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hey",
+        "title": "hey exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "7bbc0d97e9e9b21458cdb435afdf2d1ab11118052656728d5630324a6074671c",
+        "status": 200,
+        "scope": "usage; selected source sense hey__14",
+        "identity": {
+          "headword": "hey",
+          "partOfSpeech": "interjection",
+          "senseId": "hey__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "2806b4624368dba33f94ba6897451e8db3e2d5bee3bc2465da700eda50eba8d6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-fa690b82061edf-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-fa690b82061edf-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-fa690b82061edf-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-8f434346648f6b-01",
+    "headword": "hi",
+    "partOfSpeech": "interjection",
+    "meaningVi": "chào (thân mật)",
+    "patterns": [
+      {
+        "form": "Hi!; Hi, + tên/nhóm",
+        "explanation": "Chào thân mật khi gặp hoặc bắt đầu nói chuyện."
+      }
+    ],
+    "note": "Nguồn ghi hi dùng để chào hello và minh họa Hi guys! Đây là lời chào thân mật trong ngữ cảnh đang học, không phải lời tạm biệt.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-8f434346648f6b-01",
+      "en": "Hi, I'm your new neighbor.",
+      "vi": "Chào, tôi là hàng xóm mới của bạn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-8f434346648f6b-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hi",
+        "title": "hi exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "d3cac3ea42ddf26441e6a11805fbc5418b9f7164797b2001353cc62d6e07a408",
+        "status": 200,
+        "scope": "usage; selected source sense hi_1__14",
+        "identity": {
+          "headword": "hi",
+          "partOfSpeech": "interjection",
+          "senseId": "hi_1__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "5f056db9582122a0b83de99ff75d364c4ab5dbfd477bca54c7a27a183812a96c",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8f434346648f6b-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8f434346648f6b-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8f434346648f6b-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-meh-indifference-01",
+    "headword": "meh",
+    "partOfSpeech": "interjection",
+    "meaningVi": "bình thường thôi; chẳng hứng thú lắm",
+    "patterns": [
+      {
+        "form": "Meh! như lời đáp",
+        "explanation": "Biểu lộ thờ ơ hoặc thất vọng nhẹ."
+      }
+    ],
+    "note": "Nguồn ghi sự thờ ơ hoặc thất vọng nhẹ. Meh không tự mang mức giận dữ mạnh; trong câu đang học nó phản hồi rằng điều đó không gây hứng thú.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-meh-indifference-01",
+      "en": "Meh, I would rather watch something else.",
+      "vi": "Bình thường thôi, tôi thích xem thứ khác hơn.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-meh-indifference-01",
+        "url": "https://www.merriam-webster.com/dictionary/meh",
+        "title": "MEH Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "4f8ce9398e084d7c8692a212a3bb8a017730f64db1cb8d1b5ecc465c7197de5f",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-1 (meh, interjection), definition 1",
+        "identity": {
+          "headword": "meh",
+          "partOfSpeech": "interjection",
+          "senseId": "dictionary-entry-1 (meh, interjection), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "35cc84f5ee6bfbb953faad5476caf527a7d83494a94c184adb6cbfd92863684f",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-meh-indifference-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-meh-indifference-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-meh-indifference-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-9390298f3fb0c5-01",
+    "headword": "no",
+    "partOfSpeech": "interjection",
+    "meaningVi": "không (dùng để trả lời phủ định)",
+    "patterns": [
+      {
+        "form": "No như câu trả lời",
+        "explanation": "Trả lời phủ định hoặc bác điều được nêu."
+      }
+    ],
+    "note": "Nguồn có cả trả lời phủ định và sửa điều mình vừa nói. Trong nghĩa đang học, No, I’m not là câu trả lời chứ không phải từ hạn định đứng trước danh từ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-9390298f3fb0c5-01",
+      "en": "He shook his head and said, \"No, that seat is taken.\"",
+      "vi": "Anh lắc đầu và nói: “Không, ghế đó đã có người ngồi.”",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-9390298f3fb0c5-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/no_1",
+        "title": "no exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "2dfa155f32dd84f59ea64b1e756069475828002bf99750452b120505093a3a5c",
+        "status": 200,
+        "scope": "usage; selected source sense no_1__12",
+        "identity": {
+          "headword": "no",
+          "partOfSpeech": "interjection",
+          "senseId": "no_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "63fc1108ee5040230d56110a49081f714126bc3296b88a30e95c9e937f097e79",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-9390298f3fb0c5-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-9390298f3fb0c5-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-9390298f3fb0c5-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-nope-no-01",
+    "headword": "nope",
+    "partOfSpeech": "interjection",
+    "meaningVi": "không",
+    "patterns": [
+      {
+        "form": "Nope như lời đáp",
+        "explanation": "Nói không trong giao tiếp thân mật."
+      }
+    ],
+    "note": "Nguồn minh họa câu hỏi đã thấy cây bút chưa rồi trả lời Nope. Đây là lời đáp “không” mang sắc thái thân mật, không phải cấu trúc phủ định động từ trong một câu dài.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-nope-no-01",
+      "en": "Nope, that is not my suitcase.",
+      "vi": "Không, đó không phải va li của tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-nope-no-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/nope",
+        "title": "nope exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "c8b47fbe5f721d3d1c5a7b37f3bc05ea37be4baa93ec110d9a1a9a7ff1ec7486",
+        "status": 200,
+        "scope": "usage; selected source sense nope_sng_1",
+        "identity": {
+          "headword": "nope",
+          "partOfSpeech": "interjection",
+          "senseId": "nope_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "f12604a249779bb9c8be9d11b3d2d117f0a8ed077bfa643e7e0f4bde08e7d0e0",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-nope-no-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-nope-no-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-nope-no-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-cf04119a706e2c-01",
+    "headword": "oh",
+    "partOfSpeech": "interjection",
+    "meaningVi": "ồ; ôi; thán từ bộc lộ cảm xúc",
+    "patterns": [
+      {
+        "form": "Oh, + phản ứng",
+        "explanation": "Phản ứng khi nghe hoặc nhận ra một thông tin."
+      }
+    ],
+    "note": "Nguồn minh họa người nghe biết tin mới rồi phản ứng Oh. Câu theo sau giúp hiểu đó là nhận ra, ngạc nhiên hay phản ứng khác; không gán một bản dịch duy nhất.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-cf04119a706e2c-01",
+      "en": "Oh, I left my phone on the bus!",
+      "vi": "Ôi, tôi để quên điện thoại trên xe buýt rồi!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-cf04119a706e2c-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/oh_1",
+        "title": "oh exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "ca4b5c8cc94beee7b3cc8766a4d20053f70ae004a3a2291b702af901e5723dfb",
+        "status": 200,
+        "scope": "usage; selected source sense oh_1__17",
+        "identity": {
+          "headword": "oh",
+          "partOfSpeech": "interjection",
+          "senseId": "oh_1__17"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "76dce3b0828e1bd8a9facf23bf6533d649b0d47697de8531f9e418ddac29e7c4",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-cf04119a706e2c-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-cf04119a706e2c-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-cf04119a706e2c-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-56ccc4dcfc9653-01",
+    "headword": "please",
+    "partOfSpeech": "interjection",
+    "meaningVi": "xin; làm ơn; dùng khi yêu cầu lịch sự",
+    "patterns": [
+      {
+        "form": "Please + lời yêu cầu; yêu cầu + please",
+        "explanation": "Thêm sắc thái lịch sự khi yêu cầu điều gì."
+      }
+    ],
+    "note": "Nguồn minh họa Please sit down và Two coffees, please. Please có thể xuất hiện đầu hoặc cuối những lời yêu cầu này; thêm please không tự đảm bảo mọi câu đều có giọng điệu lịch sự.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-56ccc4dcfc9653-01",
+      "en": "Could you lower your voice, please?",
+      "vi": "Bạn nói nhỏ hơn một chút được không?",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-56ccc4dcfc9653-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/please_1",
+        "title": "please exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-20",
+        "sha256": "f10410fd2777717673f4bcd8e27eef6986d8fe7beed0413bc15069bf4c753310",
+        "status": 200,
+        "scope": "usage; selected source sense please_1__10",
+        "identity": {
+          "headword": "please",
+          "partOfSpeech": "interjection",
+          "senseId": "please_1__10"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "431fb17097547d95bbea6002064a72cf4bcc5de42a8b5b3fc967224f47d582b6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-56ccc4dcfc9653-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-56ccc4dcfc9653-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-56ccc4dcfc9653-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-280d44ab1e9f79-01",
+    "headword": "welcome",
+    "partOfSpeech": "interjection",
+    "meaningVi": "xin chào mừng, lời đón tiếp vui vẻ",
+    "patterns": [
+      {
+        "form": "Welcome to + nơi/sự kiện",
+        "explanation": "Bày tỏ vui mừng khi người khác đến."
+      }
+    ],
+    "note": "Nguồn minh họa Welcome home và Welcome to Oxford. Trong lời đón tiếp, to nối với nơi hoặc sự kiện; mẫu Welcome home được ghi không có to.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-280d44ab1e9f79-01",
+      "en": "Welcome to our new office!",
+      "vi": "Chào mừng đến văn phòng mới của chúng tôi!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-280d44ab1e9f79-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/welcome_1",
+        "title": "welcome exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "5566830e2d502d0d4decdbdb81a22c1ee136e3753f400978a01c62ecdcc59e8d",
+        "status": 200,
+        "scope": "usage; selected source sense welcome_sng_12",
+        "identity": {
+          "headword": "welcome",
+          "partOfSpeech": "interjection",
+          "senseId": "welcome_sng_12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "e9b7400722c588029ae4f87de3d149c215e13f22ab3bfffb06bcde68cacdafb5",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-280d44ab1e9f79-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-280d44ab1e9f79-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-280d44ab1e9f79-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-b6dc933311bc23-01",
+    "headword": "wow",
+    "partOfSpeech": "interjection",
+    "meaningVi": "ồ hoặc chao, biểu lộ ngạc nhiên hay thán phục",
+    "patterns": [
+      {
+        "form": "Wow! như lời cảm thán",
+        "explanation": "Bày tỏ ngạc nhiên lớn hoặc thán phục."
+      }
+    ],
+    "note": "Nguồn nêu ngạc nhiên lớn hoặc thán phục rồi minh họa Wow! You look terrific! Cảm xúc tích cực ở câu này do lời khen theo sau làm rõ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-b6dc933311bc23-01",
+      "en": "Wow, you built that bookshelf yourself!",
+      "vi": "Ồ, bạn tự đóng chiếc kệ sách đó à!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-b6dc933311bc23-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/wow_1",
+        "title": "wow exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "3bc8790d7a154e376a20f4247d5630bea40fe7eca43970b3a03ab06e9a08366b",
+        "status": 200,
+        "scope": "usage; selected source sense wow_1__21",
+        "identity": {
+          "headword": "wow",
+          "partOfSpeech": "interjection",
+          "senseId": "wow_1__21"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "ca971a2361be70a7f890f9ff215dd9939291c9d9386ff9aa59c6a6de75dd8403",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b6dc933311bc23-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b6dc933311bc23-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-b6dc933311bc23-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-a495a4b86c1eac-01",
+    "headword": "yeah",
+    "partOfSpeech": "interjection",
+    "meaningVi": "ừ; vâng (thân mật)",
+    "patterns": [
+      {
+        "form": "Yeah như lời đáp",
+        "explanation": "Đồng ý hoặc xác nhận trong hội thoại."
+      }
+    ],
+    "note": "Nguồn giải nghĩa yeah là yes. Mục đang học dùng như lời đồng ý ngắn trong hội thoại; không biến nó thành cấu trúc bắt buộc của câu trả lời đầy đủ.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-a495a4b86c1eac-01",
+      "en": "Yeah, that time works for me.",
+      "vi": "Ừ, giờ đó phù hợp với tôi.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-a495a4b86c1eac-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yeah",
+        "title": "yeah exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "62c33a7825ca520bd0efb81d274d999a83d1efccf48be481fedb1062a935902d",
+        "status": 200,
+        "scope": "usage; selected source sense yeah__14",
+        "identity": {
+          "headword": "yeah",
+          "partOfSpeech": "interjection",
+          "senseId": "yeah__14"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "55f735df41353edc8863c5fdc5625b9bd7a92558da3328c5890300c27132d5a6",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a495a4b86c1eac-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a495a4b86c1eac-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-a495a4b86c1eac-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-yep-yes-01",
+    "headword": "yep",
+    "partOfSpeech": "interjection",
+    "meaningVi": "ừ; có",
+    "patterns": [
+      {
+        "form": "Yep như lời đáp",
+        "explanation": "Đồng ý hoặc xác nhận một cách thân mật."
+      }
+    ],
+    "note": "Nguồn minh họa Are you ready? — Yep. Đây là một lời xác nhận ngắn tương đương yes trong ngữ cảnh thân mật; câu đang học thêm thông tin về việc đã đặt vé.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-yep-yes-01",
+      "en": "Yep, I booked the tickets yesterday.",
+      "vi": "Ừ, tôi đã đặt vé hôm qua.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-yep-yes-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/yep",
+        "title": "yep exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced Learner's Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "ecfff5f47eb39e06a9f853c7576fcc0adc910f74d6eaa484afa51f09e7fd578d",
+        "status": 200,
+        "scope": "usage; selected source sense yep_sng_1",
+        "identity": {
+          "headword": "yep",
+          "partOfSpeech": "interjection",
+          "senseId": "yep_sng_1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "2afb56b832f9182a2f15aac551bd8e1e37c9b006a3194616da756f5d90d8f7ca",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yep-yes-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yep-yes-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yep-yes-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "ox-8a798890fe9381-01",
+    "headword": "yes",
+    "partOfSpeech": "interjection",
+    "meaningVi": "có; vâng; đúng (để đồng ý hoặc xác nhận)",
+    "patterns": [
+      {
+        "form": "Yes như lời đáp",
+        "explanation": "Xác nhận một điều đúng hoặc đồng ý."
+      }
+    ],
+    "note": "Nguồn dùng Yes, it is để xác nhận một câu hỏi. Yes là lời xác nhận; phần sau có thể bổ sung câu đầy đủ để làm rõ điều được đồng ý.",
+    "example": {
+      "id": "deep-cache-2026-11:ox-8a798890fe9381-01",
+      "en": "Yes, we have a table for four.",
+      "vi": "Vâng, chúng tôi có bàn cho bốn người.",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:ox-8a798890fe9381-01",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/yes_1",
+        "title": "yes exclamation - Definition, pictures, pronunciation and usage notes | Oxford Advanced American Dictionary at OxfordLearnersDictionaries.com",
+        "checkedAt": "2026-10-21",
+        "sha256": "b0a5f00ef65c67e5075945e0daa743d23191a1313b80710505455735412c9063",
+        "status": 200,
+        "scope": "usage; selected source sense yes_1__12",
+        "identity": {
+          "headword": "yes",
+          "partOfSpeech": "interjection",
+          "senseId": "yes_1__12"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "8962d50f5aa30ae2aa16ee4390f9f47f4b4ef6ef65c897e88af8c8ea33aff37b",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8a798890fe9381-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8a798890fe9381-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:ox-8a798890fe9381-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  },
+  {
+    "wordId": "slang-yikes-dismay-01",
+    "headword": "yikes",
+    "partOfSpeech": "interjection",
+    "meaningVi": "ôi chao; ôi, tệ thật",
+    "patterns": [
+      {
+        "form": "Yikes! như lời cảm thán",
+        "explanation": "Bộc lộ sợ hãi, bất ngờ hoặc choáng trước điều vừa thấy/nghe."
+      }
+    ],
+    "note": "Nguồn ghi yikes biểu lộ fear hoặc astonishment và minh họa phản ứng khi mặt đường nóng. Trong câu đang học, đó là phản ứng khi nhận ra suýt gửi nhầm tin nhắn cho sếp, không chỉ đơn thuần là lời khen.",
+    "example": {
+      "id": "deep-cache-2026-11:slang-yikes-dismay-01",
+      "en": "Yikes, I almost sent that message to my boss!",
+      "vi": "Ôi chao, tôi suýt gửi tin nhắn đó cho sếp!",
+      "origin": "authored",
+      "translationOrigin": "authored"
+    },
+    "sources": [
+      {
+        "id": "cached-function:slang-yikes-dismay-01",
+        "url": "https://www.merriam-webster.com/dictionary/yikes",
+        "title": "YIKES Definition & Meaning - Merriam-Webster",
+        "checkedAt": "2026-10-21",
+        "sha256": "228400cfcfc2ebbf9c11f5a8fbc7309dd6e80d59136af635323dab8c4859acfc",
+        "status": 200,
+        "scope": "usage; selected source sense dictionary-entry-1 (yikes, interjection), definition 1",
+        "identity": {
+          "headword": "yikes",
+          "partOfSpeech": "interjection",
+          "senseId": "dictionary-entry-1 (yikes, interjection), definition 1"
+        }
+      }
+    ],
+    "review": {
+      "status": "reviewed",
+      "authorId": "cached_function_usage",
+      "contentSha256": "8b3a42a41ae08dab4ad9a0ba13c2cdd671bf0d7295fba1a968c3b45c77d6ba88",
+      "fields": {
+        "patterns": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yikes-dismay-01"
+          ],
+          "scope": "usage"
+        },
+        "note": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yikes-dismay-01"
+          ],
+          "scope": "usage"
+        },
+        "example": {
+          "status": "reviewed",
+          "sourceIds": [
+            "cached-function:slang-yikes-dismay-01"
+          ],
+          "scope": "usage"
+        }
+      },
+      "reviewerId": "complete_cached_notes/review_cached_notes",
+      "reviewedAt": "2026-11-10T02:21:05.356338+00:00"
+    }
+  }
+]

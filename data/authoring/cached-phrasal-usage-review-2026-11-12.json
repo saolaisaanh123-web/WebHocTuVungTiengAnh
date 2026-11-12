@@ -1,0 +1,1330 @@
+{
+  "reviewId": "cached-phrasal-usage-review-2026-11-12",
+  "reviewerId": "seal_cached_usage/review_u",
+  "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+  "scope": "Independent second-model editorial review of all46 phrasal usage explanations and retained bilingual contexts. Exact SHA-verified cached publisher bodies and normalized text anchors reread; selected definitions and surrounding usage blocks read, including distinctions from other senses. Four scope/wording corrections before approval. Source checkedAt dates remain historical; not fresh network verification or publisher certification. No universal separability rules inferred.",
+  "entries": [
+    {
+      "wordId": "pv-break-down-machine-fail-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "cf7e81218f36bf9568649bb3f9b5b9badd7c00abc76783e6b3031859bf2e9a1d",
+      "authorInitialContentSha256": "2f03fd71b7bd19bbf61fd8cb4f4e56527cc620c36436812cf6850a88d7483fd4",
+      "sourceIdentity": "dictionary-entry-2 (break down, verb), definition 6",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/break%20down",
+      "sourceBodySha256": "9cb1ed933f42909d01ccd8f0659c73c9a521b8ae12c4a7eff4e069b964f553e7",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "18b19666d9b39607fd287f9889fc5e09dcd3b4c8f44f5161c0555fe20e779bcb",
+        "84b638903f3b2408974fb519460a1ffc596cad5f734a308ab0c419e9ba0b7c23"
+      ],
+      "retainedContextSha256": "6b43ba9ecaba93a9a1cc5057b9196b94d7093e80854ce00ceee6a9464f075c1f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Clarified literal dismantling contrast instead of vague destruction; no change to the selected machine-failure meaning."
+      ]
+    },
+    {
+      "wordId": "pv-break-up-end-relationship-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "06f24bb3dc93e2332f56ce48e3a03acc7043a2e3515e11a9dc794642d754d0ce",
+      "authorInitialContentSha256": "06f24bb3dc93e2332f56ce48e3a03acc7043a2e3515e11a9dc794642d754d0ce",
+      "sourceIdentity": "dictionary-entry-2 (break up, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/break%20up",
+      "sourceBodySha256": "31649f6d980cc4021f7b5df9992e232f9ec3a534ffde8dfbda1ac0c0ef8fa4b5",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "606660f66c97d1957c80cbf636f9cdaac93186abdfc117c1915569f0a1b27a7f",
+        "b8b753c7b1cfdf284ebc9bdc5b02562113cef954be085677796004f7f353e619"
+      ],
+      "retainedContextSha256": "c141002b8a96507eac4d9c3c181cffe4ac225cf153809164bc24be4bbcaeb6e4",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-bring-up-raise-child-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "c48ffccb4faf3a33097fd160d0fe22120c8d7d9939cfc5dc070d08590af20a5e",
+      "authorInitialContentSha256": "c48ffccb4faf3a33097fd160d0fe22120c8d7d9939cfc5dc070d08590af20a5e",
+      "sourceIdentity": "dictionary-entry-1 (bring up, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/bring%20up",
+      "sourceBodySha256": "492d916fc5071a8b014ffb978f26de3898b38e07f2c3531fd00ac7eb95713093",
+      "sourceAnchorSha256": [
+        "bffd10890b56004fec1bc7657c14598eb9d6ef82a1b6a885fb4fdf2c6bb61d44",
+        "cd29986fe2d9e10470874451d5dbed03e019c6df96299d35a3333717dadfbdd3",
+        "f53b8fc8a2a9ac29a8d96d64af492e17e17880045aecd6d7dc8f9a7748fd80fb"
+      ],
+      "retainedContextSha256": "63ed6bc117e3a1ffff4a16f0559148ee39e929b7d261e303546d72b9ff6eb509",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-call-off-cancel-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "1a1844032f714a8c6896de32b4bd8b84191594afac58d9a2a5d6cd4a0bf215c4",
+      "authorInitialContentSha256": "1a1844032f714a8c6896de32b4bd8b84191594afac58d9a2a5d6cd4a0bf215c4",
+      "sourceIdentity": "dictionary-entry-1 (call off, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/call%20off",
+      "sourceBodySha256": "501db446598ab6bcd7df493e57a96c5cdee645406e39463491dc274f2cdc0877",
+      "sourceAnchorSha256": [
+        "bffd10890b56004fec1bc7657c14598eb9d6ef82a1b6a885fb4fdf2c6bb61d44",
+        "2374d91794b79f4fb4ec9587d2cf00aecc4f9953fab3ed1dd12ab147a0b721f9"
+      ],
+      "retainedContextSha256": "7697a647274ebc5bf3d48145e9bf6fb9d49226704093c2f03ee191a0352db05b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-carry-on-continue-activity-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "cc2a1c5d0cf30d7e0341c0ed8a1dc6ea4301d1fd564eef13f46db24de19276f6",
+      "authorInitialContentSha256": "cc2a1c5d0cf30d7e0341c0ed8a1dc6ea4301d1fd564eef13f46db24de19276f6",
+      "sourceIdentity": "carry_sng_54",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/carry-on_1",
+      "sourceBodySha256": "a6b67c72c95c66b881bad52815466304d10dba6345820095a99204ad2e364633",
+      "sourceAnchorSha256": [
+        "a3ea0e5a4a00c9d450d6fb8c8abf3324c1dc48ae89a6a17942333814fda7a1ac",
+        "0d1e630b31543e2e16474825df0712f5b23bcc4744e05ff31f686ffb1cd72533",
+        "2a027ee2201d1dae648f97898bb41ba552cf3df53389c53eacf3df0ec24b1bfd"
+      ],
+      "retainedContextSha256": "730cc050da0e4b34e24ce55cc55718945b3a816f6c9a8e58f452975c0b466101",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-carry-out-perform-task-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "e8eb275ebef4242c37a88e77962812d31468059d45eca9605294a3b44b25baae",
+      "authorInitialContentSha256": "e8eb275ebef4242c37a88e77962812d31468059d45eca9605294a3b44b25baae",
+      "sourceIdentity": "dictionary-entry-2 (carry out, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/carry%20out",
+      "sourceBodySha256": "43b541d6bbe35170b7bf5aa427075334fbff5119edeaaa658a1d2929ec2daae5",
+      "sourceAnchorSha256": [
+        "bffd10890b56004fec1bc7657c14598eb9d6ef82a1b6a885fb4fdf2c6bb61d44",
+        "b42f3b4930d2b7be71c3935b28fd6191aa6f6366fd205535060535f0dd693f77",
+        "3b9830573a08c2f8debd85e32d230d51105eb42a01c0da1c7a2e3bd966dab452"
+      ],
+      "retainedContextSha256": "a8acb7b6a0c0c9bc8905e3306e3d5bef0c202f732611403b7acd4ef3e5e64dc7",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-catch-up-on-finish-backlog-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "b0270e0c435b3cd58aa77a62a47214a531a6032f89b3d509926e09b171d193f0",
+      "authorInitialContentSha256": "b0270e0c435b3cd58aa77a62a47214a531a6032f89b3d509926e09b171d193f0",
+      "sourceIdentity": "catch_sng_60",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/catch-up-on",
+      "sourceBodySha256": "f75ed442528e9dbce5e39df976ec6bb8985d4d76056b16d88f44457051d8a71e",
+      "sourceAnchorSha256": [
+        "6dc639b5d5fcd45d5e98015dcdca76b11fce65b8af4a4ac5cbe64f2daa823744",
+        "a9bd4513c37051a48f0a4b240efbee8212daf9e540f16fe9fe0107cc1ed9f795"
+      ],
+      "retainedContextSha256": "0bb7a673b3518acf1806961414e821947eed78ccaab86018dd48b9ad686b2bcc",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-cheer-up-become-happier-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "a996f84beaca3ba7dec227622329f19382ea0c79de92ac60633f70b52439518d",
+      "authorInitialContentSha256": "a996f84beaca3ba7dec227622329f19382ea0c79de92ac60633f70b52439518d",
+      "sourceIdentity": "dictionary-entry-1 (cheer up, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/cheer%20up",
+      "sourceBodySha256": "cf8eadf160f6f87c4e05e20729aa73ab3dfc4563fdff4e77d45047d1ad45adf4",
+      "sourceAnchorSha256": [
+        "842f0383735e56cbbfcdbc49ab87825b2fcc0b99676c4781644bd6a74a6a6ea9",
+        "6b3a07e153dbaffe5d42043b7871c2ec71d3c920704d98a91d575557b51f49d2",
+        "66b2c42e4377287fe6bff8bb531375f402b5a1d839ae6975a1a0a809c98180ea"
+      ],
+      "retainedContextSha256": "69a58623244881084091cb2d395bf39ef7d9cc903e62622e0b48975d0041b44f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-come-back-return-here-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "879f72f0b946f0945be1d2c50402dbdcce28cf1b71f0efb4e8e7b42a22118b2c",
+      "authorInitialContentSha256": "879f72f0b946f0945be1d2c50402dbdcce28cf1b71f0efb4e8e7b42a22118b2c",
+      "sourceIdentity": "come-back__11",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/come-back",
+      "sourceBodySha256": "f4b53c3ecc9a00fc5e78784abfc32c0678e51d81ae70cd42034a1e5079a8990b",
+      "sourceAnchorSha256": [
+        "73bda6177c39b836699d55bf7eef8603e703124821e82585eb901fdce3951a97",
+        "3c5c834b144d50a62f8a551b3391bc27cad6c3a6d730afaa9ba149cdf0449a8a",
+        "a0d224a6ade4adb262b3ae25483c44e52f9c935db35b37621e6d63267ccf4ed4"
+      ],
+      "retainedContextSha256": "0bbaa3aa848c1efee66572d059cccdbab50cb5e3dbdcc498204c43482abb0283",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-come-up-with-produce-idea-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "9fec0581dc811c47c45c6d71b0c792f515f935161f14f8d320fdb23314a2bdcb",
+      "authorInitialContentSha256": "40d2d50254859cdf0e3180bc873bdba9c5812c35524860908bc2c53dc14d2441",
+      "sourceIdentity": "come_sng_303",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/come-up-with",
+      "sourceBodySha256": "c65eccbb77b8c29f3353d6c2b198282c9cec076e80c9a71bf97aa7760d39e32d",
+      "sourceAnchorSha256": [
+        "2fb4503555b73c50e205f0be3015d52ff4d7b9d03cd435ac0ed2d5def12b12d3",
+        "cb9219cc5c09f7264519ca80e860b1e4036fc4c6faba248f3c0477742c4c1aca",
+        "f44deb8c616350122a6f97c01d3de84c139a864e4377094b64e603b24eeaf83c"
+      ],
+      "retainedContextSha256": "74aac8c04e8afe7aafc606e6d7368bfb811c4beb7fcb217cae93cbb6b7a5a2fc",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Kept the main pattern in the selected idea/solution meaning and explained money as a different object/context rather than literally thinking money into existence."
+      ]
+    },
+    {
+      "wordId": "pv-cut-down-on-reduce-consumption-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "3be8aad006c35db91fd51c04c81825f247446ec316d7c9411ab5b3205bf44a0b",
+      "authorInitialContentSha256": "3be8aad006c35db91fd51c04c81825f247446ec316d7c9411ab5b3205bf44a0b",
+      "sourceIdentity": "cut_sng_83",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/cut-down_1",
+      "sourceBodySha256": "a20f1ac0b1d4ca00de64a865b91e98da97f81ac77467b9ae37a9762883896af9",
+      "sourceAnchorSha256": [
+        "c43f16e6f31a323c27033d5d7b07e07e272cb55293e76821dd6f2e23505a8482",
+        "c9ee46e947d61b13b305b34c5f81c23c3d707877502aadf6e5ce269f87750eec",
+        "29cf2bc90dd5711069c1d8c89f58e93633eaad42895a0f2b856f4c7eef26bc85"
+      ],
+      "retainedContextSha256": "f1e79f3454a9f5c952cafab31e6f17e8ed21421d5454370269de65bd2eba1078",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-deal-with-handle-problem-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "42a67e3528f06c17560d151a9e5d29a7e94cc0a2443b9fc1ada214553367a156",
+      "authorInitialContentSha256": "42a67e3528f06c17560d151a9e5d29a7e94cc0a2443b9fc1ada214553367a156",
+      "sourceIdentity": "dictionary-entry-1 (deal with, verb), definition 3",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/deal%20with",
+      "sourceBodySha256": "090fee78b7f58768cb4187114777f0b24641626c313ace2d361000f7f86189b1",
+      "sourceAnchorSha256": [
+        "3397adb3d445d074186f50eda1681d55187684c56152fffec6094a60a78b6517",
+        "0d13293dbbbd0bf79379d9497a1d6637ffe47aa9cf28b4d5a4d35371596dfa3a",
+        "bd66a836f1598372d592b5a67baed701205b3d6f6945982dae26230541ae1d03"
+      ],
+      "retainedContextSha256": "9a1c3f8ed30da0359bf4e906aad0b850bbd7382afa76fd2bbdb5292a321afba9",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-fall-out-quarrel-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "9bbf7a0118fb2883d9e336340ba3f09d907776d7b00917f55656ca4e5dee4d2b",
+      "authorInitialContentSha256": "9bbf7a0118fb2883d9e336340ba3f09d907776d7b00917f55656ca4e5dee4d2b",
+      "sourceIdentity": "dictionary-entry-2 (fall out, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/fall%20out",
+      "sourceBodySha256": "fba673348d7275b7aacf6096eaa85917922f890247d1757404c961b437dcda73",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "dfc7e3b71bc98f59e014a30ac6ea0eea13ab25848ca560de9f6914a3e23ddab9",
+        "8cc9d4077a27acd8cb324abc4b5b5b17aeaa4b1655ce5e33cbe95f1b18408e1a"
+      ],
+      "retainedContextSha256": "a5866f442117c3283f57797f2988319355334e928cef19794a3e89acf7f5f395",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-get-over-recover-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "7a4b5e8d58d077961fd80baeadba4987e41600b99f924968713d6d36f9bcfc79",
+      "authorInitialContentSha256": "7a4b5e8d58d077961fd80baeadba4987e41600b99f924968713d6d36f9bcfc79",
+      "sourceIdentity": "dictionary-entry-1 (get over, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/get%20over",
+      "sourceBodySha256": "06a4e57a09916360f86233afcb695a678378362556094c2692c94319ca6727f8",
+      "sourceAnchorSha256": [
+        "cd0cffe41606ac5ad6c43bb99c527f3925555d47d1bc36f0ab9e94f76aa1b731",
+        "9640c406ad5b965be6eb98572afd5074cad50ee924e90a7eae6bf0616d1e80ba",
+        "445503397666bfb0267b6c5ee9e0ed7bc9583ee1a3c7ef7b79de0e373d55a928"
+      ],
+      "retainedContextSha256": "e73e58ff59e24d9416c0b323935214156e183dda8f03afe7a64e46815be08ff6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-give-back-return-item-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "735bd7fdfd13ce7370f289e99e0d9987b282b14b91f962e5c3eb8ffc5e6b83ae",
+      "authorInitialContentSha256": "735bd7fdfd13ce7370f289e99e0d9987b282b14b91f962e5c3eb8ffc5e6b83ae",
+      "sourceIdentity": "give-back__12",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/give-back",
+      "sourceBodySha256": "9ada5e6600b95ac1e4abdc6ee7273027d911dbf571c82087c424df32a52a02b6",
+      "sourceAnchorSha256": [
+        "2a2891a4e9ebf8ad81c355852b7c448ed7193e6c053ad429572db1f3136340d0",
+        "588ef08c42899461ba73911841c47de598150f0bd38b19a4513f13be829f584b",
+        "5248ad32ba6cb34663eb9a19cf30da9f4309acc17bb70fd3f7daaf9eb24550fb"
+      ],
+      "retainedContextSha256": "b4bc2b48e8bb1f301b354fb50b6b5994f6300d8ad31c6154d74ae9c09ff04a92",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-go-back-return-there-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "ba4b83f672af726d086a3da09386efe3f71af7cae5d7fe7e82d9a96ad3365353",
+      "authorInitialContentSha256": "ba4b83f672af726d086a3da09386efe3f71af7cae5d7fe7e82d9a96ad3365353",
+      "sourceIdentity": "go-back__24",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/go-back",
+      "sourceBodySha256": "2cf6de30272e22dfee6ba92ff033fc057f0aa4b5dfb07b9353efc55f17c0416a",
+      "sourceAnchorSha256": [
+        "b74829196fb76df88bc40844e18684914be7920daa0165c3c6251c4a5c6a3efd",
+        "723d3da4a1354d71de8ad2ffdd3eba654ffa3236a90dd1668aac841c509fd490",
+        "9d2e54cd1a99c15a8a7c6df3b9222ce5b20e88e9e574ac0f855e7478d96a6884"
+      ],
+      "retainedContextSha256": "c2d395e3b22436ce35678e5b08b81fef54fbde48bb695ea2cc886da9e15dd1e7",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-grow-up-become-adult-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "e63a78450ef32564ee8c9eee856c7c185e8c08346ef4b4d9d3acc9e4efcf9e8e",
+      "authorInitialContentSha256": "e63a78450ef32564ee8c9eee856c7c185e8c08346ef4b4d9d3acc9e4efcf9e8e",
+      "sourceIdentity": "dictionary-entry-1 (grow up, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/grow%20up",
+      "sourceBodySha256": "dd5002f1b648cd90f5c17f1a071eaf69f2413d992e9b0fce92bf3736f256aa57",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "d6d1ac1a571434d1c89aed1e702689b6dc456b71122d579195dcfee7b8a3ce1a",
+        "5d7b816363ad2410a745eb3ad9b90949c9d78ee07ebb3360c6792516ec39033f"
+      ],
+      "retainedContextSha256": "af3d4a075cb422bba6ff29b90622e004f9bb4ad3c6a60d0d90b87a1ed4cdae9f",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-hand-in-submit-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "3d9f953e070c56904df0c99821e8a1e28d4fecddfc7b1675d1e756b0c954573c",
+      "authorInitialContentSha256": "3d9f953e070c56904df0c99821e8a1e28d4fecddfc7b1675d1e756b0c954573c",
+      "sourceIdentity": "hand-in__11",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/hand-in",
+      "sourceBodySha256": "3875e0e737c64f1750255b8b42f93cb52ea3406eb3a3f210a7534af74c5481b5",
+      "sourceAnchorSha256": [
+        "29561e325d4e05b4ac42d7cc9e869f34b4df0b6640a38b897649e7bcebd3e293",
+        "5a50a446d71e360233a5725329bbd058e93b12bb14700e66b2348a45ec3b31eb",
+        "97f32d435aeebb093d7b64b48c28cf1f9893f55e8151df284d5ef288c8ab33a3"
+      ],
+      "retainedContextSha256": "ed6436efbe803386be0f90e502b02e2a6fb9290b2b1a132901de0c5105ac10fd",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-hang-up-end-call-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "c438c5f3669687665e8165b9de73d8ea78c622c5dba91f833891b81a14c88e69",
+      "authorInitialContentSha256": "c438c5f3669687665e8165b9de73d8ea78c622c5dba91f833891b81a14c88e69",
+      "sourceIdentity": "dictionary-entry-2 (hang up, verb), definition 5",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/hang%20up",
+      "sourceBodySha256": "cd0d996d1e4808ba24afd08c767af4b5d873b55a6f79128b0dbd6889861121e8",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "0d093e20daf2a0c6012929468e7678b07a7b8e443e78361877ea617646c24078",
+        "5fa15370392ea4455b5495af7cce518000b7f8f9b98d78e0448fd6a0faa7eb2d"
+      ],
+      "retainedContextSha256": "8b432db72480ddc0a7e6d6d3de68177dd865fdc38d9197c0898cd9c2fd8d6549",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-hold-on-wait-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "5ce892f8b9707a7012c6bd69dde6a70d09873dd3bc5ca1c53c6685843f190187",
+      "authorInitialContentSha256": "5ce892f8b9707a7012c6bd69dde6a70d09873dd3bc5ca1c53c6685843f190187",
+      "sourceIdentity": "dictionary-entry-1 (hold on, verb), definition 4",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/hold%20on",
+      "sourceBodySha256": "d2d3da874bac6b26942f0c340d600ccef9bfd18dc40f5135bff23ebc291ca719",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "cdc085bb98ff619c50b2025ce9a6a7274e89a4e46398d8b0b552868a278a4d59",
+        "073a36886be39a094507f45dadb47bfa88612aa555e4815803f876774a8b72dd",
+        "716ecabb45ac6a88a049398fde2d3d5225c6dd3121ae9bbc5af457eb4baf056a"
+      ],
+      "retainedContextSha256": "2d2fc2850ec98a224a99bf65f84cf491f3abcbe6b70929213bc67a92e49a1fc6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-hurry-up-act-faster-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "d1e06c7aae2a78ddb86839f062813701b0992c143dadb15b29206e9fe9ed024f",
+      "authorInitialContentSha256": "d1e06c7aae2a78ddb86839f062813701b0992c143dadb15b29206e9fe9ed024f",
+      "sourceIdentity": "hurry_sng_17",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/hurry-up",
+      "sourceBodySha256": "8898afe4458ac7b435f930aa40beba2a23830dd1eb3660f9f272ac7376fa6840",
+      "sourceAnchorSha256": [
+        "9e148b8ca1d93c80ba300e24a4f52bfe9d91c1dcbea670d02d24c87d1eff42b3",
+        "03a0ad4a88e5e4e20f74f2b2fedae491b716a000fe94af05b466cc87f1221a3c",
+        "db269735246570b4e2810011009800b7703c2c314951be8f95c883963ee5c77f"
+      ],
+      "retainedContextSha256": "1247f92b12ddca0dd4bcfed1bdf60f7af2d3ca4e037bf31ae15ab8ffa86e131c",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-keep-on-repeat-persist-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "10c72391383255cebb24f3c5bbe5955eda9a1232fccee49071dbd5a115e48f67",
+      "authorInitialContentSha256": "10c72391383255cebb24f3c5bbe5955eda9a1232fccee49071dbd5a115e48f67",
+      "sourceIdentity": "keep_1__78",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep_1",
+      "sourceBodySha256": "0d23c554e589bda2f347e549b79f1f2a579a462e0f1cbc6955e7435c0608fc15",
+      "sourceAnchorSha256": [
+        "8343468c87016593013aa7be7b1abeba5608c7c5266773cd46371b4f56337210",
+        "80d59d12518cff9ec6d63697024ba22b0dfc6fc8356d2759e261cdf6e3de0f36"
+      ],
+      "retainedContextSha256": "152f082bdbd2943d7498fd4fe3e43c32982bb47f88dbbd7fd833a52a0ac2b74b",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-keep-up-with-maintain-level-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "dc0689a92e38f2a106f9865d74ef32ee12519bc6861a3434fa1552c1e4c95bbf",
+      "authorInitialContentSha256": "dc0689a92e38f2a106f9865d74ef32ee12519bc6861a3434fa1552c1e4c95bbf",
+      "sourceIdentity": "keep-up__24",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/keep-up",
+      "sourceBodySha256": "8057e3cf9e7810778dbe3d5b7573e515cca21ec2c9277f1036cf35f4d5933d8f",
+      "sourceAnchorSha256": [
+        "d526480b20e2d5a528afbc71098d3a1c48f8cd4bdbe94bf842d74a033e49a10a",
+        "05a4f8c3c7e43d06763f4d656dcf821aecb378fe3aa54873abf8451c1ff8c6f2",
+        "6aa162cd7a967cccdd354a06ecf0defce6f08a94b1ca28ddf3fd6731c8c78267"
+      ],
+      "retainedContextSha256": "c3893412e7b6088811c50200a47d395f6d3ddbdf44205f37d80f8b38051f3326",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-after-care-for-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "51f660e5c5963f20f65cd53625dfc9f692671972f0cabe4e9ecac981170b9ea7",
+      "authorInitialContentSha256": "51f660e5c5963f20f65cd53625dfc9f692671972f0cabe4e9ecac981170b9ea7",
+      "sourceIdentity": "dictionary-entry-1 (look after, phrase), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/look%20after",
+      "sourceBodySha256": "b13e2b55120efcda18ef0ea0cebe69d36cbd3f4c92f07867a8d127020576b659",
+      "sourceAnchorSha256": [
+        "35b09440fd532df588145156d901954b54d0c205ee817ec6f0ff6b2bcb1f9996",
+        "0aafc9415d4fa1b3de0b1d001f9db4b64b9895901ecc302480c248f26af4e127"
+      ],
+      "retainedContextSha256": "894545f8d6904e7310d5af562a6459cd855ec61d52121219de6b163765a729ba",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-back-on-recall-past-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "efce99e709292c218564893b266e32cbe457616941ed373438155f77e91d31fb",
+      "authorInitialContentSha256": "efce99e709292c218564893b266e32cbe457616941ed373438155f77e91d31fb",
+      "sourceIdentity": "look_sng_77",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/look-back",
+      "sourceBodySha256": "4bf21063743ffceb885f08989299b8c7065c0b59d665446c632668af82d48704",
+      "sourceAnchorSha256": [
+        "e2eb864a5f7c0c124df56971ff95bebde6850ca3c80a3ac1d69d6237e1f26ab6",
+        "fa0ebd2473622caebe07b4759475654c6b6d3ab54488376f93f46cf6de7c46a1",
+        "c21db63119d6473cdab2db897c74082c3382e7e53bf302a327dafa92e21b8b91"
+      ],
+      "retainedContextSha256": "e512b0af48e574afbb921eb76b6928f1c15ba4c158b7331aaa297f51ab440cbf",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-down-on-consider-inferior-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "dc73ee5eebe6907b04aa0a90bed1664220dbf5137cb5c281c79bed02b319b90b",
+      "authorInitialContentSha256": "dc73ee5eebe6907b04aa0a90bed1664220dbf5137cb5c281c79bed02b319b90b",
+      "sourceIdentity": "dictionary-entry-1 (look down on, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/look%20down%20on",
+      "sourceBodySha256": "0debe2cac1d790720e1f8f9bcef65c88bbeb4f663928570eedbad691e02c909f",
+      "sourceAnchorSha256": [
+        "243049f8dd24925942c63438ea0420ba464d68e98bbd572e7e8b71dcf957d763",
+        "8dc2634b2d6b8b9def697486d15b26493d0ebfec440fb1f54496a458302ec59d",
+        "3a73d3516609e89da2a1ad9f3e3b1f25e871628713b9f352d59f3327235d5db2"
+      ],
+      "retainedContextSha256": "c70691a804df35d355cd4ad15be6ec5ffc435abe2fc73407645a03bfa867ad5e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-for-search-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "ca4e89676e5bd450ce157740292454dc22e560334270510051eaf4dae46d24b7",
+      "authorInitialContentSha256": "ca4e89676e5bd450ce157740292454dc22e560334270510051eaf4dae46d24b7",
+      "sourceIdentity": "dictionary-entry-1 (look for, phrase), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/look%20for",
+      "sourceBodySha256": "91715163ea5555676095847a25ef3833f9dcce325fa4e15b1f48adb73fc08239",
+      "sourceAnchorSha256": [
+        "7dbc478177ced2705bc2a210fb44bbe2ce96e9d1ddb9a7d4f7486dddb4beec0d",
+        "0b1e8719fa4226376c903fd6e9525146a92fca60381a5c213709dece025d776f",
+        "6e9702e090d7371269816dcd42eed0c12cc93f102aa7e37819eb5782e41de29d"
+      ],
+      "retainedContextSha256": "fb5368ea89a2eaf49f1e718ef14e76885fabff263bb5ab967b1ddb45039e70ac",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-forward-to-anticipate-pleasure-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "c43100a753b484a07bdb5a0953ceadcb60fb0ee19a46929c6ef3f7cbfb998438",
+      "authorInitialContentSha256": "c43100a753b484a07bdb5a0953ceadcb60fb0ee19a46929c6ef3f7cbfb998438",
+      "sourceIdentity": "dictionary-entry-1 (look forward, phrase), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/look%20forward%20to",
+      "sourceBodySha256": "02267e3ca82954201980cb96898468aa5296d2a656241800ec8f70035f228a78",
+      "sourceAnchorSha256": [
+        "f2e6f0a2167e3c20c9a3a90a25d91635ab8ea09db9a4ca797dd454d682380e28",
+        "269e1a5cafa114cb952f32749466be001bc0bec3dd4a4ebc14d1d39ab01d75f2"
+      ],
+      "retainedContextSha256": "69e1bdd2df4cc886c1ff59a55402dbe127659c335d9922482047913d08fa3354",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-look-up-to-admire-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "3532bb9e8bb1f64db8d541127408db6d179afa74950e68aaa8d5ddea850ece34",
+      "authorInitialContentSha256": "3532bb9e8bb1f64db8d541127408db6d179afa74950e68aaa8d5ddea850ece34",
+      "sourceIdentity": "dictionary-entry-1 (look up to, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/look%20up%20to",
+      "sourceBodySha256": "dcfa1d0d3e42e1a80bc90de11b7d3fbc99e4080132e6c917b555b7324b22ddb7",
+      "sourceAnchorSha256": [
+        "c7ebd08197212df7c830d66342720b0039a61349babbdd115b9e12ff50cacc00",
+        "5af17a86b67cb84d925452539ba01d5fe2ab821cda2e0afeb9568da2da597490",
+        "82b057d6903e7fb0dbbaf723b74bcf474b9506a6d15c16f5fa0f153edd31b512"
+      ],
+      "retainedContextSha256": "a9b1221f3d794fdf607bb587989cb0c8c1fbb64348b89db6d733263f3cb93993",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-make-up-for-compensate-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "2925f369e1a05c23f28b4e06ed2841bef2c7b6b084121e179d3fb2272eb7fb9e",
+      "authorInitialContentSha256": "2925f369e1a05c23f28b4e06ed2841bef2c7b6b084121e179d3fb2272eb7fb9e",
+      "sourceIdentity": "dictionary-entry-1 (make up for (something), phrase), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/make%20up%20for",
+      "sourceBodySha256": "2b180a3471b89571a49fddc5ec85e9397d4826af321c0a286a0b740befb6604b",
+      "sourceAnchorSha256": [
+        "976a1b8974549c1ae84198b1d308e9a3ab546e1ac904e3af8e4dd838851da0e6",
+        "01b3251b35a3c96fb73a8282b875702026d90d7cf31477866723e9d15916e93a",
+        "9ddca1e7e260d017bd9b77524adc8ec07abd36e12d396dacc97826d008b36fa8"
+      ],
+      "retainedContextSha256": "80f0dc6ddd9c29fc9325470a522ed5811cc1895a6241c9a53db04d78f401ae0d",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-make-up-reconcile-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "6e01be23a488b0e91c8fe8f9bf00f313c1bca58e69940df3c3b7d9cf1af82b6c",
+      "authorInitialContentSha256": "6e01be23a488b0e91c8fe8f9bf00f313c1bca58e69940df3c3b7d9cf1af82b6c",
+      "sourceIdentity": "dictionary-entry-2 (make up, verb), definition 13",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/make%20up",
+      "sourceBodySha256": "ca54ebbcccd5f15e06d29d96c46fa486235eb2205ab98ecb7c0b60e028bd235d",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "a918354840d8c548a1e781cd1ee0c18044caaaa229faf115b546ddbc6a86015c",
+        "182d1f5d390028e403564d701a1e75e513194d4cebbb9d0ab49582e69b1630f0"
+      ],
+      "retainedContextSha256": "1b6940457dd3b60994dcb239d3c2786bc2d6183c6f3fb7f7b15ad09d224d2ac6",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-move-in-start-living-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "13a767a986b9abb30d8c779151d1e6b743302f8bb4cb3dbd8d6f13c29c010300",
+      "authorInitialContentSha256": "13a767a986b9abb30d8c779151d1e6b743302f8bb4cb3dbd8d6f13c29c010300",
+      "sourceIdentity": "dictionary-entry-1 (move in, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/move%20in",
+      "sourceBodySha256": "3b36a8031b7563e6b5b776377b588a4dc998a7a7428373f4b73f645bec391acc",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "f57671589d449242d74b5e320ad5c55919e122a7e772a247278725d923d6b5f7"
+      ],
+      "retainedContextSha256": "0fe1901875c49bde17f0397a2dae160144c32d4988f83a6a0f36c5f07b150190",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-move-out-leave-home-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "f884a2ba1bde214fdd1456235d2c8e5000b47495c97f95a9252747019a59d4a5",
+      "authorInitialContentSha256": "f884a2ba1bde214fdd1456235d2c8e5000b47495c97f95a9252747019a59d4a5",
+      "sourceIdentity": "dictionary-entry-1 (move out, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/move%20out",
+      "sourceBodySha256": "9c426e2300ce465050adb6ce0def427eb1b9da9d0c984d61869f20e5e3daad6c",
+      "sourceAnchorSha256": [
+        "e2f9c1a7f694fcf1b87ef6fa9053fcdfe5b8facc0a2509a4aca0e09577758bdb",
+        "8dfae3da9b1aa6dadf9c7e6adda502f564de68a124d2789c46cc8e93c2456d28"
+      ],
+      "retainedContextSha256": "22393c86f06a1000c88fab4713d2026abd5cd676475869b84fe50bbc456f7118",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-pass-out-faint-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "c3572ca45e8e57ebd95bb8803ef98bdbcc1058c6ecd44865bf44c6a1819ace8e",
+      "authorInitialContentSha256": "c3572ca45e8e57ebd95bb8803ef98bdbcc1058c6ecd44865bf44c6a1819ace8e",
+      "sourceIdentity": "dictionary-entry-1 (pass out, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/pass%20out",
+      "sourceBodySha256": "765f5d03cb3e2121ac3ae91f5e2080ed5ce77a6fa9996026fe8c7c9992e6dd4a",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "548f804f804756718c8c4d31da8aa337fc89da2625ef0117abb0b057bdc684f7"
+      ],
+      "retainedContextSha256": "f5a338c0ab81fa32a0a9a067f8f66149ba191fe5aca76af0e8b2c0752f167045",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-put-away-store-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "fd46bdb468aa22ee3774edd1fe5c5e2df8c05bb167b7cef569f9b50adeb06941",
+      "authorInitialContentSha256": "fd46bdb468aa22ee3774edd1fe5c5e2df8c05bb167b7cef569f9b50adeb06941",
+      "sourceIdentity": "put-away__24",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/put-away",
+      "sourceBodySha256": "4cdce183d7b1fd054f3f0e86e05c0e60925ad6a87f5d8bc11934db35081db44a",
+      "sourceAnchorSha256": [
+        "377e07bd41635eaba254b65cdba8b26d0ca2086656fd4b9332f3c2c9d68f9432",
+        "86ce49300d07a0f2edc21207d4af9c26b209ab1be255945cc90aa54fa55972ff"
+      ],
+      "retainedContextSha256": "8aab88d85e891a90dc3fe0d0296e80c034dc7e1ca6a297e85b10252d6e1a0c23",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-put-off-postpone-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "f8c0e7e685637f19dad741bfa44fdffbcfd32406cd07ace9a62de5da83b504d9",
+      "authorInitialContentSha256": "5d868f41a6b21d6c58d7b76eaeedc50cf5a46be811abe0e88559d62d114ad43b",
+      "sourceIdentity": "dictionary-entry-1 (put off, verb), definition 3",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/put%20off",
+      "sourceBodySha256": "6f36e3083b92191fd2a0dcc602d317091238c68cc86d0ec2f94431f6d74ca1c3",
+      "sourceAnchorSha256": [
+        "bda0ea75a325a36d4691ec97a7d555b484572c472feb52372237b327350c592e",
+        "559a2358a4da31c2835c736d019b1bffc97e9bf8f19d4a544e4be8ce3481ed84"
+      ],
+      "retainedContextSha256": "eeaad1a1be284dad198f3d307bfb60aaadeb3fbc463a8591179177925f1687f0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Removed the confusing Vietnamese person-object template; kept event/work postponement separate from making someone wait."
+      ]
+    },
+    {
+      "wordId": "pv-put-up-with-tolerate-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "a3a67f638fde8a52c1bfa35fd8de8d9b0b33b690a55a160b9cb562828a05ff23",
+      "authorInitialContentSha256": "a3a67f638fde8a52c1bfa35fd8de8d9b0b33b690a55a160b9cb562828a05ff23",
+      "sourceIdentity": "dictionary-entry-1 (put up with, phrase), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/put%20up%20with",
+      "sourceBodySha256": "bd8d3cd8a6ad4e16cd9086cd8e74dcebfdcab8951ff8f810e4ba3e96677d47d8",
+      "sourceAnchorSha256": [
+        "480dc84d8bb609549ebf8d91a1058c121ad239cd5d42269bcd47fe92c02819ad"
+      ],
+      "retainedContextSha256": "d8798b5c9cab24d6dc716d2db628a0441ebd43c069b67dd1f6d5d799ab7e4013",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-read-through-read-completely-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "6134d2706716e993dedeba8eac8036b30c6b46534a7db45363fdb8f8d07c2014",
+      "authorInitialContentSha256": "6134d2706716e993dedeba8eac8036b30c6b46534a7db45363fdb8f8d07c2014",
+      "sourceIdentity": "readthrough_sng_2",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/read-through",
+      "sourceBodySha256": "631d86ad256a91899d4d71649c26666e8902d310f4f2d5481360363688ed0133",
+      "sourceAnchorSha256": [
+        "43b904d762dff3eb5ce574df03c8e1c844f408cf755b362fb56313af7916a044",
+        "0df351f768a5155ddb6f2f839987a6325bb8b159c680d3124279612fc168149d",
+        "c404e691f6c44a7accac076804354282c986429b8a17e347779c2c79445cf7cd"
+      ],
+      "retainedContextSha256": "47fa352b78e8ecb05ac20e86c64c3491bbe9e8bc4b8547dc818c6908576c18a1",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-run-out-of-exhaust-supply-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "a00212a2f48db83fc3464b0c31e1ebcd0869bb3ee29228faf8333faafa924aff",
+      "authorInitialContentSha256": "a00212a2f48db83fc3464b0c31e1ebcd0869bb3ee29228faf8333faafa924aff",
+      "sourceIdentity": "dictionary-entry-1 (run out of, phrase), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/run%20out%20of",
+      "sourceBodySha256": "42c71f3d1f52eb163df7d303b141877652511c0a9aa981e7d03a0b9ee1863012",
+      "sourceAnchorSha256": [
+        "f97d8e97f07fccb78063210e761b7c61d5f6ca3562a7cdb923d1f2ccd561ffac",
+        "e67462d613b919b7f13330d5ed1154cf1e7b8dc964d3ab68e15f18d9e012ff69"
+      ],
+      "retainedContextSha256": "b7058df249d991a7976cc8125a2a0620a25a2a12d46f9452ad582696bfcb61bc",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-set-up-establish-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "db76bba4723dd2eefeddf1ca1bfab88b9175e24ae836f5b1891accb9ef978383",
+      "authorInitialContentSha256": "db76bba4723dd2eefeddf1ca1bfab88b9175e24ae836f5b1891accb9ef978383",
+      "sourceIdentity": "dictionary-entry-2 (set up, verb), definition 15",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/set%20up",
+      "sourceBodySha256": "a546f0aa718b6281c8594850cecd63610e44b8ebbff35feb972376f3d267eebf",
+      "sourceAnchorSha256": [
+        "22c5919536291978bd6170f332e8ed7f1c16027211b730ccba4aa8cb43e21c68",
+        "c5ae97364ba87d9b0f10a2bb17ec6200689997683625ea3ac50ebc4b69b76d90",
+        "385da7edf82586ad33d0ee214d8ec3f9114565741f9000c90f22ac43730a4f84"
+      ],
+      "retainedContextSha256": "028f2acbe3242c96a88812b5cf13ce4633cabbc079632e42732286bc11acf293",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-settle-down-become-quiet-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "044c36dcda2f537575ea802d35bb62b55dcf8724cac678c2a9beea18964193c8",
+      "authorInitialContentSha256": "044c36dcda2f537575ea802d35bb62b55dcf8724cac678c2a9beea18964193c8",
+      "sourceIdentity": "dictionary-entry-1 (settle down, verb), definition 4",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/settle%20down",
+      "sourceBodySha256": "0e7f219c5b90bc6583e16d2fdee0902f9383d7a138b9989b20987b16ec6f9f78",
+      "sourceAnchorSha256": [
+        "0ff22afe352bfe615c4298841a1541ece6255fe8fddfdb88e3cc9de05b4970b7",
+        "ea54ecd9dbb503a111bacee81855061d212b1a9f27a594026e1a38b2cd790dfd",
+        "bc5d21034cf45884f9ba36da05e4780a32c9f3feece82f9746f9cb2f0735c41e"
+      ],
+      "retainedContextSha256": "afb836b05444f44d0cc9febb71515169a6c37b1be5effa372b9056abe12aa4b1",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-show-up-arrive-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "a93e2bfaec93e67a59f65c212b2440678efdc765947a6c3e0098b7317f33837e",
+      "authorInitialContentSha256": "a93e2bfaec93e67a59f65c212b2440678efdc765947a6c3e0098b7317f33837e",
+      "sourceIdentity": "dictionary-entry-1 (show up, verb), definition 4",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/show%20up",
+      "sourceBodySha256": "8082704cfe37af7569b73975f20577a826e0d0a8577f20b5af853849418fc2ba",
+      "sourceAnchorSha256": [
+        "bc51a83145c5df756fa3f9b18ea32d82cbbbec2f279a436a50ab3b20724d333d",
+        "a2f29a8b29ab775c36fa891aaa220dc36d336c223a50a6c368029c5316421b20",
+        "b2975062478708459108dbf1cd28ba01dda37246507c6db92afb092715c338bb",
+        "4cc945b8f4132d8b770a45b8e46012e9136f7f381eaec2fcd266c635cded61d1"
+      ],
+      "retainedContextSha256": "b63a6abef90489c8eff9c738231b25ae0d41de5bf8f7fb9038e82c3005b1f6a2",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-sort-out-resolve-problem-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "e7ca06cdd9767047f2f1c4cc884a6e465a5ab15afb01a9c95813a8c97d180abe",
+      "authorInitialContentSha256": "e7ca06cdd9767047f2f1c4cc884a6e465a5ab15afb01a9c95813a8c97d180abe",
+      "sourceIdentity": "dictionary-entry-1 (sort out, verb), definition 2",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/sort%20out",
+      "sourceBodySha256": "ca99e5b0dc0bd15c74153d2a7eac68c76368b5679b3c508b85f4ddf4e5736525",
+      "sourceAnchorSha256": [
+        "7690ec34037cd1ac08aedf01e66e988727f2d7995b419e48c27910b720ac1b3a",
+        "ca08d9cdd2a1d67b7b47269b4a578d59e25bb2bd6b3cfcdbb524dd0f1b9e487d",
+        "a278291aec2dc2a27b5abb7e798634205efd3ee7bb3477e66f19c3135bbe7516",
+        "86da5b352577338ef224e4175cd744810fbf4ce07e0a578b61b15b601e4947be"
+      ],
+      "retainedContextSha256": "80c4de3daafdc4b706ba139069b18e2ac1ef67db4b337a5bedd4f3303c650991",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-take-after-resemble-family-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "368db13ecec858a4becffac9b7018b4e0fe2498ba3c07e98cbff7e88ba5f8109",
+      "authorInitialContentSha256": "368db13ecec858a4becffac9b7018b4e0fe2498ba3c07e98cbff7e88ba5f8109",
+      "sourceIdentity": "dictionary-entry-1 (take after, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/take%20after",
+      "sourceBodySha256": "c7e71aa75d820b6c13f64569b5ff2aee2cd001e0d344aad20131a0b6f3f20797",
+      "sourceAnchorSha256": [
+        "4f098bbfb7a6d1ad6533ad0b428736a6c6c2e6f315586676d86b77277e65b497",
+        "dfea7a44a06a304d6baba4b6f651acb6a7bc417e75f4d8fbc91c7fbbad2397bb"
+      ],
+      "retainedContextSha256": "a3b7ba9a1acff8a4063a0d7c2991667beb81c3c08bc97f57f6b7b1585215411e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    },
+    {
+      "wordId": "pv-turn-up-increase-volume-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "ca137fc335099db038e66026d6d8a8078e982d99dd6c92f8f31b7a2c8dbba53f",
+      "authorInitialContentSha256": "c9e6e246a1dec7c345be471a2d493061a04d99f38f8bae224740eb9a9bebb533",
+      "sourceIdentity": "turn-up__48",
+      "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/american_english/turn-up",
+      "sourceBodySha256": "86326080a04ae2f36949622e189032122c09e6e1df123fd6be7b52df2556a6bf",
+      "sourceAnchorSha256": [
+        "44eee91ad89576c3ed5c3fce650dff92ef03def30641bb5e80b1863a4442332d",
+        "ffa57282d968a502eb1586052e1138bbe7e481d8409067fe8e702005125e6190",
+        "1e6f9156f4123d88b7ccc98fb7729a38179b23e0c9b6b621902820aecc52d32a"
+      ],
+      "retainedContextSha256": "2c9491cfd4486866087f6599926fbbc11641a56901a8a48a121fb2c5e379fd6e",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Replaced an overly general adjective-slot template with the exact attested passive example be turned up loud."
+      ]
+    },
+    {
+      "wordId": "pv-watch-out-take-care-01",
+      "verdict": "approved",
+      "reviewerId": "seal_cached_usage/review_u",
+      "reviewedAt": "2026-11-12T18:02:03.776207+00:00",
+      "contentSha256": "56280c6c588942251880495c611e0e099eaae8d6b5e685452c1e4098bb002593",
+      "authorInitialContentSha256": "56280c6c588942251880495c611e0e099eaae8d6b5e685452c1e4098bb002593",
+      "sourceIdentity": "dictionary-entry-1 (watch out, verb), definition 1",
+      "sourceUrl": "https://www.merriam-webster.com/dictionary/watch%20out",
+      "sourceBodySha256": "f5a13975616f8035f386da83ccf90739148d20da1752342ade9229f07e2af876",
+      "sourceAnchorSha256": [
+        "df33377eaa265cf43652271107ba7a06356d1eb28591bc2cab673ed8a185d0e7",
+        "c2517835bb22fbe101c7b26a3d7c7b5bb1f81df13afbddbadc0eef21b64dd4cc"
+      ],
+      "retainedContextSha256": "d11796fc882d30f9775957da4f4593a7f2db561165fbb704ea76abc5c4a017a0",
+      "checks": {
+        "exactBodyHash": true,
+        "literalAnchorsPresent": true,
+        "currentEntrySensePOSAndSourceRoleScope": true,
+        "patternsVietnameseExplanationRead": true,
+        "bilingualExampleRead": true,
+        "previouslyReviewedContextRetained": true,
+        "noUnattestedUniversalRestriction": true
+      },
+      "comments": [
+        "Selected meaning, Vietnamese patterns/note and retained bilingual context read against cached publisher usage. Positive attested constructions only; no broad separability rule inferred."
+      ]
+    }
+  ]
+}

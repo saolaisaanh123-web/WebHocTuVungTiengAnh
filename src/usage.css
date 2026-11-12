@@ -91,3 +91,38 @@
     flex-wrap: wrap;
   }
 }
+.usage-context-guide {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line, #e4e8e1);
+  padding-top: 0.4rem;
+}
+.usage-guide-situations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0.8rem 0;
+}
+.usage-guide-situations article {
+  min-width: 0;
+  padding: 0.8rem;
+  background: #f4f7ef;
+  border-radius: 0.75rem;
+}
+.usage-guide-situations h4,
+.usage-guide-focus h4 {
+  margin: 0.1rem 0 0.6rem;
+}
+.usage-guide-situations mark {
+  color: #174831;
+  background: #d9ead0;
+  padding: 0 0.1em;
+  border-radius: 0.15em;
+}
+.usage-guide-meaning strong {
+  color: #315643;
+}
+@media (max-width: 600px) {
+  .usage-guide-situations {
+    grid-template-columns: 1fr;
+  }
+}

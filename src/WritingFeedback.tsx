@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
+import { ImeTextarea } from "./ImeInput";
 import { Check, RotateCcw } from "lucide-react";
 import { contentKey, type State, type WritingDraft } from "./core";
 import { preferredHeadword } from "./american-english";
@@ -27,6 +28,7 @@ export type WritingFeedbackProps = {
   initialText?: string;
   parentId?: string;
   onTextChange?: (text: string) => void;
+  onCompositionDraft?: (text: string) => void;
   disabled?: boolean;
   onSave: (attempt: WritingAttempt) => Promise<void>;
 };
@@ -63,6 +65,7 @@ export default function WritingFeedback({
   initialText = "",
   parentId,
   onTextChange,
+  onCompositionDraft,
   disabled = false,
   onSave,
 }: WritingFeedbackProps) {
@@ -298,7 +301,8 @@ export default function WritingFeedback({
         đối chiếu ý bạn muốn nói trước khi dùng bản sửa.
       </p>
       <label htmlFor={inputId}>Câu tiếng Anh của bạn</label>
-      <textarea
+      <ImeTextarea
+        key={`${wordId}:${parentId || ""}`}
         ref={textarea}
         id={inputId}
         value={text}
@@ -307,11 +311,16 @@ export default function WritingFeedback({
         rows={3}
         disabled={disabled || saving}
         placeholder={`Viết một câu có dùng “${headword}”…`}
-        onChange={(event) => {
+        onCompositionDraft={(value) => {
           edited.current = true;
-          setText(event.target.value);
-          onTextChange?.(event.target.value);
-          stageDraft(event.target.value);
+          stageDraft(value);
+          onCompositionDraft?.(value);
+        }}
+        onValueChange={(value) => {
+          edited.current = true;
+          setText(value);
+          onTextChange?.(value);
+          stageDraft(value);
           setAttempt(undefined);
           setMessage("");
         }}

@@ -219,6 +219,17 @@ export function getUsageReference(word: Word): UsageEntry | undefined {
   return chooseReference(byId.get(word.id) || [], word);
 }
 
+/** Preserve the independently reviewed contextual illustration when a later
+ * publisher-backed note adds grammatical detail for the same selected sense. */
+export function getContextIllustration(word: Word): UsageEntry | undefined {
+  return (byId.get(word.id) || []).find(
+    (entry) =>
+      entry.example.id.startsWith("context-2:") &&
+      matchesUsage(entry, word) &&
+      readyUsage(entry, word),
+  );
+}
+
 const nonempty = (value: unknown): value is string =>
   typeof value === "string" && value.trim().length > 0;
 const pinnedWordNet = (url: string) =>
@@ -564,7 +575,12 @@ export function prioritizeExactVocabularyMatches<T extends { word: Word }>(
 
 const lookupCache = new WeakMap<
   Word,
-  { fields: string[]; usage: UsageEntry | undefined; text: string }
+  {
+    fields: string[];
+    usage: UsageEntry | undefined;
+    illustration: UsageEntry | undefined;
+    text: string;
+  }
 >();
 
 /** Index only the current word and its sense-matched reviewed reference.
@@ -574,6 +590,9 @@ const lookupCache = new WeakMap<
  * keep an old sense's reference text. This function never mutates learner data. */
 export function vocabularyLookupText(word: Word): string {
   const usage = getUsage(word);
+  const illustration = usage?.example.id.startsWith("context-2:")
+    ? usage
+    : getContextIllustration(word);
   const fields = [
     word.word,
     word.preferred_us_spelling || "",
@@ -586,6 +605,7 @@ export function vocabularyLookupText(word: Word): string {
   if (
     cached &&
     cached.usage === usage &&
+    cached.illustration === illustration &&
     fields.every((value, index) => value === cached.fields[index])
   )
     return cached.text;
@@ -598,12 +618,18 @@ export function vocabularyLookupText(word: Word): string {
       pattern.form,
       pattern.explanation,
     ]) || []),
+    ...(illustration && illustration !== usage
+      ? illustration.patterns.flatMap((pattern) => [
+          pattern.form,
+          pattern.explanation,
+        ])
+      : []),
     usage?.countability || "",
   ]
     .filter(Boolean)
     .map(normalizeVocabularyLookup)
     .join("\n");
-  lookupCache.set(word, { fields, usage, text });
+  lookupCache.set(word, { fields, usage, illustration, text });
   return text;
 }
 

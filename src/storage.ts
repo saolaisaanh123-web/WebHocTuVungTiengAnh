@@ -107,16 +107,23 @@ function mergePracticeEvidence<T extends { id: string; time: number }>(
 
 /** Three-way merge: a stale settings edit must never replace newer learning. */
 export function rebaseState(base: State, next: State, latest: State): State {
+  // A draft/settings edit normally carries the same immutable entry map.
+  // It contributes no entry changes, so retain the transaction's latest map
+  // rather than enumerate and copy the whole vocabulary on every keystroke.
+  const entriesUnchanged = base.entries === next.entries;
+  const learningUnchanged =
+    entriesUnchanged &&
+    base.history === next.history &&
+    base.schedules === next.schedules;
   const result: State = {
     ...latest,
-    entries: { ...latest.entries },
+    entries: entriesUnchanged ? latest.entries : { ...latest.entries },
     history: [...latest.history],
     schedules: { ...latest.schedules },
   };
-  for (const id of new Set([
-    ...Object.keys(base.entries),
-    ...Object.keys(next.entries),
-  ])) {
+  for (const id of entriesUnchanged
+    ? []
+    : new Set([...Object.keys(base.entries), ...Object.keys(next.entries)])) {
     const before = base.entries[id];
     const after = next.entries[id];
     const current = latest.entries[id];
@@ -233,10 +240,12 @@ export function rebaseState(base: State, next: State, latest: State): State {
   // setting or a review. Bind every candidate to its originating snapshot.
   result.schedules = compatibleSchedules(latest, result.entries);
 
-  for (const key of new Set([
-    ...Object.keys(base.schedules),
-    ...Object.keys(next.schedules),
-  ])) {
+  for (const key of base.schedules === next.schedules
+    ? []
+    : new Set([
+        ...Object.keys(base.schedules),
+        ...Object.keys(next.schedules),
+      ])) {
     if (same(base.schedules[key], next.schedules[key])) continue;
     if (
       next.schedules[key] &&
@@ -261,7 +270,9 @@ export function rebaseState(base: State, next: State, latest: State): State {
     if (schedule) result.schedules[key] = schedule;
     else delete result.schedules[key];
   }
-  result.schedules = compatibleSchedules(result);
+  // With no entry/history/schedule edits, the pass above already validated
+  // these exact latest schedules against these exact meanings and results.
+  if (!learningUnchanged) result.schedules = compatibleSchedules(result);
   result.session = changedValue(
     base.session,
     next.session,
@@ -510,34 +521,47 @@ export function saveStoredState(
             persisted = options.replace
               ? clone(next)
               : rebaseState(base || latest, next, latest);
-            persisted.schedules = compatibleSchedules(persisted);
+            // Ordinary rebasing validates schedules itself. Replacement is
+            // the only path that has not yet passed the compatibility gate.
+            if (options.replace)
+              persisted.schedules = compatibleSchedules(persisted);
             revision = (stored && isCompact(stored) ? stored.revision : 0) + 1;
             const oldWordRevision =
               stored && isCompact(stored) ? stored.wordRevision : 0;
             const vocabulary = tx.objectStore("vocabulary");
-            const words: Record<string, Word> = {};
+            const entriesUnchanged =
+              !!stored &&
+              isCompact(stored) &&
+              persisted.entries === latest.entries;
+            const words: Record<string, Word> = entriesUnchanged
+              ? oldWords
+              : {};
             let wordsChanged = !stored || !isCompact(stored);
-            for (const [id, entry] of Object.entries(persisted.entries)) {
+            for (const [id, entry] of entriesUnchanged
+              ? []
+              : Object.entries(persisted.entries)) {
               if (wordsChanged || !same(oldWords[id], entry.word)) {
                 vocabulary.put(entry.word, id);
                 words[id] = entry.word;
               } else words[id] = oldWords[id];
             }
-            for (const id of Object.keys(oldWords)) {
+            for (const id of entriesUnchanged ? [] : Object.keys(oldWords)) {
               if (!persisted.entries[id]) {
                 vocabulary.delete(id);
                 wordsChanged = true;
               }
             }
             // Check the content independently: do not rewrite all words when one changed.
-            wordsChanged ||= Object.keys(words).some(
-              (id) => !same(words[id], oldWords[id]),
-            );
+            wordsChanged ||=
+              !entriesUnchanged &&
+              Object.keys(words).some((id) => !same(words[id], oldWords[id]));
             const wordRevision = oldWordRevision + (wordsChanged ? 1 : 0);
-            const compactEntries: StoredState["entries"] = {};
-            for (const [id, { word: _word, ...personal }] of Object.entries(
-              persisted.entries,
-            ))
+            const compactEntries: StoredState["entries"] = entriesUnchanged
+              ? (stored as StoredState).entries
+              : {};
+            for (const [id, { word: _word, ...personal }] of entriesUnchanged
+              ? []
+              : Object.entries(persisted.entries))
               compactEntries[id] = personal;
             tx.objectStore("state").put(
               {
