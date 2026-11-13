@@ -24,17 +24,23 @@ const referenceFields = [
   "conversations",
   "studySkills",
 ] as const;
-export function stabilizeLearningView(
-  previous: State | undefined,
+export type LearningViewSnapshot = { source: State; view: State };
+
+export function advanceLearningView(
+  previous: LearningViewSnapshot | undefined,
   current: State,
-): State {
-  if (!previous || previous === current) return current;
+): LearningViewSnapshot {
+  if (!previous) return { source: current, view: current };
+  if (previous.source === current) return previous;
   const next = { ...current };
   for (const key of referenceFields) {
-    if (sameData(previous[key], current[key])) {
+    // Compare consecutive storage reads. Their unchanged vocabulary objects
+    // share the storage cache's references. Comparing with the retained view
+    // instead would repeatedly traverse every field of the first corpus copy.
+    if (sameData(previous.source[key], current[key])) {
       // Each assignment retains the same concrete field type and exact data.
-      (next as unknown as Record<string, unknown>)[key] = previous[key];
+      (next as unknown as Record<string, unknown>)[key] = previous.view[key];
     }
   }
-  return next;
+  return { source: current, view: next };
 }

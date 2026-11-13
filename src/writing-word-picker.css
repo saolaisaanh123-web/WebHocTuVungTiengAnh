@@ -1,0 +1,32 @@
+.writing-word-picker {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+  min-width: 0;
+}
+.writing-word-picker > label {
+  font-size: 12px;
+  font-weight: 600;
+}
+.writing-word-picker > input,
+.writing-word-picker > select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+}
+.writing-word-picker > p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.writing-picker-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+}
+.writing-picker-pages button {
+  min-height: 44px;
+}

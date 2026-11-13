@@ -4,7 +4,7 @@ Website: [Jeongyeon](https://saolaisaanh123-web.github.io/WebHocTuVungTiengAnh/)
 
 Ứng dụng React + TypeScript + Vite, giao diện tiếng Việt. Các phần học, hội thoại và phản hồi cấu trúc viết chạy tại máy, không cần tài khoản hoặc API trả phí. Đồng bộ tùy chọn dùng Supabase Free sau khi tự cấu hình.
 
-Đợt mới: nhập liệu tương thích IME/UniKey, tìm kiếm chia lát và tối ưu lưu nháp; xem [thay đổi, độ phủ nguồn và kiểm thử](docs/ime-performance-and-vocabulary-2026-11-12.md).
+Đợt mới: khóa câu đang chấm/lưu, chọn từ luyện viết theo từ loại/nghĩa và giảm tính toán lặp; xem [báo cáo thay đổi và kiểm thử](docs/study-input-and-writing-selection-2026-11-13.md). Phần nhập liệu IME/UniKey, tìm kiếm chia lát và độ phủ nguồn có trong [báo cáo trước](docs/ime-performance-and-vocabulary-2026-11-12.md).
 
 Nâng cấp hiện tại: bốn chế độ chọn từ, phân tích bằng chứng ghi nhớ, 56 bài hội thoại/nghe, ngữ cảnh thứ hai cho toàn bộ kho, kiểm tra cấu trúc viết ngoại tuyến, tải lại offline và đồng bộ có xử lý xung đột. Xem [bản nâng cấp mới](docs/learning-depth-and-reliability-2026-11-02.md), [báo cáo ngữ cảnh và lịch ôn](docs/whole-vocabulary-contexts-2026-10-30.md), [bài nghe](docs/listening-upgrade-2026-10-28.md) và [thiết lập Supabase Free](docs/services-setup.md). Không có AI chấm câu tổng quát hoặc cơ chế phát sinh phí.
 

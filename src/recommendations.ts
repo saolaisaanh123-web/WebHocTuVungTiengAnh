@@ -14,6 +14,7 @@ import {
   isRetainedEvidence,
   isWeakEvidence,
   selectLearningEvidence,
+  type LearningEvidence,
 } from "./evidence";
 import { scheduleForEntries } from "./schedule-state";
 export type { LearningMode } from "./practice-data";
@@ -165,14 +166,13 @@ function calendarAge(now: number, previous: number): number {
 // One pass through history. Legacy/self-marked/obsolete answers remain in the
 // backup but cannot justify either a weakness claim or a memory claim here.
 function indexEvidence(
-  state: State,
+  selected: LearningEvidence,
   entries: Entry[],
-  now: number,
   skill?: number,
 ): Map<string, Evidence> {
   const words = new Map(entries.map((e) => [e.word.id, e.word]));
   const summaries = new Map<string, Summary>();
-  for (const r of selectLearningEvidence(state, now).attempts) {
+  for (const r of selected.attempts) {
     const word = words.get(r.wordId);
     if (
       !word ||
@@ -252,10 +252,9 @@ function indexEvidence(
  * immediate retry must not erase the learner's original request for support. */
 function selfReportedWeakness(
   state: State,
-  now: number,
+  evidence: LearningEvidence,
   skill?: number,
 ): Map<string, Result> {
-  const evidence = selectLearningEvidence(state, now);
   const validSuccesses = new Set(
     evidence.attempts
       .filter((r) => [0, 2].includes(r.skill) && r.correct && !r.hint)
@@ -388,10 +387,13 @@ export function recommendWords(
   const eligible = (
     intent === "new" ? collectFresh(state, entries) : entries
   ).filter((e) => !e.archived && !e.known && canPractice(e.word, skill ?? 0));
-  const evidence = indexEvidence(state, entries, now, skill);
+  // One selection keeps every ranking branch on the same time/content view
+  // and avoids re-deriving exposure gaps for self-ratings or common practice.
+  const selected = selectLearningEvidence(state, now);
+  const evidence = indexEvidence(selected, entries, skill);
   const selfReported =
     mode === "weak" && (skill === undefined || [0, 2].includes(skill))
-      ? selfReportedWeakness(state, now, skill)
+      ? selfReportedWeakness(state, selected, skill)
       : new Map<string, Result>();
   const sharedFrequencies = sharedSpellingFrequencies(state);
   // Recency controls optional practice variety, not mastery. Self-ratings and
@@ -400,7 +402,7 @@ export function recommendWords(
   // or supported answer is never hidden behind an earlier success.
   const practiceLatest = new Map<string, Result>();
   if (mode === "common" && intent === "practice") {
-    for (const result of selectLearningEvidence(state, now).current) {
+    for (const result of selected.current) {
       if (skill !== undefined && result.skill !== skill) continue;
       practiceLatest.set(result.wordId, result);
     }

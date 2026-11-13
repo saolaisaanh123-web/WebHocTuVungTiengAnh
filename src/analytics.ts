@@ -245,11 +245,15 @@ export function analyzeLearning(state: State, now = Date.now()) {
       all = allByWord.get(id) || [];
     const weakSkills: number[] = [],
       retainedSkills: number[] = [];
-    for (let skill = 0; skill < 5; skill++) {
-      const proof = evidenceForSkill(evidence, id, skill);
-      if (proof.weak) weakSkills.push(skill);
-      if (proof.retained) retainedSkills.push(skill);
-    }
+    // With no current first-attempt evidence, every skill has empty attempts
+    // and can prove neither weakness nor retention. Keep other exposure,
+    // writing and conversation status calculations below unchanged.
+    if (testedAttempts.length)
+      for (let skill = 0; skill < 5; skill++) {
+        const proof = evidenceForSkill(evidence, id, skill);
+        if (proof.weak) weakSkills.push(skill);
+        if (proof.retained) retainedSkills.push(skill);
+      }
     const active = aiWriting
       .filter(
         (w) =>

@@ -91,9 +91,13 @@ import {
   hasChosenStudySkill,
 } from "./learning-preferences";
 import CollectionBrowser from "./CollectionBrowser";
-import { stabilizeLearningView } from "./learning-view";
+import {
+  advanceLearningView,
+  type LearningViewSnapshot,
+} from "./learning-view";
 import { useVocabularyLookup } from "./useVocabularyLookup";
 import { useVisibleMemo } from "./visible-memo";
+import WritingWordPicker from "./WritingWordPicker";
 import {
   rankNewWords,
   recommendWords,
@@ -132,6 +136,7 @@ import {
 const emptyLearningState = empty();
 const emptyLearningReport = analyzeLearning(emptyLearningState);
 const emptyLearningEvidence = selectLearningEvidence(emptyLearningState);
+const emptyTodayPlan = planScheduledStudy(emptyLearningState, [], [], 0);
 const uid = () => crypto.randomUUID();
 const collectionLabels: Record<string, string> = {
   "common-senses": "Nghĩa thông dụng bổ sung",
@@ -226,11 +231,14 @@ function App() {
     [busy, setBusy] = useState(false),
     [pausePending, setPausePending] = useState(false),
     [summary, setSummary] = useState<string>();
-  const learningViewRef = useRef<State>(state);
+  const learningViewRef = useRef<LearningViewSnapshot>({
+    source: state,
+    view: state,
+  });
   const learningState = useMemo(() => {
-    const next = stabilizeLearningView(learningViewRef.current, state);
+    const next = advanceLearningView(learningViewRef.current, state);
     learningViewRef.current = next;
-    return next;
+    return next.view;
   }, [state]);
   const deferredSearch = useDeferredValue(search);
   const hasModal =
@@ -407,6 +415,7 @@ function App() {
       setPausePending(false);
     }
   };
+  const studyPending = busy || pausePending;
   const resetFilters = () => {
     setSearch("");
     setTopic("");
@@ -715,7 +724,8 @@ function App() {
     [learningState.history],
   );
   const learningMode = learningState.learningMode || "smart";
-  const freshRecommendations = useMemo(
+  const freshRecommendations = useVisibleMemo(
+    page === "today",
     () =>
       rankNewWords(
         learningState,
@@ -739,6 +749,7 @@ function App() {
       level,
       day(now),
     ],
+    [],
   );
   const fresh = useMemo(
     () => freshRecommendations.map((r) => r.entry),
@@ -760,7 +771,8 @@ function App() {
       ).length,
     [active, day(now)],
   );
-  const todayPlan = useMemo(
+  const todayPlan = useVisibleMemo(
+    page === "today",
     () => planScheduledStudy(learningState, active, fresh, now),
     [
       learningState.entries,
@@ -772,6 +784,7 @@ function App() {
       freshRecommendations,
       Math.floor(now / 60_000),
     ],
+    emptyTodayPlan,
   );
   const planned = todayPlan.freshWords;
   const resumable = learningState.session || learningState.pausedScheduled;
@@ -963,6 +976,13 @@ function App() {
     [active],
   );
   const selectOptions = (key: string) => libraryOptions[key] || [];
+  const collectionCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const entry of active)
+      for (const name of new Set((entry.word.collections || "").split(",")))
+        counts.set(name, (counts.get(name) || 0) + 1);
+    return counts;
+  }, [active]);
   const notifyError = (e: unknown) => {
     if (e instanceof StorageConflictError)
       read()
@@ -1263,7 +1283,7 @@ function App() {
     neutralNote?: string,
     confirmMismatch = false,
   ) {
-    if (!task || !w || !state.session || lock.current) return;
+    if (!task || !w || !state.session || lock.current || pausePending) return;
     if (entry?.archived || !exercise || !canPractice(w, task.skill)) {
       setNotice(
         "Nội dung lượt này chưa đủ điều kiện luyện hoặc đã lưu trữ. Chọn bỏ qua để tiếp tục; không ghi kết quả và không thay đổi lịch ôn.",
@@ -1463,7 +1483,7 @@ function App() {
     }
   }
   async function next() {
-    if (!state.session) return;
+    if (!state.session || studyPending) return;
     stopAudio();
     clearTimeout(draftTimer.current);
     answerDraft.current = undefined;
@@ -1525,51 +1545,58 @@ function App() {
     }
     return groups;
   }, [learningEvidence, range, Math.floor(now / 60_000)]);
+  const periodFailures = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const result of learningEvidence.attempts) {
+      if (inPeriod(result) && (!result.correct || result.hint))
+        counts.set(result.wordId, (counts.get(result.wordId) || 0) + 1);
+    }
+    return counts;
+  }, [learningEvidence, range, Math.floor(now / 60_000)]);
   useEffect(() => setEvidenceLimit(100), [focus, range]);
-  const evidenceList =
-    page === "progress"
-      ? active.filter((e) => {
-          const h = periodHistory.get(e.word.id) || [];
-          const understands = h.some(
-            (r) => r.skill === 0 && r.correct && !r.hint,
-          );
-          if (focus === "stable")
-            return skills.some(
-              (_, i) =>
-                strength(state, e.word.id, i, learningEvidence) ===
-                "Nhớ khá vững",
+  const evidenceList = useMemo(
+    () =>
+      page === "progress"
+        ? active.filter((e) => {
+            const h = periodHistory.get(e.word.id) || [];
+            const understands = h.some(
+              (r) => r.skill === 0 && r.correct && !r.hint,
             );
-          if (focus === "writing")
-            return (
-              understands &&
-              !h.some(
-                (r) =>
-                  r.skill === 1 && r.correct && !r.hint && r.method === "rule",
-              )
-            );
-          if (focus === "listening")
-            return (
-              understands &&
-              !h.some((r) => [2, 3].includes(r.skill) && r.correct && !r.hint)
-            );
-          if (focus === "forgotten")
-            return (
-              learningEvidence.attempts.filter(
-                (r) =>
-                  r.wordId === e.word.id &&
-                  inPeriod(r) &&
-                  (!r.correct || r.hint),
-              ).length >= 2
-            );
-          if (focus === "insufficient")
-            return !skills.some(
-              (_, i) =>
-                strength(state, e.word.id, i, learningEvidence) ===
-                "Nhớ khá vững",
-            );
-          return h.length > 0;
-        })
-      : [];
+            if (focus === "stable")
+              return skills.some(
+                (_, i) =>
+                  strength(state, e.word.id, i, learningEvidence) ===
+                  "Nhớ khá vững",
+              );
+            if (focus === "writing")
+              return (
+                understands &&
+                !h.some(
+                  (r) =>
+                    r.skill === 1 &&
+                    r.correct &&
+                    !r.hint &&
+                    r.method === "rule",
+                )
+              );
+            if (focus === "listening")
+              return (
+                understands &&
+                !h.some((r) => [2, 3].includes(r.skill) && r.correct && !r.hint)
+              );
+            if (focus === "forgotten")
+              return (periodFailures.get(e.word.id) || 0) >= 2;
+            if (focus === "insufficient")
+              return !skills.some(
+                (_, i) =>
+                  strength(state, e.word.id, i, learningEvidence) ===
+                  "Nhớ khá vững",
+              );
+            return h.length > 0;
+          })
+        : [],
+    [page, active, periodHistory, periodFailures, focus, learningEvidence],
+  );
   const modal = (content: React.ReactNode, close: () => void) => (
     <div className="scrim" onClick={close}>
       <section
@@ -2186,12 +2213,8 @@ function App() {
                       <h4>{title}</h4>
                       <p>{sub}</p>
                       <div>
-                        {
-                          active.filter((e) =>
-                            (e.word.collections || "").split(",").includes(key),
-                          ).length
-                        }{" "}
-                        mục từ <ArrowRight size={17} />
+                        {collectionCounts.get(key) || 0} mục từ{" "}
+                        <ArrowRight size={17} />
                       </div>
                     </button>
                   ))}
@@ -2654,6 +2677,7 @@ function App() {
                 </p>
                 <button
                   className="primary"
+                  disabled={studyPending}
                   onClick={() => next().catch(notifyError)}
                 >
                   Bỏ qua và tiếp tục
@@ -2719,7 +2743,7 @@ function App() {
                     </p>
                   </section>
                 )}
-                <section className="study panel">
+                <section className="study panel" aria-busy={studyPending}>
                   {sessionGuide?.isRetry && (
                     <div className="session-retry" role="note">
                       <strong>Thử lại từ cần củng cố</strong>
@@ -2813,6 +2837,7 @@ function App() {
                       </p>
                       <button
                         className="text-button"
+                        disabled={studyPending}
                         onClick={() => {
                           setNotice(
                             "Đã bỏ qua bài nghe, không ghi nhận kết quả và không thay đổi lịch ôn.",
@@ -2858,7 +2883,7 @@ function App() {
                       onCompositionDraft={(value) =>
                         updateDraft(value, revealed, hint, false)
                       }
-                      disabled={!!feedback}
+                      disabled={!!feedback || studyPending}
                       onSave={saveWriting}
                     />
                   )}
@@ -2870,7 +2895,9 @@ function App() {
                         task.skill === 5 ? "Câu của bạn…" : "Gõ câu trả lời…"
                       }
                       value={answer}
-                      disabled={!!feedback || !!pendingAssessment}
+                      disabled={
+                        !!feedback || !!pendingAssessment || studyPending
+                      }
                       onValueChange={(value) => updateDraft(value)}
                       onCompositionDraft={(value) =>
                         updateDraft(value, revealed, hint, false)
@@ -2884,7 +2911,7 @@ function App() {
                           className="primary"
                           disabled={
                             !answer.trim() ||
-                            busy ||
+                            studyPending ||
                             ([2, 3].includes(task.skill) && !audioPlayed)
                           }
                           onClick={() => submit()}
@@ -2895,8 +2922,12 @@ function App() {
                         </button>
                       )}
                       <button
-                        disabled={[2, 3].includes(task.skill) && !audioPlayed}
+                        disabled={
+                          studyPending ||
+                          ([2, 3].includes(task.skill) && !audioPlayed)
+                        }
                         onClick={() => {
+                          if (studyPending) return;
                           if ([2, 3].includes(task.skill) && !audioPlayed)
                             return;
                           const helped = ![0, 2].includes(task.skill);
@@ -2973,7 +3004,8 @@ function App() {
                           <div className="study-actions">
                             <button
                               disabled={
-                                busy || (task.skill === 2 && !audioPlayed)
+                                studyPending ||
+                                (task.skill === 2 && !audioPlayed)
                               }
                               onClick={() => {
                                 submit(false, false);
@@ -2983,7 +3015,8 @@ function App() {
                             </button>
                             <button
                               disabled={
-                                busy || (task.skill === 2 && !audioPlayed)
+                                studyPending ||
+                                (task.skill === 2 && !audioPlayed)
                               }
                               onClick={() => {
                                 submit(true, true);
@@ -2994,7 +3027,8 @@ function App() {
                             <button
                               className="primary"
                               disabled={
-                                busy || (task.skill === 2 && !audioPlayed)
+                                studyPending ||
+                                (task.skill === 2 && !audioPlayed)
                               }
                               onClick={() => {
                                 submit(true, false);
@@ -3007,7 +3041,7 @@ function App() {
                           <button
                             className="primary"
                             disabled={
-                              busy ||
+                              studyPending ||
                               !answer.trim() ||
                               ([2, 3].includes(task.skill) && !audioPlayed)
                             }
@@ -3033,7 +3067,7 @@ function App() {
                       <div className="study-actions">
                         <button
                           className="primary"
-                          disabled={busy}
+                          disabled={studyPending}
                           onClick={() =>
                             submit(false, undefined, undefined, true)
                           }
@@ -3041,7 +3075,7 @@ function App() {
                           Tính sai và ôn lại
                         </button>
                         <button
-                          disabled={busy}
+                          disabled={studyPending}
                           onClick={() =>
                             submit(
                               undefined,
@@ -3061,6 +3095,7 @@ function App() {
                       {feedback}
                       <button
                         className="primary"
+                        disabled={studyPending}
                         onClick={() => next().catch(notifyError)}
                       >
                         Tiếp tục <ArrowRight size={17} />
@@ -3070,7 +3105,7 @@ function App() {
                   {!feedback && [1, 3, 4].includes(task.skill) && (
                     <button
                       className="text-button"
-                      disabled={busy}
+                      disabled={studyPending}
                       onClick={() => {
                         const reason = prompt(
                           "Vì sao câu hỏi chưa rõ? (Có thể để trống.) Lượt này sẽ được lưu chưa chấm, không tính đúng/sai và không thay đổi lịch ôn.",
@@ -3090,6 +3125,7 @@ function App() {
                   )}
                   <button
                     className="text-button report"
+                    disabled={studyPending}
                     onClick={() => {
                       const note = prompt("Mô tả điểm chưa rõ trong câu hỏi:");
                       if (note)
@@ -3288,34 +3324,27 @@ function App() {
               <section className="panel">
                 <h3>Câu của bạn để tự rà lại</h3>
                 <div id="writing-review">
-                  <label className="setting-row">
-                    Từ để luyện viết
-                    <select
-                      aria-label="Từ để luyện viết"
-                      value={reviewWordId || ""}
-                      onChange={(e) =>
-                        setWritingReview({ wordId: e.target.value })
-                      }
-                    >
-                      {active
-                        .filter((e) => canPractice(e.word, 5))
-                        .map((e) => (
-                          <option key={e.word.id} value={e.word.id}>
-                            {displayWord(e.word)}
-                          </option>
-                        ))}
-                    </select>
-                  </label>
-                  {reviewWordId && state.entries[reviewWordId] && (
-                    <WritingFeedback
-                      key={reviewWordId + (writingReview?.parentId || "review")}
-                      state={state}
-                      wordId={reviewWordId}
-                      initialText={writingReview?.text || ""}
-                      parentId={writingReview?.parentId}
-                      onSave={saveWriting}
-                    />
-                  )}
+                  <WritingWordPicker
+                    entries={active}
+                    value={reviewWordId || ""}
+                    voice={state.voice}
+                    onChange={(wordId) => setWritingReview({ wordId })}
+                  />
+                  {reviewWordId &&
+                    state.entries[reviewWordId] &&
+                    !state.entries[reviewWordId].archived &&
+                    canPractice(state.entries[reviewWordId].word, 5) && (
+                      <WritingFeedback
+                        key={
+                          reviewWordId + (writingReview?.parentId || "review")
+                        }
+                        state={state}
+                        wordId={reviewWordId}
+                        initialText={writingReview?.text || ""}
+                        parentId={writingReview?.parentId}
+                        onSave={saveWriting}
+                      />
+                    )}
                 </div>
                 <p className="fineprint">
                   Các câu dưới đây do bạn viết, chưa được chấm ngữ pháp hoặc xác

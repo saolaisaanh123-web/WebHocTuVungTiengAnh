@@ -89,6 +89,82 @@ describe("Evidence-based learning insights", () => {
     expect(report.retention.every((r) => r.metric.total === 0)).toBe(true);
     expect(report.weekly.every((p) => p.total === 0)).toBe(true);
   });
+  it("keeps sparse new, self-rated and old-sense records separate from current hinted weakness", () => {
+    const words = ["new", "self", "old", "hinted"].map((id) => ({
+      ...word,
+      id,
+      word: id,
+      example_en: `I can use ${id} in this example.`,
+    }));
+    const state = merge(empty(), words, "default");
+    state.history = [
+      result({
+        wordId: "self",
+        skill: 0,
+        method: "self",
+        correct: false,
+        contentVersion: contentKey(words[1], 0),
+      }),
+      result({ wordId: "old", correct: false, contentVersion: "old-sense" }),
+      result({
+        wordId: "hinted",
+        hint: true,
+        contentVersion: contentKey(words[3], 1),
+      }),
+    ];
+    const before = structuredClone(state);
+    const report = analyzeLearning(state, NOW);
+    expect(
+      report.words.map(
+        ({ id, status, attempts, weakSkills, retainedSkills }) => ({
+          id,
+          status,
+          attempts,
+          weakSkills,
+          retainedSkills,
+        }),
+      ),
+    ).toEqual([
+      {
+        id: "new",
+        status: "new",
+        attempts: 0,
+        weakSkills: [],
+        retainedSkills: [],
+      },
+      {
+        id: "self",
+        status: "exposed",
+        attempts: 0,
+        weakSkills: [],
+        retainedSkills: [],
+      },
+      {
+        id: "old",
+        status: "exposed",
+        attempts: 0,
+        weakSkills: [],
+        retainedSkills: [],
+      },
+      {
+        id: "hinted",
+        status: "weak",
+        attempts: 1,
+        weakSkills: [1],
+        retainedSkills: [],
+      },
+    ]);
+    expect(report.counts).toMatchObject({
+      new: 1,
+      exposed: 2,
+      weak: 1,
+      retained: 0,
+    });
+    expect(report.skills[0].self).toBe(1);
+    expect(report.skills[1].supported).toBe(1);
+    expect(report.totals.objective).toBe(0);
+    expect(state).toEqual(before);
+  });
   it("separates looking, self-assessment and ungraded writing from tested recall", () => {
     const state = withHistory([
       result({ skill: 0, method: "self", contentVersion: contentKey(word, 0) }),

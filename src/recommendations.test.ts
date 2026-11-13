@@ -72,6 +72,116 @@ function freeze<T>(value: T): T {
 }
 
 describe("Personal learning recommendations", () => {
+  it("keeps all mode and skill rankings stable with sparse, stale, supported and self-rated evidence", () => {
+    const fresh = entry("fresh", { frequency_zipf: "5.9" });
+    const weak = entry("weak", { frequency_zipf: "5.4" });
+    const retained = entry("retained", { frequency_zipf: "5.7" });
+    const self = entry("self", { frequency_zipf: "5.2" });
+    const stale = entry("stale", { frequency_zipf: "4.5" });
+    const supported = entry("supported", { frequency_zipf: "5.1" });
+    const recent = entry("recent", { frequency_zipf: "6" });
+    const s = state(fresh, weak, retained, self, stale, supported, recent);
+    const failure = result(weak, { correct: false, time: NOW - 2 * DAY });
+    s.history = [
+      failure,
+      { ...failure },
+      result(weak, {
+        id: "repair-in-same-review",
+        review: failure.review,
+        session: failure.session,
+        time: failure.time + 1000,
+      }),
+      ...[40, 20, 8].map((days) =>
+        result(retained, { skill: 3, time: NOW - days * DAY }),
+      ),
+      result(self, {
+        skill: 0,
+        method: "self",
+        correct: false,
+        time: NOW - DAY / 2,
+      }),
+      result(self, {
+        skill: 2,
+        method: "self",
+        correct: false,
+        time: NOW - DAY / 3,
+      }),
+      result(stale, { contentVersion: "older-sense", correct: false }),
+      result(stale, { time: NOW + 1000, correct: false }),
+      result(supported, { skill: 4, hint: true, time: NOW - DAY }),
+      result(recent, { skill: 0, time: NOW - 1000 }),
+    ];
+    // A later-recorded exposure invalidates a historical quiet gap, while
+    // duplicate/retry results and an old meaning remain only in the backup.
+    s.exposureEvents = [
+      { id: "late-exposure", wordId: retained.word.id, time: NOW - 9 * DAY },
+    ];
+    s.exposures = { [retained.word.id]: NOW - 9 * DAY };
+    const before = structuredClone(s);
+    const matrix: Record<string, string> = {};
+    for (const mode of ["smart", "common", "weak", "mixed"] as const)
+      for (const skill of [undefined, 0, 1, 2, 3, 4, 5])
+        matrix[`${mode}:${skill ?? "all"}`] = recommendWords(
+          s,
+          Object.values(s.entries),
+          { mode, skill, now: NOW },
+        )
+          .map(({ entry, score }) => `${entry.word.id}:${score}`)
+          .join(", ");
+    // Captured on bd9bae0 before sharing the selected evidence view.
+    expect(matrix).toEqual({
+      "smart:all":
+        "weak:100.8, fresh:96.8, supported:96.2, self:88.4, stale:80, recent:66, retained:58.4",
+      "smart:0":
+        "fresh:96.8, retained:93.4, weak:90.8, self:88.4, supported:87.2, stale:80, recent:66",
+      "smart:1":
+        "weak:100.8, recent:98, fresh:96.8, retained:93.4, self:88.4, supported:87.2, stale:80",
+      "smart:2":
+        "recent:98, fresh:96.8, retained:93.4, weak:90.8, self:88.4, supported:87.2, stale:80",
+      "smart:3":
+        "recent:98, fresh:96.8, weak:90.8, self:88.4, supported:87.2, stale:80, retained:58.4",
+      "smart:4":
+        "recent:98, fresh:96.8, supported:96.2, retained:93.4, weak:90.8, self:88.4, stale:80",
+      "smart:5":
+        "recent:98, fresh:96.8, retained:93.4, weak:90.8, self:88.4, supported:87.2, stale:80",
+      "common:all":
+        "fresh:118.9, weak:108.9, self:104.9, supported:102.9, stale:90.9, retained:114.9, recent:120.9",
+      "common:0":
+        "fresh:118.9, retained:114.9, weak:108.9, self:104.9, supported:102.9, stale:90.9, recent:120.9",
+      "common:1":
+        "recent:120.9, fresh:118.9, retained:114.9, weak:108.9, self:104.9, supported:102.9, stale:90.9",
+      "common:2":
+        "recent:120.9, fresh:118.9, retained:114.9, weak:108.9, self:104.9, supported:102.9, stale:90.9",
+      "common:3":
+        "recent:120.9, fresh:118.9, weak:108.9, self:104.9, supported:102.9, stale:90.9, retained:114.9",
+      "common:4":
+        "recent:120.9, fresh:118.9, retained:114.9, weak:108.9, self:104.9, supported:102.9, stale:90.9",
+      "common:5":
+        "recent:120.9, fresh:118.9, retained:114.9, weak:108.9, self:104.9, supported:102.9, stale:90.9",
+      "weak:all": "weak:62.8, supported:61.2, self:38.4",
+      "weak:0": "self:38.4",
+      "weak:1": "weak:62.8",
+      "weak:2": "self:38.4",
+      "weak:3": "",
+      "weak:4": "supported:61.2",
+      "weak:5": "",
+      "mixed:all":
+        "recent:34.48, supported:28.84, retained:20.48, fresh:20.23, self:20.13, weak:19.69, stale:16.76",
+      "mixed:0":
+        "recent:34.48, retained:32.48, supported:27.84, fresh:20.23, self:20.13, weak:18.69, stale:16.76",
+      "mixed:1":
+        "recent:38.48, retained:32.48, supported:27.84, fresh:20.23, self:20.13, weak:19.69, stale:16.76",
+      "mixed:2":
+        "recent:38.48, retained:32.48, supported:27.84, fresh:20.23, self:20.13, weak:18.69, stale:16.76",
+      "mixed:3":
+        "recent:38.48, supported:27.84, retained:20.48, fresh:20.23, self:20.13, weak:18.69, stale:16.76",
+      "mixed:4":
+        "recent:38.48, retained:32.48, supported:28.84, fresh:20.23, self:20.13, weak:18.69, stale:16.76",
+      "mixed:5":
+        "recent:38.48, retained:32.48, supported:27.84, fresh:20.23, self:20.13, weak:18.69, stale:16.76",
+    });
+    expect(s).toEqual(before);
+  });
   it("keeps enrolled and due words out of new words without touching their schedule", () => {
     const fresh = entry("fresh"),
       due = entry("due"),

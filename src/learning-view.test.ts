@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { empty, type State } from "./core";
-import { stabilizeLearningView } from "./learning-view";
+import { advanceLearningView } from "./learning-view";
 
 function fixture(): State {
   const state = empty();
@@ -48,7 +48,10 @@ describe("stable learning read model", () => {
       queue: [{ id: "word", skill: 1, review: "r" }],
       draft: { key: "s:0", answer: "unfinished", hint: false, revealed: false },
     };
-    const result = stabilizeLearningView(before, after);
+    const result = advanceLearningView(
+      advanceLearningView(undefined, before),
+      after,
+    ).view;
     expect(result.entries).toBe(before.entries);
     expect(result.history).toBe(before.history);
     expect(result.schedules).toBe(before.schedules);
@@ -83,7 +86,53 @@ describe("stable learning read model", () => {
     ]) {
       const current = structuredClone(before);
       edit(current);
-      expect(stabilizeLearningView(before, current)).toEqual(current);
+      expect(
+        advanceLearningView(advanceLearningView(undefined, before), current)
+          .view,
+      ).toEqual(current);
     }
+  });
+  it("compares consecutive storage snapshots without rescanning a retained older corpus copy", () => {
+    const first = fixture();
+    let reads = 0;
+    first.entries.word.word = new Proxy(first.entries.word.word, {
+      get(target, key, receiver) {
+        reads++;
+        return Reflect.get(target, key, receiver);
+      },
+    });
+    // IndexedDB's first hydrate has equivalent words with new identities.
+    const hydrated = fixture();
+    const initial = advanceLearningView(undefined, first);
+    const saved = advanceLearningView(initial, hydrated);
+    expect(saved.view.entries).toBe(first.entries);
+    expect(reads).toBeGreaterThan(0);
+    reads = 0;
+    // Later reads reuse the vocabulary cache while recreating metadata.
+    const nextRead = {
+      ...hydrated,
+      entries: {
+        word: { ...hydrated.entries.word, reports: ["a note"] },
+      },
+    };
+    const again = advanceLearningView(saved, nextRead);
+    expect(again.view.entries).toBe(first.entries);
+    expect(reads).toBe(0);
+    expect(again.source).toBe(nextRead);
+    const corrected = {
+      ...nextRead,
+      entries: {
+        word: {
+          ...nextRead.entries.word,
+          word: { ...nextRead.entries.word.word, meaning_vi: "nghĩa mới" },
+        },
+      },
+    };
+    const afterCorrection = advanceLearningView(again, corrected);
+    expect(afterCorrection.view.entries).toBe(corrected.entries);
+    expect(afterCorrection.view.entries.word.word.meaning_vi).toBe("nghĩa mới");
+    expect(advanceLearningView(afterCorrection, corrected)).toBe(
+      afterCorrection,
+    );
   });
 });

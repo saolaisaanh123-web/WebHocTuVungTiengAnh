@@ -1,6 +1,15 @@
 # Jeongyeon — ghi nhớ cho phiên sửa tiếp theo
 
-Mốc hiện hành **12/11/2026** — hoàn tất nhập liệu IME, độ phản hồi và hướng dẫn cách dùng toàn kho. Xem [báo cáo đầy đủ](ime-performance-and-vocabulary-2026-11-12.md).
+Mốc hiện hành **13/11/2026** — khóa câu đang lưu, phân biệt nghĩa khi luyện viết và giảm tính toán lặp. Xem [báo cáo đầy đủ](study-input-and-writing-selection-2026-11-13.md).
+
+- Câu đang chấm/tạm dừng và các thao tác mở đáp án/tự đánh giá/bỏ qua/chuyển câu được khóa đồng bộ; hai ca chờ IndexedDB thật thất bại trước sửa và đạt sau sửa, giữ đúng câu gửi và nháp NFD.
+- Bộ chọn luyện viết có đầu từ/POS/nghĩa, tìm Anh–Việt không dấu, 60 kết quả/trang và ghim từ đang chọn; không đổi lựa chọn/nháp khi tìm. Mọi ID hợp lệ đều đến được qua tìm kiếm hoặc phân trang, offline hoạt động.
+- `advanceLearningView` giữ source/view để so hai lần đọc liên tiếp; giảm quét corpus cũ. Đề xuất dùng chung selection, phân tích bỏ vòng kỹ năng rỗng, map lỗi theo khoảng thời gian, memo số mục theo bộ; lập dự kiến Home khi hiển thị. Start vẫn tính từ current.current/thời gian thực. Không thay SRS/evidence/queue.
+- 695 unit/51 tệp, TypeScript/build, production gốc/con online/offline/UTM đạt. Chromium toàn lượt 191/192, một ca bị hot reload khi lưu mã; sau chốt mã hai tệp liên quan đạt 13/13. CI/triển khai chốt trong bàn giao. Không gọi mọi thao tác nhanh hơn từ một mẫu đo; nhiều lịch sử vẫn còn chi phí phân tích.
+- TXT/ID/nội dung/nguồn giữ nguyên. Vẫn 5.622 hướng dẫn hai ngữ cảnh, 567 ghi chú riêng theo nguồn, 5.055 mục chỉ có hướng dẫn ngữ cảnh. Không phí/API mới, Supabase thật/Windows UniKey thật/iPhone thật chưa kiểm.
+- Người dùng đã cho phép commit/push. Đóng đợt này sau kiểm thử/triển khai, chỉ tiếp tục mở rộng khi có yêu cầu mới.
+
+Mốc **12/11/2026** — hoàn tất nhập liệu IME, độ phản hồi và hướng dẫn cách dùng toàn kho. Xem [báo cáo đầy đủ](ime-performance-and-vocabulary-2026-11-12.md).
 
 - Người dùng chọn **hướng dẫn ngữ cảnh, ghi rõ phạm vi nguồn** khi nhà xuất bản bị chặn. Cả 5.622 mục có hướng dẫn vận dụng qua hai câu Anh–Việt đã rà; 256 ghi chú nguồn mới đưa tổng mục cách dùng riêng từ 311 lên 567. 5.055 mục còn lại là hướng dẫn theo ngữ cảnh, không tự nhận có đủ quy tắc từ Oxford/Cambridge. Không hỏi lại lựa chọn này.
 - `ImeInput/ImeTextarea` dùng vùng nhập native, giữ dấu/con trỏ, nhận thay thế/xóa/dán, không dùng Enter/Escape của IME làm phím điều khiển; giữ nháp khi ghép chữ và chờ lưu thật khi tạm dừng. Đã mô phỏng trình tự IME trong Chromium, chưa chạy UniKey Windows thật hoặc Safari/iPhone thật.
