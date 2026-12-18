@@ -1,0 +1,188 @@
+import { describe, expect, it } from "vitest";
+import {
+  empty,
+  merge,
+  record,
+  type Result,
+  type State,
+  type Word,
+} from "./core";
+import { planScheduledStudy } from "./session-planning";
+
+const DAY = 86_400_000;
+const BASE = Date.UTC(2026, 2, 1, 12);
+const atDay = (offset: number) => BASE + offset * DAY;
+
+function makeWord(index: number): Word {
+  return {
+    id: `contract-word-${index}`,
+    word: `term${index}`,
+    part_of_speech: "noun",
+    meaning_vi: `nghĩa ${index}`,
+    example_en: `We studied term${index} carefully.`,
+    example_vi: `Chúng tôi đã học term${index} cẩn thận.`,
+    content_status: "reviewed",
+    learning_status: "ready",
+  };
+}
+
+function makeResult(
+  wordId: string,
+  dayOffset: number,
+  overrides: Partial<Result> = {},
+): Result {
+  const skill = overrides.skill ?? 1;
+  return {
+    id: `res-${wordId}-${dayOffset}-${skill}-${overrides.hint ? "h" : "c"}-${overrides.correct === false ? "w" : "r"}`,
+    wordId,
+    skill,
+    time: atDay(dayOffset),
+    answer: "term0",
+    correct: true,
+    hint: false,
+    method: skill === 0 || skill === 2 ? "self" : "rule",
+    elapsed: 1500,
+    session: `sess-${dayOffset}`,
+    review: `rev-${wordId}-${dayOffset}-${skill}`,
+    gap: 0,
+    first: true,
+    evidenceVersion: 2,
+    independent: true,
+    audioPlayed: true,
+    ...overrides,
+  };
+}
+
+describe("SRS & daily-cap contract table", () => {
+  it.each([
+    { step: 0, reviewDay: 0, expectedStep: 0, expectedDays: 1 },
+    { step: 1, reviewDay: 1, expectedStep: 1, expectedDays: 3 },
+    { step: 2, reviewDay: 4, expectedStep: 2, expectedDays: 7 },
+    { step: 3, reviewDay: 11, expectedStep: 3, expectedDays: 14 },
+    { step: 4, reviewDay: 25, expectedStep: 4, expectedDays: 30 },
+  ])(
+    "advances base SRS step $step on due unaided answer -> +$expectedDays days",
+    ({ step, reviewDay, expectedStep, expectedDays }) => {
+      const w = makeWord(0);
+      let state = merge(empty(), [w], "default");
+      const dueDays = [0, 1, 4, 11, 25];
+      for (let i = 0; i <= step; i++) {
+        state = record(state, makeResult(w.id, dueDays[i], { skill: 1 }), true);
+      }
+      const sched = state.schedules[`${w.id}:1`];
+      expect(sched.step).toBe(expectedStep);
+      expect((sched.due - atDay(reviewDay)) / DAY).toBe(expectedDays);
+    },
+  );
+
+  it.each([
+    {
+      label: "incorrect answer resets stage to 0 and schedules +1 day",
+      action: { correct: false, hint: false, dayOffset: 11 },
+      expectedStep: 0,
+      expectedDueDay: 12,
+    },
+    {
+      label: "hinted correct keeps stage 2 and schedules +1 day",
+      action: { correct: true, hint: true, dayOffset: 11 },
+      expectedStep: 2,
+      expectedDueDay: 12,
+    },
+    {
+      label: "early correct before due date preserves stage 2 and due day 11",
+      action: { correct: true, hint: false, dayOffset: 6 },
+      expectedStep: 2,
+      expectedDueDay: 11,
+    },
+  ])("$label", ({ action, expectedStep, expectedDueDay }) => {
+    const w = makeWord(0);
+    let state = merge(empty(), [w], "default");
+    for (const d of [0, 1, 4]) {
+      state = record(state, makeResult(w.id, d, { skill: 1 }), true);
+    }
+    state = record(
+      state,
+      makeResult(w.id, action.dayOffset, {
+        skill: 1,
+        correct: action.correct,
+        hint: action.hint,
+      }),
+      true,
+    );
+    const sched = state.schedules[`${w.id}:1`];
+    expect(sched.step).toBe(expectedStep);
+    expect(sched.due).toBe(atDay(expectedDueDay));
+  });
+
+  it("caps self-assessed skills at 30 days while objective skills extend 60 -> 90 -> 180", () => {
+    const w = makeWord(0);
+    let selfState = merge(empty(), [w], "default");
+    let objState = merge(empty(), [w], "default");
+    for (const d of [0, 1, 4, 11, 25]) {
+      selfState = record(selfState, makeResult(w.id, d, { skill: 0 }), true);
+      objState = record(objState, makeResult(w.id, d, { skill: 1 }), true);
+    }
+    selfState = record(selfState, makeResult(w.id, 55, { skill: 0 }), true);
+    expect((selfState.schedules[`${w.id}:0`].due - atDay(55)) / DAY).toBe(30);
+
+    for (const [reviewDay, expectedGap] of [
+      [55, 60],
+      [115, 90],
+      [205, 180],
+      [385, 180],
+    ]) {
+      objState = record(
+        objState,
+        makeResult(w.id, reviewDay, { skill: 1 }),
+        true,
+      );
+      expect(
+        (objState.schedules[`${w.id}:1`].due - atDay(reviewDay)) / DAY,
+      ).toBe(expectedGap);
+    }
+  });
+
+  it.each([
+    { dueReviews: 0, expectedFreshWords: 5, expectedReviewTasks: 0 },
+    { dueReviews: 20, expectedFreshWords: 5, expectedReviewTasks: 20 },
+    { dueReviews: 21, expectedFreshWords: 2, expectedReviewTasks: 21 },
+    { dueReviews: 50, expectedFreshWords: 0, expectedReviewTasks: 40 },
+  ])(
+    "plans $dueReviews due reviews -> $expectedReviewTasks reviews, $expectedFreshWords fresh words",
+    ({ dueReviews, expectedFreshWords, expectedReviewTasks }) => {
+      const words = Array.from({ length: 60 }, (_, i) => makeWord(i));
+      const state: State = merge(empty(), words, "default");
+      state.studySkills = [0, 1];
+      expect(state.daily).toBe(5);
+      for (let i = 0; i < dueReviews; i++) {
+        const w = words[i];
+        state.entries[w.id].enrolled = true;
+        state.entries[w.id].enrolledAt = atDay(-5);
+        state.schedules[`${w.id}:0`] = {
+          step: 0,
+          due: atDay(-1),
+          last: atDay(-2),
+        };
+        for (const s of [1, 2, 3, 4]) {
+          state.schedules[`${w.id}:${s}`] = {
+            step: 1,
+            due: atDay(10),
+            last: atDay(-2),
+          };
+        }
+      }
+      const active = Object.values(state.entries);
+      const fresh = active.filter((entry) => !entry.enrolled);
+      const plan = planScheduledStudy(state, active, fresh, atDay(0));
+      const totalTasks =
+        plan.reviews.length +
+        plan.continuing.length +
+        plan.introductions.length;
+      expect(plan.reviews).toHaveLength(expectedReviewTasks);
+      expect(plan.freshWords).toBe(expectedFreshWords);
+      expect(plan.taskLimit).toBe(40);
+      expect(plan.budgetMinutes).toBe(20);
+      expect(totalTasks).toBeLessThanOrEqual(40);
+    },
+  );
+});
