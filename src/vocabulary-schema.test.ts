@@ -1,0 +1,110 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { parse, type Word } from "./core";
+
+const ALLOWED_ENUMS: Record<string, ReadonlySet<string>> = {
+  learning_status: new Set(["ready", "lookup"]),
+  content_status: new Set(["reviewed", "dictionary", "reference"]),
+  expression_type: new Set([
+    "idiom",
+    "slang",
+    "colloquialism",
+    "abbreviation",
+    "term",
+  ]),
+  definition_source: new Set(["oewn", "authored"]),
+  news_source_type: new Set(["reporting", "language-lesson"]),
+  case_sensitive: new Set(["true", "false"]),
+  level: new Set(["A1", "A2", "B1", "B2", "C1", "C2"]),
+  example_type: new Set(["authored", "no-cloze"]),
+};
+
+const HTTP_URL_FIELDS = [
+  "audio_word",
+  "audio_example",
+  "news_url",
+  "news_media_url",
+] as const;
+
+export function validateVocabularyRecord(entry: Word): string[] {
+  const errors: string[] = [];
+  const required =
+    entry.learning_status === "ready"
+      ? (["id", "word", "meaning_vi", "example_en", "example_vi"] as const)
+      : (["id", "word"] as const);
+  for (const field of required) {
+    if (!entry[field] || !entry[field].trim()) {
+      errors.push(`${entry.id || "<missing-id>"}: missing required ${field}`);
+    }
+  }
+  for (const [key, value] of Object.entries(entry)) {
+    if (/[\r\n]/.test(value)) {
+      errors.push(`${entry.id}: embedded newline in ${key}`);
+    }
+    const allowed = ALLOWED_ENUMS[key];
+    if (allowed && value && !allowed.has(value)) {
+      errors.push(`${entry.id}: invalid ${key}="${value}"`);
+    }
+  }
+  for (const field of HTTP_URL_FIELDS) {
+    const value = entry[field];
+    if (value && !/^https?:\/\/\S+$/i.test(value)) {
+      errors.push(`${entry.id}: invalid HTTP(S) URL in ${field}="${value}"`);
+    }
+  }
+  return errors;
+}
+
+describe("Canonical vocabulary.txt schema contract", () => {
+  it("matches vocabulary-version.json with LF line endings and unique IDs", () => {
+    const rawBytes = readFileSync("public/data/vocabulary.txt");
+    const rawText = rawBytes.toString("utf8");
+    const manifest = JSON.parse(
+      readFileSync("public/data/vocabulary-version.json", "utf8"),
+    );
+
+    expect(rawText.includes("\r")).toBe(false);
+    expect(rawText.endsWith("\n")).toBe(true);
+    expect(rawBytes.length).toBe(manifest.bytes);
+    expect(createHash("sha256").update(rawBytes).digest("hex")).toBe(
+      manifest.version,
+    );
+
+    const words = parse(rawText);
+    expect(words.length).toBe(manifest.entryCount);
+
+    const seenIds = new Set<string>();
+    const duplicates: string[] = [];
+    for (const entry of words) {
+      if (seenIds.has(entry.id)) duplicates.push(entry.id);
+      seenIds.add(entry.id);
+    }
+    expect(duplicates).toEqual([]);
+  });
+
+  it("validates required fields, enums, and URLs for all 5,622 entries", () => {
+    const words = parse(readFileSync("public/data/vocabulary.txt", "utf8"));
+    const errors: string[] = [];
+    for (const entry of words) {
+      errors.push(...validateVocabularyRecord(entry));
+    }
+    expect(errors).toEqual([]);
+  });
+
+  it("rejects malformed enums, embedded newlines, missing fields, and non-HTTP URLs", () => {
+    const broken: Word = {
+      id: "broken-01",
+      word: "test",
+      meaning_vi: "",
+      example_en: "Line 1\nLine 2",
+      example_vi: "Ví dụ",
+      learning_status: "ready",
+      content_status: "unknown",
+      level: "D1",
+      audio_word: "javascript:alert(1)",
+    };
+    const errors = validateVocabularyRecord(broken);
+    expect(errors).toHaveLength(5);
+  });
+});
