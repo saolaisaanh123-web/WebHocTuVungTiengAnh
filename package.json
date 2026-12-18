@@ -4,6 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/build-vocabulary-manifest.mjs && vite --host 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/check-repo-invariants.mjs && prettier --check \"src/**/*.{ts,tsx,css}\" \"scripts/**/*.mjs\"",
     "build": "node scripts/build-vocabulary-manifest.mjs && tsc && vite build",
     "test": "vitest run src",
     "preview": "vite preview --host 0.0.0.0",

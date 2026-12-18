@@ -40,7 +40,9 @@ describe("Reviewed common-sense listening expansion", () => {
       parse(readFileSync("public/data/vocabulary.txt", "utf8")),
       "default",
     );
-    const newIds = new Set(senseAuthoring.entries.map((entry) => entry.word.id));
+    const newIds = new Set(
+      senseAuthoring.entries.map((entry) => entry.word.id),
+    );
     const covered = new Set(
       bank.dialogues.flatMap((d) =>
         d.targets.filter((target) => newIds.has(target.id)).map((t) => t.id),
@@ -48,13 +50,14 @@ describe("Reviewed common-sense listening expansion", () => {
     );
     expect(covered).toEqual(newIds);
     expect(covered.size).toBe(36);
-    expect(availableDialogues(state, bank.dialogues as Dialogue[])).toHaveLength(
-      12,
-    );
+    expect(
+      availableDialogues(state, bank.dialogues as Dialogue[]),
+    ).toHaveLength(12);
     for (const entry of senseAuthoring.entries) {
-      const target = bank.metadata.targetSources[
-        entry.word.id as keyof typeof bank.metadata.targetSources
-      ];
+      const target =
+        bank.metadata.targetSources[
+          entry.word.id as keyof typeof bank.metadata.targetSources
+        ];
       expect(target.headword).toBe(entry.word.word);
       expect(target.partOfSpeech).toBe(entry.word.part_of_speech);
       expect(target.meaningVi).toBe(entry.word.meaning_vi);
@@ -99,7 +102,9 @@ describe("Reviewed common-sense listening expansion", () => {
     for (const dialogue of bank.dialogues) {
       const { contentSha256, ...content } = dialogue;
       expect(sha(canonical(content))).toBe(contentSha256);
-      const approval = review.entries.find((entry) => entry.id === dialogue.id)!;
+      const approval = review.entries.find(
+        (entry) => entry.id === dialogue.id,
+      )!;
       expect(approval.verdict).toBe("approved");
       expect(approval.reviewerId).not.toBe(bank.metadata.authorId);
       expect(approval.contentSha256).toBe(contentSha256);
@@ -108,14 +113,20 @@ describe("Reviewed common-sense listening expansion", () => {
       expect(dialogue.lines.every((line) => line.en && line.vi)).toBe(true);
       expect(dialogue.targets.length).toBeGreaterThanOrEqual(3);
       expect(dialogue.targets.length).toBeLessThanOrEqual(7);
-      expect(dialogue.questions.filter((q) => q.kind === "comprehension")).toHaveLength(2);
-      expect(dialogue.questions.filter((q) => q.kind === "meaning")).toHaveLength(1);
+      expect(
+        dialogue.questions.filter((q) => q.kind === "comprehension"),
+      ).toHaveLength(2);
+      expect(
+        dialogue.questions.filter((q) => q.kind === "meaning"),
+      ).toHaveLength(1);
       const question = dialogue.questions.find((q) => q.kind === "cloze")!;
       expect(question.prompt).toMatch(/^Điền đúng từ vừa nghe: /);
       const restored = question.prompt
         .replace(/^Điền đúng từ vừa nghe: /, "")
         .replace("____", question.accepted[0]);
-      expect(dialogue.lines.some((line) => line.en.includes(restored))).toBe(true);
+      expect(dialogue.lines.some((line) => line.en.includes(restored))).toBe(
+        true,
+      );
       expect(dialogue.reply).toBeTruthy();
     }
   });

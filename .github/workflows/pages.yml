@@ -20,6 +20,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm run lint
       # Whole-corpus checks share large immutable teaching data. Bound worker
       # contention just as in the verified local release command.
       - run: npm test -- --maxWorkers=2
