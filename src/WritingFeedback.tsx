@@ -10,6 +10,7 @@ import {
   makeWritingAttempt,
   validateWritingText,
   writingCategories,
+  writingRuleGrammarArticleId,
   writingRuleSources,
 } from "./writing";
 import "./writing-feedback.css";
@@ -31,6 +32,7 @@ export type WritingFeedbackProps = {
   onCompositionDraft?: (text: string) => void;
   disabled?: boolean;
   onSave: (attempt: WritingAttempt) => Promise<void>;
+  onOpenGrammar?: (articleId: string) => void;
 };
 
 function HighlightedSentence({
@@ -68,6 +70,7 @@ export default function WritingFeedback({
   onCompositionDraft,
   disabled = false,
   onSave,
+  onOpenGrammar,
 }: WritingFeedbackProps) {
   const entry = state.entries[wordId];
   const labelId = useId();
@@ -371,6 +374,19 @@ export default function WritingFeedback({
                   </span>
                   <h4>{issue.message}</h4>
                   <p>{issue.explanation}</p>
+                  {onOpenGrammar && writingRuleGrammarArticleId(issue) && (
+                    <p>
+                      <button
+                        type="button"
+                        className="text-button"
+                        onClick={() =>
+                          onOpenGrammar(writingRuleGrammarArticleId(issue)!)
+                        }
+                      >
+                        Xem bài ngữ pháp ngoại tuyến trong ứng dụng
+                      </button>
+                    </p>
+                  )}
                   {writingRuleSources(issue).map((source) => (
                     <p key={source.url}>
                       <small>

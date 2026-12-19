@@ -234,6 +234,7 @@ function App() {
       text?: string;
       parentId?: string;
     }>(),
+    [grammarArticleId, setGrammarArticleId] = useState<string>(),
     [answer, setAnswer] = useState(""),
     [revealed, setRevealed] = useState(false),
     [hint, setHint] = useState(false),
@@ -2160,6 +2161,10 @@ function App() {
                       }
                       disabled={!!feedback || studyPending}
                       onSave={saveWriting}
+                      onOpenGrammar={(articleId) => {
+                        setGrammarArticleId(articleId);
+                        setPage("grammar");
+                      }}
                     />
                   )}
                   {![0, 2, 5].includes(task.skill) && (
@@ -2448,7 +2453,7 @@ function App() {
                 </p>
               }
             >
-              <LazyGrammarReferenceTab />
+              <LazyGrammarReferenceTab initialArticleId={grammarArticleId} />
             </Suspense>
           )}
           {page === "progress" && (
@@ -2479,6 +2484,10 @@ function App() {
               ratio={ratio}
               displayWord={displayWord}
               openDetail={openDetail}
+              openGrammar={(articleId) => {
+                setGrammarArticleId(articleId);
+                setPage("grammar");
+              }}
               openWritingReview={openWritingReview}
               openConversation={openConversation}
               start={start}

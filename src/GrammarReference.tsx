@@ -19,6 +19,7 @@ import "./grammar-reference.css";
 type GrammarReferenceProps = {
   articles: GrammarArticle[];
   groups: GrammarGroup[];
+  initialArticleId?: string;
 };
 
 type Example = { en: string; vi: string };
@@ -55,10 +56,16 @@ function sourceDate(value: string) {
 export default function GrammarReference({
   articles,
   groups,
+  initialArticleId,
 }: GrammarReferenceProps) {
   const [query, setQuery] = useState("");
   const [groupId, setGroupId] = useState<string | undefined>();
-  const [articleId, setArticleId] = useState<string | undefined>();
+  const [articleId, setArticleId] = useState<string | undefined>(
+    initialArticleId,
+  );
+  useEffect(() => {
+    if (initialArticleId) setArticleId(initialArticleId);
+  }, [initialArticleId]);
   const articleHeading = useRef<HTMLHeadingElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const resultButtons = useRef(new Map<string, HTMLButtonElement>());

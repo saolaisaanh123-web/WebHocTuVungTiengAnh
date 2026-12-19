@@ -617,10 +617,53 @@ const ruleSources: Record<string, WritingRuleSource[]> = {
   "listen-object": [oxford("listen")],
 };
 
+const ruleGrammarArticleIds: Record<string, string> = {
+  "suggest-object-infinitive": "gerunds-infinitives",
+  "discuss-about": "verb-adjective-prepositions",
+  "look-forward-gerund": "gerunds-infinitives",
+  "enjoy-infinitive": "gerunds-infinitives",
+  "despite-of": "linking-words",
+  "modal-to": "modal-permission-obligation",
+  "avoid-infinitive": "gerunds-infinitives",
+  "consider-infinitive": "gerunds-infinitives",
+  "deny-infinitive": "gerunds-infinitives",
+  "mind-infinitive": "gerunds-infinitives",
+  "finish-infinitive": "gerunds-infinitives",
+  "let-object-to": "gerunds-infinitives",
+  "make-causative-to": "gerunds-infinitives",
+  "advise-object-bare": "gerunds-infinitives",
+  "allow-object-bare": "gerunds-infinitives",
+  "permit-object-bare": "gerunds-infinitives",
+  "encourage-object-bare": "gerunds-infinitives",
+  "depend-of": "verb-adjective-prepositions",
+  "capable-infinitive": "verb-adjective-prepositions",
+  "succeed-infinitive": "verb-adjective-prepositions",
+  "interested-in-to": "verb-adjective-prepositions",
+  "responsible-for-to": "verb-adjective-prepositions",
+  "good-at-to": "verb-adjective-prepositions",
+  "capable-of-to": "verb-adjective-prepositions",
+  "concentrate-on-to": "verb-adjective-prepositions",
+  "insist-on-to": "verb-adjective-prepositions",
+  "succeed-in-to": "verb-adjective-prepositions",
+  "refuse-to-gerund": "gerunds-infinitives",
+  "offer-to-gerund": "gerunds-infinitives",
+  "decide-to-gerund": "gerunds-infinitives",
+  "hope-to-gerund": "gerunds-infinitives",
+  "want-to-gerund": "gerunds-infinitives",
+  "explain-recipient": "verb-adjective-prepositions",
+  "listen-object": "verb-adjective-prepositions",
+};
+
 export function writingRuleSources(
   issue: Pick<WritingIssue, "id">,
 ): WritingRuleSource[] {
   return ruleSources[issue.id.split(":")[0]] || [];
+}
+
+export function writingRuleGrammarArticleId(
+  issue: Pick<WritingIssue, "id">,
+): string | undefined {
+  return ruleGrammarArticleIds[issue.id.split(":")[0]];
 }
 
 export function validateWritingText(text: string): string | undefined {

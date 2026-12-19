@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { empty, contentKey, type Word } from "./core";
 import { validatePracticeCollections } from "./practice-data";
+import { grammarArticles } from "./grammar-data";
 import {
   WRITING_LIMIT,
   applyWritingSuggestions,
@@ -9,6 +10,7 @@ import {
   makeWritingAttempt,
   validateWritingText,
   writingErrorCounts,
+  writingRuleGrammarArticleId,
   writingRuleSources,
 } from "./writing";
 
@@ -557,5 +559,25 @@ describe("reviewed high-confidence writing constructions", () => {
     ).not.toThrow();
     expect(state.history).toEqual([]);
     expect(state.schedules).toEqual({});
+  });
+
+  it("maps grammar-backed writing rules to valid offline in-app grammar articles (IMP-L3)", () => {
+    const validIds = new Set(grammarArticles.map((article) => article.id));
+    const samples: [string, string][] = [
+      ["avoid-infinitive:0", "gerunds-infinitives"],
+      ["look-forward-gerund:0", "gerunds-infinitives"],
+      ["despite-of:0", "linking-words"],
+      ["modal-to:0", "modal-permission-obligation"],
+      ["good-at-to:0", "verb-adjective-prepositions"],
+      ["depend-of:0", "verb-adjective-prepositions"],
+    ];
+    for (const [issueId, expectedArticleId] of samples) {
+      const resolved = writingRuleGrammarArticleId({ id: issueId });
+      expect(resolved).toBe(expectedArticleId);
+      expect(validIds.has(resolved!)).toBe(true);
+    }
+    expect(
+      writingRuleGrammarArticleId({ id: "unknown-rule:0" }),
+    ).toBeUndefined();
   });
 });

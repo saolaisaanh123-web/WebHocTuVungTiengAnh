@@ -50,6 +50,7 @@ type Props = {
   ratio: (items: State["history"]) => string;
   displayWord: (word?: Word) => string;
   openDetail: (wordId: string) => void;
+  openGrammar: (articleId: string) => void;
   openWritingReview: () => void;
   openConversation: (targetIds?: string[]) => void;
   start: (
@@ -87,6 +88,7 @@ export default function ProgressView({
   ratio,
   displayWord,
   openDetail,
+  openGrammar,
   openWritingReview,
   openConversation,
   start,
@@ -272,6 +274,7 @@ export default function ProgressView({
                 initialText={writingReview?.text || ""}
                 parentId={writingReview?.parentId}
                 onSave={saveWriting}
+                onOpenGrammar={openGrammar}
               />
             )}
         </div>
