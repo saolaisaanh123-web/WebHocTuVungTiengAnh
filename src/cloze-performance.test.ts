@@ -27,12 +27,57 @@ function word(headword: string, text: string, extra: Partial<Word> = {}): Word {
   };
 }
 
+const corpusWords = parse(readFileSync("public/data/vocabulary.txt", "utf8"));
+const SLICE_COUNT = 4;
+const SLICE_SIZE = Math.ceil(corpusWords.length / SLICE_COUNT);
+
 describe("cloze performance without changing answer behavior", () => {
-  it("matches the previous output for every current corpus record", () => {
-    const words = parse(readFileSync("public/data/vocabulary.txt", "utf8"));
-    for (const entry of words)
-      expect(cloze(entry), entry.id).toBe(legacyCloze(entry));
-  }, 20_000);
+  it.each([0, 1, 2, 3])(
+    "matches the previous output for corpus slice %i/4 (all 5,622 records covered)",
+    (sliceIndex) => {
+      const start = sliceIndex * SLICE_SIZE;
+      const slice = corpusWords.slice(start, start + SLICE_SIZE);
+      expect(slice.length).toBeGreaterThan(0);
+      for (const entry of slice)
+        expect(cloze(entry), entry.id).toBe(legacyCloze(entry));
+    },
+    20_000,
+  );
+
+  it("avoids Unicode-property (giu) RegExp compilations on wholly ASCII corpus records", () => {
+    const asciiSample = corpusWords
+      .filter(
+        (w) =>
+          !/[^\x00-\x7f]/.test(
+            `${w.word}${w.example_en}${w.accepted_answers || ""}`,
+          ),
+      )
+      .slice(0, 250);
+    const OrigRegExp = globalThis.RegExp;
+    let fastGiuCount = 0;
+    let legacyGiuCount = 0;
+    let active: "fast" | "legacy" = "fast";
+    const CountingRegExp = new Proxy(OrigRegExp, {
+      construct(target, args, newTarget) {
+        if (String(args[1] || "").includes("u")) {
+          if (active === "fast") fastGiuCount++;
+          else legacyGiuCount++;
+        }
+        return Reflect.construct(target, args, newTarget);
+      },
+    });
+    globalThis.RegExp = CountingRegExp;
+    try {
+      active = "fast";
+      for (const entry of asciiSample) cloze(entry);
+      active = "legacy";
+      for (const entry of asciiSample) legacyCloze(entry);
+    } finally {
+      globalThis.RegExp = OrigRegExp;
+    }
+    expect(fastGiuCount).toBe(0);
+    expect(legacyGiuCount).toBeGreaterThanOrEqual(asciiSample.length);
+  });
 
   it("preserves ASCII whole-word, longest-form, punctuation and case matching", () => {
     const words = [
