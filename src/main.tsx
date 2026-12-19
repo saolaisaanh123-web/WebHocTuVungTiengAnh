@@ -72,6 +72,8 @@ import {
   attachStudyContexts,
   exerciseWord,
   getUsage,
+  getUsageLoadState,
+  loadUsageData,
   normalizeVocabularyLookup,
   prioritizeExactVocabularyMatches,
 } from "./usage";
@@ -247,11 +249,30 @@ function App() {
     !!detail || editor !== undefined || !!pending || !!backup || settings;
   const displayWord = (word?: Word) =>
     word ? preferredHeadword(word, state.voice) : "";
+  const [usageLoadState, setUsageLoadState] = useState(getUsageLoadState);
   useEffect(() => {
     const update = () => setOfflineStatus(getOfflineStatus());
     window.addEventListener(offlineStatusEvent, update);
     update();
     return () => window.removeEventListener(offlineStatusEvent, update);
+  }, []);
+  useEffect(() => {
+    let alive = true;
+    if (getUsageLoadState() === "ready") {
+      setUsageLoadState("ready");
+      return;
+    }
+    setUsageLoadState("loading");
+    loadUsageData()
+      .then(() => {
+        if (alive) setUsageLoadState("ready");
+      })
+      .catch(() => {
+        if (alive) setUsageLoadState("error");
+      });
+    return () => {
+      alive = false;
+    };
   }, []);
   useEffect(() => {
     // Summary clocks can change while the learner leaves this tab open. The
@@ -802,9 +823,10 @@ function App() {
     [learningState.entries, learningState.schedules, day(now)],
   );
   const lookupQuery = normalizeVocabularyLookup(deferredSearch);
+  const usageSettled = usageLoadState === "ready" || usageLoadState === "error";
   const { index: lookupIndex, ready: lookupReady } = useVocabularyLookup(
     active,
-    page === "library" || !!lookupQuery,
+    (page === "library" || !!lookupQuery) && usageSettled,
   );
   const lookupPending = !!lookupQuery && !lookupReady;
   const searchPending = search !== deferredSearch || lookupPending;
@@ -842,6 +864,7 @@ function App() {
       level,
       status,
       studiedIds,
+      usageLoadState,
     ],
   );
   const practiceEligible = useMemo(
@@ -1158,6 +1181,7 @@ function App() {
         );
         return;
       }
+      await loadUsageData().catch(() => {});
       queue = attachStudyContexts(base, queue);
       await commit(
         {

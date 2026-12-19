@@ -74,12 +74,6 @@ export type UsageEntry = {
   };
 };
 
-// Authored supplements ship with the app for offline reading. They do not
-// rewrite TXT, personal entries, stable IDs, or any existing review schedule.
-const files = import.meta.glob<UsageEntry[]>("../data/usage/*.json", {
-  eager: true,
-  import: "default",
-});
 // Only the curated a–n batches predate field-level provenance. Unknown files
 // cannot inherit this compatibility path by omitting their review metadata.
 const legacyFiles = new Set(
@@ -87,12 +81,8 @@ const legacyFiles = new Set(
     .split("")
     .map((group) => `../data/usage/group-${group}.json`),
 );
-const legacyReviewedEntries = new WeakSet(
-  Object.entries(files)
-    .filter(([path]) => legacyFiles.has(path))
-    .flatMap(([, entries]) => entries),
-);
-type ContextRecord = {
+const legacyReviewedEntries = new WeakSet<UsageEntry>();
+export type ContextRecord = {
   wordId: string;
   en: string;
   vi: string;
@@ -105,7 +95,7 @@ type ContextRecord = {
   reviewedAt: string;
   contentSha256: string;
 };
-type ContextEvidence = {
+export type ContextEvidence = {
   receipts: Record<string, UsageSource>;
   senses: Record<
     string,
@@ -119,21 +109,13 @@ type ContextEvidence = {
     }
   >;
 };
-const evidenceFiles = import.meta.glob<ContextEvidence>(
-  "../data/usage-contexts/evidence.json",
-  { eager: true, import: "default" },
-);
-const contextEvidence = Object.values(evidenceFiles)[0];
-const contextFiles = import.meta.glob<ContextRecord[]>(
-  "../data/usage-contexts/range-*.json",
-  { eager: true, import: "default" },
-);
+let contextEvidence: ContextEvidence | undefined;
 // A lexical receipt supports sense selection. The original bilingual sentence
 // and its illustrative phrase were separately authored and peer-reviewed;
 // neither is presented as a quotation or a publisher-certified grammar rule.
 function contextUsage(row: ContextRecord): UsageEntry | undefined {
   const sense = contextEvidence?.senses[row.sourceId];
-  const receipt = sense && contextEvidence.receipts[sense.receiptId];
+  const receipt = sense && contextEvidence?.receipts[sense.receiptId];
   if (!sense || !receipt || sense.wordId !== row.wordId) return undefined;
   const field: UsageFieldReview = {
     status: "reviewed",
@@ -185,19 +167,67 @@ function contextUsage(row: ContextRecord): UsageEntry | undefined {
     },
   };
 }
-const contextEntries = Object.entries(contextFiles)
-  .sort(([a], [b]) => a.localeCompare(b, "en"))
-  .flatMap(([, rows]) => rows.map(contextUsage))
-  .filter((entry): entry is UsageEntry => !!entry);
-export const usageEntries = Object.entries(files)
-  .sort(([a], [b]) => a.localeCompare(b, "en"))
-  .flatMap(([, entries]) => entries)
-  .concat(contextEntries);
+export const usageEntries: UsageEntry[] = [];
 const byId = new Map<string, UsageEntry[]>();
-for (const entry of usageEntries) {
-  const candidates = byId.get(entry.wordId) || [];
-  candidates.push(entry);
-  byId.set(entry.wordId, candidates);
+export type UsageLoadState = "idle" | "loading" | "ready" | "error";
+let usageLoadState: UsageLoadState = "idle";
+let usageLoadPromise: Promise<void> | undefined;
+
+type UsageBundleModule = {
+  usageFiles: Record<string, UsageEntry[]>;
+  evidenceFiles: Record<string, ContextEvidence>;
+  contextFiles: Record<string, ContextRecord[]>;
+};
+
+function hydrateUsageBundle(bundle: UsageBundleModule) {
+  if (usageLoadState === "ready") return;
+  contextEvidence = Object.values(bundle.evidenceFiles)[0];
+  for (const [path, entries] of Object.entries(bundle.usageFiles)) {
+    if (legacyFiles.has(path)) {
+      for (const entry of entries) legacyReviewedEntries.add(entry);
+    }
+  }
+  const contextEntries = Object.entries(bundle.contextFiles)
+    .sort(([a], [b]) => a.localeCompare(b, "en"))
+    .flatMap(([, rows]) => rows.map(contextUsage))
+    .filter((entry): entry is UsageEntry => !!entry);
+  const all = Object.entries(bundle.usageFiles)
+    .sort(([a], [b]) => a.localeCompare(b, "en"))
+    .flatMap(([, entries]) => entries)
+    .concat(contextEntries);
+  usageEntries.push(...all);
+  for (const entry of all) {
+    const candidates = byId.get(entry.wordId) || [];
+    candidates.push(entry);
+    byId.set(entry.wordId, candidates);
+  }
+  usageLoadState = "ready";
+  resetLookupCache();
+}
+
+export function isUsageDataLoaded(): boolean {
+  return usageLoadState === "ready";
+}
+
+export function getUsageLoadState(): UsageLoadState {
+  return usageLoadState;
+}
+
+export function loadUsageData(): Promise<void> {
+  if (usageLoadState === "ready") return Promise.resolve();
+  if (!usageLoadPromise) {
+    usageLoadState = "loading";
+    usageLoadPromise = import("./usage-data")
+      .then((bundle) => {
+        hydrateUsageBundle(bundle);
+      })
+      .catch((error) => {
+        usageLoadPromise = undefined;
+        usageLoadState = "error";
+        throw error;
+      });
+  }
+  return usageLoadPromise;
 }
 
 function matchesUsage(entry: UsageEntry, word: Word) {
@@ -573,7 +603,7 @@ export function prioritizeExactVocabularyMatches<T extends { word: Word }>(
   return [...exact, ...other];
 }
 
-const lookupCache = new WeakMap<
+let lookupCache = new WeakMap<
   Word,
   {
     fields: string[];
@@ -582,6 +612,10 @@ const lookupCache = new WeakMap<
     text: string;
   }
 >();
+
+function resetLookupCache() {
+  lookupCache = new WeakMap();
+}
 
 /** Index only the current word and its sense-matched reviewed reference.
  * Examples, incorrect sentences, alternative answers and source URLs are not

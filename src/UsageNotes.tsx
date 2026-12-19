@@ -1,6 +1,11 @@
 import { ExternalLink, Volume2 } from "lucide-react";
 import type { Word } from "./core";
-import { getUsage, getUsageReference, inspectUsageEntry } from "./usage";
+import {
+  getUsage,
+  getUsageLoadState,
+  getUsageReference,
+  inspectUsageEntry,
+} from "./usage";
 import { useVisibleExposure } from "./useVisibleExposure";
 import "./usage.css";
 import UsageContextGuide from "./UsageContextGuide";
@@ -22,6 +27,7 @@ export default function UsageNotes({
   onExposeWrittenForms,
 }: Props) {
   const usage = getUsage(word);
+  const loadState = getUsageLoadState();
   const formExposureRef = useVisibleExposure(
     onExposeWrittenForms && usage?.principalParts
       ? (forms) => onExposeWrittenForms(word.id, forms)
@@ -36,6 +42,33 @@ export default function UsageNotes({
   );
   if (!usage) {
     if (compact) return null;
+    if (loadState === "idle" || loadState === "loading") {
+      return (
+        <section
+          className="dict-usage-status usage-notes"
+          aria-label="Mức độ bổ sung cách dùng"
+          aria-busy="true"
+        >
+          <h3>Cách dùng trong nghĩa đang học</h3>
+          <p>Đang tải phần cách dùng và ngữ cảnh bổ sung…</p>
+        </section>
+      );
+    }
+    if (loadState === "error") {
+      return (
+        <section
+          className="dict-usage-status usage-notes"
+          aria-label="Mức độ bổ sung cách dùng"
+          role="alert"
+        >
+          <h3>Cách dùng trong nghĩa đang học</h3>
+          <p>
+            Chưa tải được phần cách dùng bổ sung. Ví dụ gốc và các thông tin
+            chính vẫn hiển thị ở trên.
+          </p>
+        </section>
+      );
+    }
     const reference = getUsageReference(word);
     const review = inspectUsageEntry(reference, word);
     return (
