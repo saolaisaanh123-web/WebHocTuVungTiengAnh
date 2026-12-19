@@ -1,4 +1,6 @@
 import React, {
+  Suspense,
+  lazy,
   useDeferredValue,
   useEffect,
   useMemo,
@@ -105,20 +107,20 @@ import {
 } from "./recommendations";
 import { analyzeLearning } from "./analytics";
 import { LearningInsights } from "./LearningInsights";
-import ConversationPractice from "./ConversationPractice";
 import { dialogues, listeningDialogues } from "./conversations";
 import WritingFeedback from "./WritingFeedback";
 import { ImeInput, ImeTextarea, isImeKeyboardEvent } from "./ImeInput";
-import MeaningPractice from "./MeaningPractice";
 import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
 import SyncSettings from "./SyncSettings";
 import { useVisibleExposure } from "./useVisibleExposure";
 import { assessLearningAnswer, assessmentMismatchFeedback } from "./assessment";
 import { sessionProgress, sessionSummaryLines } from "./session-guidance";
-import GrammarReference from "./GrammarReference";
-import { grammarArticles, grammarGroups } from "./grammar-data";
 import { preferredHeadword, selectEnglishVoice } from "./american-english";
+
+const LazyGrammarReferenceTab = lazy(() => import("./GrammarReferenceTab"));
+const LazyMeaningPractice = lazy(() => import("./MeaningPractice"));
+const LazyConversationPractice = lazy(() => import("./ConversationPractice"));
 import { clearSyncBinding } from "./sync";
 import { fetchPublicAssetText } from "./startup-assets";
 import { pronunciationPrompt } from "./pronunciation";
@@ -2532,20 +2534,30 @@ function App() {
               <h1 tabIndex={-1}>Luyện một chút, nhớ lâu hơn.</h1>
               <p>Luyện tự do có lưu bằng chứng nhưng không thay đổi lịch ôn.</p>
               <AudioCheck voice={state.voice} rate={state.rate} />
-              <MeaningPractice
-                state={state}
-                onSave={async (result) => {
-                  const nextState = record(current.current, result, false);
-                  if (
-                    !nextState.history.some((answer) => answer.id === result.id)
-                  )
-                    throw Error(
-                      "Mục từ không còn đủ điều kiện. Kết quả chưa được lưu.",
-                    );
-                  await commit(nextState);
-                }}
-                speak={speak}
-              />
+              <Suspense
+                fallback={
+                  <p className="muted" role="status">
+                    Đang tải bài phân biệt nghĩa…
+                  </p>
+                }
+              >
+                <LazyMeaningPractice
+                  state={state}
+                  onSave={async (result) => {
+                    const nextState = record(current.current, result, false);
+                    if (
+                      !nextState.history.some(
+                        (answer) => answer.id === result.id,
+                      )
+                    )
+                      throw Error(
+                        "Mục từ không còn đủ điều kiện. Kết quả chưa được lưu.",
+                      );
+                    await commit(nextState);
+                  }}
+                  speak={speak}
+                />
+              </Suspense>
               <section className="panel">
                 <h3>Hội thoại thực tế</h3>
                 <p>
@@ -2568,13 +2580,21 @@ function App() {
                 </button>
               </section>
               {conversationOpen && (
-                <ConversationPractice
-                  state={state}
-                  targetIds={conversationTargetIds}
-                  onSave={saveConversation}
-                  onExpose={exposeIds}
-                  onClose={() => setConversationOpen(false)}
-                />
+                <Suspense
+                  fallback={
+                    <p className="muted" role="status">
+                      Đang tải hội thoại thực tế…
+                    </p>
+                  }
+                >
+                  <LazyConversationPractice
+                    state={state}
+                    targetIds={conversationTargetIds}
+                    onSave={saveConversation}
+                    onExpose={exposeIds}
+                    onClose={() => setConversationOpen(false)}
+                  />
+                </Suspense>
               )}
               <label className="setting-row">
                 Cách chọn từ luyện
@@ -3152,10 +3172,15 @@ function App() {
               </>
             )}
           {page === "grammar" && (
-            <GrammarReference
-              articles={grammarArticles}
-              groups={grammarGroups}
-            />
+            <Suspense
+              fallback={
+                <p className="muted" role="status">
+                  Đang tải tra cứu ngữ pháp…
+                </p>
+              }
+            >
+              <LazyGrammarReferenceTab />
+            </Suspense>
           )}
           {page === "progress" && (
             <>
