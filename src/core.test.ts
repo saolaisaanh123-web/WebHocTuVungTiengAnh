@@ -14,6 +14,7 @@ import {
   type Result,
   canPractice,
   cloze,
+  markEntriesKnown,
 } from "./core";
 const source = readFileSync("public/data/vocabulary.txt", "utf8");
 const words = parse(source);
@@ -344,5 +345,22 @@ describe("Large dictionary learning safeguards", () => {
         expect(canPractice(w, 4), w.id).toBe(w.example_type !== "no-cloze");
       }
     }
+  });
+  it("marks selected active entries as known in batch without mutating history, schedules or archived items (IMP-L7)", () => {
+    const sampleWords = words.slice(0, 3);
+    const state = merge(empty(), sampleWords, "default");
+    state.entries[sampleWords[2].id].archived = true;
+    const beforeHistory = structuredClone(state.history);
+    const beforeSchedules = structuredClone(state.schedules);
+    const next = markEntriesKnown(state, [
+      sampleWords[0].id,
+      sampleWords[2].id,
+      "missing-id",
+    ]);
+    expect(next.entries[sampleWords[0].id].known).toBe(true);
+    expect(next.entries[sampleWords[1].id].known).toBeFalsy();
+    expect(next.entries[sampleWords[2].id].known).toBeFalsy();
+    expect(next.history).toEqual(beforeHistory);
+    expect(next.schedules).toEqual(beforeSchedules);
   });
 });

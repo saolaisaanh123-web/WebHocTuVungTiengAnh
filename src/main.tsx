@@ -1761,9 +1761,12 @@ function App() {
             <br />
             Chỉ cần nhớ thêm mỗi ngày.
           </p>
-          <span>MỤC TIÊU CỦA BẠN</span>
+          <span>NHỊP HỌC CỦA BẠN</span>
           <strong>
-            IELTS 6.0 – 7.0 <Target size={17} />
+            {state.learningFloor && state.learningFloor !== "all"
+              ? `Từ ${state.learningFloor} trở lên`
+              : "Mọi trình độ"}{" "}
+            · {state.daily} từ/ngày <Target size={17} />
           </strong>
         </div>
         <button className="settings" onClick={() => setSettings(true)}>

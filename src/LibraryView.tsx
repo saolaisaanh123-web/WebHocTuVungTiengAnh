@@ -1,4 +1,4 @@
-import type { ChangeEvent, RefObject } from "react";
+import { useState, type ChangeEvent, type RefObject } from "react";
 import {
   ChevronRight,
   Download,
@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import {
   canPractice,
+  markEntriesKnown,
   serialize,
   type Entry,
   type State,
@@ -95,6 +96,13 @@ export default function LibraryView({
   commit,
   notifyError,
 }: Props) {
+  const [triageSelected, setTriageSelected] = useState<string[]>([]);
+  const triageCandidates = filtered
+    .filter((e) => !e.known && !studiedIds.has(e.word.id))
+    .slice(0, 15);
+  const activeSelected = triageSelected.filter((id) =>
+    triageCandidates.some((e) => e.word.id === id),
+  );
   return (
     <>
       <div className="page-title">
@@ -335,6 +343,55 @@ export default function LibraryView({
         <div className="empty-state">
           Không có từ phù hợp. Thử bỏ bộ lọc hoặc thêm từ của bạn.
         </div>
+      )}
+      {triageCandidates.length > 0 && (
+        <details className="panel">
+          <summary>
+            Rà nhanh từ đã biết ({triageCandidates.length} từ chưa học trong bộ
+            lọc)
+          </summary>
+          <p className="fineprint">
+            Chọn nhanh những từ bạn đã nắm chắc để bỏ qua khỏi danh sách từ mới
+            (mục tự đánh dấu đã biết không tính là bằng chứng kiểm tra).
+          </p>
+          <div className="study-preferences">
+            {triageCandidates.map((e) => {
+              const checked = activeSelected.includes(e.word.id);
+              return (
+                <label key={e.word.id}>
+                  <input
+                    type="checkbox"
+                    checked={checked}
+                    onChange={(event) =>
+                      setTriageSelected((prev) =>
+                        event.target.checked
+                          ? [...new Set([...prev, e.word.id])]
+                          : prev.filter((id) => id !== e.word.id),
+                      )
+                    }
+                  />
+                  <span>
+                    <strong lang="en">{displayWord(e.word)}</strong> —{" "}
+                    {e.word.meaning_vi}
+                  </span>
+                </label>
+              );
+            })}
+          </div>
+          <button
+            type="button"
+            className="primary"
+            disabled={!activeSelected.length}
+            onClick={() => {
+              const ids = activeSelected;
+              commit(markEntriesKnown(state, ids))
+                .then(() => setTriageSelected([]))
+                .catch(notifyError);
+            }}
+          >
+            Đánh dấu đã biết ({activeSelected.length} từ)
+          </button>
+        </details>
       )}
       <details className="panel">
         <summary>

@@ -597,6 +597,26 @@ export function collectFresh(state: State, entries: Entry[]): Entry[] {
       !isSlang(e.word),
   );
 }
+
+/** Batch-mark active entries as self-declared known without touching history
+ * or existing schedules. Self-declared known items never count as tested proof. */
+export function markEntriesKnown(
+  state: State,
+  wordIds: readonly string[],
+): State {
+  const unique = [...new Set(wordIds)].filter(
+    (id) =>
+      Object.hasOwn(state.entries, id) &&
+      !state.entries[id].archived &&
+      !state.entries[id].known,
+  );
+  if (!unique.length) return state;
+  const entries = { ...state.entries };
+  for (const id of unique) {
+    entries[id] = { ...entries[id], known: true };
+  }
+  return { ...state, entries };
+}
 export function pendingScheduledTasks(
   state: State,
   entries: Entry[],
