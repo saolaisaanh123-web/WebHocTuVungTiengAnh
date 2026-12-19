@@ -335,17 +335,41 @@ describe("Bounded new scheduled sessions", () => {
     fresh.daily = 6;
     const all = Object.values(fresh.entries);
     const introductions = planScheduledStudy(fresh, all, all, START);
-    expect(introductions.freshWords).toBe(5);
-    expect(introductions.introductions).toHaveLength(30);
-    for (const entry of all.slice(0, 5))
+    expect(introductions.freshWords).toBe(6);
+    expect(introductions.introductions).toHaveLength(12);
+    for (const entry of all)
       expect(
         introductions.introductions
           .filter((task) => task.id === entry.word.id)
           .map((task) => task.skill),
-      ).toEqual([0, 1, 2, 3, 4, 5]);
+      ).toEqual([0, 1]);
+
+    // After completing the initial 2 skills for fresh-0, its remaining skills
+    // [2, 3, 4, 5] automatically surface in continuing on the next session.
+    let progressed = fresh;
+    for (const [idx, skill] of [0, 1].entries()) {
+      progressed = record(
+        progressed,
+        {
+          ...answer(skill, START + idx, "intro-1", idx),
+          wordId: "fresh-0",
+          review: `intro-1-fresh-0-${skill}`,
+          contentVersion: contentKey(progressed.entries["fresh-0"].word, skill),
+        },
+        true,
+      );
+    }
+    const followUp = planScheduledStudy(
+      progressed,
+      Object.values(progressed.entries),
+      [],
+      START + 60_000,
+    );
     expect(
-      introductions.introductions.some((task) => task.id === "fresh-5"),
-    ).toBe(false);
+      followUp.continuing
+        .filter((task) => task.id === "fresh-0")
+        .map((task) => task.skill),
+    ).toEqual([2, 3, 4, 5]);
   });
 });
 

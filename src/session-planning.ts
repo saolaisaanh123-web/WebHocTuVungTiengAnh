@@ -140,17 +140,21 @@ export function planScheduledStudy(
     Math.max(0, state.daily - enrolledToday),
     allReviews.length > 20 ? 2 : state.daily,
   );
+  const initialSkillsPerFreshWord = 2;
   const introductions: PlannedTask[] = [];
   let freshWords = 0;
   if (!remainingReviews && !remainingContinuing)
     for (const entry of fresh.slice(0, freshLimit)) {
-      const group = chosenStudySkills(state, entry).map((skill) => ({
-        id: entry.word.id,
-        skill,
-      }));
+      const group = chosenStudySkills(state, entry)
+        .slice(0, initialSkillsPerFreshWord)
+        .map((skill) => ({
+          id: entry.word.id,
+          skill,
+        }));
       if (!group.length) continue;
-      // A new word is introduced with all its chosen skills, rather than
-      // silently dropping some skills to fill the remaining budget.
+      // Introduce each new word with up to two foundation skills first; once
+      // enrolled, its remaining chosen skills surface in later sessions via
+      // pendingScheduledTasks without overloading a single session.
       if (!fits(group)) break;
       introductions.push(...group);
       freshWords++;
