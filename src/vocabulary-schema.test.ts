@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { parse, type Word } from "./core";
+import { formatDisplayIpa, normalizeTopic, parse, type Word } from "./core";
 
 const ALLOWED_ENUMS: Record<string, ReadonlySet<string>> = {
   learning_status: new Set(["ready", "lookup"]),
@@ -97,12 +97,14 @@ export function validateVocabularyRecord(entry: Word): string[] {
     }
   }
   if (entry.ipa) {
-    if (!/^\/[^/\r\n]+\/$/.test(entry.ipa) || /y/.test(entry.ipa)) {
+    const formatted = formatDisplayIpa(entry.ipa);
+    if (!/^\/[^/\r\n]+\/$/.test(formatted) || /y/.test(formatted)) {
       errors.push(`${entry.id}: malformed ipa="${entry.ipa}"`);
     }
   }
   if (entry.topics) {
-    for (const topic of entry.topics.split(",").map((t) => t.trim())) {
+    for (const rawTopic of entry.topics.split(",")) {
+      const topic = normalizeTopic(rawTopic);
       if (topic && !ALLOWED_TOPICS.has(topic)) {
         errors.push(`${entry.id}: non-canonical topic="${topic}"`);
       }

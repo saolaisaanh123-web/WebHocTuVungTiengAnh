@@ -10,7 +10,7 @@ import {
   Target,
 } from "lucide-react";
 import type { analyzeLearning } from "./analytics";
-import type { Entry, State, Word } from "./core";
+import { formatDisplayIpa, type Entry, type State, type Word } from "./core";
 import type {
   LearningMode,
   rankNewWords,
@@ -166,7 +166,8 @@ export default function TodayView({
             <div className="plant">🌱</div>
             <strong>{displayWord(fresh[0]?.word) || "Sẵn sàng học"}</strong>
             <span className="phonetic">
-              {fresh[0]?.word.ipa || "một từ mới, một khởi đầu"}
+              {formatDisplayIpa(fresh[0]?.word.ipa) ||
+                "một từ mới, một khởi đầu"}
             </span>
             <div className="art-line" />
             <small data-exposure-id={heroWordId}>

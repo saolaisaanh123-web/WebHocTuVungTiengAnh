@@ -3,6 +3,7 @@ import { BookOpen, ExternalLink, Volume2 } from "lucide-react";
 import {
   type State,
   canPractice,
+  formatDisplayIpa,
   frequencyScore,
   skills,
   strength,
@@ -282,7 +283,7 @@ export default function DictionaryEntry({
             className="dict-ipa"
             lang={w.ipa || verifiedPronunciation ? "en" : "vi"}
           >
-            {w.ipa ||
+            {formatDisplayIpa(w.ipa) ||
               verifiedPronunciation?.pronunciations.join(" · ") ||
               "IPA chưa đối chiếu"}
           </span>

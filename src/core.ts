@@ -413,6 +413,16 @@ const canonicalText = (s: string) =>
   s.normalize("NFC").trim().replace(/\s+/g, " ");
 export const normalize = (s: string) =>
   canonicalText(s).replace(/[’‘]/g, "'").toLocaleLowerCase();
+export const normalizeTopic = (topic: string): string => {
+  const clean = topic.trim();
+  return clean === "daily life" ? "daily-life" : clean;
+};
+export const formatDisplayIpa = (ipa?: string): string => {
+  const clean = (ipa || "").trim();
+  if (!clean) return "";
+  const body = clean.replace(/^\/+|\/+$/g, "").replace(/y/g, "j");
+  return body ? `/${body}/` : "";
+};
 export const answerForms = (w: Word) =>
   [
     w.word,

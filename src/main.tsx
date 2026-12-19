@@ -57,6 +57,7 @@ import {
   independence,
   interleaveQueue,
   contentKey,
+  normalizeTopic,
 } from "./core";
 import {
   StorageConflictError,
@@ -862,7 +863,11 @@ function App() {
               (e) =>
                 (!lookupQuery ||
                   (lookupIndex?.get(e.word.id) || "").includes(lookupQuery)) &&
-                (!topic || (e.word.topics || "").split(",").includes(topic)) &&
+                (!topic ||
+                  (e.word.topics || "")
+                    .split(",")
+                    .map(normalizeTopic)
+                    .includes(topic)) &&
                 (!collection ||
                   (e.word.collections || "").split(",").includes(collection)) &&
                 (!level || e.word.level === level) &&
@@ -1014,7 +1019,13 @@ function App() {
           [
             ...new Set(
               active
-                .flatMap((e) => (e.word[key] || "").split(","))
+                .flatMap((e) =>
+                  (e.word[key] || "")
+                    .split(",")
+                    .map((value) =>
+                      key === "topics" ? normalizeTopic(value) : value,
+                    ),
+                )
                 .filter(Boolean),
             ),
           ],
