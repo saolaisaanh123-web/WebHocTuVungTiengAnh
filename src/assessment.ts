@@ -269,3 +269,57 @@ export function assessLearningAnswer(
 
   return { outcome: "incorrect" };
 }
+
+export type AnswerDiffSegment = {
+  kind: "same" | "extra" | "missing";
+  text: string;
+};
+
+/** Character-level diff between learner input and target word for explanatory
+ * feedback only; never alters grading or SRS outcomes. */
+export function diffAnswerCharacters(
+  typed: string,
+  expected: string,
+): AnswerDiffSegment[] {
+  const a = [...typed.normalize("NFC").trim().replace(/\s+/g, " ")];
+  const b = [...expected.normalize("NFC").trim().replace(/\s+/g, " ")];
+  const m = a.length;
+  const n = b.length;
+  const dp: number[][] = Array.from({ length: m + 1 }, () =>
+    Array<number>(n + 1).fill(0),
+  );
+  for (let i = m - 1; i >= 0; i--) {
+    for (let j = n - 1; j >= 0; j--) {
+      dp[i][j] =
+        a[i].toLocaleLowerCase() === b[j].toLocaleLowerCase()
+          ? dp[i + 1][j + 1] + 1
+          : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    }
+  }
+  const raw: AnswerDiffSegment[] = [];
+  let i = 0;
+  let j = 0;
+  while (i < m && j < n) {
+    if (a[i].toLocaleLowerCase() === b[j].toLocaleLowerCase()) {
+      raw.push({ kind: "same", text: b[j] });
+      i++;
+      j++;
+    } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+      raw.push({ kind: "extra", text: a[i] });
+      i++;
+    } else {
+      raw.push({ kind: "missing", text: b[j] });
+      j++;
+    }
+  }
+  while (i < m) raw.push({ kind: "extra", text: a[i++] });
+  while (j < n) raw.push({ kind: "missing", text: b[j++] });
+
+  const merged: AnswerDiffSegment[] = [];
+  for (const seg of raw) {
+    const prev = merged[merged.length - 1];
+    if (prev && prev.kind === seg.kind) prev.text += seg.text;
+    else merged.push({ ...seg });
+  }
+  return merged;
+}

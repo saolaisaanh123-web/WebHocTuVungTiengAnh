@@ -126,7 +126,11 @@ import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
 import SyncSettings from "./SyncSettings";
 import { useVisibleExposure } from "./useVisibleExposure";
-import { assessLearningAnswer, assessmentMismatchFeedback } from "./assessment";
+import {
+  assessLearningAnswer,
+  assessmentMismatchFeedback,
+  diffAnswerCharacters,
+} from "./assessment";
 import { sessionProgress, sessionSummaryLines } from "./session-guidance";
 import { preferredHeadword, selectEnglishVoice } from "./american-english";
 
@@ -2363,6 +2367,26 @@ function App() {
                       aria-label="Đối chiếu đáp án trước khi chấm"
                     >
                       <strong>Chưa khớp đáp án — chưa ghi kết quả</strong>
+                      {answer.trim() && (
+                        <p
+                          className="answer-diff"
+                          aria-label="Đối chiếu từng ký tự"
+                        >
+                          <span>Đối chiếu chính tả: </span>
+                          <span lang="en">
+                            {diffAnswerCharacters(answer, displayWord(w)).map(
+                              (seg, idx) =>
+                                seg.kind === "extra" ? (
+                                  <del key={idx}>{seg.text}</del>
+                                ) : seg.kind === "missing" ? (
+                                  <ins key={idx}>{seg.text}</ins>
+                                ) : (
+                                  <span key={idx}>{seg.text}</span>
+                                ),
+                            )}
+                          </span>
+                        </p>
+                      )}
                       <p>{assessmentMismatchFeedback(task.skill)}</p>
                       <p>
                         Lịch ôn chưa thay đổi. Câu trả lời ban đầu được giữ

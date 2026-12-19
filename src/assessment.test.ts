@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { assessLearningAnswer } from "./assessment";
+import { assessLearningAnswer, diffAnswerCharacters } from "./assessment";
 import {
   canPractice,
   contentKey,
@@ -412,5 +412,24 @@ describe("fair target-word assessment on the real corpus", () => {
         words,
       ),
     ).toEqual({ outcome: "incorrect" });
+  });
+
+  it("highlights missing, extra and matching characters for mismatched spelling answers (IMP-L2)", () => {
+    expect(diffAnswerCharacters("achive", "achieve")).toEqual([
+      { kind: "same", text: "achi" },
+      { kind: "missing", text: "e" },
+      { kind: "same", text: "ve" },
+    ]);
+    expect(diffAnswerCharacters("acheieve", "achieve")).toEqual([
+      { kind: "same", text: "ach" },
+      { kind: "extra", text: "e" },
+      { kind: "same", text: "ieve" },
+    ]);
+    expect(diffAnswerCharacters("re\u0301sume\u0301", "résumé")).toEqual([
+      { kind: "same", text: "résumé" },
+    ]);
+    expect(diffAnswerCharacters("", "avoid")).toEqual([
+      { kind: "missing", text: "avoid" },
+    ]);
   });
 });
