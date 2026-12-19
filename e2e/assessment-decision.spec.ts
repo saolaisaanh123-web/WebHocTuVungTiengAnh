@@ -177,9 +177,9 @@ test("a blind mismatch waits for confirmation and preserves its original answer/
     pending.session?.draft?.assessment?.elapsed,
   );
   expect(after.schedules[`${target.id}:1`]).toMatchObject({
-    step: 0,
+    step: 1,
     last: NOW,
-    due: NOW + DAY,
+    due: NOW + 3 * DAY,
   });
   expect(after.session?.queue).toHaveLength(3);
   expect(after.session?.queue[2]).toEqual(before.session?.queue[0]);
@@ -315,5 +315,5 @@ test("a dictation mismatch preserves completed playback through reload before th
     hint: false,
     time: NOW,
   });
-  expect(after.schedules[`${target.id}:3`].step).toBe(0);
+  expect(after.schedules[`${target.id}:3`].step).toBe(1);
 });

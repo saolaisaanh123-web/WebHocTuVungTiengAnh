@@ -142,6 +142,9 @@ for (const viewport of [
     // narrow grammar checker and still records an ungraded skill-5 answer.
     await page.getByRole("button", { name: "Lưu câu", exact: true }).click();
     await expect(editor).toBeDisabled();
+    await expect(
+      page.getByRole("button", { name: "Tiếp tục", exact: true }),
+    ).toBeVisible();
     const stored = await snapshot(page);
     expect(stored.history).toHaveLength(1);
     expect(stored.history[0]).toMatchObject({

@@ -293,6 +293,7 @@ for (const width of [320, 1280])
       name: "Tìm chủ điểm ngữ pháp",
       exact: true,
     });
+    await expect(field).toBeVisible();
     const before = await page.locator(".grammar-card").count();
     await field.dispatchEvent("compositionstart", { data: "" });
     await rawInput(field, "bi dong", "insertCompositionText", true);

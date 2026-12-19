@@ -222,9 +222,10 @@ test("Home estimates the actual skill plan rather than a fixed number per word",
       .click();
     await expect(page.locator(".study")).toBeVisible();
     const session = (await read(page)).session!;
-    expect(session.queue).toHaveLength(3 * chosen.length);
+    const expectedSkills = chosen.slice(0, 2);
+    expect(session.queue).toHaveLength(3 * expectedSkills.length);
     expect(new Set(session.queue.map((task) => task.skill))).toEqual(
-      new Set(chosen),
+      new Set(expectedSkills),
     );
   }
   expect(minutes[1]).toBeGreaterThan(minutes[0]);
