@@ -1,0 +1,71 @@
+{
+  "status": "chờ duyệt",
+  "aiDrafted": true,
+  "note": "Đề xuất chỉnh sửa 7 mục phát hiện trong mẫu ngẫu nhiên 60 từ (seed=20261219, DATA-2). Giữ nguyên ID cũ. Không ghi đè trực tiếp vào public/data/vocabulary.txt vì tệp này đang khóa SHA-256 prefix nguồn gốc trong full-review.test.ts và usage-coverage.test.ts; chỉ áp dụng khi bạn chạy đợt cập nhật provenance chính thức.",
+  "createdAt": "2026-12-19",
+  "refinements": [
+    {
+      "id": "ox-69ef5a88b0273f-01",
+      "word": "knee",
+      "level": "A2",
+      "field": "definition_en",
+      "before": "hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front by the patella",
+      "proposed": "the joint in the middle of your leg that lets it bend",
+      "reason": "Định nghĩa OEWN gốc dùng thuật ngữ giải phẫu (tibia, fibula, femur, patella) quá tải nhận thức cho trình độ A2."
+    },
+    {
+      "id": "ox-9557070a43b1b8-01",
+      "word": "sexuality",
+      "level": "C1",
+      "field": "meaning_vi",
+      "before": "tình dục, cảm xúc và hoạt động liên quan đến ham muốn tình dục",
+      "proposed": "tính dục; cảm xúc, xu hướng và hoạt động liên quan đến đời sống tình dục",
+      "reason": "Tránh đánh đồng trực tiếp 'sexuality' (tính dục) với 'sex' (tình dục)."
+    },
+    {
+      "id": "ox-3e5138f7dba1f2-01",
+      "word": "fasten",
+      "level": "B1",
+      "field": "meaning_vi",
+      "before": "cài; buộc chặt",
+      "proposed": "cài; thắt; buộc chặt",
+      "reason": "Ví dụ gốc dịch 'Hãy thắt dây an toàn' nhưng nghĩa Việt bỏ sót động từ 'thắt'."
+    },
+    {
+      "id": "ox-2e1cfa82b035c2-01",
+      "word": "empty",
+      "level": "A2",
+      "field": "example_vi",
+      "before": "Chai rỗng.",
+      "proposed": "Cái chai đã cạn rỗng.",
+      "reason": "Bản dịch cũ quá cụt/cứng so với tiếng Việt tự nhiên."
+    },
+    {
+      "id": "ox-c68fef1abac63a-01",
+      "word": "weapon",
+      "level": "B1",
+      "field": "meaning_vi",
+      "before": "vũ khí dùng chiến đấu hoặc săn bắn",
+      "proposed": "vũ khí",
+      "reason": "Rút gọn diễn đạt thừa dịch sát OEWN."
+    },
+    {
+      "id": "ox-83e3b78f14e08c-01",
+      "word": "technical",
+      "level": "B1",
+      "field": "meaning_vi",
+      "before": "thuộc máy móc hoặc dụng cụ kỹ thuật",
+      "proposed": "thuộc kỹ thuật, chuyên môn hoặc hệ thống máy móc",
+      "reason": "Khớp với ví dụ gốc 'Technical problems delayed the broadcast'."
+    },
+    {
+      "id": "ox-eaeeef0170ecae-01",
+      "word": "whip",
+      "level": "C1",
+      "field": "note",
+      "before": "",
+      "proposed": "Mục này đang luyện nghĩa nấu ăn (đánh kem/trứng); xem xét tạo ID mới cho nghĩa phổ biến hơn (quất roi / rút nhanh ra).",
+      "reason": "Ghi chú phạm vi nghĩa hẹp, không làm đổi nghĩa đã gắn với ID cũ."
+    }
+  ]
+}
