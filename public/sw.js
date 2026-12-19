@@ -36,6 +36,16 @@ function shellAssets(html) {
     const url = assetURL(match[1]);
     if (url) urls.add(url);
   }
+  for (const match of html.matchAll(
+    /<meta\b[^>]*\bname\s*=\s*["']jeongyeon-assets["'][^>]*>/gi,
+  )) {
+    const content = match[0].match(/\bcontent\s*=\s*["']([^"']+)["']/i)?.[1];
+    if (!content) continue;
+    for (const item of content.split(",")) {
+      const url = assetURL(item.trim());
+      if (url) urls.add(url);
+    }
+  }
   return [...urls];
 }
 function cssAssets(css, base) {

@@ -715,4 +715,37 @@ describe("bounded network waits with a verified offline cache", () => {
       vi.useRealTimers();
     }
   });
+
+  it("precaches lazy JS/CSS chunks declared in jeongyeon-assets meta tag atomically", async () => {
+    const w = worker();
+    const lazyJs = `${scope}assets/grammar-cccccc.js`;
+    const lazyCss = `${scope}assets/grammar-cccccc.css`;
+    w.network.set(
+      `${scope}assets/index-dddddd.js`,
+      new Response("console.log('entry');", {
+        headers: { "content-type": "application/javascript" },
+      }),
+    );
+    w.network.set(
+      lazyJs,
+      new Response("export const grammar = [];", {
+        headers: { "content-type": "application/javascript" },
+      }),
+    );
+    w.network.set(
+      lazyCss,
+      new Response(".grammar {}", {
+        headers: { "content-type": "text/css" },
+      }),
+    );
+    const metaHtml = `<!doctype html><html><head><title>Jeongyeon</title><meta name="jeongyeon-assets" content="./assets/index-dddddd.js,./assets/grammar-cccccc.js,./assets/grammar-cccccc.css,https://evil.example/x.js" /></head><body><div id="root"></div><script type="module" src="./assets/index-dddddd.js"></script></body></html>`;
+    w.network.set(scope, new Response(metaHtml));
+    const request = w.beginRequest(scope, {}, true);
+    await request.response;
+    await request.background();
+    expect(w.data.has(`${scope}assets/index-dddddd.js`)).toBe(true);
+    expect(w.data.has(lazyJs)).toBe(true);
+    expect(w.data.has(lazyCss)).toBe(true);
+    expect(w.data.has("https://evil.example/x.js")).toBe(false);
+  });
 });
