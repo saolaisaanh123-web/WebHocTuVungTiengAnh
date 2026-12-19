@@ -116,6 +116,11 @@ import { LearningInsights } from "./LearningInsights";
 import { dialogues, listeningDialogues } from "./conversations";
 import WritingFeedback from "./WritingFeedback";
 import { ImeInput, ImeTextarea, isImeKeyboardEvent } from "./ImeInput";
+import {
+  shouldAdvanceStudyOnKeyDown,
+  shouldSubmitStudyAnswerOnKeyDown,
+  studyAnswerInputProps,
+} from "./study-input";
 import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
 import SyncSettings from "./SyncSettings";
@@ -378,6 +383,21 @@ function App() {
   const taskKey = state.session
     ? `${state.session.id}:${state.session.index}`
     : "";
+  useEffect(() => {
+    if (page !== "learn" || !feedback || hasModal) return;
+    const handle = (e: KeyboardEvent) => {
+      if (
+        shouldAdvanceStudyOnKeyDown(e, {
+          canAdvance: !busy && !pausePending,
+        })
+      ) {
+        e.preventDefault();
+        next().catch(notifyError);
+      }
+    };
+    document.addEventListener("keydown", handle);
+    return () => document.removeEventListener("keydown", handle);
+  }, [page, feedback, hasModal, busy, pausePending, taskKey]);
   const stopAudio = () => {
     playbackToken.current++;
     audioRef.current?.pause();
@@ -2145,14 +2165,27 @@ function App() {
                   {![0, 2, 5].includes(task.skill) && (
                     <ImeTextarea
                       key={taskKey}
+                      {...studyAnswerInputProps}
                       aria-label="Câu trả lời"
-                      placeholder={
-                        task.skill === 5 ? "Câu của bạn…" : "Gõ câu trả lời…"
-                      }
+                      placeholder="Gõ câu trả lời…"
                       value={answer}
                       disabled={
                         !!feedback || !!pendingAssessment || studyPending
                       }
+                      onKeyDown={(e) => {
+                        const canSubmit =
+                          !feedback &&
+                          !pendingAssessment &&
+                          !studyPending &&
+                          !!answer.trim() &&
+                          (task.skill !== 3 || audioPlayed);
+                        if (
+                          shouldSubmitStudyAnswerOnKeyDown(e, { canSubmit })
+                        ) {
+                          e.preventDefault();
+                          submit();
+                        }
+                      }}
                       onValueChange={(value) => updateDraft(value)}
                       onCompositionDraft={(value) =>
                         updateDraft(value, revealed, hint, false)
