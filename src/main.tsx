@@ -81,7 +81,7 @@ import {
 } from "./exposure-events";
 import {
   orderScheduledTasks,
-  scheduledReviews,
+  todayReviewStatus,
   reviewForecast,
   planScheduledStudy,
   estimateStudyMinutes,
@@ -705,13 +705,12 @@ function App() {
       [learningState.entries],
     ),
     now = Date.now();
-  const due = useMemo(
-    () =>
-      scheduledReviews(learningState).filter(
-        ([, schedule]) => schedule.due <= now,
-      ),
+  const todayReviews = useMemo(
+    () => todayReviewStatus(learningState, now),
     [learningState.entries, learningState.schedules, Math.floor(now / 60_000)],
   );
+  const due = todayReviews.dueNow;
+  const laterTodayCount = todayReviews.laterToday.length;
   const dueWords = new Set(due.map(([k]) => k.slice(0, k.lastIndexOf(":"))))
     .size;
   const overdue = new Set(
@@ -3403,6 +3402,9 @@ function App() {
                 <p className="fineprint">
                   Hôm nay gồm cả những lượt quá hạn chưa ôn. Mỗi lượt chỉ được
                   tính một lần.
+                  {laterTodayCount > 0
+                    ? ` Hiện có ${due.length} lượt đến hạn ngay và ${laterTodayCount} lượt đến hạn muộn hơn trong ngày.`
+                    : ""}
                 </p>
                 {forecast.map((count, i) => {
                   const d = new Date(now);

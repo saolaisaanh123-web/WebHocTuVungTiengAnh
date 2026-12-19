@@ -31,17 +31,36 @@ export function scheduledReviews(state: State) {
   });
 }
 
-/** Today's total includes all overdue reviews, counted once. Future days use
- * local calendar boundaries (including daylight-saving transitions). */
-export function reviewForecast(state: State, now = Date.now()): number[] {
+/** Single source of truth splitting today's calendar workload into reviews
+ * currently due (due <= now) and reviews scheduled later on the same local day. */
+export function todayReviewStatus(state: State, now = Date.now()) {
   const reviews = scheduledReviews(state);
+  const todayLabel = day(now);
+  const dueNow: typeof reviews = [];
+  const laterToday: typeof reviews = [];
+  for (const item of reviews) {
+    const [, schedule] = item;
+    if (schedule.due <= now) dueNow.push(item);
+    else if (day(schedule.due) === todayLabel) laterToday.push(item);
+  }
+  return {
+    dueNow,
+    laterToday,
+    totalToday: dueNow.length + laterToday.length,
+    reviews,
+  };
+}
+
+/** Today's total includes all overdue and later-today reviews, counted once.
+ * Future days use local calendar boundaries (including daylight-saving transitions). */
+export function reviewForecast(state: State, now = Date.now()): number[] {
+  const { totalToday, reviews } = todayReviewStatus(state, now);
   return Array.from({ length: 7 }, (_, offset) => {
+    if (offset === 0) return totalToday;
     const date = new Date(now);
     date.setDate(date.getDate() + offset);
     const label = day(+date);
-    return reviews.filter(([, schedule]) =>
-      offset === 0 ? day(schedule.due) <= label : day(schedule.due) === label,
-    ).length;
+    return reviews.filter(([, schedule]) => day(schedule.due) === label).length;
   });
 }
 
@@ -63,8 +82,8 @@ export function planScheduledStudy(
   fresh: Entry[],
   now = Date.now(),
 ) {
-  const allReviews: PlannedTask[] = scheduledReviews(state)
-    .filter(([, schedule]) => schedule.due <= now)
+  const allReviews: PlannedTask[] = todayReviewStatus(state, now)
+    .dueNow.slice()
     .sort((a, b) => a[1].due - b[1].due || compareIds(a[0], b[0]))
     .map(([key]) => ({
       id: key.slice(0, key.lastIndexOf(":")),

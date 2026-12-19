@@ -18,6 +18,7 @@ import {
   planScheduledStudy,
   reviewForecast,
   scheduledReviews,
+  todayReviewStatus,
 } from "./session-planning";
 
 const DAY = 86_400_000;
@@ -97,7 +98,20 @@ describe("Consistent review forecast and session estimate", () => {
     };
     state.schedules[`${word.id}:99`] = { due: at(-1), last: at(-10), step: 2 };
     const before = structuredClone(state);
+    const today = todayReviewStatus(state, now);
+    const plan = planScheduledStudy(
+      state,
+      Object.values(state.entries),
+      [],
+      now,
+    );
     expect(reviewForecast(state, now)).toEqual([2, 1, 0, 0, 0, 0, 1]);
+    expect(today.dueNow).toHaveLength(1);
+    expect(today.laterToday).toHaveLength(1);
+    expect(today.totalToday).toBe(reviewForecast(state, now)[0]);
+    expect(plan.reviews.length + plan.remainingReviews).toBe(
+      today.dueNow.length,
+    );
     expect(
       scheduledReviews(state).filter(([, s]) => s.due <= now),
     ).toHaveLength(1);
