@@ -176,4 +176,26 @@ describe("Published grammar reference completeness and source integrity", () => 
         .map((article) => article.id),
     ).toContain(id);
   });
+
+  it("includes explicit Vietnamese L1-transfer contrast notes in core high-interference grammar articles (GRAM-1)", () => {
+    const coreIds = [
+      "articles",
+      "present-perfect",
+      "relative-clauses",
+      "prepositions-time",
+      "subject-verb-agreement",
+      "nouns-countability",
+      "prepositions-place",
+      "passive",
+    ];
+    for (const id of coreIds) {
+      const article = grammarArticles.find((item) => item.id === id);
+      expect(article, id).toBeDefined();
+      const text = JSON.stringify(article).toLocaleLowerCase("vi-VN");
+      expect(
+        text.includes("tiếng việt") || text.includes("người việt"),
+        id,
+      ).toBe(true);
+    }
+  });
 });
