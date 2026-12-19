@@ -409,8 +409,10 @@ export function merge(state: State, words: Word[], origin: string): State {
   });
   return next;
 }
+const canonicalText = (s: string) =>
+  s.normalize("NFC").trim().replace(/\s+/g, " ");
 export const normalize = (s: string) =>
-  s.trim().replace(/[’‘]/g, "'").replace(/\s+/g, " ").toLocaleLowerCase();
+  canonicalText(s).replace(/[’‘]/g, "'").toLocaleLowerCase();
 export const answerForms = (w: Word) =>
   [
     w.word,
@@ -424,7 +426,7 @@ export const answerForms = (w: Word) =>
 export const grade = (answer: string, w: Word) =>
   answerForms(w).some((a) =>
     w.case_sensitive === "true"
-      ? a.trim().replace(/\s+/g, " ") === answer.trim().replace(/\s+/g, " ")
+      ? canonicalText(a) === canonicalText(answer)
       : normalize(a) === normalize(answer),
   );
 export function cloze(w: Word) {

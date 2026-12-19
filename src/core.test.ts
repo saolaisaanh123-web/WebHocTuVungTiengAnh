@@ -304,6 +304,32 @@ describe("Large dictionary learning safeguards", () => {
       true,
     );
   });
+  it("grades Unicode NFC and NFD forms identically across normal and case-sensitive entries", () => {
+    const resume = words.find((w) => w.id === "us-7b1599d2b3505d-01")!;
+    expect(resume.word).toBe("résumé");
+    expect(grade("r\u00e9sum\u00e9", resume)).toBe(true);
+    expect(grade("re\u0301sume\u0301", resume)).toBe(true);
+    expect(grade("RE\u0301SUME\u0301", resume)).toBe(true);
+
+    const accented = (word: string, caseSensitive = false) => ({
+      id: `uni-${word}`,
+      word,
+      meaning_vi: "nghĩa",
+      example_en: `Example with ${word}.`,
+      example_vi: "Ví dụ.",
+      ...(caseSensitive ? { case_sensitive: "true" } : {}),
+    });
+    for (const [nfc, nfd] of [
+      ["caf\u00e9", "cafe\u0301"],
+      ["na\u00efve", "nai\u0308ve"],
+      ["fa\u00e7ade", "fac\u0327ade"],
+    ]) {
+      expect(grade(nfd, accented(nfc))).toBe(true);
+      expect(grade(nfc, accented(nfd))).toBe(true);
+    }
+    expect(grade("Cafe\u0301", accented("Caf\u00e9", true))).toBe(true);
+    expect(grade("cafe\u0301", accented("Caf\u00e9", true))).toBe(false);
+  });
   it("keeps reviewed slang/phrasal contexts usable and emerging or ungradable contexts out of objective practice", () => {
     for (const w of words.filter((w) =>
       /slang|phrasal-verbs/.test(w.collections),
