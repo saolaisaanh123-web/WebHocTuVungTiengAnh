@@ -259,9 +259,20 @@ for (const file of listFiles("data/grammar/research", (f) =>
   }
 }
 
+// 11. Default dev/preview scripts must stay bound to loopback, never 0.0.0.0.
+for (const scriptName of ["dev", "preview"]) {
+  const cmd = pkg.scripts?.[scriptName] || "";
+  if (/--host(?:\s+0\.0\.0\.0|\s*$|\s+--)/i.test(cmd)) {
+    fail(
+      "dev-loopback-only",
+      `package.json scripts.${scriptName} must bind loopback (127.0.0.1), not 0.0.0.0`,
+    );
+  }
+}
+
 if (violations.length) {
   console.error(`FAIL: ${violations.length} repo invariant violation(s):`);
   for (const v of violations) console.error(`  - ${v}`);
   process.exit(1);
 }
-console.log("PASS: all repo invariants verified (10 rule groups).");
+console.log("PASS: all repo invariants verified (11 rule groups).");

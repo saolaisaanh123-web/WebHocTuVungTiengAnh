@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/build-vocabulary-manifest.mjs && vite --host 0.0.0.0",
+    "dev": "node scripts/build-vocabulary-manifest.mjs && vite --host 127.0.0.1",
+    "dev:lan": "node scripts/build-vocabulary-manifest.mjs && vite --host 0.0.0.0",
     "typecheck": "tsc --noEmit",
     "lint": "node scripts/check-repo-invariants.mjs && prettier --check \"src/**/*.{ts,tsx,css}\" \"scripts/**/*.mjs\"",
     "build": "node scripts/build-vocabulary-manifest.mjs && tsc && vite build",
     "test": "vitest run src",
-    "preview": "vite preview --host 0.0.0.0",
+    "preview": "vite preview --host 127.0.0.1",
     "test:e2e": "playwright test",
     "test:production": "npm run build && node scripts/check-production.mjs",
     "test:data": "python3 scripts/test-content-quality.py && python3 scripts/test-full-review.py && python3 scripts/check-usage-contexts.py && python3 scripts/test-common-senses.py && python3 scripts/check-deep-usage.py && python3 scripts/check-cached-usage.py"
@@ -26,7 +27,7 @@
     "@types/react-dom": "^19.0.0",
     "prettier": "^3.9.10",
     "typescript": "^5.7.0",
-    "vite": "^6.0.0",
-    "vitest": "^3.0.0"
+    "vite": "^6.4.6",
+    "vitest": "^4.1.12"
   }
 }
