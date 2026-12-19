@@ -114,6 +114,38 @@ describe("SRS & daily-cap contract table", () => {
     expect(sched.due).toBe(atDay(expectedDueDay));
   });
 
+  it("softens lapse step-down for mature cards (step 3 -> 3d, step 4 -> 7d) while keeping consecutive lapses at 1d (SRS-1)", () => {
+    const w3 = makeWord(30);
+    let s3 = merge(empty(), [w3], "default");
+    for (const d of [0, 1, 4, 11]) {
+      s3 = record(s3, makeResult(w3.id, d, { skill: 1 }), true);
+    }
+    expect(s3.schedules[`${w3.id}:1`].step).toBe(3);
+    s3 = record(s3, makeResult(w3.id, 25, { skill: 1, correct: false }), true);
+    expect(s3.schedules[`${w3.id}:1`]).toMatchObject({
+      step: 1,
+      due: atDay(28),
+    });
+
+    const w4 = makeWord(40);
+    let s4 = merge(empty(), [w4], "default");
+    for (const d of [0, 1, 4, 11, 25]) {
+      s4 = record(s4, makeResult(w4.id, d, { skill: 1 }), true);
+    }
+    expect(s4.schedules[`${w4.id}:1`].step).toBe(4);
+    s4 = record(s4, makeResult(w4.id, 55, { skill: 1, correct: false }), true);
+    expect(s4.schedules[`${w4.id}:1`]).toMatchObject({
+      step: 2,
+      due: atDay(62),
+    });
+    // A second lapse from step 2 drops all the way back to step 0 (+1 day).
+    s4 = record(s4, makeResult(w4.id, 62, { skill: 1, correct: false }), true);
+    expect(s4.schedules[`${w4.id}:1`]).toMatchObject({
+      step: 0,
+      due: atDay(63),
+    });
+  });
+
   it("caps self-assessed skills at 30 days while objective skills extend 60 -> 90 -> 180", () => {
     const w = makeWord(0);
     let selfState = merge(empty(), [w], "default");

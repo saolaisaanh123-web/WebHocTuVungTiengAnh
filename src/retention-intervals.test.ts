@@ -190,7 +190,12 @@ describe("Conservative long-term review intervals", () => {
     state = record(state, answer(146), true);
     expect(daysUntil(state, 146)).toBe(60);
     const lapse = record(state, answer(147, { correct: false }), true);
-    expect(lapse.schedules[key()]).toMatchObject({ step: 0, due: at(148) });
+    expect(lapse.schedules[key()]).toMatchObject({ step: 2, due: at(154) });
+    const secondLapse = record(lapse, answer(154, { correct: false }), true);
+    expect(secondLapse.schedules[key()]).toMatchObject({
+      step: 0,
+      due: at(155),
+    });
   });
 
   it("does not move existing schedules for free practice, an early answer or a duplicate repair", () => {

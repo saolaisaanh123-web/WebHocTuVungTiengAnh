@@ -854,19 +854,25 @@ export function record(state: State, r: Result, scheduled: boolean) {
     // A correct early check must not repeatedly postpone or inflate a future
     // schedule. A real failure still warrants a short review, even if early.
     if (!r.correct || dueForReview) {
+      const lapseStep =
+        (old?.step ?? 0) >= 3 ? Math.max(1, (old?.step ?? 0) - 2) : 0;
       const step = !r.correct
-        ? 0
+        ? lapseStep
         : canAdvance
           ? Math.min((old?.step ?? -1) + 1, 4)
           : (old?.step ?? 0);
       // Hinted recall holds its stage and asks for a fresh check tomorrow;
       // it is neither evidence of forgetting nor a reason to advance stages.
+      // Mature lapses step down proportionally (14d -> 3d, 30-180d -> 7d);
+      // immature or consecutive lapses still return to +1 day.
       const interval =
         canAdvance && r.correct
           ? step === 4
             ? matureReviewInterval(next, r, old)
             : [1, 3, 7, 14][step]
-          : 1;
+          : !r.correct
+            ? [1, 3, 7, 14][lapseStep]
+            : 1;
       const due = new Date(r.time);
       due.setDate(due.getDate() + interval);
       next.schedules[key] = {
