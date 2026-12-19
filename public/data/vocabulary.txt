@@ -68963,7 +68963,7 @@ word: faculty
 part_of_speech: noun
 meaning_vi: toàn thể giảng viên của một trường
 definition_en: the teaching staff of a particular school, college, or university
-ipa: ˈfæklti
+ipa: /ˈfæklti/
 level: C1
 topics: foundation
 collections: foundation,oxford-5000,american-5000
@@ -69074,7 +69074,7 @@ word: failed
 part_of_speech: adjective
 meaning_vi: không thành công
 definition_en: unsuccessful in achieving a particular aim
-ipa: feɪld
+ipa: /feɪld/
 level: B2
 topics: foundation
 collections: foundation,oxford-5000,american-5000
@@ -71261,7 +71261,7 @@ word: figure
 part_of_speech: noun
 meaning_vi: con số; số liệu
 definition_en: a number used to report a measured amount
-ipa: ˈfɪɡyər
+ipa: /ˈfɪɡjər/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -72521,7 +72521,7 @@ word: flat
 part_of_speech: noun
 meaning_vi: căn hộ (cách gọi Anh–Anh)
 definition_en: a home consisting of rooms within a larger building
-ipa: flæt
+ipa: /flæt/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000
@@ -73225,7 +73225,7 @@ word: flying
 part_of_speech: adjective
 meaning_vi: đang bay; có khả năng bay
 definition_en: capable of moving through the air using wings
-ipa: ˈflaɪɪŋ
+ipa: /ˈflaɪɪŋ/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -73632,7 +73632,7 @@ word: football
 part_of_speech: noun
 meaning_vi: bóng bầu dục Mỹ
 definition_en: an American team game played with an oval ball
-ipa: ˈfʊtbɔl
+ipa: /ˈfʊtbɔl/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -75853,7 +75853,7 @@ word: from
 part_of_speech: preposition
 meaning_vi: từ; chỉ nơi hoặc điểm bắt đầu
 definition_en: a marker of the place where a journey starts
-ipa: frəm
+ipa: /frəm/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -75964,7 +75964,7 @@ word: frustrated
 part_of_speech: adjective
 meaning_vi: bực bội vì không đạt được điều muốn
 definition_en: annoyed because progress or success is being prevented
-ipa: ˈfrʌstreɪt̮əd
+ipa: /ˈfrʌstreɪt̮əd/
 level: C1
 topics: foundation
 collections: foundation,oxford-5000,american-5000
@@ -76743,7 +76743,7 @@ word: further
 part_of_speech: adjective
 meaning_vi: thêm nữa; xa hơn
 definition_en: extra or additional
-ipa: ˈfɜːrðər
+ipa: /ˈfɜːrðər/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000,academic,opal-written
@@ -77039,7 +77039,7 @@ word: gaming
 part_of_speech: noun
 meaning_vi: hoạt động chơi trò chơi điện tử
 definition_en: the activity of playing video or computer games
-ipa: ˈɡeɪmɪŋ
+ipa: /ˈɡeɪmɪŋ/
 level: B2
 topics: foundation
 collections: foundation,oxford-5000,american-5000
@@ -77483,7 +77483,7 @@ word: gender
 part_of_speech: noun
 meaning_vi: giới xét theo khác biệt xã hội và văn hóa
 definition_en: gender considered through social and cultural differences
-ipa: ˈdʒɛndər
+ipa: /ˈdʒɛndər/
 level: B2
 topics: foundation
 collections: foundation,oxford-5000,american-3000,american-5000,academic,opal-written,opal-spoken
@@ -79074,7 +79074,7 @@ word: goodbye
 part_of_speech: interjection
 meaning_vi: tạm biệt
 definition_en: a word spoken when people part
-ipa: ˌɡʊdˈbaɪ
+ipa: /ˌɡʊdˈbaɪ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000
@@ -79148,7 +79148,7 @@ word: goods
 part_of_speech: noun
 meaning_vi: hàng hóa
 definition_en: products made for sale
-ipa: ɡʊdz
+ipa: /ɡʊdz/
 level: B1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -82295,7 +82295,7 @@ word: have to
 part_of_speech: modal verb
 meaning_vi: phải; cần làm do bắt buộc
 definition_en: to be obliged or required to do something
-ipa: ˈhæf tə
+ipa: /ˈhæf tə/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -82369,7 +82369,7 @@ word: he
 part_of_speech: pronoun
 meaning_vi: anh ấy; ông ấy; đại từ chủ ngữ chỉ người nam
 definition_en: a subject pronoun referring to a male person already identified
-ipa: hi
+ipa: /hi/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -83072,7 +83072,7 @@ word: hello
 part_of_speech: interjection
 meaning_vi: xin chào
 definition_en: a greeting used when meeting somebody
-ipa: həˈloʊ
+ipa: /həˈloʊ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000
@@ -83405,7 +83405,7 @@ word: hers
 part_of_speech: pronoun
 meaning_vi: của cô ấy; đại từ sở hữu
 definition_en: belonging to the female person already mentioned
-ipa: hərz
+ipa: /hərz/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -83442,7 +83442,7 @@ word: herself
 part_of_speech: pronoun
 meaning_vi: chính cô ấy; bản thân cô ấy
 definition_en: a word emphasizing the female person doing an action
-ipa: hərˈsɛlf
+ipa: /hərˈsɛlf/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -83516,7 +83516,7 @@ word: hey
 part_of_speech: interjection
 meaning_vi: này; dùng để gọi sự chú ý
 definition_en: a call intended to get somebody's attention
-ipa: heɪ
+ipa: /heɪ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000
@@ -83553,7 +83553,7 @@ word: hi
 part_of_speech: interjection
 meaning_vi: chào (thân mật)
 definition_en: an informal greeting
-ipa: haɪ
+ipa: /haɪ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000
@@ -83997,7 +83997,7 @@ word: himself
 part_of_speech: pronoun
 meaning_vi: chính anh ấy; bản thân anh ấy
 definition_en: a word emphasizing the male person doing an action
-ipa: hɪmˈsɛlf
+ipa: /hɪmˈsɛlf/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -84145,7 +84145,7 @@ word: his
 part_of_speech: pronoun
 meaning_vi: của anh ấy; đại từ sở hữu
 definition_en: belonging to the male person already mentioned
-ipa: hɪz
+ipa: /hɪz/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -85552,7 +85552,7 @@ word: how
 part_of_speech: adverb
 meaning_vi: như thế nào; bằng cách nào
 definition_en: used to ask about the way something is done
-ipa: haʊ
+ipa: /haʊ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -86256,7 +86256,7 @@ word: I
 part_of_speech: pronoun
 meaning_vi: tôi; đại từ chủ ngữ ngôi thứ nhất số ít
 definition_en: a subject pronoun used by speakers to refer to themselves
-ipa: aɪ
+ipa: /aɪ/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -86700,7 +86700,7 @@ word: idiot
 part_of_speech: noun
 meaning_vi: kẻ ngốc (cách nói xúc phạm)
 definition_en: an insulting description of somebody considered foolish
-ipa: ˈɪdiət
+ipa: /ˈɪdiət/
 level: C1
 topics: foundation
 collections: foundation,oxford-5000,american-5000
@@ -86737,7 +86737,7 @@ word: if
 part_of_speech: conjunction
 meaning_vi: nếu; mở đầu điều kiện
 definition_en: introducing a condition on which something depends
-ipa: ɪf
+ipa: /ɪf/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -88069,7 +88069,7 @@ word: in
 part_of_speech: preposition
 meaning_vi: trong; ở bên trong
 definition_en: within the boundaries or interior of something
-ipa: ɪn
+ipa: /ɪn/
 level: A1
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -94471,7 +94471,7 @@ word: itself
 part_of_speech: pronoun
 meaning_vi: chính nó; bản thân nó
 definition_en: a reflexive pronoun for an animal or thing affected by its own action
-ipa: ɪtˈsɛlf
+ipa: /ɪtˈsɛlf/
 level: A2
 topics: foundation
 collections: foundation,oxford-3000,american-3000
@@ -205949,7 +205949,7 @@ meaning_vi: thích
 definition_en: to feel that someone or something is pleasant or enjoyable
 ipa: /laɪk/
 level: A1
-topics: daily life
+topics: daily-life
 collections: foundation,american-3000,essential-senses
 collocation: like doing something; like to do something
 example_en: I like reading by the window on rainy afternoons.
@@ -205986,7 +205986,7 @@ meaning_vi: nằm; ở tư thế nằm ngang
 definition_en: to be in a horizontal position with your body on a surface
 ipa: /laɪ/
 level: A1
-topics: daily life
+topics: daily-life
 collections: foundation,american-3000,essential-senses
 collocation: lie on your back; lie on your side
 example_en: I need to lie on my side to feel comfortable.
@@ -206023,7 +206023,7 @@ meaning_vi: làm sạch; lau dọn
 definition_en: to wash or wipe something so that dirt is no longer on it
 ipa: /klin/
 level: A1
-topics: home,daily life
+topics: home,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: clean the kitchen; clean the windows
 example_en: We clean the kitchen together after dinner.
@@ -206134,7 +206134,7 @@ meaning_vi: mặc quần áo; mặc quần áo cho ai
 definition_en: to put on your clothes or help another person put on theirs
 ipa: /drɛs/
 level: A1
-topics: clothes,daily life
+topics: clothes,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: dress quickly; dress a child
 example_en: I help dress my little brother before school.
@@ -206171,7 +206171,7 @@ meaning_vi: uống
 definition_en: to take a liquid into your body through your mouth
 ipa: /drɪŋk/
 level: A1
-topics: food and drink,daily life
+topics: food and drink,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: drink water; drink from a glass
 example_en: I drink a glass of water with breakfast every morning.
@@ -206320,7 +206320,7 @@ meaning_vi: khớp; trùng khớp; giống nhau
 definition_en: to agree with another thing in its details or appearance
 ipa: /mætʃ/
 level: A1
-topics: daily life,communication
+topics: daily-life,communication
 collections: foundation,american-3000,essential-senses
 collocation: match something; the numbers match
 example_en: The numbers on these two receipts do not match.
@@ -206357,7 +206357,7 @@ meaning_vi: đặt tên
 definition_en: to choose what a person or thing will be called
 ipa: /neɪm/
 level: A1
-topics: family,daily life
+topics: family,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: name a baby; name somebody after somebody
 example_en: We want to name our new cat Luna.
@@ -206394,7 +206394,7 @@ meaning_vi: mở
 definition_en: to move a door or window so that people or air can pass through
 ipa: /ˈoʊpən/
 level: A1
-topics: home,daily life
+topics: home,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: open the door; open a window
 example_en: Please open the window before you start cooking.
@@ -206468,7 +206468,7 @@ meaning_vi: gọi điện thoại cho ai
 definition_en: to contact a person or organization by making a telephone call
 ipa: /foʊn/
 level: A1
-topics: communication,daily life
+topics: communication,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: phone somebody; phone the dentist
 example_en: I will phone the dentist to change my appointment.
@@ -206579,7 +206579,7 @@ meaning_vi: mua sắm; đi mua hàng
 definition_en: to go to stores to buy the things you need or want
 ipa: /ʃɑp/
 level: A1
-topics: shopping,daily life
+topics: shopping,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: shop for groceries; shop at a market
 example_en: We usually shop for groceries on Sunday mornings.
@@ -206727,7 +206727,7 @@ meaning_vi: tìm kiếm; lục tìm
 definition_en: to try to find someone or something by looking carefully
 ipa: /sərtʃ/
 level: A2
-topics: daily life,technology
+topics: daily-life,technology
 collections: foundation,american-3000,essential-senses
 collocation: search for your keys; search a room for something
 example_en: I need to search the kitchen for my missing keys.
@@ -206801,7 +206801,7 @@ meaning_vi: công việc; việc cần làm
 definition_en: tasks or duties that require your time and effort
 ipa: /wərk/
 level: A1
-topics: work,daily life
+topics: work,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: do some work; finish your work
 example_en: I have some work to finish before dinner.
@@ -206838,7 +206838,7 @@ meaning_vi: nhanh; với tốc độ cao
 definition_en: at a high speed
 ipa: /fæst/
 level: A1
-topics: transport,daily life
+topics: transport,daily-life
 collections: foundation,american-3000,essential-senses
 collocation: drive fast; run fast
 example_en: Please do not drive so fast on this narrow road.
@@ -206912,7 +206912,7 @@ meaning_vi: món quà
 definition_en: something you give to another person as a gift
 ipa: /ˈprɛznt/
 level: A1
-topics: daily life,relationships
+topics: daily-life,relationships
 collections: foundation,american-3000,essential-senses
 collocation: a birthday present; give somebody a present
 example_en: I want to buy a birthday present for my sister.
@@ -206986,7 +206986,7 @@ meaning_vi: điều hành; quản lý
 definition_en: to manage a business, organization, or activity
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: My cousins run a small bakery near the station.
@@ -207023,7 +207023,7 @@ meaning_vi: hoạt động; vận hành
 definition_en: to work or operate, or to make a machine do so
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The backup generator can run for eight hours without stopping.
@@ -207060,7 +207060,7 @@ meaning_vi: chảy
 definition_en: to flow in a particular direction
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: After heavy rain, water can run down these steps.
@@ -207097,7 +207097,7 @@ meaning_vi: tranh cử
 definition_en: to compete in an election for a public position
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: She plans to run for mayor next spring.
@@ -207134,7 +207134,7 @@ meaning_vi: mang đi; đem đến
 definition_en: to carry something with you or move it to another place
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Please take these empty bottles to the recycling center.
@@ -207171,7 +207171,7 @@ meaning_vi: uống; dùng thuốc, thức ăn hoặc đồ uống
 definition_en: to swallow medicine or consume food or drink
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I take this medicine after breakfast, as my doctor instructed.
@@ -207208,7 +207208,7 @@ meaning_vi: mất; cần một khoảng thời gian
 definition_en: to need a particular amount of time
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The repairs will take about two hours.
@@ -207245,7 +207245,7 @@ meaning_vi: đi bằng; sử dụng phương tiện hoặc đường đi
 definition_en: to use a vehicle or follow a route to reach a place
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: We take the bus to the museum every Saturday.
@@ -207282,7 +207282,7 @@ meaning_vi: chụp ảnh
 definition_en: to make a photograph of someone or something
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: May I take a photo of the view from your balcony?
@@ -207319,7 +207319,7 @@ meaning_vi: dự thi; làm bài thi
 definition_en: to do an examination or test
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I will take my driving test at the end of the month.
@@ -207356,7 +207356,7 @@ meaning_vi: trở nên; trở thành
 definition_en: to become a particular way or enter a particular condition
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The kitchen can get very hot when both ovens are on.
@@ -207393,7 +207393,7 @@ meaning_vi: hiểu
 definition_en: to understand the meaning of someone or something
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I finally get the joke after your explanation.
@@ -207430,7 +207430,7 @@ meaning_vi: đến; tới nơi
 definition_en: to arrive at a place or reach a point
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: We should get to the theater before the doors open.
@@ -207467,7 +207467,7 @@ meaning_vi: đi lấy; đi đón
 definition_en: to go somewhere and bring a person or thing back
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Could you get a towel from the bathroom for me?
@@ -207504,7 +207504,7 @@ meaning_vi: trở nên; chuyển sang một trạng thái
 definition_en: to change into a different condition, often an unpleasant one
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Milk can go sour quickly if you leave it in a warm room.
@@ -207541,7 +207541,7 @@ meaning_vi: được đặt; thuộc về một vị trí
 definition_en: to belong in a particular place or have a usual position there
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The clean bowls go in the cupboard above the sink.
@@ -207578,7 +207578,7 @@ meaning_vi: giữ; duy trì một trạng thái
 definition_en: to remain in a condition or make someone or something remain in it
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Please keep the hallway clear so everyone can get through.
@@ -207615,7 +207615,7 @@ meaning_vi: tiếp tục; làm đi làm lại
 definition_en: to continue an activity or do it repeatedly
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Please keep reading while I write the new words on the board.
@@ -207652,7 +207652,7 @@ meaning_vi: cất; để ở một nơi
 definition_en: to store something in a particular place
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: We keep the spare keys in a small box by the door.
@@ -207689,7 +207689,7 @@ meaning_vi: giữ lời; thực hiện điều đã hứa hoặc hẹn
 definition_en: to do what you promised or attend something you agreed to attend
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I intend to keep my promise to help her move.
@@ -207726,7 +207726,7 @@ meaning_vi: để; cứ để ở một trạng thái
 definition_en: to let someone or something remain in a place or condition
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Please leave the window open while the paint dries.
@@ -207763,7 +207763,7 @@ meaning_vi: để lại; bỏ quên
 definition_en: to go away without taking someone or something with you
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Please do not leave your bags on the train.
@@ -207800,7 +207800,7 @@ meaning_vi: giao; để cho ai lo liệu
 definition_en: to put someone in charge of dealing with something
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: You can leave the travel arrangements to me.
@@ -207837,7 +207837,7 @@ meaning_vi: thấy; cảm thấy; cho là
 definition_en: to have a particular opinion or feeling about someone or something
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I find this chair more comfortable than the old one.
@@ -207874,7 +207874,7 @@ meaning_vi: phát hiện; nhận ra qua kiểm tra hoặc trải nghiệm
 definition_en: to discover a fact through experience, study, or testing
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: We often find that a short break helps us solve the problem.
@@ -207911,7 +207911,7 @@ meaning_vi: gây cho; đem lại một cảm giác
 definition_en: to cause someone to have a particular feeling or physical condition
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Bright flashing lights can give me a headache.
@@ -207948,7 +207948,7 @@ meaning_vi: mang lại; gây ra
 definition_en: to cause an event, change, or situation to happen
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The new bus route should bring major changes to the neighborhood.
@@ -207985,7 +207985,7 @@ meaning_vi: có; được cung cấp ở một dạng
 definition_en: to be available in a particular form or variety
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: These notebooks come in three sizes and six colors.
@@ -208022,7 +208022,7 @@ meaning_vi: làm cho; khiến trở nên
 definition_en: to cause a person or thing to have a particular quality or condition
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Fresh flowers can make a plain room more welcoming.
@@ -208059,7 +208059,7 @@ meaning_vi: khiến; làm cho thực hiện một hành động
 definition_en: to cause someone or something to do an action
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Funny animal videos always make my brother laugh.
@@ -208096,7 +208096,7 @@ meaning_vi: bắt; buộc phải
 definition_en: to force someone to do something
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: The coach will make us repeat the exercise if we rush.
@@ -208133,7 +208133,7 @@ meaning_vi: kiếm được; thu được tiền hoặc lợi nhuận
 definition_en: to earn money or gain a financial return
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: She hopes to make enough money to pay for the course.
@@ -208170,7 +208170,7 @@ meaning_vi: định; có ý định
 definition_en: to intend to do something or have a particular purpose
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I did not mean to interrupt your meeting.
@@ -208207,7 +208207,7 @@ meaning_vi: đồng nghĩa với; kéo theo một kết quả
 definition_en: to involve a result or make something necessary or likely
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: Leaving earlier would mean missing the final speech.
@@ -208244,7 +208244,7 @@ meaning_vi: trải qua; có một trải nghiệm
 definition_en: to experience an event, situation, or feeling
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: I hope you have a wonderful time at the festival.
@@ -208281,7 +208281,7 @@ meaning_vi: ăn; uống; dùng một món
 definition_en: to eat food or drink a beverage
 ipa:
 level:
-topics: daily life
+topics: daily-life
 collections: common-senses
 collocation:
 example_en: We usually have breakfast together before work.

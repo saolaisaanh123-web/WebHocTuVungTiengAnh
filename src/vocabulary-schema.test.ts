@@ -27,6 +27,55 @@ const HTTP_URL_FIELDS = [
   "news_media_url",
 ] as const;
 
+const ALLOWED_TOPICS = new Set([
+  "Giao tiếp hiện đại",
+  "Học thuật",
+  "Nền tảng Anh–Mỹ",
+  "clothes",
+  "communication",
+  "community",
+  "culture",
+  "daily-life",
+  "economy",
+  "education",
+  "energy",
+  "environment",
+  "family",
+  "feelings",
+  "food and drink",
+  "foundation",
+  "geography",
+  "government",
+  "grammar",
+  "health",
+  "home",
+  "information",
+  "investigation",
+  "law",
+  "media",
+  "money",
+  "music",
+  "nature",
+  "news",
+  "people",
+  "politics",
+  "relationships",
+  "research",
+  "safety",
+  "science",
+  "shopping",
+  "slang",
+  "society",
+  "sport",
+  "study",
+  "study-skills",
+  "technology",
+  "transport",
+  "travel",
+  "weather",
+  "work",
+]);
+
 export function validateVocabularyRecord(entry: Word): string[] {
   const errors: string[] = [];
   const required =
@@ -45,6 +94,18 @@ export function validateVocabularyRecord(entry: Word): string[] {
     const allowed = ALLOWED_ENUMS[key];
     if (allowed && value && !allowed.has(value)) {
       errors.push(`${entry.id}: invalid ${key}="${value}"`);
+    }
+  }
+  if (entry.ipa) {
+    if (!/^\/[^/\r\n]+\/$/.test(entry.ipa) || /y/.test(entry.ipa)) {
+      errors.push(`${entry.id}: malformed ipa="${entry.ipa}"`);
+    }
+  }
+  if (entry.topics) {
+    for (const topic of entry.topics.split(",").map((t) => t.trim())) {
+      if (topic && !ALLOWED_TOPICS.has(topic)) {
+        errors.push(`${entry.id}: non-canonical topic="${topic}"`);
+      }
     }
   }
   for (const field of HTTP_URL_FIELDS) {
