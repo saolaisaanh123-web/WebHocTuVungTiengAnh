@@ -195,7 +195,7 @@ describe("Bounded new scheduled sessions", () => {
     return state;
   };
 
-  it("prioritizes recently-due cards first when backlog exceeds 40 reviews, defers fresh words and leaves every stored record untouched (SRS-2)", () => {
+  it("keeps oldest-due reviews first without starving overdue cards when backlog exceeds 40 reviews, defers fresh words and leaves every stored record untouched (A-01)", () => {
     const state = matureState();
     const freshWord = { ...word, id: "new-after-backlog" };
     state.entries[freshWord.id] = {
@@ -235,7 +235,7 @@ describe("Bounded new scheduled sessions", () => {
     expect(estimateStudyMinutes(plan.reviews).min).toBeLessThanOrEqual(20);
     expect(plan.reviews.map((task) => `${task.id}:${task.skill}`)).toEqual(
       Object.entries(state.schedules)
-        .sort((a, b) => b[1].due - a[1].due)
+        .sort((a, b) => a[1].due - b[1].due)
         .slice(0, 40)
         .map(([key]) => key),
     );

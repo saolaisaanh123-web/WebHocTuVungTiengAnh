@@ -178,6 +178,7 @@ describe("SRS & daily-cap contract table", () => {
     { dueReviews: 0, expectedFreshWords: 5, expectedReviewTasks: 0 },
     { dueReviews: 20, expectedFreshWords: 5, expectedReviewTasks: 20 },
     { dueReviews: 21, expectedFreshWords: 2, expectedReviewTasks: 21 },
+    { dueReviews: 26, expectedFreshWords: 0, expectedReviewTasks: 26 },
     { dueReviews: 50, expectedFreshWords: 0, expectedReviewTasks: 40 },
   ])(
     "plans $dueReviews due reviews -> $expectedReviewTasks reviews, $expectedFreshWords fresh words",

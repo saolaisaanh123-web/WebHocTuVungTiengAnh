@@ -83,14 +83,9 @@ export function planScheduledStudy(
   now = Date.now(),
 ) {
   const dueNow = todayReviewStatus(state, now).dueNow;
-  const backlogOverflow = dueNow.length > sessionTaskLimit;
   const allReviews: PlannedTask[] = dueNow
     .slice()
-    .sort(
-      (a, b) =>
-        (backlogOverflow ? b[1].due - a[1].due : a[1].due - b[1].due) ||
-        compareIds(a[0], b[0]),
-    )
+    .sort((a, b) => a[1].due - b[1].due || compareIds(a[0], b[0]))
     .map(([key]) => ({
       id: key.slice(0, key.lastIndexOf(":")),
       skill: Number(key.slice(key.lastIndexOf(":") + 1)),
@@ -138,7 +133,7 @@ export function planScheduledStudy(
   const freshLimit = Math.min(
     fresh.length,
     Math.max(0, state.daily - enrolledToday),
-    allReviews.length > 20 ? 2 : state.daily,
+    allReviews.length > 25 ? 0 : allReviews.length > 20 ? 2 : state.daily,
   );
   const initialSkillsPerFreshWord = 2;
   const introductions: PlannedTask[] = [];
