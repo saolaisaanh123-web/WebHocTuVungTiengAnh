@@ -211,4 +211,29 @@ describe("equivalent Oxford American spellings on unchanged legacy words", () =>
     });
     expect(next.exposures?.[ok.id]).toBe(NOW);
   });
+
+  it("accepts reviewed UK -ise/-isation variants for US -ize/-ization IELTS entries without changing content keys (E-02)", () => {
+    const pairs: readonly [string, string][] = [
+      ["ox-0d7925903f3e8b-01", "apologise"],
+      ["ox-b6ad82a52d2b03-01", "organise"],
+      ["ox-af3a1bb312bf84-01", "organisation"],
+      ["ox-9f6eec7d586f63-01", "realise"],
+      ["ox-1b00de68c4c961-01", "recognise"],
+      ["ox-c21f0c94db79d7-01", "emphasise"],
+      ["ox-3bd933a3238b7a-01", "criticise"],
+      ["ox-1620c063e92eea-01", "globalisation"],
+      ["ox-7bfc303b6d927d-01", "utilise"],
+      ["ox-bae9264d6d972b-01", "summarise"],
+      ["opal-7d931c1eebaeb5-01", "categorise"],
+      ["opal-21c57c2f1fed9c-01", "generalise"],
+      ["opal-25aa2657c50224-01", "modernisation"],
+    ];
+    for (const [id, ukSpelling] of pairs) {
+      const w = entry(id);
+      expect(grade(ukSpelling, w), `${w.word} -> ${ukSpelling}`).toBe(true);
+      expect(assessLearningAnswer(ukSpelling, w, 1, words)).toEqual({
+        outcome: "correct",
+      });
+    }
+  });
 });
