@@ -363,4 +363,29 @@ describe("Large dictionary learning safeguards", () => {
     expect(next.history).toEqual(beforeHistory);
     expect(next.schedules).toEqual(beforeSchedules);
   });
+  it("normalizes curly apostrophes (including case-sensitive), hyphen variants, and zero-width characters in grade()", () => {
+    const makeWord = (word: string, caseSensitive = false) => ({
+      id: "edge-test",
+      word,
+      meaning_vi: "nghĩa thử nghiệm",
+      example_en: `Example with ${word}.`,
+      example_vi: "Ví dụ.",
+      ...(caseSensitive ? { case_sensitive: "true" } : {}),
+    });
+    // Curly/modifier apostrophes must work even for case_sensitive=true entries
+    expect(grade("New Year\u2019s Day", makeWord("New Year's Day", true))).toBe(
+      true,
+    );
+    expect(grade("new year\u2019s day", makeWord("New Year's Day", true))).toBe(
+      false,
+    );
+    expect(grade("don\u02BCt", makeWord("don't"))).toBe(true);
+    // Hyphen/dash variants (en-dash, em-dash, non-breaking hyphen)
+    expect(grade("well\u2013known", makeWord("well-known"))).toBe(true);
+    expect(grade("well\u2014known", makeWord("well-known"))).toBe(true);
+    expect(grade("well\u2011known", makeWord("well-known"))).toBe(true);
+    // Zero-width characters pasted from dictionaries/mobile
+    expect(grade("apple\u200B", makeWord("apple"))).toBe(true);
+    expect(grade("\uFEFFapple\u200C", makeWord("apple"))).toBe(true);
+  });
 });

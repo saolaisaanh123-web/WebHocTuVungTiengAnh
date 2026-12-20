@@ -410,9 +410,14 @@ export function merge(state: State, words: Word[], origin: string): State {
   return next;
 }
 const canonicalText = (s: string) =>
-  s.normalize("NFC").trim().replace(/\s+/g, " ");
-export const normalize = (s: string) =>
-  canonicalText(s).replace(/[’‘]/g, "'").toLocaleLowerCase();
+  s
+    .normalize("NFC")
+    .replace(/[\u200B-\u200D\uFEFF]/g, "")
+    .replace(/[’‘\u02BC]/g, "'")
+    .replace(/[\u2010-\u2014]/g, "-")
+    .trim()
+    .replace(/\s+/g, " ");
+export const normalize = (s: string) => canonicalText(s).toLowerCase();
 export const normalizeTopic = (topic: string): string => {
   const clean = topic.trim();
   return clean === "daily life" ? "daily-life" : clean;

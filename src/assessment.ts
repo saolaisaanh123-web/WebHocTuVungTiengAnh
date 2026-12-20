@@ -291,7 +291,7 @@ export function diffAnswerCharacters(
   for (let i = m - 1; i >= 0; i--) {
     for (let j = n - 1; j >= 0; j--) {
       dp[i][j] =
-        a[i].toLocaleLowerCase() === b[j].toLocaleLowerCase()
+        a[i].toLowerCase() === b[j].toLowerCase()
           ? dp[i + 1][j + 1] + 1
           : Math.max(dp[i + 1][j], dp[i][j + 1]);
     }
@@ -300,7 +300,7 @@ export function diffAnswerCharacters(
   let i = 0;
   let j = 0;
   while (i < m && j < n) {
-    if (a[i].toLocaleLowerCase() === b[j].toLocaleLowerCase()) {
+    if (a[i].toLowerCase() === b[j].toLowerCase()) {
       raw.push({ kind: "same", text: b[j] });
       i++;
       j++;
