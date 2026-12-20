@@ -10,6 +10,7 @@ import {
 import {
   canPractice,
   markEntriesKnown,
+  normalizeTopic,
   serialize,
   type Entry,
   type State,
@@ -275,7 +276,8 @@ export default function LibraryView({
           >
             <div>
               <span className="word-topic">
-                {e.word.topics?.split(",")[0] || "Cá nhân"}
+                {normalizeTopic(e.word.topics?.split(",")[0] || "") ||
+                  "Cá nhân"}
               </span>
               <Volume2 size={17} />
             </div>

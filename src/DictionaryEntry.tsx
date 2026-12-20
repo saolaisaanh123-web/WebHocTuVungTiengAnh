@@ -5,6 +5,7 @@ import {
   canPractice,
   formatDisplayIpa,
   frequencyScore,
+  normalizeTopic,
   skills,
   strength,
 } from "./core";
@@ -599,7 +600,12 @@ export default function DictionaryEntry({
           </ul>
         )}
         {w.note && <p className="dict-source-note">{w.note}</p>}
-        {w.topics && <p className="dict-muted">Chủ đề: {w.topics}</p>}
+        {w.topics && (
+          <p className="dict-muted">
+            Chủ đề:{" "}
+            {w.topics.split(",").map(normalizeTopic).filter(Boolean).join(", ")}
+          </p>
+        )}
       </section>
 
       {(imported || reference) && (

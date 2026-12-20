@@ -3,6 +3,7 @@ import {
   collectFresh,
   day,
   frequencyScore,
+  normalizeTopic,
   type Entry,
   type Result,
   type State,
@@ -518,7 +519,7 @@ export function recommendWords(
       reason: `${frequencyReason} ${memoryExplanation}${mode === "mixed" ? " Thứ tự trộn cố định trong ngày." : ""}${practiceTier === 2 ? (recentPractice === "self" ? " Vừa tự đánh giá; tạm nhường lượt cho từ khác trong 24 giờ, chưa xác nhận nhớ độc lập." : recentPractice === "writing" ? " Vừa luyện viết; tạm nhường lượt cho từ khác trong 24 giờ, câu chưa được chấm đúng." : " Vừa trả lời đúng; tạm giảm ưu tiên trong 24 giờ nếu còn từ khác cần luyện.") : practiceTier === 1 ? " Ưu tiên từ cần học khác trước khi luyện lại từ đã vững." : ""}`,
       family: wordFamily(entry.word.word),
       part: firstTag(entry.word.part_of_speech),
-      topic: firstTag(entry.word.topics),
+      topic: normalizeTopic(firstTag(entry.word.topics)),
       practiceTier,
     });
   }

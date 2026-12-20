@@ -1,4 +1,4 @@
-import type { Word } from "./core";
+import { formatDisplayIpa, type Word } from "./core";
 
 export type VerifiedAmericanPronunciation = {
   wordId: string;
@@ -55,7 +55,7 @@ const nonempty = (value: unknown): value is string =>
 export function getVerifiedAmericanPronunciation(
   word: Word,
 ): VerifiedAmericanPronunciation | undefined {
-  if (!reviewed || word.ipa?.trim()) return undefined;
+  if (!reviewed || formatDisplayIpa(word.ipa)) return undefined;
   const row = byId.get(word.id);
   if (
     !row ||

@@ -117,4 +117,12 @@ describe("source-verified American IPA overlay", () => {
       ).toEqual(versions);
     }
   });
+
+  it("treats slash-only malformed IPA as empty so verified pronunciation still applies", () => {
+    const sample = verifiedAmericanPronunciations[0];
+    const word = { ...byId.get(sample.wordId)!, ipa: "/" };
+    expect(getVerifiedAmericanPronunciation(word)?.pronunciations).toEqual(
+      sample.pronunciations,
+    );
+  });
 });

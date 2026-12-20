@@ -1016,4 +1016,24 @@ describe("Personal learning recommendations", () => {
       recommendWords(s, [e], { mode: "weak", now: NOW })[0].reason,
     ).toContain("1/1 lượt gần nhất sai hoặc cần gợi ý");
   });
+
+  it("treats 'daily life' and 'daily-life' as the same normalized topic for diversity", () => {
+    const a = entry("a-daily-space", {
+      topics: "daily life",
+      frequency_zipf: "6.0",
+    });
+    const b = entry("b-daily-hyphen", {
+      topics: "daily-life",
+      frequency_zipf: "5.95",
+    });
+    const c = entry("c-science", {
+      topics: "science",
+      frequency_zipf: "5.94",
+    });
+    const s = state(a, b, c);
+    // Because 'daily life' normalizes to 'daily-life', b receives topic diversity penalty after a, so c (science) ranks second.
+    expect(
+      ids(recommendWords(s, [a, b, c], { mode: "common", now: NOW })),
+    ).toEqual(["a-daily-space", "c-science", "b-daily-hyphen"]);
+  });
 });
