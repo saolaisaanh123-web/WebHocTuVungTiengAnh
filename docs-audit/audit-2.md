@@ -372,4 +372,27 @@ Thứ tự commit:
 
 ---
 
-*Báo cáo kết thúc Giai đoạn 1. Chưa chỉnh sửa mã nguồn ứng dụng hay `public/data/vocabulary.txt`. Chờ bạn phản hồi **"duyệt đợt N"** (hoặc chỉnh phạm vi/trả lời các câu hỏi ở Mục 3).*
+## 6. Nhật ký thực hiện Giai đoạn 2
+
+### Đợt 1 — Hoàn thành (2026-12-20)
+Tất cả 5 hạng mục Đợt 1 đã hoàn tất theo quy trình test đỏ → sửa tối thiểu → kiểm chứng toàn diện:
+
+| Commit / Tag | Hạng mục | Đo trước → sau |
+|---|---|---|
+| `bd68051` | Audit deliverables | Thêm `docs-audit/audit-2.md` + `scripts/simulate-srs.ts` |
+| `bbee234` | **B-01** (`DictionaryEntry`, `LibraryView`, `recommendations`, `verified-pronunciation`) | Consumer đọc `topics`/`ipa` thô: `4 → 0` |
+| `eda8311` | **E-01** (`core.ts` `canonicalText`/`normalize`, `assessment.ts`) | Ca biên dấu nháy cong (`case_sensitive=true`), gạch nối `–/—/‑`, zero-width, `toLowerCase()` độc lập locale: `0/6 → 6/6` |
+| `cbe590b` | **A-01** (`session-planning.ts`) | Bỏ lật LIFO ở ngưỡng 40, khóa `freshLimit = 0` khi `dueNow > 25`; mô phỏng 90 ngày hồ sơ học dồn: `MaxOverdue 13d → 5d`, `PeakBacklog 182 → 142` |
+| `a68f1f3` | **F-01 phần 1** (`storage.ts`) | Yêu cầu `navigator.storage.persist()` một lần khi lưu tiến độ lần đầu: `0 → 1` lần/phiên (an toàn, không chặn lưu) |
+| Tag `archive/docs-2026-11` | **G-01** | Gắn tag lưu trữ tại `804b911~1` cho 19 báo cáo handoff lịch sử |
+
+**Kết quả kiểm chứng toàn bộ sau Đợt 1:**
+- `npm run lint`: **PASS** (11 nhóm rule + Prettier)
+- `npm run typecheck`: **PASS**
+- `npm test -- --maxWorkers=2`: **55/55 file · 731/731 PASS** (tăng từ 726 → 731 test, +5 test hồi quy mới)
+- `npm run test:data`: **60/60 PASS** (không sửa `public/data/vocabulary.txt`)
+- `npm run test:production`: **PASS** (online + offline reload trên `/` và `/pages-test/`)
+- `npm run test:e2e`: **192/192 PASS** (6,7 phút)
+
+**Việc còn lại:** Đợt 2 (`C-02`, `C-01`, `C-03`, `D-01`, `A-02`, `E-02`) và Đợt 3 (`F-01` CSP, `B-02/B-03`, `C-04`, `D-02`). Chờ duyệt `"duyệt đợt 2"` (và xác nhận push lên `origin/main` kèm tag `archive/docs-2026-11`).
+
