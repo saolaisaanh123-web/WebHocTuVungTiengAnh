@@ -124,6 +124,8 @@ export type Result = {
   assessmentNote?: string;
   context?: StudyContext;
   meaningCheck?: MeaningCheck;
+  prevStep?: number;
+  scheduledDue?: number;
 };
 export type Schedule = {
   due: number;
@@ -822,6 +824,11 @@ export function record(state: State, r: Result, scheduled: boolean) {
     r.evidenceVersion === 2 &&
     [2, 3].includes(r.skill) &&
     r.audioPlayed !== true;
+  const key = `${r.wordId}:${r.skill}`;
+  const priorSchedule =
+    scheduled && r.method !== "ungraded" && !audioUnavailable
+      ? scheduleForEntries(state, key, state.entries)
+      : undefined;
   r = {
     ...r,
     first,
@@ -831,6 +838,9 @@ export function record(state: State, r: Result, scheduled: boolean) {
     exposureGap: lastExposure
       ? Math.max(0, (r.meaningCheck?.presentedAt ?? r.time) - lastExposure)
       : undefined,
+    ...(priorSchedule
+      ? { prevStep: priorSchedule.step, scheduledDue: priorSchedule.due }
+      : {}),
     ...(r.evidenceVersion === 2
       ? {
           independent:
@@ -872,13 +882,12 @@ export function record(state: State, r: Result, scheduled: boolean) {
       enrolled: true,
       enrolledAt: next.entries[r.wordId].enrolledAt ?? r.time,
     };
-  const key = `${r.wordId}:${r.skill}`;
   if (
     scheduled &&
     r.method !== "ungraded" &&
     !next.history.slice(0, -1).some((x) => x.review === r.review)
   ) {
-    const old = scheduleForEntries(state, key, state.entries);
+    const old = priorSchedule;
     const dueForReview = !old || r.time >= old.due;
     // Scheduling and objective mastery answer different questions. Revealing
     // a self-assessed answer or seeing the word in another skill must not trap
@@ -1057,7 +1066,11 @@ export function validateBackup(x: unknown): State {
             (r.meaningCheck.selectedOptionId ===
               r.meaningCheck.correctOptionId))) ||
       (r.exposureGap !== undefined &&
-        (!Number.isFinite(r.exposureGap) || r.exposureGap < 0))
+        (!Number.isFinite(r.exposureGap) || r.exposureGap < 0)) ||
+      (r.prevStep !== undefined &&
+        (!Number.isInteger(r.prevStep) || r.prevStep < 0 || r.prevStep > 4)) ||
+      (r.scheduledDue !== undefined &&
+        (!Number.isFinite(r.scheduledDue) || r.scheduledDue < 0))
     )
       throw Error("Lịch sử sao lưu không hợp lệ.");
     ids.add(r.id);

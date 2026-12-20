@@ -3,6 +3,7 @@ import {
   empty,
   merge,
   record,
+  validateBackup,
   type Result,
   type State,
   type Word,
@@ -172,6 +173,24 @@ describe("SRS & daily-cap contract table", () => {
         (objState.schedules[`${w.id}:1`].due - atDay(reviewDay)) / DAY,
       ).toBe(expectedGap);
     }
+  });
+
+  it("logs optional prevStep and scheduledDue on scheduled reviews and keeps legacy backups valid (A-02)", () => {
+    const w = makeWord(99);
+    let state: State = merge(empty(), [w], "default");
+    state = record(state, makeResult(w.id, 0, { skill: 1 }), true);
+    expect(state.history[0].prevStep).toBeUndefined();
+    expect(state.history[0].scheduledDue).toBeUndefined();
+
+    const firstDue = state.schedules[`${w.id}:1`].due;
+    state = record(state, makeResult(w.id, 2, { skill: 1 }), true);
+    expect(state.history[1].prevStep).toBe(0);
+    expect(state.history[1].scheduledDue).toBe(firstDue);
+
+    expect(() => validateBackup(structuredClone(state))).not.toThrow();
+    const bad = structuredClone(state);
+    bad.history[1].prevStep = 99;
+    expect(() => validateBackup(bad)).toThrow();
   });
 
   it.each([
