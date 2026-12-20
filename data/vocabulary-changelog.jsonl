@@ -1,0 +1,1 @@
+{"schema":"jeongyeon-vocabulary-changelog-v1","date":"2026-12-20","author":"maintainer","action":"init","note":"Append-only audit log for approved public/data/vocabulary.txt patches (who/when/why/contentKeyImpact)."}
