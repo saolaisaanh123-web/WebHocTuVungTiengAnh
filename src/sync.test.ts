@@ -1,13 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { readFileSync } from "node:fs";
-import {
-  contentKey,
-  empty,
-  merge,
-  parse,
-  type Result,
-  type State,
-} from "./core";
+import { contentKey, empty, merge, type Result, type State } from "./core";
+import { loadCorpusWords } from "./test-helpers/corpus";
 import type { ConversationAttempt, WritingAttempt } from "./practice-data";
 import {
   bindSyncAccount,
@@ -317,11 +310,7 @@ describe("Supabase protocol and account boundaries", () => {
   // This uses the real multi-megabyte corpus and browser compression streams;
   // the small-fixture default timeout is too tight on shared runners.
   it("roundtrips all current vocabulary IDs through the bounded compressed transport", async () => {
-    const state = merge(
-      empty(),
-      parse(readFileSync("public/data/vocabulary.txt", "utf8")),
-      "default",
-    );
+    const state = merge(empty(), [...loadCorpusWords()], "default");
     const payload = await encodeCloudPayload(state);
     const restored = await decodeCloudPayload(payload);
     expect(Object.keys(restored.entries)).toEqual(Object.keys(state.entries));
@@ -353,13 +342,8 @@ describe("Supabase protocol and account boundaries", () => {
       ).rejects.toThrow(/kích thước/);
   });
   it("roundtrips the full corpus with twenty thousand answers/exposures beyond the former raw ceiling", async () => {
-    const words = parse(
-      readFileSync(
-        new URL("../public/data/vocabulary.txt", import.meta.url),
-        "utf8",
-      ),
-    );
-    const state = merge(empty(), words, "default");
+    const words = loadCorpusWords();
+    const state = merge(empty(), [...words], "default");
     state.entries[words[0].id].notes = "Ghi chú cá nhân cần giữ nguyên.";
     state.exposures = {};
     state.exposureEvents = [];

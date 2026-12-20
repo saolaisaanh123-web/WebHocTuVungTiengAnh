@@ -1,14 +1,13 @@
-import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import {
   contentKey,
   empty,
   expose,
   merge,
-  parse,
   validateBackup,
   type Result,
 } from "./core";
+import { loadCorpusWords } from "./test-helpers/corpus";
 import {
   availableDialogues,
   dialogues,
@@ -20,12 +19,7 @@ import {
 } from "./conversations";
 import { validatePracticeCollections } from "./practice-data";
 
-const source = () =>
-  merge(
-    empty(),
-    parse(readFileSync("public/data/vocabulary.txt", "utf8")),
-    "default",
-  );
+const source = () => merge(empty(), [...loadCorpusWords()], "default");
 const sample = dialogues.find((d) => d.id === "assignment-feedback")!;
 const result = (wordId: string, overrides: Partial<Result> = {}): Result => ({
   id: "r-" + wordId,
@@ -463,9 +457,7 @@ function delayedFixture() {
   const ids = new Set(d.targets.map((target) => target.id));
   const state = merge(
     empty(),
-    parse(readFileSync("public/data/vocabulary.txt", "utf8")).filter((word) =>
-      ids.has(word.id),
-    ),
+    loadCorpusWords().filter((word) => ids.has(word.id)),
     "default",
   );
   const values = Object.fromEntries(
