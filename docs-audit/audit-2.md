@@ -419,6 +419,28 @@ Tất cả 5 hạng mục Đợt 1 đã hoàn tất theo quy trình test đỏ �
 - `npm run test:production`: **PASS** (online + offline reload trên `/` và `/pages-test/` với SW mới)
 - `npm run test:e2e`: **192/192 PASS** (7,2 phút)
 
-**Việc còn lại (Đợt 3):** CSP cho `index.html` (`F-01` phần 2), quy trình `vocabulary-changelog.jsonl` + duyệt merge `data/review-pending/*` (`B-02/B-03`), tách `StudySessionView` khỏi `main.tsx` (`C-04`), và `@vitest/coverage-v8` (`D-02`, nếu duyệt thêm devDependency).
+**Việc còn lại sau Đợt 2:** Đợt 3.
+
+### Đợt 3 — Hoàn thành (2026-12-20)
+3 hạng mục cốt lõi Đợt 3 + 1 lỗi race E2E phát hiện lúc kiểm chứng đã hoàn tất, đo trước/sau và push lên `origin/main`:
+
+| Commit | Hạng mục | Đo trước → sau |
+|---|---|---|
+| `7949fe4` | **F-01 phần 2** (`index.html`, `scripts/check-repo-invariants.mjs`) | Bật `Content-Security-Policy` chặt theo mã băm SHA-256 (bỏ `onclick` inline, cấm `unsafe-inline`/`unsafe-eval` trong `script-src`, khóa `object-src 'none'`) + rule lint #12 `strict-csp`: **0 → 1 CSP chặt, 0 inline onclick** |
+| `a1175ed` | **B-02 / B-03** (`data/vocabulary-changelog.jsonl`, `scripts/apply-vocabulary-patch.mjs`, `data/review-pending/ielts-polysemy-draft.json`) | Tạo nhật ký thay đổi dữ liệu append-only + script `--dry-run` kiểm tra trùng ID / `cloze()` / `contentKey` schedule-reset; sửa 6 lỗi `cloze()` & topic `"Học thuật"` → `"academic"` trong bản nháp: **6 → 0 lỗi kỹ thuật trên bản nháp** (vẫn chặn merge trung thực đến khi bổ sung IPA/CEFR Oxford American thật) |
+| `72436c8` | **C-04** (`src/StudySessionView.tsx`, `src/main.tsx`) | Tách toàn bộ giao diện phiên học ra `src/StudySessionView.tsx` (giữ nguyên hành vi 100%, bỏ thêm 6 import thừa ở `main.tsx`): `src/main.tsx` **2.591 → 2.158 dòng (-433 dòng)** |
+| *(tiếp theo)* | **E2E race fix** (`e2e/stable-release.spec.ts`) | Đợi nút `Lưu & tạm dừng` / `Tiếp tục phiên học` hiển thị trước khi đọc IndexedDB/reload, chặn flaky CI (**5/5 lần chạy lặp PASS**) |
+
+**Hạng mục tùy chọn chưa cài thêm theo nguyên tắc không tự thêm dependency:**
+- **D-02** (`@vitest/coverage-v8`): Chưa cài vào `devDependencies` để tôn trọng nguyên tắc không thêm gói mới khi chưa có xác nhận tường minh.
+
+**Kết quả kiểm chứng toàn bộ sau Đợt 3:**
+- `npm run lint`: **PASS** (12 nhóm rule + Prettier)
+- `npm run typecheck`: **PASS**
+- `npm test -- --maxWorkers=2`: **55/55 file · 734/734 PASS**
+- `npm run test:data`: **60/60 PASS**
+- `npm run test:production`: **PASS** (online + offline reload trên `/` và `/pages-test/` + missing-JS fallback dưới CSP chặt, 0 lỗi console/CSP)
+- `npm run test:e2e`: **191/192 PASS + 5/5 PASS trên test `stable-release.spec.ts` sau khi vá race IndexedDB**
+
 
 
