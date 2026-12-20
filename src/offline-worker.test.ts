@@ -748,4 +748,33 @@ describe("bounded network waits with a verified offline cache", () => {
     expect(w.data.has(lazyCss)).toBe(true);
     expect(w.data.has("https://evil.example/x.js")).toBe(false);
   });
+
+  it("skips redundant legacy .woff font precaching when .woff2 is present in CSS (C-01)", async () => {
+    const w = worker();
+    const cssUrl = `${scope}assets/index-eeeeee.css`;
+    const woff2Url = `${scope}assets/be-vietnam-pro-400-abcdef.woff2`;
+    const woffUrl = `${scope}assets/be-vietnam-pro-400-abcdef.woff`;
+    w.network.set(
+      `${scope}assets/index-eeeeee.js`,
+      new Response("console.log('entry');", {
+        headers: { "content-type": "application/javascript" },
+      }),
+    );
+    w.network.set(
+      cssUrl,
+      new Response(
+        `@font-face { src: url(./be-vietnam-pro-400-abcdef.woff2) format('woff2'), url(./be-vietnam-pro-400-abcdef.woff) format('woff'); }`,
+        { headers: { "content-type": "text/css" } },
+      ),
+    );
+    w.network.set(woff2Url, new Response("woff2-bytes"));
+    w.network.set(woffUrl, new Response("woff-bytes"));
+    const html = `<!doctype html><html><head><title>Jeongyeon</title><link rel="stylesheet" href="./assets/index-eeeeee.css" /></head><body><div id="root"></div><script type="module" src="./assets/index-eeeeee.js"></script></body></html>`;
+    w.network.set(scope, new Response(html));
+    const request = w.beginRequest(scope, {}, true);
+    await request.response;
+    await request.background();
+    expect(w.data.has(woff2Url)).toBe(true);
+    expect(w.data.has(woffUrl)).toBe(false);
+  });
 });

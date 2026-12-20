@@ -54,7 +54,11 @@ function cssAssets(css, base) {
     const url = assetURL(match[1], base);
     if (url) urls.add(url);
   }
-  return [...urls];
+  const list = [...urls];
+  // Every browser with Service Worker support decodes WOFF2; skip legacy .woff
+  // duplicates when .woff2 is already declared so mobile precache stays lean.
+  const hasWoff2 = list.some((url) => url.endsWith(".woff2"));
+  return hasWoff2 ? list.filter((url) => !url.endsWith(".woff")) : list;
 }
 function publicFetch(url) {
   return fetch(url, {
@@ -118,16 +122,27 @@ async function storeShell(response, replacingClients, preserveAssets) {
   const cache = await caches.open(cacheName);
   const pending = [...assets];
   const visited = new Set();
+  const maxConcurrent = 4;
   while (pending.length) {
-    const url = pending.shift();
-    if (visited.has(url)) continue;
-    visited.add(url);
-    let asset = await cache.match(url);
-    if (!asset) asset = await publicFetch(url);
-    if (!usable(asset)) throw Error("Application asset unavailable");
-    if (url.endsWith(".css"))
-      pending.push(...cssAssets(await asset.clone().text(), url));
-    await cache.put(url, asset);
+    const batch = [];
+    while (pending.length && batch.length < maxConcurrent) {
+      const url = pending.shift();
+      if (!visited.has(url)) {
+        visited.add(url);
+        batch.push(url);
+      }
+    }
+    if (!batch.length) continue;
+    await Promise.all(
+      batch.map(async (url) => {
+        let asset = await cache.match(url);
+        if (!asset) asset = await publicFetch(url);
+        if (!usable(asset)) throw Error("Application asset unavailable");
+        if (url.endsWith(".css"))
+          pending.push(...cssAssets(await asset.clone().text(), url));
+        await cache.put(url, asset);
+      }),
+    );
   }
   await cache.put(shellURL, response);
   // Preparing a possible replacement is not proof that the foreground chose
