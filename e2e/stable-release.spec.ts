@@ -321,6 +321,9 @@ test("a new review session is bounded while all omitted due dates and a saved qu
   await expect(page.getByText(/Phiên mới tối đa 40 lượt/)).toBeVisible();
   await expect(page.getByText(/Còn 20 lượt đến hạn/)).toBeVisible();
   await page.getByRole("button", { name: "Bắt đầu học", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: /Lưu & tạm dừng/ }),
+  ).toBeVisible();
   const started = await read(page);
   expect(started.session?.queue).toHaveLength(40);
   expect(started.session?.goal?.fresh).toBe(0);
@@ -330,10 +333,16 @@ test("a new review session is bounded while all omitted due dates and a saved qu
   expect(started.schedules).toEqual(state.schedules);
   expect(started.history).toEqual([]);
   await page.getByRole("button", { name: /Lưu & tạm dừng/ }).click();
+  await expect(
+    page.getByRole("button", { name: "Tiếp tục phiên học", exact: true }),
+  ).toBeVisible();
   await page.reload();
   await page
     .getByRole("button", { name: "Tiếp tục phiên học", exact: true })
     .click();
+  await expect(
+    page.getByRole("button", { name: /Lưu & tạm dừng/ }),
+  ).toBeVisible();
   expect((await read(page)).session?.queue).toEqual(started.session?.queue);
   expect((await read(page)).schedules).toEqual(state.schedules);
 });
