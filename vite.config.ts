@@ -1,3 +1,5 @@
+import { readdirSync, rmSync } from "node:fs";
+import path from "node:path";
 import { defineConfig } from "vite";
 import { writeVocabularyManifest } from "./scripts/build-vocabulary-manifest.mjs";
 
@@ -46,6 +48,18 @@ export default defineConfig({
           "</head>",
           `${meta}  </head>`,
         );
+      },
+      closeBundle() {
+        const distDataDir = path.resolve(process.cwd(), "dist/data");
+        try {
+          for (const file of readdirSync(distDataDir)) {
+            if (file.endsWith("-provenance.json")) {
+              rmSync(path.join(distDataDir, file), { force: true });
+            }
+          }
+        } catch {
+          // dist/data may not exist during in-memory bundle analysis builds
+        }
       },
     },
   ],
