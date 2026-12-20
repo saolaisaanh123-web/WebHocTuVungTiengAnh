@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { empty, type Result, type State } from "./core";
-import { rebaseState, StorageConflictError } from "./storage";
+import {
+  rebaseState,
+  requestPersistentStorage,
+  StorageConflictError,
+} from "./storage";
 import type { ConversationAttempt, WritingAttempt } from "./practice-data";
 
 function fixture(): State {
@@ -430,5 +434,48 @@ describe("append-only writing and conversation evidence", () => {
     expect(() =>
       rebaseState(base, { ...base, learningMode: "weak" }, latest),
     ).toThrow(StorageConflictError);
+  });
+
+  it("requests persistent storage safely across unsupported, granted, already-persisted, denied, and throwing browsers (F-01)", async () => {
+    expect(await requestPersistentStorage(undefined)).toBe("unsupported");
+
+    let persistCalls = 0;
+    expect(
+      await requestPersistentStorage({
+        persisted: async () => true,
+        persist: async () => {
+          persistCalls++;
+          return true;
+        },
+      }),
+    ).toBe("granted");
+    expect(persistCalls).toBe(0);
+
+    expect(
+      await requestPersistentStorage({
+        persisted: async () => false,
+        persist: async () => {
+          persistCalls++;
+          return true;
+        },
+      }),
+    ).toBe("granted");
+    expect(persistCalls).toBe(1);
+
+    expect(
+      await requestPersistentStorage({
+        persisted: async () => false,
+        persist: async () => false,
+      }),
+    ).toBe("denied");
+
+    expect(
+      await requestPersistentStorage({
+        persisted: async () => {
+          throw new Error("blocked");
+        },
+        persist: async () => true,
+      }),
+    ).toBe("denied");
   });
 });

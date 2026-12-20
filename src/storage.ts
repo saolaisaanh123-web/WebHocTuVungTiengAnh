@@ -590,9 +590,37 @@ export function saveStoredState(
     });
     lastRead = state;
     announce(revision);
+    if (!persistRequested) {
+      persistRequested = true;
+      void requestPersistentStorage();
+    }
     return state;
   });
   // A quota/conflict error must not poison subsequent retry operations.
   pendingWrites = operation.catch(() => undefined);
   return operation;
+}
+
+type StorageManagerLike = {
+  persisted?: () => Promise<boolean>;
+  persist?: () => Promise<boolean>;
+};
+
+let persistRequested = false;
+
+/** Best-effort request for persistent browser storage so IndexedDB is less
+ * likely to be evicted under storage pressure. Never throws or blocks saves. */
+export async function requestPersistentStorage(
+  storage: StorageManagerLike | undefined = typeof navigator !== "undefined"
+    ? navigator.storage
+    : undefined,
+): Promise<"granted" | "denied" | "unsupported"> {
+  if (!storage || typeof storage.persist !== "function") return "unsupported";
+  try {
+    if (typeof storage.persisted === "function" && (await storage.persisted()))
+      return "granted";
+    return (await storage.persist()) ? "granted" : "denied";
+  } catch {
+    return "denied";
+  }
 }
