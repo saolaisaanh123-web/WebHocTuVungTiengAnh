@@ -1,7 +1,14 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { formatDisplayIpa, normalizeTopic, parse, type Word } from "./core";
+import {
+  cloze,
+  fields,
+  formatDisplayIpa,
+  normalizeTopic,
+  parse,
+  type Word,
+} from "./core";
 
 const ALLOWED_ENUMS: Record<string, ReadonlySet<string>> = {
   learning_status: new Set(["ready", "lookup"]),
@@ -169,5 +176,35 @@ describe("Canonical vocabulary.txt schema contract", () => {
     };
     const errors = validateVocabularyRecord(broken);
     expect(errors).toHaveLength(5);
+  });
+
+  it("validates all 12 entries in data/review-pending/ielts-polysemy-draft.json against schema, cloze, and corpus uniqueness", () => {
+    const corpusIds = new Set(
+      parse(readFileSync("public/data/vocabulary.txt", "utf8")).map(
+        (w) => w.id,
+      ),
+    );
+    const draft = JSON.parse(
+      readFileSync("data/review-pending/ielts-polysemy-draft.json", "utf8"),
+    ) as { entries: Array<Record<string, unknown>> };
+    const canonicalKeys = new Set<string>(fields);
+    const errors: string[] = [];
+
+    expect(draft.entries).toHaveLength(12);
+    for (const raw of draft.entries) {
+      const record: Record<string, string> = {};
+      for (const [k, v] of Object.entries(raw)) {
+        if (canonicalKeys.has(k) && typeof v === "string") record[k] = v;
+      }
+      const word = record as unknown as Word;
+      if (corpusIds.has(word.id)) {
+        errors.push(`${word.id}: collides with existing vocabulary.txt ID`);
+      }
+      errors.push(...validateVocabularyRecord(word));
+      if (cloze(word) === word.example_en) {
+        errors.push(`${word.id}: cloze() did not blank example_en`);
+      }
+    }
+    expect(errors).toEqual([]);
   });
 });
