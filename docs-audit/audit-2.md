@@ -394,5 +394,31 @@ Tất cả 5 hạng mục Đợt 1 đã hoàn tất theo quy trình test đỏ �
 - `npm run test:production`: **PASS** (online + offline reload trên `/` và `/pages-test/`)
 - `npm run test:e2e`: **192/192 PASS** (6,7 phút)
 
-**Việc còn lại:** Đợt 2 (`C-02`, `C-01`, `C-03`, `D-01`, `A-02`, `E-02`) và Đợt 3 (`F-01` CSP, `B-02/B-03`, `C-04`, `D-02`). Chờ duyệt `"duyệt đợt 2"` (và xác nhận push lên `origin/main` kèm tag `archive/docs-2026-11`).
+**Việc còn lại sau Đợt 1:** Đợt 2 và Đợt 3.
+
+### Đợt 2 — Hoàn thành (2026-12-20)
+5 hạng mục Đợt 2 đã hoàn tất, đo trước/sau, kiểm chứng toàn bộ bộ test và push lên `origin/main`:
+
+| Commit | Hạng mục | Đo trước → sau |
+|---|---|---|
+| `1b4b483` | **C-01** (`public/sw.js`) | Bỏ precache 12 file `.woff` thừa khi có `.woff2`, song song hóa `storeShell` (`maxConcurrent = 4`): **36 → 24 file precache**, **-133 kB**, RTT tải nối tiếp giảm ~4× |
+| `c1d330d` | **C-03** (`vite.config.ts`) | Lọc `*-provenance.json` không dùng lúc runtime khỏi `dist/data/` (giữ nguyên `public/data/`): `dist/data/` **19 MB → 9,0 MB** (-10 MB) |
+| `4023a04` | **A-02** (`src/core.ts`, `src/srs-contract.test.ts`) | Ghi thêm `prevStep?: number` và `scheduledDue?: number` vào `Result` trên lượt ôn có lịch (tương thích ngược 100% backup cũ): **0 → 2 trường hiệu chỉnh SRS** |
+| `41dbe10` | **E-02** (`src/reviewed-spellings.ts`, `src/reviewed-spellings.test.ts`) | Thêm **29 biến thể UK `-ise`/`-isation`** gắn chặt ID/nghĩa/POS cho các mục US `-ize`/`-ization` IELTS (giữ nguyên SHA-256 `vocabulary.txt` & `contentKey`): **2 → 31 mục** |
+| `047d911` | **D-01** (`src/test-helpers/corpus.ts`, `src/conversations.test.ts`, `src/sync.test.ts`) | Cache `vocabulary.txt` theo worker: `conversations.test.ts` **9,61s → 4,34s (-55%)**; tổng `npm test -- --maxWorkers=2` **53,08s → 50,98s** |
+
+**Hạng mục hoãn/giữ nguyên có lý do trong Đợt 2:**
+- **C-02** (tách 237 kB `conversations` khỏi main chunk): `src/analytics.ts` cần `conversationPracticeIds` đồng bộ ngay trên màn hình Home/Progress; tách sạch cần chuyển `dialogues` sang async hoặc tách index chỉ chứa `{ id, targets }` (chuyển sang Đợt 3 cùng refactor `main.tsx`).
+- **C-01 phần `evidence.json`**: `src/usage.ts:116-129` cần `evidence.json` đồng bộ để dựng `contextEntries` (`headword`, `partOfSpeech`, `meaningVi`, `receipt`); tách mà không đổi cấu trúc `range-*.json` sẽ không giảm được lần nạp.
+
+**Kết quả kiểm chứng toàn bộ sau Đợt 2:**
+- `npm run lint`: **PASS** (11 nhóm rule + Prettier)
+- `npm run typecheck`: **PASS**
+- `npm test -- --maxWorkers=2`: **55/55 file · 734/734 PASS** (tăng từ 726 → 734 test)
+- `npm run test:data`: **60/60 PASS**
+- `npm run test:production`: **PASS** (online + offline reload trên `/` và `/pages-test/` với SW mới)
+- `npm run test:e2e`: **192/192 PASS** (7,2 phút)
+
+**Việc còn lại (Đợt 3):** CSP cho `index.html` (`F-01` phần 2), quy trình `vocabulary-changelog.jsonl` + duyệt merge `data/review-pending/*` (`B-02/B-03`), tách `StudySessionView` khỏi `main.tsx` (`C-04`), và `@vitest/coverage-v8` (`D-02`, nếu duyệt thêm devDependency).
+
 
