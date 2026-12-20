@@ -71,7 +71,6 @@ import LibraryView from "./LibraryView";
 import PracticeHubView from "./PracticeHubView";
 import ProgressView from "./ProgressView";
 import TodayView from "./TodayView";
-import UsageNotes from "./UsageNotes";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
 import {
   attachStudyContexts,
@@ -114,23 +113,14 @@ import {
 } from "./recommendations";
 import { analyzeLearning } from "./analytics";
 import { LearningInsights } from "./LearningInsights";
-import { dialogues, listeningDialogues } from "./conversations";
-import WritingFeedback from "./WritingFeedback";
-import { ImeInput, ImeTextarea, isImeKeyboardEvent } from "./ImeInput";
-import {
-  shouldAdvanceStudyOnKeyDown,
-  shouldSubmitStudyAnswerOnKeyDown,
-  studyAnswerInputProps,
-} from "./study-input";
+import StudySessionView from "./StudySessionView";
+import { ImeInput, isImeKeyboardEvent } from "./ImeInput";
+import { shouldAdvanceStudyOnKeyDown } from "./study-input";
 import AudioCheck from "./AudioCheck";
 import { flushWritingDrafts, writingDraftSavedEvent } from "./writing-drafts";
 import SyncSettings from "./SyncSettings";
 import { useVisibleExposure } from "./useVisibleExposure";
-import {
-  assessLearningAnswer,
-  assessmentMismatchFeedback,
-  diffAnswerCharacters,
-} from "./assessment";
+import { assessLearningAnswer } from "./assessment";
 import { sessionProgress, sessionSummaryLines } from "./session-guidance";
 import { preferredHeadword, selectEnglishVoice } from "./american-english";
 
@@ -1991,497 +1981,75 @@ function App() {
             !entry?.archived &&
             exercise &&
             canPractice(w, task.skill) && (
-              <>
-                <div className="study-top">
-                  <button
-                    disabled={pausePending || busy}
-                    onClick={() => pause().catch(notifyError)}
-                  >
-                    {pausePending ? "Đang lưu phiên…" : "← Lưu & tạm dừng"}
-                  </button>
-                  <span>
-                    {state.session.scheduled ? "Ôn theo lịch" : "Luyện tự do"} ·{" "}
-                    {state.session.index + 1}/{state.session.queue.length}
-                  </span>
-                </div>
-                <progress
-                  value={state.session.index}
-                  max={state.session.queue.length}
-                  aria-label="Tiến độ toàn phiên, gồm lượt sửa sai"
-                />
-                {sessionGuide && (
-                  <section
-                    className="session-goal"
-                    aria-label="Mục tiêu phiên học"
-                  >
-                    <div>
-                      <strong>
-                        {sessionGuide.words} từ · {sessionGuide.originalTasks}{" "}
-                        lượt ban đầu
-                      </strong>
-                      <span>
-                        Còn {sessionGuide.remaining} lượt ban đầu ·{" "}
-                        {sessionGuide.pendingRetries} lượt sửa sai đang chờ
-                      </span>
-                    </div>
-                    {state.session.goal && (
-                      <p>
-                        {state.session.goal.due} lượt đến hạn ·{" "}
-                        {state.session.goal.continuing} lượt kỹ năng cần tiếp
-                        tục · {state.session.goal.fresh} lượt từ mới
-                      </p>
-                    )}
-                    <p>
-                      Lượt sửa sai được ghi riêng; trả lời lại ngay trong phiên
-                      chưa chứng minh nhớ lâu.
-                    </p>
-                  </section>
-                )}
-                <section className="study panel" aria-busy={studyPending}>
-                  {sessionGuide?.isRetry && (
-                    <div className="session-retry" role="note">
-                      <strong>Thử lại từ cần củng cố</strong>
-                      <span>
-                        Bạn đã xem đáp án ở lượt trước. Hãy tự trả lời lại; kết
-                        quả này được tách khỏi lần kiểm tra đầu.
-                      </span>
-                    </div>
-                  )}
-                  <span className="eyebrow">{skills[task.skill]}</span>
-                  <h2>
-                    {[2, 3].includes(task.skill)
-                      ? "Lắng nghe và thử nhớ lại"
-                      : task.skill === 0 || task.skill === 5
-                        ? displayWord(w)
-                        : task.skill === 4
-                          ? "Điền từ đang học vào ngữ cảnh"
-                          : w.meaning_vi}
-                  </h2>
-                  <p
-                    className="part-of-speech"
-                    aria-label={partOfSpeechCaption(w.part_of_speech)}
-                  >
-                    {[1, 2, 3, 4].includes(task.skill)
-                      ? cloze({
-                          ...w,
-                          example_en: formatPartOfSpeech(w.part_of_speech),
-                        })
-                      : formatPartOfSpeech(w.part_of_speech)}
-                  </p>
-                  {task.skill === 1 && (
-                    <div className="recall-cues">
-                      {w.definition_en && (
-                        <p lang="en">
-                          {cloze({ ...w, example_en: w.definition_en })}
-                        </p>
-                      )}
-                      <p className="fineprint">
-                        Đây là bài nhớ từ mục tiêu. Xem từ loại và giải nghĩa để
-                        phân biệt các từ có cùng nghĩa tiếng Việt.
-                      </p>
-                    </div>
-                  )}
-                  {task.skill === 3 && canPractice(w, 4) && (
-                    <>
-                      <p className="context" lang="en">
-                        {cloze(w)}
-                      </p>
-                      <p>Nghe cả câu rồi gõ từ hoặc cụm từ còn thiếu.</p>
-                    </>
-                  )}
-                  {[2, 3].includes(task.skill) && (
-                    <>
-                      <button
-                        className="audio-big"
-                        onClick={() =>
-                          task.skill === 3 && canPractice(w, 4)
-                            ? speak(w.example_en, w.audio_example, true)
-                            : speak(
-                                wordPronunciation!.text,
-                                wordPronunciation!.url,
-                                true,
-                              )
-                        }
-                      >
-                        <Volume2 size={28} />{" "}
-                        {task.skill === 3 && canPractice(w, 4)
-                          ? "Nghe câu"
-                          : wordPronunciation?.usesContext
-                            ? "Nghe từ trong câu"
-                            : "Nghe từ"}
-                      </button>
-                      <p className="fineprint" aria-live="polite">
-                        {audioPlaying
-                          ? "Đang phát — hãy nghe hết âm thanh."
-                          : audioPlayed
-                            ? "Đã phát xong âm thanh cho lượt này."
-                            : "Chưa phát xong âm thanh; chưa thể ghi nhận kết quả nghe."}
-                      </p>
-                      <p className="fineprint">
-                        {(
-                          task.skill === 3 && canPractice(w, 4)
-                            ? w.audio_example
-                            : wordPronunciation?.url
-                        )
-                          ? "Âm thanh khai báo; có thể dùng giọng tổng hợp dự phòng."
-                          : "Giọng tổng hợp của trình duyệt"}
-                        {wordPronunciation?.usesContext && task.skill === 2
-                          ? ". Dùng câu ví dụ để hỗ trợ phân biệt từ loại; giọng tổng hợp vẫn có thể nhấn sai trọng âm."
-                          : ""}
-                      </p>
-                      <button
-                        className="text-button"
-                        disabled={studyPending}
-                        onClick={() => {
-                          setNotice(
-                            "Đã bỏ qua bài nghe, không ghi nhận kết quả và không thay đổi lịch ôn.",
-                          );
-                          next().catch(notifyError);
-                        }}
-                      >
-                        Không nghe được? Bỏ qua lượt này
-                      </button>
-                    </>
-                  )}
-                  {task.skill === 4 && exercise.example_en && (
-                    <>
-                      <p className="recall-cues">
-                        Nghĩa mục tiêu: {w.meaning_vi}
-                      </p>
-                      <p className="context" lang="en">
-                        {cloze(exercise)}
-                      </p>
-                      <p className="fineprint">
-                        {task.context
-                          ? "Ngữ cảnh thứ hai · cùng nghĩa đang học."
-                          : "Ngữ cảnh gốc · cùng nghĩa đang học."}{" "}
-                        Điền từ mục tiêu; kết quả là luyện truy hồi trong câu,
-                        chưa xác nhận khả năng tự dùng từ linh hoạt.
-                      </p>
-                    </>
-                  )}
-                  {task.skill === 5 && (
-                    <p>
-                      Viết một câu sử dụng từ này. Kiểm tra cấu trúc tại máy
-                      không xác nhận toàn bộ nghĩa hoặc độ tự nhiên; lưu câu vẫn
-                      giữ lịch sử như trước.
-                    </p>
-                  )}
-                  {task.skill === 5 && (
-                    <WritingFeedback
-                      key={taskKey}
-                      state={state}
-                      wordId={w.id}
-                      initialText={answer}
-                      onTextChange={(value) => updateDraft(value)}
-                      onCompositionDraft={(value) =>
-                        updateDraft(value, revealed, hint, false)
-                      }
-                      disabled={!!feedback || studyPending}
-                      onSave={saveWriting}
-                      onOpenGrammar={(articleId) => {
-                        setGrammarArticleId(articleId);
-                        setPage("grammar");
-                      }}
-                    />
-                  )}
-                  {![0, 2, 5].includes(task.skill) && (
-                    <ImeTextarea
-                      key={taskKey}
-                      {...studyAnswerInputProps}
-                      aria-label="Câu trả lời"
-                      placeholder="Gõ câu trả lời…"
-                      value={answer}
-                      disabled={
-                        !!feedback || !!pendingAssessment || studyPending
-                      }
-                      onKeyDown={(e) => {
-                        const canSubmit =
-                          !feedback &&
-                          !pendingAssessment &&
-                          !studyPending &&
-                          !!answer.trim() &&
-                          (task.skill !== 3 || audioPlayed);
-                        if (
-                          shouldSubmitStudyAnswerOnKeyDown(e, { canSubmit })
-                        ) {
-                          e.preventDefault();
-                          submit();
-                        }
-                      }}
-                      onValueChange={(value) => updateDraft(value)}
-                      onCompositionDraft={(value) =>
-                        updateDraft(value, revealed, hint, false)
-                      }
-                    />
-                  )}{" "}
-                  {!feedback && !revealed && (
-                    <div className="study-actions">
-                      {![0, 2].includes(task.skill) && (
-                        <button
-                          className="primary"
-                          disabled={
-                            !answer.trim() ||
-                            studyPending ||
-                            ([2, 3].includes(task.skill) && !audioPlayed)
-                          }
-                          onClick={() => submit()}
-                        >
-                          {" "}
-                          {task.skill === 5 ? "Lưu câu" : "Kiểm tra"}{" "}
-                          <Check size={18} />
-                        </button>
-                      )}
-                      <button
-                        disabled={
-                          studyPending ||
-                          ([2, 3].includes(task.skill) && !audioPlayed)
-                        }
-                        onClick={() => {
-                          if (studyPending) return;
-                          if ([2, 3].includes(task.skill) && !audioPlayed)
-                            return;
-                          const helped = ![0, 2].includes(task.skill);
-                          setHint(helped);
-                          setRevealed(true);
-                          updateDraft(answer, true, helped);
-                          const base = current.current;
-                          commit(expose(base, w.id), undefined, base)
-                            .then(() => persistDraft())
-                            .catch(notifyError);
-                        }}
-                      >
-                        Mở đáp án{" "}
-                        {[0, 2].includes(task.skill)
-                          ? "để tự đánh giá"
-                          : "(có gợi ý)"}
-                      </button>
-                    </div>
-                  )}
-                  {revealed && (
-                    <div className="answer">
-                      <h3>
-                        {displayWord(w)}{" "}
-                        <button
-                          className="icon"
-                          aria-label={
-                            wordPronunciation?.usesContext
-                              ? "Nghe từ trong câu"
-                              : "Nghe từ"
-                          }
-                          onClick={() =>
-                            speak(
-                              wordPronunciation!.text,
-                              wordPronunciation!.url,
-                            )
-                          }
-                        >
-                          <Volume2 size={19} />
-                        </button>
-                      </h3>
-                      <p
-                        className="part-of-speech"
-                        aria-label={partOfSpeechCaption(w.part_of_speech)}
-                      >
-                        {formatPartOfSpeech(w.part_of_speech)}
-                      </p>
-                      <p>{w.meaning_vi}</p>
-                      {displayWord(w) !== w.word && (
-                        <p>
-                          Cách viết trong nguồn: <span lang="en">{w.word}</span>
-                          . Cả hai cách viết đều được chấp nhận.
-                        </p>
-                      )}
-                      {w.spelling_variants && (
-                        <p>
-                          Biến thể chính tả được chấp nhận:{" "}
-                          {w.spelling_variants.split("|").join(", ")}.
-                        </p>
-                      )}
-                      {exercise.example_en && (
-                        <p lang="en">{exercise.example_en}</p>
-                      )}
-                      <small lang="vi">{exercise.example_vi}</small>
-                      <UsageNotes
-                        word={w}
-                        originalReviewed={entry?.origin === "default"}
-                        speak={speak}
-                        onExposeWrittenForms={exposeForms}
-                        compact
-                      />
-                      {!feedback &&
-                        !pendingAssessment &&
-                        ([0, 2].includes(task.skill) ? (
-                          <div className="study-actions">
-                            <button
-                              disabled={
-                                studyPending ||
-                                (task.skill === 2 && !audioPlayed)
-                              }
-                              onClick={() => {
-                                submit(false, false);
-                              }}
-                            >
-                              Quên
-                            </button>
-                            <button
-                              disabled={
-                                studyPending ||
-                                (task.skill === 2 && !audioPlayed)
-                              }
-                              onClick={() => {
-                                submit(true, true);
-                              }}
-                            >
-                              Nhớ khó
-                            </button>
-                            <button
-                              className="primary"
-                              disabled={
-                                studyPending ||
-                                (task.skill === 2 && !audioPlayed)
-                              }
-                              onClick={() => {
-                                submit(true, false);
-                              }}
-                            >
-                              Nhớ rõ
-                            </button>
-                          </div>
-                        ) : (
-                          <button
-                            className="primary"
-                            disabled={
-                              studyPending ||
-                              !answer.trim() ||
-                              ([2, 3].includes(task.skill) && !audioPlayed)
-                            }
-                            onClick={() => submit()}
-                          >
-                            Lưu lượt có hỗ trợ
-                          </button>
-                        ))}
-                    </div>
-                  )}
-                  {pendingAssessment && !feedback && (
-                    <div
-                      className="notice"
-                      role="status"
-                      aria-label="Đối chiếu đáp án trước khi chấm"
-                    >
-                      <strong>Chưa khớp đáp án — chưa ghi kết quả</strong>
-                      {answer.trim() && (
-                        <p
-                          className="answer-diff"
-                          aria-label="Đối chiếu từng ký tự"
-                        >
-                          <span>Đối chiếu chính tả: </span>
-                          <span lang="en">
-                            {diffAnswerCharacters(answer, displayWord(w)).map(
-                              (seg, idx) =>
-                                seg.kind === "extra" ? (
-                                  <del key={idx}>{seg.text}</del>
-                                ) : seg.kind === "missing" ? (
-                                  <ins key={idx}>{seg.text}</ins>
-                                ) : (
-                                  <span key={idx}>{seg.text}</span>
-                                ),
-                            )}
-                          </span>
-                        </p>
-                      )}
-                      <p>{assessmentMismatchFeedback(task.skill)}</p>
-                      <p>
-                        Lịch ôn chưa thay đổi. Câu trả lời ban đầu được giữ
-                        nguyên; xem đáp án không tự tạo kết quả đúng.
-                      </p>
-                      <div className="study-actions">
-                        <button
-                          className="primary"
-                          disabled={studyPending}
-                          onClick={() =>
-                            submit(false, undefined, undefined, true)
-                          }
-                        >
-                          Tính sai và ôn lại
-                        </button>
-                        <button
-                          disabled={studyPending}
-                          onClick={() =>
-                            submit(
-                              undefined,
-                              undefined,
-                              "Bạn chọn lưu không chấm sau khi đối chiếu đáp án. Chưa đủ căn cứ kết luận câu trả lời sai; lượt này không tính đúng/sai, không thay đổi lịch ôn và không xác nhận đã nhớ.",
-                              true,
-                            )
-                          }
-                        >
-                          Đề chưa rõ — lưu không chấm
-                        </button>
-                      </div>
-                    </div>
-                  )}
-                  {feedback && (
-                    <div className="notice success">
-                      {feedback}
-                      <button
-                        className="primary"
-                        disabled={studyPending}
-                        onClick={() => next().catch(notifyError)}
-                      >
-                        Tiếp tục <ArrowRight size={17} />
-                      </button>
-                    </div>
-                  )}
-                  {!feedback && [1, 3, 4].includes(task.skill) && (
-                    <button
-                      className="text-button"
-                      disabled={studyPending}
-                      onClick={() => {
-                        const reason = prompt(
-                          "Vì sao câu hỏi chưa rõ? (Có thể để trống.) Lượt này sẽ được lưu chưa chấm, không tính đúng/sai và không thay đổi lịch ôn.",
-                        );
-                        if (reason === null) return;
-                        const explanation =
-                          "Bạn đã chọn bỏ qua chấm vì câu hỏi có thể có đáp án khác. " +
-                          "Lượt này không tính đúng/sai, không xác nhận đã nhớ và không thay đổi lịch ôn." +
-                          (reason.trim()
-                            ? ` Ghi chú của bạn: ${reason.trim()}`
-                            : "");
-                        submit(undefined, undefined, explanation);
-                      }}
-                    >
-                      Bỏ qua chấm câu này
-                    </button>
-                  )}
-                  <button
-                    className="text-button report"
-                    disabled={studyPending}
-                    onClick={() => {
-                      const note = prompt("Mô tả điểm chưa rõ trong câu hỏi:");
-                      if (note)
-                        commit({
-                          ...state,
-                          entries: {
-                            ...state.entries,
-                            [w.id]: {
-                              ...entry!,
-                              reports: [...(entry!.reports || []), note],
-                            },
-                          },
-                        })
-                          .then(() =>
-                            setNotice(
-                              "Đã lưu báo cáo riêng; cập nhật nguồn không xóa báo cáo của bạn.",
-                            ),
-                          )
-                          .catch(notifyError);
-                    }}
-                  >
-                    Báo câu hỏi chưa rõ
-                  </button>
-                </section>
-              </>
+              <StudySessionView
+                state={state}
+                session={state.session}
+                task={task}
+                taskKey={taskKey}
+                w={w}
+                entry={entry!}
+                exercise={exercise}
+                sessionGuide={sessionGuide}
+                wordPronunciation={wordPronunciation}
+                pausePending={pausePending}
+                busy={busy}
+                studyPending={studyPending}
+                audioPlaying={audioPlaying}
+                audioPlayed={audioPlayed}
+                answer={answer}
+                hint={hint}
+                revealed={revealed}
+                feedback={feedback}
+                pendingAssessment={pendingAssessment}
+                displayWord={displayWord}
+                onPause={() => pause().catch(notifyError)}
+                onSpeak={speak}
+                onSkipListening={() => {
+                  setNotice(
+                    "Đã bỏ qua bài nghe, không ghi nhận kết quả và không thay đổi lịch ôn.",
+                  );
+                  next().catch(notifyError);
+                }}
+                onUpdateDraft={updateDraft}
+                onSaveWriting={saveWriting}
+                onOpenGrammar={(articleId) => {
+                  setGrammarArticleId(articleId);
+                  setPage("grammar");
+                }}
+                onSubmit={submit}
+                onReveal={() => {
+                  if (studyPending) return;
+                  if ([2, 3].includes(task.skill) && !audioPlayed) return;
+                  const helped = ![0, 2].includes(task.skill);
+                  setHint(helped);
+                  setRevealed(true);
+                  updateDraft(answer, true, helped);
+                  const base = current.current;
+                  commit(expose(base, w.id), undefined, base)
+                    .then(() => persistDraft())
+                    .catch(notifyError);
+                }}
+                onExposeForms={exposeForms}
+                onNext={() => next().catch(notifyError)}
+                onReport={(note) => {
+                  commit({
+                    ...state,
+                    entries: {
+                      ...state.entries,
+                      [w.id]: {
+                        ...entry!,
+                        reports: [...(entry!.reports || []), note],
+                      },
+                    },
+                  })
+                    .then(() =>
+                      setNotice(
+                        "Đã lưu báo cáo riêng; cập nhật nguồn không xóa báo cáo của bạn.",
+                      ),
+                    )
+                    .catch(notifyError);
+                }}
+              />
             )}
           {page === "grammar" && (
             <Suspense
