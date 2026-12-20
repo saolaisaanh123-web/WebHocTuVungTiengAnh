@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#27644c" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'sha256-3ultHxQe3zRe1WOOLTTRyLwTDdWF4IADp9Az6l1b+Ho='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https: http://127.0.0.1:* http://localhost:*; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
     <title>Jeongyeon — Mỗi ngày, thêm một chút tự tin</title>
   </head>
   <body>
@@ -23,8 +27,8 @@
         <h1>Jeongyeon</h1>
         <p id="startup-status" role="status">Đang tải góc học của bạn…</p>
         <button
+          id="startup-reload"
           type="button"
-          onclick="location.reload()"
           style="
             padding: 12px 18px;
             border: 1px solid #27644c;
@@ -44,6 +48,11 @@
       </section>
     </div>
     <script>
+      var reloadBtn = document.getElementById("startup-reload");
+      if (reloadBtn)
+        reloadBtn.addEventListener("click", function () {
+          location.reload();
+        });
       window.addEventListener(
         "error",
         function () {

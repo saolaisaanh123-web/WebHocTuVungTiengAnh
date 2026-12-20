@@ -270,9 +270,39 @@ for (const scriptName of ["dev", "preview"]) {
   }
 }
 
+// 12. index.html must declare a Content-Security-Policy without unsafe-inline/unsafe-eval in script-src.
+const indexHtml = readText("index.html");
+const cspMatch = indexHtml.match(
+  /<meta\s+http-equiv=["']Content-Security-Policy["']\s+content="([^"]+)"/i,
+);
+if (!cspMatch) {
+  fail(
+    "strict-csp",
+    "index.html must include a Content-Security-Policy meta tag",
+  );
+} else {
+  const csp = cspMatch[1];
+  const scriptSrc = csp.match(/script-src\s+([^;]+)/i)?.[1] || "";
+  if (!scriptSrc || /unsafe-inline|unsafe-eval/i.test(scriptSrc)) {
+    fail(
+      "strict-csp",
+      "index.html CSP script-src must be explicit and forbid unsafe-inline/unsafe-eval",
+    );
+  }
+  if (!/object-src\s+'none'/i.test(csp)) {
+    fail("strict-csp", "index.html CSP must set object-src 'none'");
+  }
+}
+if (/\bonclick=/i.test(indexHtml)) {
+  fail(
+    "strict-csp",
+    "index.html must not use inline onclick handlers (incompatible with strict CSP)",
+  );
+}
+
 if (violations.length) {
   console.error(`FAIL: ${violations.length} repo invariant violation(s):`);
   for (const v of violations) console.error(`  - ${v}`);
   process.exit(1);
 }
-console.log("PASS: all repo invariants verified (11 rule groups).");
+console.log("PASS: all repo invariants verified (12 rule groups).");
