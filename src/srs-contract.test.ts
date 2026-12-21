@@ -188,6 +188,11 @@ describe("SRS & daily-cap contract table", () => {
     expect(state.history[1].scheduledDue).toBe(firstDue);
 
     expect(() => validateBackup(structuredClone(state))).not.toThrow();
+    const roundTripped = validateBackup(JSON.parse(JSON.stringify(state)));
+    expect(roundTripped.history[1].prevStep).toBe(0);
+    expect(roundTripped.history[1].scheduledDue).toBe(firstDue);
+    expect(roundTripped.history[1].elapsed).toBe(1500);
+    expect(roundTripped.history[1].correct).toBe(true);
     const bad = structuredClone(state);
     bad.history[1].prevStep = 99;
     expect(() => validateBackup(bad)).toThrow();
