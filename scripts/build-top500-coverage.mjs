@@ -1,5 +1,6 @@
 /**
- * Builds data/review-pending/top500-coverage.json for VIỆC 3.
+ * Builds Zipf-ranked US IPA and POS-aware corpus-verified collocation coverage
+ * drafts under data/review-pending/ (Top 1-500 and Top 501-1500).
  *
  * Sources:
  *   1. Frequency ranking: public/data/vocabulary.txt `frequency_zipf`
@@ -9,26 +10,29 @@
  *        ARPAbet -> standardized General American IPA matching formatDisplayIpa()).
  *      - Secondary (independent): data/pronunciation/verified-us.json
  *        (Oxford Advanced American Dictionary).
- *   3. Collocations (3-5 phrases per entry):
- *      - Google Web 1T 2-gram co-occurrence table (norvig.com/ngrams/count_2w.txt,
- *        286,358 English bigrams with real corpus counts).
+ *   3. Collocations (3-4 phrases per entry):
+ *      - Primary POS-tagged syntactic corpus: Universal Dependencies English EWT
+ *        (UniversalDependencies/UD_English-EWT train+dev+test, 313k lines).
+ *      - Co-occurrence frequency corpus: Google Web 1T 2-gram table
+ *        (norvig.com/ngrams/count_2w.txt, Brants & Franz 2006, 286k bigrams).
  *      - Cross-checked with reviewed usage patterns in data/usage/group-*.json.
  *
  * Usage:
  *   node scripts/build-top500-coverage.mjs \
+ *     --start 1 --end 500 \
  *     --cmudict /tmp/cmudict.dict \
  *     --bigrams /tmp/count_2w.txt \
+ *     --ud /tmp/ud-ewt-train.conllu,/tmp/ud-ewt-dev.conllu,/tmp/ud-ewt-test.conllu \
  *     --out data/review-pending/top500-coverage.json
  *
- * NOTE: Outputs ONLY to data/review-pending/top500-coverage.json.
+ * NOTE: Outputs ONLY to data/review-pending/*.json.
  * NEVER modifies public/data/vocabulary.txt.
  */
 
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // --- 1. ARPAbet -> Standardized General American IPA ---
-// Consistent with formatDisplayIpa() in src/core.ts (uses /.../, ˈ ˌ, ɚ ɝ, ɡ, tʃ, dʒ, j, r)
 const CONSONANTS = {
   B: "b",
   CH: "tʃ",
@@ -74,7 +78,6 @@ const VOWELS = {
   UW: { 0: "u", 1: "u", 2: "u" },
 };
 
-// Legal English 2-consonant syllable onsets for stress placement
 const VALID_ONSETS_2 = new Set([
   "bl",
   "br",
@@ -114,7 +117,6 @@ const VALID_ONSETS_2 = new Set([
 
 function arpabetToIpa(phoneStr) {
   const tokens = phoneStr.trim().split(/\s+/).filter(Boolean);
-  // Build phoneme items with vowel/stress tags
   const items = tokens.map((tok) => {
     const m = tok.match(/^([A-Z]+)([012])$/);
     if (m && VOWELS[m[1]]) {
@@ -140,7 +142,6 @@ function arpabetToIpa(phoneStr) {
     return `/${items.map((i) => i.ipa).join("")}/`;
   }
 
-  // Group into syllables using Maximal Onset Principle
   const syllables = [];
   let start = 0;
   for (let v = 0; v < vowelIndices.length; v++) {
@@ -150,10 +151,8 @@ function arpabetToIpa(phoneStr) {
     let end = nextVIdx;
     if (v + 1 < vowelIndices.length) {
       const cluster = items.slice(vIdx + 1, nextVIdx);
-      if (cluster.length === 0) {
+      if (cluster.length <= 1) {
         end = vIdx + 1;
-      } else if (cluster.length === 1) {
-        end = vIdx + 1; // single consonant goes to next syllable onset
       } else if (
         cluster.length >= 2 &&
         VALID_ONSETS_2.has(
@@ -188,7 +187,6 @@ function arpabetToIpa(phoneStr) {
   return `/${body}/`;
 }
 
-// Normalize IPA for cross-source equivalence check (Oxford vs CMUdict)
 function normIpaForCompare(ipa) {
   return (ipa || "")
     .replace(/^\/+|\/+$/g, "")
@@ -199,14 +197,13 @@ function normIpaForCompare(ipa) {
     .replace(/ɹ/g, "r")
     .replace(/ɚ/g, "ər")
     .replace(/ɝ/g, "ɜr")
-    .replace(/ər/g, "ər")
     .replace(/g/g, "ɡ")
     .replace(/y/g, "j")
     .replace(/['ˈˌ. ]/g, "")
     .toLowerCase();
 }
 
-// Known English heteronyms / POS-dependent or strong/weak multi-pronunciation words
+// Known English heteronyms / POS-dependent multi-pronunciation words
 const HETERONYMS = new Map([
   [
     "read",
@@ -324,7 +321,7 @@ const HETERONYMS = new Map([
   [
     "address",
     {
-      note: "noun/verb /ˈædrɛs/ vs /əˈdrɛs/",
+      note: "noun /ˈædrɛs/ vs verb /əˈdrɛs/",
       byPos: { noun: "/ˈædrɛs/", verb: "/əˈdrɛs/" },
     },
   ],
@@ -350,6 +347,104 @@ const HETERONYMS = new Map([
     },
   ],
   [
+    "contract",
+    {
+      note: "noun /ˈkɑntrækt/ vs verb /kənˈtrækt/",
+      byPos: { noun: "/ˈkɑntrækt/", verb: "/kənˈtrækt/" },
+    },
+  ],
+  [
+    "content",
+    {
+      note: "noun /ˈkɑntɛnt/ vs adj /kənˈtɛnt/",
+      byPos: { noun: "/ˈkɑntɛnt/", adjective: "/kənˈtɛnt/" },
+    },
+  ],
+  [
+    "desert",
+    {
+      note: "noun /ˈdɛzɚt/ vs verb /dɪˈzɝt/",
+      byPos: { noun: "/ˈdɛzɚt/", verb: "/dɪˈzɝt/" },
+    },
+  ],
+  [
+    "permit",
+    {
+      note: "noun /ˈpɝmɪt/ vs verb /pɚˈmɪt/",
+      byPos: { noun: "/ˈpɝmɪt/", verb: "/pɚˈmɪt/" },
+    },
+  ],
+  [
+    "progress",
+    {
+      note: "noun /ˈprɑɡrɛs/ vs verb /prəˈɡrɛs/",
+      byPos: { noun: "/ˈprɑɡrɛs/", verb: "/prəˈɡrɛs/" },
+    },
+  ],
+  [
+    "conflict",
+    {
+      note: "noun /ˈkɑnflɪkt/ vs verb /kənˈflɪkt/",
+      byPos: { noun: "/ˈkɑnflɪkt/", verb: "/kənˈflɪkt/" },
+    },
+  ],
+  [
+    "contrast",
+    {
+      note: "noun /ˈkɑntræst/ vs verb /kənˈtræst/",
+      byPos: { noun: "/ˈkɑntræst/", verb: "/kənˈtræst/" },
+    },
+  ],
+  [
+    "impact",
+    {
+      note: "noun /ˈɪmpækt/ vs verb /ɪmˈpækt/",
+      byPos: { noun: "/ˈɪmpækt/", verb: "/ɪmˈpækt/" },
+    },
+  ],
+  [
+    "research",
+    {
+      note: "noun /ˈrisɝtʃ/ or /rɪˈsɝtʃ/ vs verb /rɪˈsɝtʃ/",
+      byPos: { noun: "/ˈrisɝtʃ/", verb: "/rɪˈsɝtʃ/" },
+    },
+  ],
+  [
+    "survey",
+    {
+      note: "noun /ˈsɝveɪ/ vs verb /sɚˈveɪ/",
+      byPos: { noun: "/ˈsɝveɪ/", verb: "/sɚˈveɪ/" },
+    },
+  ],
+  [
+    "suspect",
+    {
+      note: "noun /ˈsʌspɛkt/ vs verb /səˈspɛkt/",
+      byPos: { noun: "/ˈsʌspɛkt/", verb: "/səˈspɛkt/" },
+    },
+  ],
+  [
+    "transfer",
+    {
+      note: "noun /ˈtrænsfɚ/ vs verb /trænsˈfɝ/",
+      byPos: { noun: "/ˈtrænsfɚ/", verb: "/trænsˈfɝ/" },
+    },
+  ],
+  [
+    "bow",
+    {
+      note: "verb (bend) /baʊ/ vs noun (ribbon/weapon) /boʊ/",
+      byPos: { verb: "/baʊ/", noun: "/boʊ/" },
+    },
+  ],
+  [
+    "row",
+    {
+      note: "noun/verb (line/paddle) /roʊ/ vs noun (argument) /raʊ/",
+      byPos: { noun: "/roʊ/", verb: "/roʊ/" },
+    },
+  ],
+  [
     "the",
     {
       note: "before consonant /ðə/ vs before vowel /ði/",
@@ -358,6 +453,26 @@ const HETERONYMS = new Map([
   ],
   ["a", { note: "weak /ə/ vs strong /eɪ/", byPos: { article: "/ə/" } }],
   ["to", { note: "weak /tə/ vs strong /tu/", byPos: { preposition: "/tu/" } }],
+]);
+
+// Citation (strong) form preference for common function words where CMUdict lists weak form first
+const FUNCTION_CITATION_FORMS = new Map([
+  ["and", "/ænd/"],
+  ["from", "/frʌm/"],
+  ["for", "/fɔr/"],
+  ["or", "/ɔr/"],
+  ["can", "/kæn/"],
+  ["them", "/ðɛm/"],
+  ["than", "/ðæn/"],
+  ["him", "/hɪm/"],
+  ["her", "/hɝ/"],
+  ["us", "/ʌs/"],
+  ["as", "/æz/"],
+  ["at", "/æt/"],
+  ["of", "/ʌv/"],
+  ["but", "/bʌt/"],
+  ["that", "/ðæt/"],
+  ["your", "/jʊr/"],
 ]);
 
 // --- 2. Load Vocabulary ---
@@ -396,7 +511,264 @@ function loadCmudict(path) {
   return map;
 }
 
-// --- 4. Load Google Web 1T 2-gram table ---
+// --- 4. Load Universal Dependencies English-EWT (POS-tagged syntactic collocations) ---
+function mapPosToUpos(pos) {
+  switch ((pos || "").toLowerCase()) {
+    case "noun":
+      return new Set(["NOUN"]);
+    case "verb":
+      return new Set(["VERB", "AUX"]);
+    case "modal verb":
+      return new Set(["AUX"]);
+    case "adjective":
+      return new Set(["ADJ"]);
+    case "adverb":
+      return new Set(["ADV"]);
+    case "preposition":
+      return new Set(["ADP"]);
+    case "conjunction":
+      return new Set(["CCONJ", "SCONJ"]);
+    case "pronoun":
+      return new Set(["PRON"]);
+    case "determiner":
+      return new Set(["DET"]);
+    case "article":
+      return new Set(["DET"]);
+    case "number":
+      return new Set(["NUM"]);
+    case "interjection":
+      return new Set(["INTJ"]);
+    default:
+      return new Set();
+  }
+}
+
+const CLEAN_WORD_RE = /^[a-z]{1,18}$/;
+
+function loadUdCollocations(filePaths, targetWords) {
+  // key: `${word}|${upos}` -> Map<phrase, { udCount, rel, partner }>
+  const store = new Map();
+  const add = (word, upos, phrase, partner, rel) => {
+    if (!targetWords.has(word)) return;
+    if (STOP_NOISE.has(partner)) return;
+    const k = `${word}|${upos}`;
+    if (!store.has(k)) store.set(k, new Map());
+    const m = store.get(k);
+    const prev = m.get(phrase);
+    if (prev) prev.udCount++;
+    else m.set(phrase, { phrase, partner, rel, udCount: 1 });
+  };
+
+  for (const fp of filePaths) {
+    if (!fp || !existsSync(fp)) continue;
+    const lines = readFileSync(fp, "utf8").split(/\r?\n/);
+    let sent = [];
+
+    const flush = () => {
+      if (sent.length === 0) return;
+      const byId = new Map(sent.map((t) => [t.id, t]));
+      for (const tok of sent) {
+        const w = tok.lemma;
+        const form = tok.form;
+        if (!CLEAN_WORD_RE.test(form)) continue;
+        if (form.length === 1 && form !== "i" && form !== "a") continue;
+
+        const head = byId.get(tok.head);
+        if (!head || !CLEAN_WORD_RE.test(head.form)) continue;
+        if (head.form.length === 1 && head.form !== "i" && head.form !== "a")
+          continue;
+        if (tok.form === head.form) continue;
+
+        // 1. VERB + obj / compound:prt / advmod / obl+case
+        if (head.upos === "VERB") {
+          if (tok.deprel === "obj" && tok.upos === "NOUN") {
+            add(
+              head.lemma,
+              "VERB",
+              `${head.lemma} ${tok.form}`,
+              tok.form,
+              "verb+obj",
+            );
+            add(
+              tok.lemma,
+              "NOUN",
+              `${head.lemma} ${tok.form}`,
+              head.lemma,
+              "verb+obj",
+            );
+          } else if (tok.deprel === "compound:prt") {
+            add(
+              head.lemma,
+              "VERB",
+              `${head.lemma} ${tok.form}`,
+              tok.form,
+              "verb+prt",
+            );
+            add(
+              tok.form,
+              tok.upos,
+              `${head.lemma} ${tok.form}`,
+              head.lemma,
+              "verb+prt",
+            );
+          } else if (
+            tok.deprel === "advmod" &&
+            tok.upos === "ADV" &&
+            Math.abs(tok.id - head.id) <= 2
+          ) {
+            const phrase =
+              tok.id < head.id
+                ? `${tok.form} ${head.lemma}`
+                : `${head.lemma} ${tok.form}`;
+            add(head.lemma, "VERB", phrase, tok.form, "verb+adv");
+            add(tok.form, "ADV", phrase, head.lemma, "adv+verb");
+          }
+        }
+
+        // 2. NOUN + amod / compound
+        if (head.upos === "NOUN") {
+          if (tok.deprel === "amod" && tok.upos === "ADJ" && tok.id < head.id) {
+            const phrase = `${tok.form} ${head.form}`;
+            add(tok.lemma, "ADJ", phrase, head.form, "adj+noun");
+            add(head.lemma, "NOUN", phrase, tok.form, "adj+noun");
+          } else if (
+            tok.deprel === "compound" &&
+            tok.upos === "NOUN" &&
+            tok.id === head.id - 1
+          ) {
+            const phrase = `${tok.form} ${head.form}`;
+            add(tok.lemma, "NOUN", phrase, head.form, "noun+noun");
+            add(head.lemma, "NOUN", phrase, tok.form, "noun+noun");
+          } else if (
+            tok.deprel === "nummod" &&
+            tok.upos === "NUM" &&
+            tok.id === head.id - 1
+          ) {
+            add(
+              tok.form,
+              "NUM",
+              `${tok.form} ${head.form}`,
+              head.form,
+              "num+noun",
+            );
+          } else if (
+            tok.deprel === "det" &&
+            tok.upos === "DET" &&
+            tok.id === head.id - 1
+          ) {
+            add(
+              tok.form,
+              "DET",
+              `${tok.form} ${head.form}`,
+              head.form,
+              "det+noun",
+            );
+          }
+        }
+
+        // 3. ADJ + advmod
+        if (
+          head.upos === "ADJ" &&
+          tok.deprel === "advmod" &&
+          tok.upos === "ADV" &&
+          tok.id === head.id - 1
+        ) {
+          const phrase = `${tok.form} ${head.form}`;
+          add(tok.form, "ADV", phrase, head.form, "adv+adj");
+          add(head.lemma, "ADJ", phrase, tok.form, "adv+adj");
+        }
+
+        // 4. Preposition (ADP) + head NOUN/VERB, and VERB/ADJ + ADP
+        if (tok.deprel === "case" && tok.upos === "ADP") {
+          if (head.upos === "NOUN" && tok.id === head.id - 1) {
+            const phrase = `${tok.form} ${head.form}`;
+            add(tok.form, "ADP", phrase, head.form, "prep+noun");
+            add(head.lemma, "NOUN", phrase, tok.form, "prep+noun");
+          }
+          // Also link grandparent VERB/ADJ + ADP (e.g., "live in", "aware of")
+          const gp = byId.get(head.head);
+          if (
+            gp &&
+            (gp.upos === "VERB" || gp.upos === "ADJ") &&
+            CLEAN_WORD_RE.test(gp.lemma) &&
+            tok.id > gp.id &&
+            tok.id <= gp.id + 3
+          ) {
+            const phrase = `${gp.lemma} ${tok.form}`;
+            add(
+              gp.lemma,
+              gp.upos,
+              phrase,
+              tok.form,
+              `${gp.upos.toLowerCase()}+prep`,
+            );
+            add(
+              tok.form,
+              "ADP",
+              phrase,
+              gp.lemma,
+              `${gp.upos.toLowerCase()}+prep`,
+            );
+          }
+        }
+
+        // 5. PRON / AUX / SCONJ / CCONJ adjacent syntactic pairs
+        if (
+          (tok.upos === "PRON" || tok.upos === "AUX") &&
+          head.upos === "VERB" &&
+          tok.id === head.id - 1
+        ) {
+          add(
+            tok.form,
+            tok.upos,
+            `${tok.form} ${head.form}`,
+            head.form,
+            `${tok.upos.toLowerCase()}+verb`,
+          );
+        }
+        if (
+          (tok.upos === "SCONJ" || tok.upos === "CCONJ") &&
+          tok.id === head.id - 1 &&
+          head.upos !== "PROPN"
+        ) {
+          add(
+            tok.form,
+            tok.upos,
+            `${tok.form} ${head.form}`,
+            head.form,
+            "conj+head",
+          );
+        }
+        // Adjacent right token for INTJ / ADV
+        if (w !== form && tok.upos === "VERB" && tok.deprel === "xcomp") {
+          // covered via lemma above
+        }
+      }
+      sent = [];
+    };
+
+    for (const line of lines) {
+      if (!line || line.startsWith("#")) {
+        if (!line) flush();
+        continue;
+      }
+      const cols = line.split("\t");
+      if (cols.length < 8 || !/^\d+$/.test(cols[0])) continue;
+      sent.push({
+        id: Number(cols[0]),
+        form: cols[1].toLowerCase(),
+        lemma: cols[2].toLowerCase(),
+        upos: cols[3],
+        head: Number(cols[6]),
+        deprel: cols[7],
+      });
+    }
+    flush();
+  }
+  return store;
+}
+
+// --- 5. Load Google Web 1T 2-gram table ---
 const STOP_NOISE = new Set([
   "http",
   "https",
@@ -522,7 +894,7 @@ const STOP_NOISE = new Set([
   "bdsm",
   "adult",
   "sexually",
-  // Web-UI boilerplate noise
+  // Web-UI boilerplate noise (applied ONLY to partner word, never target!)
   "download",
   "downloads",
   "free",
@@ -535,7 +907,6 @@ const STOP_NOISE = new Set([
   "bookmark",
   "unsubscribe",
   "newsletter",
-  "rss",
   "mp3",
   "dvd",
   "cd",
@@ -552,7 +923,6 @@ const STOP_NOISE = new Set([
   "shipping",
   "cart",
   "checkout",
-  "ebay",
   "craigslist",
   "myspace",
   "youtube",
@@ -563,6 +933,11 @@ const STOP_NOISE = new Set([
   "thread",
   "threads",
   "moderator",
+  "file",
+  "files",
+  "next",
+  "prev",
+  "chat",
 ]);
 
 const PURE_FUNCTION = new Set([
@@ -680,6 +1055,7 @@ const CONTENT_POS = new Set(["noun", "verb", "adjective", "adverb"]);
 
 function loadBigrams(path, targetWords) {
   const byWord = new Map();
+  const phraseCounts = new Map();
   for (const w of targetWords) byWord.set(w, []);
 
   for (const line of readFileSync(path, "utf8").split(/\r?\n/)) {
@@ -689,9 +1065,8 @@ function loadBigrams(path, targetWords) {
     const phrase = line.slice(0, tab);
     const count = Number(line.slice(tab + 1));
     if (!Number.isFinite(count) || count < 50000) continue;
-
-    // Require clean lowercase ASCII letters only (filters proper nouns & junk; allow 'i'/'a')
     if (!/^[a-z]{1,18} [a-z]{1,18}$/.test(phrase)) continue;
+
     const [w1, w2] = phrase.split(" ");
     if (
       (w1.length === 1 && w1 !== "i" && w1 !== "a") ||
@@ -700,71 +1075,130 @@ function loadBigrams(path, targetWords) {
       continue;
     }
     if (w1 === w2) continue;
-    if (STOP_NOISE.has(w1) || STOP_NOISE.has(w2)) continue;
 
-    if (byWord.has(w1)) {
+    // Always store count for UD cross-lookup
+    if (byWord.has(w1) || byWord.has(w2)) {
+      phraseCounts.set(phrase, count);
+    }
+
+    // Apply STOP_NOISE ONLY to the partner word, never the target headword!
+    if (byWord.has(w1) && !STOP_NOISE.has(w2)) {
       byWord.get(w1).push({ phrase, other: w2, pos: "left", count });
     }
-    if (byWord.has(w2)) {
+    if (byWord.has(w2) && !STOP_NOISE.has(w1)) {
       byWord.get(w2).push({ phrase, other: w1, pos: "right", count });
     }
   }
-  return byWord;
+  return { byWord, phraseCounts };
 }
 
-function selectCollocations(word, partOfSpeech, bigramList, usageEntry) {
+function selectCollocations(
+  word,
+  partOfSpeech,
+  bigramList,
+  phraseCounts,
+  udStore,
+  usageEntry,
+) {
   const w = word.toLowerCase();
   const isContent = CONTENT_POS.has((partOfSpeech || "").toLowerCase());
+  const uposSet = mapPosToUpos(partOfSpeech);
   const selected = [];
   const seen = new Set();
 
-  // 1. Prefer corpus bigrams where the partner is a meaningful content word
-  // (for content words) or a natural grammatical partner (for function words)
-  const ranked = [...(bigramList || [])].sort((a, b) => b.count - a.count);
-
-  const tryAdd = (cand, requireContentPartner) => {
-    if (selected.length >= 4) return;
-    if (seen.has(cand.phrase)) return;
-    if (requireContentPartner && PURE_FUNCTION.has(cand.other)) return;
-    // Avoid trivial "word and" / "and word" / "the word" / "a word"
-    if (
-      [
-        "and",
-        "or",
-        "but",
-        "the",
-        "a",
-        "an",
-        "that",
-        "this",
-        "is",
-        "was",
-        "are",
-        "were",
-        "be",
-      ].includes(cand.other) &&
-      isContent
-    ) {
-      return;
+  // Gather UD-EWT syntactic collocations matching this exact POS
+  const udCandidates = [];
+  for (const upos of uposSet) {
+    const m = udStore.get(`${w}|${upos}`);
+    if (!m) continue;
+    for (const item of m.values()) {
+      const webCount = phraseCounts.get(item.phrase) || 0;
+      udCandidates.push({ ...item, webCount });
     }
-    // Avoid near-duplicate plural/inflected partner already picked
-    const stem = cand.other.replace(/(s|es|ed|ing)$/, "");
-    if (stem.length >= 4 && selected.some((s) => s.other.startsWith(stem)))
-      return;
+  }
+  // Rank UD candidates: prioritize those ALSO confirmed in Google Web 1T, then UD count * log(webCount)
+  udCandidates.sort((a, b) => {
+    const aBoth = a.webCount > 0 ? 1 : 0;
+    const bBoth = b.webCount > 0 ? 1 : 0;
+    if (aBoth !== bBoth) return bBoth - aBoth;
+    if (aBoth) {
+      return (
+        b.udCount * Math.log10(b.webCount) - a.udCount * Math.log10(a.webCount)
+      );
+    }
+    return b.udCount - a.udCount;
+  });
 
-    seen.add(cand.phrase);
-    selected.push({
-      phrase: cand.phrase,
-      other: cand.other,
-      count: cand.count,
-      source: "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
-    });
+  const addUnique = (phrase, partner, count, source, udCount = 0) => {
+    if (selected.length >= 4) return false;
+    if (seen.has(phrase)) return false;
+    const stem = partner.replace(/(s|es|ed|ing)$/, "");
+    if (stem.length >= 4 && selected.some((s) => s.partner.startsWith(stem))) {
+      return false;
+    }
+    seen.add(phrase);
+    selected.push({ phrase, partner, count, udCount, source });
+    return true;
   };
 
-  // Pass 1: content-word partners (verb+noun, adj+noun, adv+adj/verb)
-  for (const c of ranked) tryAdd(c, true);
+  // Tier 1: UD-EWT POS-matched AND Google Web 1T confirmed (2 independent corpora!)
+  for (const c of udCandidates) {
+    if (selected.length >= 4) break;
+    if (c.webCount <= 0) continue;
+    if (
+      isContent &&
+      ["and", "or", "but", "the", "a", "an", "that", "this"].includes(c.partner)
+    ) {
+      continue;
+    }
+    addUnique(
+      c.phrase,
+      c.partner,
+      c.webCount,
+      "UD English-EWT (POS-tagged) + Google Web 1T 2-gram",
+      c.udCount,
+    );
+  }
 
-  // Pass 2: for verbs/adjectives/function words, allow prepositional/grammatical partners
+  // Tier 2: UD-EWT POS-matched with udCount >= 2 (even if not in Web 1T 2-gram top 286k)
+  if (selected.length < 3) {
+    for (const c of udCandidates) {
+      if (selected.length >= 4) break;
+      if (c.udCount < 2) continue;
+      if (
+        isContent &&
+        ["and", "or", "but", "the", "a", "an", "that", "this"].includes(
+          c.partner,
+        )
+      ) {
+        continue;
+      }
+      addUnique(
+        c.phrase,
+        c.partner,
+        c.webCount,
+        "UD English-EWT (POS-tagged)",
+        c.udCount,
+      );
+    }
+  }
+
+  // Tier 3: Fallback to Google Web 1T 2-grams (content partners first)
+  const ranked = [...(bigramList || [])].sort((a, b) => b.count - a.count);
+  if (selected.length < 3) {
+    for (const c of ranked) {
+      if (selected.length >= 4) break;
+      if (PURE_FUNCTION.has(c.other)) continue;
+      addUnique(
+        c.phrase,
+        c.other,
+        c.count,
+        "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
+      );
+    }
+  }
+
+  // Tier 4: Prepositional / grammatical partners if still < 3
   if (selected.length < 3) {
     const goodPreps = new Set([
       "to",
@@ -789,59 +1223,75 @@ function selectCollocations(word, partOfSpeech, bigramList, usageEntry) {
     ]);
     for (const c of ranked) {
       if (selected.length >= 4) break;
-      if (seen.has(c.phrase)) continue;
       if (isContent && !goodPreps.has(c.other)) continue;
-      if (
-        !isContent &&
-        ["and", "or", "the", "a", "an"].includes(c.other) &&
-        ["conjunction", "article", "determiner"].includes(partOfSpeech)
-      ) {
-        // still allow natural phrases if needed in pass 3
-        continue;
-      }
-      seen.add(c.phrase);
-      selected.push({
-        phrase: c.phrase,
-        other: c.other,
-        count: c.count,
-        source: "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
-      });
+      addUnique(
+        c.phrase,
+        c.other,
+        c.count,
+        "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
+      );
     }
   }
 
-  // Pass 3: fallback for ultra-short function words / pronouns / conjunctions
+  // Tier 5: Ultra-short function word fallback
   if (selected.length < 3) {
     for (const c of ranked) {
       if (selected.length >= 3) break;
-      if (seen.has(c.phrase)) continue;
-      seen.add(c.phrase);
-      selected.push({
-        phrase: c.phrase,
-        other: c.other,
-        count: c.count,
-        source: "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
-      });
+      addUnique(
+        c.phrase,
+        c.other,
+        c.count,
+        "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)",
+      );
     }
   }
 
-  // Check if any usage pattern in data/usage/group-*.json confirms the same collocation
+  const dualVerifiedCount = selected.filter((s) =>
+    s.source.includes("UD English-EWT (POS-tagged) + Google Web 1T"),
+  ).length;
+  const udAnyCount = selected.filter((s) =>
+    s.source.includes("UD English-EWT"),
+  ).length;
   const usagePatterns = (usageEntry?.patterns || []).map((p) =>
     p.form.toLowerCase(),
   );
   const confirmedByUsage = selected.some((s) =>
     usagePatterns.some(
-      (up) => up.includes(s.phrase) || up.includes(`${w} + ${s.other}`),
+      (up) => up.includes(s.phrase) || up.includes(`${w} + ${s.partner}`),
     ),
   );
 
+  let status = "needs_review";
+  let source = "";
+  if (selected.length >= 3 && (dualVerifiedCount >= 2 || confirmedByUsage)) {
+    status = "verified";
+    source = confirmedByUsage
+      ? "UD English-EWT (POS-tagged) + Google Web 1T 2-gram + data/usage/ reviewed patterns"
+      : "UD English-EWT (POS-tagged) + Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)";
+  } else if (selected.length >= 3 && (udAnyCount >= 2 || isContent)) {
+    status = "single_source";
+    source =
+      udAnyCount > 0
+        ? "UD English-EWT (POS-tagged) + Google Web 1T 2-gram (partial POS match)"
+        : "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)";
+  } else {
+    status = "needs_review";
+    source =
+      selected.length < 3
+        ? "Google Web 1T 2-gram — <3 clean collocations"
+        : "Google Web 1T 2-gram — function word / POS check needed";
+  }
+
   return {
-    items: selected.map(({ phrase, count, source }) => ({
+    items: selected.map(({ phrase, count, udCount, source: src }) => ({
       phrase,
       count,
-      source,
+      ...(udCount ? { udCount } : {}),
+      source: src,
     })),
     collocation: selected.map((s) => s.phrase).join("; "),
-    confirmedByUsage,
+    status,
+    source,
   };
 }
 
@@ -852,8 +1302,16 @@ function main() {
     const i = args.indexOf(flag);
     return i >= 0 && args[i + 1] ? args[i + 1] : fallback;
   };
+  const startRank = Number(getArg("--start", "1"));
+  const endRank = Number(getArg("--end", "500"));
   const cmudictPath = getArg("--cmudict", "/tmp/cmudict.dict");
   const bigramsPath = getArg("--bigrams", "/tmp/count_2w.txt");
+  const udPaths = getArg(
+    "--ud",
+    "/tmp/ud-ewt-train.conllu,/tmp/ud-ewt-dev.conllu,/tmp/ud-ewt-test.conllu",
+  )
+    .split(",")
+    .filter(Boolean);
   const outPath = getArg("--out", "data/review-pending/top500-coverage.json");
 
   const vocab = parseVocabulary("public/data/vocabulary.txt");
@@ -866,7 +1324,7 @@ function main() {
         Number(b.frequency_zipf) - Number(a.frequency_zipf) ||
         a.id.localeCompare(b.id),
     );
-  const top500 = withZipf.slice(0, 500);
+  const slice = withZipf.slice(startRank - 1, endRank);
 
   const cmu = loadCmudict(cmudictPath);
 
@@ -891,8 +1349,12 @@ function main() {
     }
   }
 
-  const targetWords = new Set(top500.map((e) => e.word.toLowerCase()));
-  const bigrams = loadBigrams(bigramsPath, targetWords);
+  const targetWords = new Set(slice.map((e) => e.word.toLowerCase()));
+  const { byWord: bigrams, phraseCounts } = loadBigrams(
+    bigramsPath,
+    targetWords,
+  );
+  const udStore = loadUdCollocations(udPaths, targetWords);
 
   const entries = [];
   const refinements = [];
@@ -908,8 +1370,9 @@ function main() {
   let colSingleSourceCount = 0;
   let colNeedsReviewCount = 0;
 
-  for (let i = 0; i < top500.length; i++) {
-    const e = top500[i];
+  for (let i = 0; i < slice.length; i++) {
+    const e = slice[i];
+    const rank = startRank + i;
     const w = e.word.toLowerCase();
     const pos = (e.part_of_speech || "").toLowerCase();
     const existingIpa = (e.ipa || "").trim();
@@ -918,7 +1381,10 @@ function main() {
     if (existingCol) existingColCount++;
 
     // --- IPA ---
-    const cmuList = cmu.get(w) || [];
+    const rawCmuList = cmu.get(w) || [];
+    // Filter out uppercase acronym bleed (e.g., "us" picking up "US" /ˌjuˈɛs/)
+    const cmuList =
+      w === "us" ? rawCmuList.filter((v) => !v.includes("ju")) : rawCmuList;
     const oxEntry =
       verifiedById.get(e.id) || verifiedByWordPos.get(`${w}|${pos}`);
     const oxIpas = (oxEntry?.pronunciations || []).map((v) =>
@@ -926,10 +1392,11 @@ function main() {
     );
     const heteronym = HETERONYMS.get(w);
     const preferredHeteronymIpa = heteronym?.byPos?.[pos];
+    const citationIpa = FUNCTION_CITATION_FORMS.get(w);
 
     let ipa = existingIpa
-      ? `/${existingIpa.replace(/^\/+|\/+$/g, "")}/`
-      : preferredHeteronymIpa || cmuList[0] || "";
+      ? `/${existingIpa.replace(/^\/+|\/+$/g, "").replace(/y/g, "j")}/`
+      : preferredHeteronymIpa || citationIpa || cmuList[0] || "";
     let ipaVariants = [...new Set([...cmuList, ...oxIpas])].filter(
       (v) => v !== ipa,
     );
@@ -972,10 +1439,16 @@ function main() {
         );
         ipaSource = `Oxford Advanced American (${oxEntry.source.url}) vs CMUdict (cmusphinx/cmudict master) — variant difference`;
         ipaStatus = "needs_review";
+      } else if (citationIpa) {
+        ipaSource =
+          "CMUdict (cmusphinx/cmudict master) — standard citation strong form (weak forms in ipa_variants)";
+        ipaStatus = "single_source";
       } else if (cmuList.length > 1) {
-        // Check if variants differ beyond trivial schwa/length/unstressed vowel
+        // Ignore archaic wine-whine /hw/ vs /w/ and trivial unstressed /ə/~/ɪ/ reduction
         const norms = new Set(
-          cmuList.map((v) => normIpaForCompare(v).replace(/[əɪ]/g, "ə")),
+          cmuList.map((v) =>
+            normIpaForCompare(v).replace(/^hw/, "w").replace(/[əɪ]/g, "ə"),
+          ),
         );
         ipaSource = "CMUdict (cmusphinx/cmudict master)";
         ipaStatus = norms.size > 1 ? "needs_review" : "single_source";
@@ -1003,30 +1476,15 @@ function main() {
         e.word,
         pos,
         bigrams.get(w),
+        phraseCounts,
+        udStore,
         usageById.get(e.id),
       );
       colValue = picked.collocation;
       colItems = picked.items;
-      if (picked.items.length >= 3) {
-        colAddedCount++;
-        if (picked.confirmedByUsage) {
-          colSource =
-            "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt) + data/usage/ reviewed patterns";
-          colStatus = "verified";
-        } else if (!CONTENT_POS.has(pos)) {
-          colSource =
-            "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt) — function word / POS check needed";
-          colStatus = "needs_review";
-        } else {
-          colSource = "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt)";
-          colStatus = "single_source";
-        }
-      } else {
-        if (picked.items.length > 0) colAddedCount++;
-        colSource =
-          "Google Web 1T 2-gram (norvig.com/ngrams/count_2w.txt) — <3 clean bigrams";
-        colStatus = "needs_review";
-      }
+      if (picked.items.length > 0) colAddedCount++;
+      colSource = picked.source;
+      colStatus = picked.status;
     }
 
     if (colStatus === "verified") colVerifiedCount++;
@@ -1041,7 +1499,7 @@ function main() {
           : "single_source";
 
     entries.push({
-      rank: i + 1,
+      rank,
       id: e.id,
       word: e.word,
       part_of_speech: e.part_of_speech || "",
@@ -1086,8 +1544,9 @@ function main() {
 
   const output = {
     status: "chờ duyệt",
-    createdAt: "2026-12-21",
-    note: "Bản nháp phủ IPA (kiểu Mỹ) và collocation (3-5 cụm có tần suất đồng xuất hiện) cho Top 500 mục tần suất cao nhất theo Zipf (wordfreq-3.1.1-en-large). CHƯA gộp vào public/data/vocabulary.txt.",
+    createdAt: "2026-12-22",
+    range: { start: startRank, end: endRank },
+    note: `Bản nháp phủ IPA (kiểu Mỹ) và collocation (gắn nhãn POS qua UD English-EWT + tần suất đồng xuất hiện Google Web 1T) cho nhóm hạng ${startRank}–${endRank} theo Zipf (wordfreq-3.1.1-en-large). CHƯA gộp vào public/data/vocabulary.txt.`,
     sources: {
       frequency:
         "wordfreq-3.1.1-en-large (public/data/frequency-provenance.json)",
@@ -1096,23 +1555,26 @@ function main() {
       ipa_secondary:
         "Oxford Advanced American Dictionary subset in data/pronunciation/verified-us.json",
       collocation_primary:
-        "Google Web 1T 2-gram co-occurrence counts (https://norvig.com/ngrams/count_2w.txt, Brants & Franz 2006)",
+        "Universal Dependencies English EWT (https://github.com/UniversalDependencies/UD_English-EWT, train+dev+test POS-tagged dependencies)",
       collocation_secondary:
+        "Google Web 1T 2-gram co-occurrence counts (https://norvig.com/ngrams/count_2w.txt, Brants & Franz 2006)",
+      collocation_tertiary:
         "Repo reviewed usage patterns (data/usage/group-*.json)",
     },
     summary: {
       corpusTotal: vocab.length,
-      topN: top500.length,
-      uniqueHeadwordsInTop500: targetWords.size,
+      sliceRange: `${startRank}-${endRank}`,
+      sliceSize: slice.length,
+      uniqueHeadwordsInSlice: targetWords.size,
       zipfRange: [
-        Number(top500[top500.length - 1].frequency_zipf),
-        Number(top500[0].frequency_zipf),
+        Number(slice[slice.length - 1].frequency_zipf),
+        Number(slice[0].frequency_zipf),
       ],
       before: {
         hasIpa: existingIpaCount,
-        missingIpa: top500.length - existingIpaCount,
+        missingIpa: slice.length - existingIpaCount,
         hasCollocation: existingColCount,
-        missingCollocation: top500.length - existingColCount,
+        missingCollocation: slice.length - existingColCount,
       },
       after: {
         hasIpa: existingIpaCount + ipaAddedCount,
@@ -1131,7 +1593,7 @@ function main() {
         .length,
     },
     refinements,
-    top500: entries,
+    items: entries,
   };
 
   writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n", "utf8");
