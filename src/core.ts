@@ -132,6 +132,8 @@ export type Schedule = {
   last: number;
   step: number;
   contentVersion?: string;
+  lapses?: number;
+  ease?: number;
 };
 export type WritingDraft = {
   wordId: string;
@@ -909,7 +911,17 @@ export function record(state: State, r: Result, scheduled: boolean) {
       // it is neither evidence of forgetting nor a reason to advance stages.
       // Mature lapses step down proportionally (14d -> 3d, 30-180d -> 7d);
       // immature or consecutive lapses still return to +1 day.
-      const interval =
+      const prevLapses = old?.lapses ?? 0;
+      const prevEase = old?.ease ?? 2.5;
+      const lapses = !r.correct ? prevLapses + 1 : prevLapses;
+      const ease = !r.correct
+        ? Math.max(1.3, Number((prevEase - 0.2).toFixed(2)))
+        : r.hint
+          ? Math.max(1.3, Number((prevEase - 0.05).toFixed(2)))
+          : canAdvance
+            ? Math.min(3.0, Number((prevEase + 0.05).toFixed(2)))
+            : prevEase;
+      const baseInterval =
         canAdvance && r.correct
           ? step === 4
             ? matureReviewInterval(next, r, old)
@@ -917,6 +929,12 @@ export function record(state: State, r: Result, scheduled: boolean) {
           : !r.correct
             ? [1, 3, 7, 14][lapseStep]
             : 1;
+      // For repeatedly lapsed cards ("leeches": lapses >= 2), tighten intervals
+      // from step 2 onward proportionally to ease/2.5 without altering standard cards.
+      const interval =
+        canAdvance && r.correct && lapses >= 2 && step >= 2 && ease < 2.5
+          ? Math.max(1, Math.round(baseInterval * (ease / 2.5)))
+          : baseInterval;
       const due = new Date(r.time);
       due.setDate(due.getDate() + interval);
       next.schedules[key] = {
@@ -924,6 +942,8 @@ export function record(state: State, r: Result, scheduled: boolean) {
         due: due.getTime(),
         step,
         contentVersion: version,
+        lapses,
+        ease,
       };
     }
   }
@@ -1088,7 +1108,12 @@ export function validateBackup(x: unknown): State {
       !Number.isInteger(v.step) ||
       v.step < 0 ||
       v.step > 4 ||
-      (v.contentVersion !== undefined && typeof v.contentVersion !== "string")
+      (v.contentVersion !== undefined &&
+        typeof v.contentVersion !== "string") ||
+      (v.lapses !== undefined &&
+        (!Number.isInteger(v.lapses) || v.lapses < 0)) ||
+      (v.ease !== undefined &&
+        (!Number.isFinite(v.ease) || v.ease < 1.3 || v.ease > 3.0))
     )
       throw Error("Lịch ôn không hợp lệ.");
   }

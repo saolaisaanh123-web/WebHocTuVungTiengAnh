@@ -198,6 +198,62 @@ describe("SRS & daily-cap contract table", () => {
     expect(() => validateBackup(bad)).toThrow();
   });
 
+  it("tracks per-card lapses and ease, tightens intervals for leech cards, and preserves legacy backups", () => {
+    const w = makeWord(101);
+    let state: State = merge(empty(), [w], "default");
+    const key = `${w.id}:1`;
+
+    // Legacy schedule without lapses/ease remains valid in backup import
+    const legacy = structuredClone(state);
+    legacy.schedules[key] = { step: 1, last: atDay(0), due: atDay(3) };
+    expect(() => validateBackup(legacy)).not.toThrow();
+
+    // Two lapses drop ease from 2.5 -> 2.1 and set lapses = 2
+    state = record(
+      state,
+      makeResult(w.id, 0, { skill: 1, correct: true }),
+      true,
+    );
+    state = record(
+      state,
+      makeResult(w.id, 2, { skill: 1, correct: false }),
+      true,
+    );
+    state = record(
+      state,
+      makeResult(w.id, 4, { skill: 1, correct: false }),
+      true,
+    );
+    expect(state.schedules[key].lapses).toBe(2);
+    expect(state.schedules[key].ease).toBe(2.15);
+
+    // Recovering to step 2 (base 7 days) tightens interval proportionally to ease/2.5
+    state = record(
+      state,
+      makeResult(w.id, 6, { skill: 1, correct: true }),
+      true,
+    );
+    state = record(
+      state,
+      makeResult(w.id, 10, { skill: 1, correct: true }),
+      true,
+    );
+    const sched = state.schedules[key];
+    expect(sched.step).toBe(2);
+    expect(sched.lapses).toBe(2);
+    const days = Math.round((sched.due - sched.last) / 86_400_000);
+    expect(days).toBeLessThan(7);
+    expect(days).toBeGreaterThanOrEqual(5);
+
+    // Reject corrupted ease/lapses in backup
+    const badEase = structuredClone(state);
+    badEase.schedules[key].ease = 0.5;
+    expect(() => validateBackup(badEase)).toThrow();
+    const badLapses = structuredClone(state);
+    badLapses.schedules[key].lapses = -1;
+    expect(() => validateBackup(badLapses)).toThrow();
+  });
+
   it.each([
     { dueReviews: 0, expectedFreshWords: 5, expectedReviewTasks: 0 },
     { dueReviews: 20, expectedFreshWords: 5, expectedReviewTasks: 20 },
