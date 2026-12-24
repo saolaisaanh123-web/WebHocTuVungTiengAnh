@@ -22,6 +22,7 @@ import { getVerifiedAmericanPronunciation } from "./verified-pronunciation";
 import { getAmericanExample } from "./american-examples";
 import { sameGuideHeadword } from "./usage-context-guide";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
+import { effectiveCollocation, effectiveIpa } from "./vocabulary-enrichment";
 
 type DictionaryEntryProps = {
   entry: State["entries"][string];
@@ -280,14 +281,24 @@ export default function DictionaryEntry({
           </div>
         )}
         <div className="dict-pronunciation">
-          <span
-            className="dict-ipa"
-            lang={w.ipa || verifiedPronunciation ? "en" : "vi"}
-          >
-            {formatDisplayIpa(w.ipa) ||
-              verifiedPronunciation?.pronunciations.join(" · ") ||
-              "IPA chưa đối chiếu"}
-          </span>
+          {(() => {
+            const ownIpa = formatDisplayIpa(w.ipa);
+            const verifiedIpa =
+              verifiedPronunciation?.pronunciations.join(" · ");
+            const enriched = effectiveIpa(w);
+            const shownIpa = ownIpa || verifiedIpa || enriched.ipa;
+            return (
+              <span className="dict-ipa" lang={shownIpa ? "en" : "vi"}>
+                {shownIpa || "IPA chưa đối chiếu"}
+                {!ownIpa &&
+                  !verifiedIpa &&
+                  enriched.source === "enrichment" &&
+                  enriched.status === "needs_review" && (
+                    <span className="dict-muted"> (CMUdict · chờ rà)</span>
+                  )}
+              </span>
+            );
+          })()}
           <button
             className="dict-audio"
             aria-label={
@@ -383,12 +394,22 @@ export default function DictionaryEntry({
             từ.
           </p>
 
-          {w.collocation && (
-            <div className="dict-collocation">
-              <h3>Cụm từ & cấu trúc</h3>
-              <p lang="en">{w.collocation}</p>
-            </div>
-          )}
+          {(() => {
+            const col = effectiveCollocation(w);
+            if (!col.collocation) return null;
+            return (
+              <div className="dict-collocation">
+                <h3>Cụm từ & cấu trúc</h3>
+                <p lang="en">{col.collocation}</p>
+                {col.source === "enrichment" && (
+                  <p className="dict-muted">
+                    Nguồn cụm từ: UD English-EWT + Google Web 1T (
+                    {col.status === "verified" ? "2 corpus" : "1 corpus"}).
+                  </p>
+                )}
+              </div>
+            );
+          })()}
 
           <div className="dict-example">
             <div className="dict-example-heading">
