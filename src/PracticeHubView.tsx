@@ -16,6 +16,7 @@ import type {
 } from "./recommendations";
 
 const LazyMeaningPractice = lazy(() => import("./MeaningPractice"));
+const LazyCollocationPractice = lazy(() => import("./CollocationPractice"));
 const LazyConversationPractice = lazy(() => import("./ConversationPractice"));
 
 type ConversationAttempt = NonNullable<State["conversations"]>[number];
@@ -97,6 +98,26 @@ export default function PracticeHubView({
           state={state}
           onSave={async (result) => {
             const nextState = record(current.current, result, false);
+            if (!nextState.history.some((answer) => answer.id === result.id))
+              throw Error(
+                "Mục từ không còn đủ điều kiện. Kết quả chưa được lưu.",
+              );
+            await commit(nextState);
+          }}
+          speak={speak}
+        />
+      </Suspense>
+      <Suspense
+        fallback={
+          <p className="muted" role="status">
+            Đang tải bài luyện cụm từ…
+          </p>
+        }
+      >
+        <LazyCollocationPractice
+          state={state}
+          onSave={async (result, scheduleIfWrong) => {
+            const nextState = record(current.current, result, scheduleIfWrong);
             if (!nextState.history.some((answer) => answer.id === result.id))
               throw Error(
                 "Mục từ không còn đủ điều kiện. Kết quả chưa được lưu.",

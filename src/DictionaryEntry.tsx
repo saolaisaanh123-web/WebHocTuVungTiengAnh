@@ -23,6 +23,7 @@ import { getAmericanExample } from "./american-examples";
 import { sameGuideHeadword } from "./usage-context-guide";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
 import { effectiveCollocation, effectiveIpa } from "./vocabulary-enrichment";
+import VoiceRecorder from "./VoiceRecorder";
 
 type DictionaryEntryProps = {
   entry: State["entries"][string];
@@ -321,6 +322,7 @@ export default function DictionaryEntry({
                 : "Nghe từ · giọng tổng hợp"}
           </button>
         </div>
+        <VoiceRecorder key={w.id} label="Ghi âm đọc theo" />
         <p className="dict-muted">
           {wordAudio
             ? "Âm thanh theo URL của mục từ; giọng tổng hợp dự phòng nếu không phát được."

@@ -17,6 +17,7 @@ import {
   type Dialogue,
 } from "./conversations";
 import "./conversation-practice.css";
+import VoiceRecorder from "./VoiceRecorder";
 
 export type ConversationPracticeProps = {
   state: State;
@@ -1048,6 +1049,7 @@ export function ConversationPractice({
                     ? "Đã có một lượt nghe hết được giữ trong nháp."
                     : "Chưa ghi nhận lượt nghe hết đoạn.")}
               </p>
+              <VoiceRecorder key={d.id} label="Ghi âm nhại thoại (Shadowing)" />
               {!transcriptHidden && (
                 <ol className="conversation-lines">
                   {d.lines.map((l, i) => (
