@@ -98,9 +98,10 @@ export default function LibraryView({
   notifyError,
 }: Props) {
   const [triageSelected, setTriageSelected] = useState<string[]>([]);
+  const [lastMarkedKnown, setLastMarkedKnown] = useState<string[]>([]);
   const triageCandidates = filtered
     .filter((e) => !e.known && !studiedIds.has(e.word.id))
-    .slice(0, 15);
+    .slice(0, 20);
   const activeSelected = triageSelected.filter((id) =>
     triageCandidates.some((e) => e.word.id === id),
   );
@@ -346,16 +347,60 @@ export default function LibraryView({
           Không có từ phù hợp. Thử bỏ bộ lọc hoặc thêm từ của bạn.
         </div>
       )}
-      {triageCandidates.length > 0 && (
+      {(triageCandidates.length > 0 || lastMarkedKnown.length > 0) && (
         <details className="panel">
           <summary>
-            Rà nhanh từ đã biết ({triageCandidates.length} từ chưa học trong bộ
-            lọc)
+            Lọc nhanh trình độ đầu vào — Rà từ đã biết (
+            {triageCandidates.length} từ chưa học trong bộ lọc)
           </summary>
           <p className="fineprint">
-            Chọn nhanh những từ bạn đã nắm chắc để bỏ qua khỏi danh sách từ mới
-            (mục tự đánh dấu đã biết không tính là bằng chứng kiểm tra).
+            Chọn cấp độ nền tảng (A1/A2/B1) để bỏ qua nhanh những từ bạn đã nắm
+            chắc khỏi hàng chờ từ mới. Không ảnh hưởng từ đã có lịch sử ôn và có
+            thể hoàn tác ngay.
           </p>
+          <div
+            style={{
+              display: "flex",
+              gap: 6,
+              flexWrap: "wrap",
+              marginBottom: 10,
+            }}
+            role="group"
+            aria-label="Lọc nhanh theo bậc CEFR"
+          >
+            {(["A1", "A2", "B1", "all"] as const).map((lv) => (
+              <button
+                key={lv}
+                type="button"
+                className={level === lv ? "primary" : "secondary"}
+                onClick={() => setLevel(lv)}
+              >
+                {lv === "all" ? "Tất cả bậc" : `Bậc ${lv}`}
+              </button>
+            ))}
+            {triageCandidates.length > 0 && (
+              <>
+                <button
+                  type="button"
+                  className="ghost"
+                  onClick={() =>
+                    setTriageSelected(triageCandidates.map((e) => e.word.id))
+                  }
+                >
+                  Chọn cả lô ({triageCandidates.length})
+                </button>
+                {activeSelected.length > 0 && (
+                  <button
+                    type="button"
+                    className="ghost"
+                    onClick={() => setTriageSelected([])}
+                  >
+                    Bỏ chọn
+                  </button>
+                )}
+              </>
+            )}
+          </div>
           <div className="study-preferences">
             {triageCandidates.map((e) => {
               const checked = activeSelected.includes(e.word.id);
@@ -373,26 +418,55 @@ export default function LibraryView({
                     }
                   />
                   <span>
-                    <strong lang="en">{displayWord(e.word)}</strong> —{" "}
-                    {e.word.meaning_vi}
+                    <strong lang="en">{displayWord(e.word)}</strong>
+                    {e.word.level && (
+                      <span className="muted"> [{e.word.level}]</span>
+                    )}{" "}
+                    — {e.word.meaning_vi}
                   </span>
                 </label>
               );
             })}
           </div>
-          <button
-            type="button"
-            className="primary"
-            disabled={!activeSelected.length}
-            onClick={() => {
-              const ids = activeSelected;
-              commit(markEntriesKnown(state, ids))
-                .then(() => setTriageSelected([]))
-                .catch(notifyError);
-            }}
+          <div
+            style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 10 }}
           >
-            Đánh dấu đã biết ({activeSelected.length} từ)
-          </button>
+            <button
+              type="button"
+              className="primary"
+              disabled={!activeSelected.length}
+              onClick={() => {
+                const ids = activeSelected;
+                commit(markEntriesKnown(state, ids))
+                  .then(() => {
+                    setLastMarkedKnown(ids);
+                    setTriageSelected([]);
+                  })
+                  .catch(notifyError);
+              }}
+            >
+              Đánh dấu đã biết ({activeSelected.length} từ)
+            </button>
+            {lastMarkedKnown.length > 0 && (
+              <button
+                type="button"
+                className="secondary"
+                onClick={() => {
+                  const nextEntries = { ...state.entries };
+                  for (const id of lastMarkedKnown) {
+                    if (nextEntries[id]) {
+                      nextEntries[id] = { ...nextEntries[id], known: false };
+                    }
+                  }
+                  commit({ ...state, entries: nextEntries })
+                    .then(() => setLastMarkedKnown([]))
+                    .catch(notifyError);
+                }}
+              >
+                Hoàn tác lô vừa đánh dấu ({lastMarkedKnown.length} từ)
+              </button>
+            )}
+          </div>
         </details>
       )}
       <details className="panel">

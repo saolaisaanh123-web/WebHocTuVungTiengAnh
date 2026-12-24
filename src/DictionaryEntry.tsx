@@ -24,6 +24,7 @@ import { sameGuideHeadword } from "./usage-context-guide";
 import { formatPartOfSpeech, partOfSpeechCaption } from "./part-of-speech";
 import { effectiveCollocation, effectiveIpa } from "./vocabulary-enrichment";
 import VoiceRecorder from "./VoiceRecorder";
+import { findWordFamily } from "./word-family";
 
 type DictionaryEntryProps = {
   entry: State["entries"][string];
@@ -409,6 +410,48 @@ export default function DictionaryEntry({
                     {col.status === "verified" ? "2 corpus" : "1 corpus"}).
                   </p>
                 )}
+              </div>
+            );
+          })()}
+
+          {(() => {
+            const family = findWordFamily(entry, state.entries);
+            if (!family.length) return null;
+            return (
+              <div className="dict-collocation" aria-label="Họ từ trong kho">
+                <h3>Họ từ liên quan trong kho</h3>
+                <div
+                  style={{
+                    display: "flex",
+                    gap: 6,
+                    flexWrap: "wrap",
+                    marginTop: 6,
+                  }}
+                >
+                  {family.map((member) => (
+                    <button
+                      key={member.id}
+                      type="button"
+                      className="ghost"
+                      style={{
+                        border: "1px solid var(--border, #d4ddd0)",
+                        borderRadius: 999,
+                        padding: "4px 10px",
+                        fontSize: "0.88rem",
+                      }}
+                      title={member.meaningVi}
+                      onClick={() => onOpenRelated?.(member.id)}
+                    >
+                      <strong lang="en">{member.word}</strong>
+                      {member.partOfSpeech && (
+                        <span className="dict-muted">
+                          {" "}
+                          ({member.partOfSpeech})
+                        </span>
+                      )}
+                    </button>
+                  ))}
+                </div>
               </div>
             );
           })()}
